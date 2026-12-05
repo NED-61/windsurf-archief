@@ -142,7 +142,11 @@ def cmd_verify():
     for i in web: print("ALLEEN LINK/TRANSCRIPTIE (geen origineel opgeslagen):", i["ref"])
     local = [i for i in reg["items"] if i.get("archived", "").startswith("local-only/")]
     if local: print(f"{len(local)} bestand(en) in local-only/: staan niet in git, dus niet door GitHub geback-upt")
-    print(f"verify: {len(reg['items'])} bron(nen), {bad} probleem(en), {len(web)} zonder opgeslagen origineel")
+    # wedstrijddag <-> seizoensklassement (data/seizoen_dagen.json): dezelfde punten per race, of een vastgelegd verschil
+    sys.path.insert(0, str(ROOT / "tools"))
+    import seizoen
+    for p in seizoen.check_links(): print("SEIZOEN/DAG:", p); bad += 1
+    print(f"verify: {len(reg['items'])} bron(nen), {len(seizoen.load_links())} koppeling(en) dag-seizoen, {bad} probleem(en), {len(web)} zonder opgeslagen origineel")
     return 1 if bad else 0
 
 def cmd_index():

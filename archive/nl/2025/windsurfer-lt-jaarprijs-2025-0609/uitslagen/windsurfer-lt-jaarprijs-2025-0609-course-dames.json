@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2025-0609-course-dames",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2025, Paterswolde",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2025,
+  "stop_number": 3,
+  "stops_known": null,
+  "date": "2025-06-09",
+  "location": "Paterswolde",
+  "discipline": "course_race",
+  "gender": "women",
+  "class": "Dames",
+  "class_label_published": "Windsurfer LT / Dames",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "discards": 0,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Einduitslag-course-race-Paterwolde.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2025/06/Einduitslag-course-race-Paterwolde.pdf",
+  "file": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0609/bronnen/Einduitslag-course-race-Paterwolde.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '9-06-2025 LT Race 3: Paterswolde' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "5 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 4 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2025-0609-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Paterswolde - Uitslag: Windsurfer LT / Dames' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks.",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) staat in de naamcel.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2025-0609-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "pascal-van-corbach",
+   "sail": "NED 3826",
+   "name": "Pascal van Corbach",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "ingrid-van-overbeek",
+   "sail": "NED 328",
+   "name": "Ingrid van Overbeek",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "jannet-andries",
+   "sail": "NED 1148",
+   "name": "Jannet Andries",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 15.0
+  },
+  {
+   "rank": 4,
+   "person": "nina-boons",
+   "sail": "AUS 82",
+   "name": "Nina Boons",
+   "nationality": "AUS",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": "NED 27",
+   "name": "Marga Stalman",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 24.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

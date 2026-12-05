@@ -116,6 +116,9 @@ table { border-collapse: collapse; }
 .res.fleet td.rc { white-space: nowrap; line-height: 1.25; }
 .res.fleet td.rc small { display: block; font-size: .7rem; color: var(--mut); }
 .tbl-cap { color: var(--mut); font-size: .85rem; margin: .6rem 0 0; }
+.res.fleet tr.stops th { font-size: .75rem; font-weight: 500; white-space: nowrap; padding-block: .25rem; }
+.res.fleet tr.stops th.stop-h { text-align: center; border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+.res.fleet tr.stops th.stop-l { text-align: right; color: var(--mut); }
 .res.fleet .stick { position: sticky; right: 0; background: var(--bg); box-shadow: -1px 0 0 var(--line); }
 .div { color: var(--mut); white-space: nowrap; }
 .flag { color: var(--mut); cursor: help; }

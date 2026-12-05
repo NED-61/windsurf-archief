@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2024-0602-course-d",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2024, Heeg",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2024,
+  "stop_number": 3,
+  "stops_known": 6,
+  "date": "2024-06-02",
+  "location": "Heeg",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse D",
+  "class_label_published": "Windsurfer LT / D (92-120 kg)",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2021-2024 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Resultaten-Windsurfer-LT-Nederland-2024-03-Heeg.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2024/06/Resultaten-Windsurfer-LT-Nederland-2024-03-Heeg.pdf",
+  "file": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0602/bronnen/Resultaten-Windsurfer-LT-Nederland-2024-03-Heeg.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '2-06-2024 LT Race 3: Heeg' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "7 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 5 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2024-0602-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Windsurfer LT Nederland - Windsurfer LT Nederland 2024 - 03 Heeg - Uitslag: Windsurfer LT / D (92-120 kg)' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) is afgeleid uit de tabellen A-D in dezelfde pdf.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2024-0602-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "andre-korver",
+   "sail": "NED 2811",
+   "name": "Andre Korver",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "robert-ten-dam",
+   "sail": "NED 7771",
+   "name": "Robert ten Dam",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "name": "Erwin van der Wiel",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    5.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "harold-korn",
+   "sail": "NED 179",
+   "name": "Harold Korn",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    4.0,
+    5.0,
+    4.0,
+    3.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "lex-teeuwen",
+   "sail": "NED 144",
+   "name": "Lex Teeuwen",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    5.0,
+    6.0,
+    6.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 19.0
+  },
+  {
+   "rank": 6,
+   "person": "lucien-vdelst",
+   "sail": "NED 67",
+   "name": "Lucien van Delst",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    6.0,
+    4.0,
+    5.0,
+    null,
+    6.0
+   ],
+   "race_remarks": {
+    "4": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 21.0
+  },
+  {
+   "rank": 7,
+   "person": "menno-kuiper",
+   "sail": "NED 148",
+   "name": "Menno Kuiper",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    7.0,
+    7.0,
+    null,
+    null,
+    7.0
+   ],
+   "race_remarks": {
+    "3": "DNS",
+    "4": "DNS"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 29.0
+  }
+ ],
+ "detail": {}
+}

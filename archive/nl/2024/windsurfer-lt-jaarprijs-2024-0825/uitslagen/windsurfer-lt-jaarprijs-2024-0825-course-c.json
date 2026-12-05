@@ -1,0 +1,347 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2024-0825-course-c",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2024, Kinselmeer",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2024,
+  "stop_number": 5,
+  "stops_known": 6,
+  "date": "2024-08-25",
+  "location": "Kinselmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse C",
+  "class_label_published": "Windsurfer LT / C (83,6-91,9 kg)",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2021-2024 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Uitslagen-Windsurfer-LT05-Kinselmeer-2024.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2024/08/Uitslagen-Windsurfer-LT05-Kinselmeer-2024.pdf",
+  "file": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0825/bronnen/Uitslagen-Windsurfer-LT05-Kinselmeer-2024.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '25-08-2024 LT Race 5: Kinselmeer' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "13 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 5 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2024-0825-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Windsurfer LT Nederland - Windsurfer LT Nederland 2024 - 05 Kinselmeer - Uitslag: Windsurfer LT / C (83,6-91,9 kg)' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) is afgeleid uit de tabellen A-D in dezelfde pdf.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2024-0825-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lennart-cnossen",
+   "sail": "NED 611",
+   "name": "Lennart Cnossen",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "name": "Paul van der Sluijs",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    5.0,
+    3.0,
+    4.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 3,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 31",
+   "name": "Marcel van der Ploeg",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    2.0,
+    4.0,
+    3.0,
+    8.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 15.0
+  },
+  {
+   "rank": 4,
+   "person": "albert-meppelink",
+   "sail": "NED 165",
+   "name": "Albert Meppelink",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    null,
+    2.0,
+    7.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {
+    "1": "NSC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "harold-elfring",
+   "sail": "NED 2891",
+   "name": "Harold Elfring",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    6.0,
+    6.0,
+    2.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 6,
+   "person": "marc-lameij",
+   "sail": "NED 767",
+   "name": "Marc Lameij",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    3.0,
+    7.0,
+    5.0,
+    3.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 7,
+   "person": "henk-griffioen",
+   "sail": "NED 378",
+   "name": "Henk Griffioen",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    4.0,
+    null,
+    6.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {
+    "2": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 23.0
+  },
+  {
+   "rank": 8,
+   "person": "marco-ootes",
+   "sail": "NED 950",
+   "name": "Marco Ootes",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    7.0,
+    5.0,
+    8.0,
+    11.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 25.0
+  },
+  {
+   "rank": 9,
+   "person": "jurian-velthuis",
+   "sail": "NED 663",
+   "name": "Jurian Velthuis",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    8.0,
+    9.0,
+    9.0,
+    7.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 32.0
+  },
+  {
+   "rank": 10,
+   "person": "bart-grandiek",
+   "sail": "NED 417",
+   "name": "Bart Grandiek",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    9.0,
+    10.0,
+    10.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 37.0
+  },
+  {
+   "rank": 11,
+   "person": "manuel-voskamp",
+   "sail": "NED 494",
+   "name": "Manuel Voskamp",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    10.0,
+    11.0,
+    11.0,
+    10.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 42.0
+  },
+  {
+   "rank": 12,
+   "person": "peter-van-diepen",
+   "sail": "NED 186",
+   "name": "Peter van Diepen",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    11.0,
+    8.0,
+    12.0,
+    12.0,
+    null
+   ],
+   "race_remarks": {
+    "5": "DNS"
+   },
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 43.0
+  },
+  {
+   "rank": 13,
+   "person": null,
+   "sail": "NED 1",
+   "name": "Koen Verhart",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNS",
+    "2": "DNS",
+    "3": "DNS",
+    "4": "DNS",
+    "5": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 56.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

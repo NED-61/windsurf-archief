@@ -78,6 +78,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Lowlandcup 2007 | Formula, gold fleet | fleet_racing | 44 | Adriaan van Rijselberghe | complete | gecontroleerd | archive/nl/2007/lowlandcup-2007/uitslagen/lowlandcup-2007-course-formula-gold.json |
 | NK Course 2007 | Formula | fleet_racing | 53 | Dennis Littel | complete | gecontroleerd | archive/nl/2007/nk-course-2007/uitslagen/nk-2007-course-formula.json |
 | NK Slalom 2007 | Overall | elimination | 36 | Adriaan van Rijselberghe | complete | gecontroleerd | archive/nl/2007/nk-slalom-2007/uitslagen/nk-2007-slalom-overall.json |
 
@@ -331,6 +332,48 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Windsurfer LT Jaarprijs 2024 | Gewichtsklasse D | fleet_racing | 19 | Robert ten Dam | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024/uitslagen/windsurfer-lt-jaarprijs-2024-course-d.json |
 | Windsurfer LT Jaarprijs 2024 | Jeugd (U25) | fleet_racing | 9 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024/uitslagen/windsurfer-lt-jaarprijs-2024-course-jeugd.json |
 | Windsurfer LT Jaarprijs 2024 | Overall | fleet_racing | 74 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024/uitslagen/windsurfer-lt-jaarprijs-2024-course-overall.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Dames | fleet_racing | 4 | Marga Stalman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-dames.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Gewichtsklasse A | fleet_racing | 10 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-a.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Gewichtsklasse B | fleet_racing | 10 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-b.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Gewichtsklasse C | fleet_racing | 14 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-c.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Gewichtsklasse D | fleet_racing | 11 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-d.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Jeugd (U25) | fleet_racing | 5 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-jeugd.json |
+| Windsurfer LT Jaarprijs 2024, Almere | Overall | fleet_racing | 45 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-overall.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Dames | fleet_racing | 2 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-dames.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Gewichtsklasse A | fleet_racing | 9 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-a.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Gewichtsklasse B | fleet_racing | 5 | Hertbert Weynand | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-b.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Gewichtsklasse C | fleet_racing | 8 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-c.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Gewichtsklasse D | fleet_racing | 9 | Andre Korver | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-d.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Jeugd (U25) | fleet_racing | 5 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-jeugd.json |
+| Windsurfer LT Jaarprijs 2024, Delft | Overall | fleet_racing | 31 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-overall.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Dames | fleet_racing | 3 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-dames.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Gewichtsklasse A | fleet_racing | 7 | Peter van Schie | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-a.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Gewichtsklasse B | fleet_racing | 8 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-b.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Gewichtsklasse C | fleet_racing | 13 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-c.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Gewichtsklasse D | fleet_racing | 10 | Robert ten Dam | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-d.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Jeugd (U25) | fleet_racing | 4 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-jeugd.json |
+| Windsurfer LT Jaarprijs 2024, Giesbeek | Overall | fleet_racing | 38 | Peter van Schie | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-overall.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Dames | fleet_racing | 2 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-dames.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Gewichtsklasse A | fleet_racing | 10 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-a.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Gewichtsklasse B | fleet_racing | 9 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-b.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Gewichtsklasse C | fleet_racing | 14 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-c.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Gewichtsklasse D | fleet_racing | 7 | Andre Korver | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-d.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Jeugd (U25) | fleet_racing | 3 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-jeugd.json |
+| Windsurfer LT Jaarprijs 2024, Heeg | Overall | fleet_racing | 40 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-overall.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Dames | fleet_racing | 4 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-dames.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Dames | fleet_racing | 4 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-dames.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse A | fleet_racing | 12 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-a.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse A | fleet_racing | 13 | Peter van Schie | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-a.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse B | fleet_racing | 8 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-b.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse B | fleet_racing | 10 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-b.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse C | fleet_racing | 13 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-c.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse C | fleet_racing | 13 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-c.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse D | fleet_racing | 12 | Andre Korver | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-d.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Gewichtsklasse D | fleet_racing | 12 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-d.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Jeugd (U25) | fleet_racing | 4 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-jeugd.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Jeugd (U25) | fleet_racing | 5 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-jeugd.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Overall | fleet_racing | 46 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-overall.json |
+| Windsurfer LT Jaarprijs 2024, Kinselmeer | Overall | fleet_racing | 47 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-overall.json |
 
 ## nl / 2025
 
@@ -367,6 +410,23 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Windsurfer LT Jaarprijs 2025 | Gewichtsklasse C | fleet_racing | 16 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025/uitslagen/windsurfer-lt-jaarprijs-2025-course-c.json |
 | Windsurfer LT Jaarprijs 2025 | Gewichtsklasse D | fleet_racing | 18 | Erwin van der Wiel | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025/uitslagen/windsurfer-lt-jaarprijs-2025-course-d.json |
 | Windsurfer LT Jaarprijs 2025 | Overall | fleet_racing | 74 | Sam van Diepen | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025/uitslagen/windsurfer-lt-jaarprijs-2025-course-overall.json |
+| Windsurfer LT Jaarprijs 2025, Almere | Gewichtsklasse A | fleet_racing | 9 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-a.json |
+| Windsurfer LT Jaarprijs 2025, Almere | Gewichtsklasse B | fleet_racing | 11 | Fred Hastman | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-b.json |
+| Windsurfer LT Jaarprijs 2025, Almere | Gewichtsklasse C | fleet_racing | 11 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-c.json |
+| Windsurfer LT Jaarprijs 2025, Almere | Gewichtsklasse D | fleet_racing | 11 | Jurgen van Laarhoven | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-d.json |
+| Windsurfer LT Jaarprijs 2025, Almere | Overall | fleet_racing | 42 | Fred Hastman | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-overall.json |
+| Windsurfer LT Jaarprijs 2025, Giesbeek | Dames | fleet_racing | 3 | Pascal Van Corbach | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-dames.json |
+| Windsurfer LT Jaarprijs 2025, Giesbeek | Gewichtsklasse A | fleet_racing | 6 | Peter schie | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-a.json |
+| Windsurfer LT Jaarprijs 2025, Giesbeek | Gewichtsklasse B | fleet_racing | 10 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-b.json |
+| Windsurfer LT Jaarprijs 2025, Giesbeek | Gewichtsklasse C | fleet_racing | 13 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-c.json |
+| Windsurfer LT Jaarprijs 2025, Giesbeek | Gewichtsklasse D | fleet_racing | 8 | Harold Elfring | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-d.json |
+| Windsurfer LT Jaarprijs 2025, Giesbeek | Overall | fleet_racing | 37 | Peter schie | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-overall.json |
+| Windsurfer LT Jaarprijs 2025, Paterswolde | Dames | fleet_racing | 5 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-dames.json |
+| Windsurfer LT Jaarprijs 2025, Paterswolde | Gewichtsklasse A | fleet_racing | 10 | Guido Willems | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-a.json |
+| Windsurfer LT Jaarprijs 2025, Paterswolde | Gewichtsklasse B | fleet_racing | 10 | Jan Reyer van de Griendt | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-b.json |
+| Windsurfer LT Jaarprijs 2025, Paterswolde | Gewichtsklasse C | fleet_racing | 11 | Marc Lameij | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-c.json |
+| Windsurfer LT Jaarprijs 2025, Paterswolde | Gewichtsklasse D | fleet_racing | 10 | Jurgen van Laarhoven | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-d.json |
+| Windsurfer LT Jaarprijs 2025, Paterswolde | Overall | fleet_racing | 42 | Guido Willems | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-overall.json |
 
 ## nl / 2026
 
@@ -907,4 +967,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 969 bron(nen), 341 verwerkt._
+_Registry: 979 bron(nen), 351 verwerkt._

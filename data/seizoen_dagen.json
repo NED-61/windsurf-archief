@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "uitleg": "Welke races van een seizoensklassement (format.season_standings) een losse wedstrijddag zijn die ook als eigen wedstrijd in het archief staat. Per koppeling: stop = id van de daguitslag, season = id van het seizoensklassement, races = {race van de dag: race van het seizoen}. Afgeleid uit de punten per race door tools/import_dagen.py (tools/seizoen.py) en nagerekend door tools/archive.py verify: voor elke rider die in allebei staat moet elke race hetzelfde zijn; elk verschil staat met toelichting in known_differences.",
+ "links": [
+  {
+   "stop": "lowlandcup-2006-course-formula-gold",
+   "season": "nk-2006-course-formula",
+   "races": {
+    "R1": "R1",
+    "R2": "R2",
+    "R3": "R3",
+    "R4": "R4",
+    "R5": "R5",
+    "R6": "R6",
+    "R7": "R7",
+    "R8": "R8",
+    "R9": "R9"
+   },
+   "riders": 36,
+   "cells_equal": 282,
+   "cells": 324,
+   "known_differences": [
+    "Pieter Eliens race R1/R1: 17.0 tegen 18.0",
+    "Richard Konstapel race R4/R4: 18.0 tegen 10.0",
+    "Klaas Sybrand Jissink race R1/R1: 19.0 tegen 20.0",
+    "Alexander Verhage race R1/R1: 16.0 tegen 17.0",
+    "Alexander Verhage race R3/R3: 18.0 tegen 19.0",
+    "Nick de Wannemaeker race R1/R1: 25.0 tegen 26.0",
+    "Nick de Wannemaeker race R3/R3: 20.0 tegen 21.0",
+    "Dirk Doppenberg race R1/R1: 20.0 tegen 21.0",
+    "Robert-Jan van Velzen race R1/R1: 23.0 tegen 24.0",
+    "Robert-Jan van Velzen race R3/R3: 25.0 tegen 26.0",
+    "Koen Sonck race R1/R1: 26.0 tegen 27.0",
+    "Koen Sonck race R2/R2: 30.0 tegen 31.0",
+    "Koen Sonck race R3/R3: 21.0 tegen 22.0",
+    "Remco Bakker race R3/R3: 19.0 tegen 20.0",
+    "Jeffrey van Hoe race R1/R1: 27.0 tegen 28.0",
+    "Jeffrey van Hoe race R3/R3: 22.0 tegen 23.0",
+    "Pieter Bartlema race R1/R1: 18.0 tegen 19.0",
+    "Pieter Bartlema race R3/R3: 24.0 tegen 25.0",
+    "Jan Willem Eckhardt race R1/R1: 31.0 tegen 32.0",
+    "Jan Willem Eckhardt race R3/R3: 29.0 tegen 30.0",
+    "Jan Willem Eckhardt race R4/R4: 31.0 tegen 32.0",
+    "Klaus Meissgeier race R1/R1: 28.0 tegen 29.0",
+    "Klaus Meissgeier race R2/R2: 29.0 tegen 30.0",
+    "Klaus Meissgeier race R3/R3: 30.0 tegen 31.0",
+    "Klaus Meissgeier race R4/R4: 32.0 tegen 33.0",
+    "Wolfgang Dreschner race R1/R1: 24.0 tegen 25.0",
+    "Wolfgang Dreschner race R3/R3: 23.0 tegen 24.0",
+    "Wim Claessens race R1/R1: 29.0 tegen 30.0",
+    "Wim Claessens race R2/R2: 31.0 tegen 32.0",
+    "Wim Claessens race R3/R3: 28.0 tegen 29.0",
+    "Wim Claessens race R4/R4: 29.0 tegen 30.0",
+    "Mathijs Kalsbeek race R1/R1: 30.0 tegen 31.0",
+    "Mathijs Kalsbeek race R2/R2: 32.0 tegen 33.0",
+    "Mathijs Kalsbeek race R3/R3: 31.0 tegen 32.0",
+    "Alex Hamel race R3/R3: 26.0 tegen 27.0",
+    "Michiel Rijkaert race R1/R1: 21.0 tegen 22.0",
+    "Michiel Rijkaert race R4/R4: 30.0 tegen 31.0",
+    "Thijs Westbroek race R1/R1: 22.0 tegen 23.0",
+    "Thijs Westbroek race R3/R3: 27.0 tegen 28.0",
+    "Jan Bruggeman race R2/R2: 33.0 tegen 34.0",
+    "Jan Bruggeman race R3/R3: 32.0 tegen 33.0",
+    "Jan Bruggeman race R4/R4: 33.0 tegen 34.0"
+   ],
+   "toelichting": "In R1-R4 staat in NK Course 2006 bij 41 cellen een plaats één lager dan in de Lowlandcup-uitslag: het NK-klassement telt in die races ook Erwin Manges mee, die niet in de gold-fleet-uitslag van de Lowlandcup staat. Bij Richard Konstapel R4 staat in de Lowlandcup-uitslag (pdf-beeld) 18, in het NK-bestand (Excel van Adri Keet) 10: verschil tussen de bronnen, niet opgelost."
+  },
+  {
+   "stop": "lowlandcup-2007-course-formula-gold",
+   "season": "nk-2007-course-formula",
+   "races": {
+    "R1": "R1",
+    "R2": "R2",
+    "R3": "R3",
+    "R4": "R4",
+    "R5": "R5",
+    "R6": "R6",
+    "R7": "R7",
+    "R8": "R8",
+    "R9": "R9",
+    "R10": "R10"
+   },
+   "riders": 43,
+   "cells_equal": 430,
+   "cells": 430
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2024-0414-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2024-course-overall",
+   "races": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5"
+   },
+   "riders": 45,
+   "cells_equal": 225,
+   "cells": 225
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2024-0520-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2024-course-overall",
+   "races": {
+    "1": "6",
+    "2": "7",
+    "3": "8",
+    "4": "9",
+    "5": "10"
+   },
+   "riders": 47,
+   "cells_equal": 235,
+   "cells": 235
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2024-0602-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2024-course-overall",
+   "races": {
+    "1": "11",
+    "2": "12",
+    "3": "13",
+    "4": "14",
+    "5": "15"
+   },
+   "riders": 40,
+   "cells_equal": 200,
+   "cells": 200
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2024-0623-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2024-course-overall",
+   "races": {
+    "1": "16",
+    "2": "17",
+    "3": "18",
+    "4": "19",
+    "5": "20",
+    "6": "21"
+   },
+   "riders": 31,
+   "cells_equal": 186,
+   "cells": 186
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2024-0825-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2024-course-overall",
+   "races": {
+    "1": "22",
+    "2": "23",
+    "3": "24",
+    "4": "25",
+    "5": "26"
+   },
+   "riders": 46,
+   "cells_equal": 230,
+   "cells": 230
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2024-1027-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2024-course-overall",
+   "races": {
+    "1": "27",
+    "2": "28",
+    "3": "29",
+    "4": "30"
+   },
+   "riders": 38,
+   "cells_equal": 152,
+   "cells": 152
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2025-0406-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2025-course-overall",
+   "races": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5"
+   },
+   "riders": 39,
+   "cells_equal": 185,
+   "cells": 195,
+   "known_differences": [
+    "Pascal Van Corbach race 3/3: DNC tegen 25.0",
+    "Rodin van der Zwan race 3/3: 26.0 tegen 27.0",
+    "Frank Hillenaar race 2/2: 31.0 tegen 32.0",
+    "Frank Hillenaar race 3/3: 28.0 tegen 29.0",
+    "Menno Kuiper race 3/3: 27.0 tegen 28.0",
+    "Bowien Manuhutu race 3/3: 29.0 tegen 30.0",
+    "Jeroen Onck race 3/3: 25.0 tegen 26.0",
+    "Anthony Halma race 3/3: 30.0 tegen 31.0",
+    "René Griffioen race 2/2: 32.0 tegen 33.0",
+    "Jelle de Kruijk race 2/2: DNC tegen 31.0"
+   ],
+   "toelichting": "De daguitslag (pdf van april 2025) geeft Pascal Van Corbach in race 3 en Jelle de Kruijk in race 2 DNC; de jaarstand (afgedrukt op 20 december 2025) geeft hen daar een plaats (25 en 31), en de riders achter hen staan in die races één plaats lager. Kennelijk is de uitslag van Almere na de dag-pdf nog gecorrigeerd; beide bronnen staan zoals gepubliceerd in het archief."
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2025-0609-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2025-course-overall",
+   "races": {
+    "1": "6",
+    "2": "7",
+    "3": "8",
+    "4": "9"
+   },
+   "riders": 42,
+   "cells_equal": 168,
+   "cells": 168
+  },
+  {
+   "stop": "windsurfer-lt-jaarprijs-2025-0511-course-overall",
+   "season": "windsurfer-lt-jaarprijs-2025-course-overall",
+   "races": {
+    "1": "10",
+    "2": "11",
+    "3": "12",
+    "4": "13",
+    "5": "14"
+   },
+   "riders": 37,
+   "cells_equal": 185,
+   "cells": 185
+  }
+ ]
+}

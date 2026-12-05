@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2024-0414-course-jeugd",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2024, Almere",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2024,
+  "stop_number": 1,
+  "stops_known": 6,
+  "date": "2024-04-14",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Jeugd (U25)",
+  "class_label_published": "Windsurfer LT / JEUGD (U25)",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2021-2024 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Resultaten-Race-1-Windsurfer-LT-Nederland-2024-01-Almere-14-april-2024.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2024/05/Resultaten-Race-1-Windsurfer-LT-Nederland-2024-01-Almere-14-april-2024.pdf",
+  "file": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0414/bronnen/Resultaten-Race-1-Windsurfer-LT-Nederland-2024-01-Almere-14-april-2024.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '14-04-2024 LT Race 1: Almere' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "5 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 5 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2024-0414-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Windsurfer LT Nederland - Windsurfer LT Nederland 2024 - 01 Almere - Uitslag: Windsurfer LT / JEUGD (U25)' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) is afgeleid uit de tabellen A-D in dezelfde pdf.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2024-0414-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sam-van-diepen",
+   "sail": "NED 704",
+   "name": "Sam van Diepen",
+   "nationality": "NED",
+   "division": "A",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "skip-brull",
+   "sail": "NED 6767",
+   "name": "Skip Brull",
+   "nationality": "NED",
+   "division": "B",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "manuel-voskamp",
+   "sail": "NED 494",
+   "name": "Manuel Voskamp",
+   "nationality": "NED",
+   "division": "C",
+   "points": [
+    3.0,
+    4.0,
+    3.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "leroy-wevers",
+   "sail": "NED 904",
+   "name": "Leroy Wevers",
+   "nationality": "NED",
+   "division": "A",
+   "points": [
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    null
+   ],
+   "race_remarks": {
+    "5": "DNS"
+   },
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 5,
+   "person": "nick-posthumus",
+   "sail": "NED 806",
+   "name": "Nick Posthumus",
+   "nationality": "NED",
+   "division": "D",
+   "points": [
+    5.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "2": "DNS",
+    "3": "DNS",
+    "4": "DNS",
+    "5": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 23.0
+  }
+ ],
+ "detail": {}
+}

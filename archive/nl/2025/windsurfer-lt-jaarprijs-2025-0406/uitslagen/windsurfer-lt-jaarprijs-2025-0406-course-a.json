@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2025-0406-course-a",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2025, Almere",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2025,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2025-04-06",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse A",
+  "class_label_published": "Windsurfer LT / A",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2021-2024 Appendix A - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Uitslagen-LT-Jaarprijs-Race-1-2025-Almere.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2025/04/Uitslagen-LT-Jaarprijs-Race-1-2025-Almere.pdf",
+  "file": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0406/bronnen/Uitslagen-LT-Jaarprijs-Race-1-2025-Almere.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '6-04-2025 LT Race 1: Almere' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "9 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 5 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2025-0406-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Jaarklasse 1 - Uitslag: Windsurfer LT / A' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) staat in de naamcel.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2025-0406-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dion-van-laarhoven",
+   "sail": "137 ",
+   "name": "Dion van Laarhoven",
+   "nationality": "137",
+   "division": "A",
+   "points": [
+    1.0,
+    3.0,
+    1.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "peter-van-schie",
+   "sail": "92 ",
+   "name": "Peter van Schie",
+   "nationality": "92",
+   "division": "A",
+   "points": [
+    3.0,
+    1.0,
+    2.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "sam-van-diepen",
+   "sail": "704 ",
+   "name": "Sam van Diepen",
+   "nationality": "704",
+   "division": "A",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 4,
+   "person": "hank-hendrikx",
+   "sail": "937 ",
+   "name": "Hank Hendrikx",
+   "nationality": "937",
+   "division": "A",
+   "points": [
+    4.0,
+    5.0,
+    4.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 5,
+   "person": "wieger-van-brug",
+   "sail": "1999 ",
+   "name": "Wieger van Brug",
+   "nationality": "1999",
+   "division": "A",
+   "points": [
+    6.0,
+    4.0,
+    6.0,
+    3.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 19.0
+  },
+  {
+   "rank": 6,
+   "person": "maurice-van-grasstek",
+   "sail": "279 ",
+   "name": "Maurice van Grasstek",
+   "nationality": "279",
+   "division": "A",
+   "points": [
+    5.0,
+    6.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 20.0
+  },
+  {
+   "rank": 7,
+   "person": "kees-tijsen",
+   "sail": "1451 ",
+   "name": "Cees Tijsen",
+   "nationality": "1451",
+   "division": "A",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 27.0
+  },
+  {
+   "rank": 8,
+   "person": "bowien-manuhutu",
+   "sail": "55 ",
+   "name": "Bowien Manuhutu",
+   "nationality": "55",
+   "division": "A",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    null
+   ],
+   "race_remarks": {
+    "5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 32.0
+  },
+  {
+   "rank": 9,
+   "person": null,
+   "sail": "9 ",
+   "name": "Femke",
+   "nationality": "9",
+   "division": "A",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 40.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

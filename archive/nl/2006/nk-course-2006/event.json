@@ -18,7 +18,7 @@
   "Uit het archief van Adri Keet (NED-34); aangeleverd door de repo-eigenaar op 8 oktober 2026.",
   "Stand van het NK Formula 2006 over 21 races (bestand 'NKtotaal2006', door Adri Keet op 1 september 2006 uit Excel opgeslagen). De tabel heeft geen titel en geen plaatskolom.",
   "TUSSENSTAND: het bestand is van 1 september 2006; niet bekend of er daarna nog voor het NK is gevaren.",
-  "R1 t/m R9 zijn de negen races van de Lowlandcup 2006 (Grevelingen, 25-28 mei; zie lowlandcup-2006): voor alle 35 gemeenschappelijke riders dezelfde uitslagen per race. De Lowlandcup was dus de eerste wedstrijd van dit NK. Waar en wanneer R10-R18 en R19-R21 zijn gevaren staat niet in de bron."
+  "R1 t/m R9 zijn de negen races van de Lowlandcup 2006 (Grevelingen, 25-28 mei; zie lowlandcup-2006): dezelfde uitslagen per race, op twee punten na: in R1-R4 staat hier bij 41 cellen een plaats één lager, omdat deze stand ook Erwin Manges meetelt, die niet in de gold-fleet-uitslag van de Lowlandcup staat; en Richard Konstapel heeft hier in R4 een 10e plaats, in de Lowlandcup-uitslag een 18e (verschil tussen de bronnen, niet opgelost). Nagerekend met tools/seizoen.py; de koppeling staat in data/seizoen_dagen.json. De Lowlandcup was dus de eerste wedstrijd van dit NK. Waar en wanneer R10-R18 en R19-R21 zijn gevaren staat niet in de bron."
  ],
  "organizer": "Nederlandse Vereniging van Wedstrijdsurfers (NVW)",
  "name_published": "NKtotaal2006"

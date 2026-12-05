@@ -13766,6 +13766,226 @@
    "sha256": "817207ee935319185bac7390d4573dcbcd8fc34740ce843591c6d1d39d1c250d",
    "archived": "local-only/nl/2023/gpa-2023/bronnen/Overall (All racers) _ Grote Prijs van Aalsmeer 2023 _ Resources.ws.RaceResults _ Webscorer_files/zoomicon-13x13.gif",
    "notes": "paginabestand (css/js/afbeelding) van een opgeslagen webpagina; bewaard in local-only/, niet in git"
+  },
+  {
+   "ref": "inbox/los/Resultaten-Race-1-Windsurfer-LT-Nederland-2024-01-Almere-14-april-2024.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "1d4c11dbefb1eb0d40cd587fc7232e21292cf85e499ca0250442d43724f63ba0",
+   "archived": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0414/bronnen/Resultaten-Race-1-Windsurfer-LT-Nederland-2024-01-Almere-14-april-2024.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/05/Resultaten-Race-1-Windsurfer-LT-Nederland-2024-01-Almere-14-april-2024.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-a.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-b.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-c.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-d.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-dames.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-jeugd.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0414/uitslagen/windsurfer-lt-jaarprijs-2024-0414-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Resultaten-Windsurfer-LT-Nederland-2024-02-Kinselmeer-laatste-versie.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "8c7af127a205b7aa1ae71d676ba421c08874debf4d698f963e94f3a03bd55051",
+   "archived": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0520/bronnen/Resultaten-Windsurfer-LT-Nederland-2024-02-Kinselmeer-laatste-versie.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/05/Resultaten-Windsurfer-LT-Nederland-2024-02-Kinselmeer-laatste-versie.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-a.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-b.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-c.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-d.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-dames.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-jeugd.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0520/uitslagen/windsurfer-lt-jaarprijs-2024-0520-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Resultaten-Windsurfer-LT-Nederland-2024-03-Heeg.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "61d5b86b36894fa2f406f54827855378326cd5c153f22830740d5fcd0e3e44c0",
+   "archived": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0602/bronnen/Resultaten-Windsurfer-LT-Nederland-2024-03-Heeg.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/06/Resultaten-Windsurfer-LT-Nederland-2024-03-Heeg.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-a.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-b.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-c.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-d.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-dames.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-jeugd.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0602/uitslagen/windsurfer-lt-jaarprijs-2024-0602-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Resultaten-Windsurfer-LT-Nederland-2024-04-Delft.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "b3a46131e41e91113b5e40a83ff6b011dda2887227f98840ed568723d4751861",
+   "archived": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0623/bronnen/Resultaten-Windsurfer-LT-Nederland-2024-04-Delft.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/07/Resultaten-Windsurfer-LT-Nederland-2024-04-Delft.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-a.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-b.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-c.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-d.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-dames.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-jeugd.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0623/uitslagen/windsurfer-lt-jaarprijs-2024-0623-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Uitslagen-Windsurfer-LT05-Kinselmeer-2024.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "0bc342929a60a084b4a510febfed35831759f95259c54c61ef269cc33ee3c830",
+   "archived": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-0825/bronnen/Uitslagen-Windsurfer-LT05-Kinselmeer-2024.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/08/Uitslagen-Windsurfer-LT05-Kinselmeer-2024.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-a.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-b.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-c.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-d.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-dames.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-jeugd.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-0825/uitslagen/windsurfer-lt-jaarprijs-2024-0825-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Uitslagen-Windsurfer-LT06-Giesbeek-2024.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e10a7cdcd885813e3951ed1e7b184df38194e1968e3f4662956a073b7ffb05b8",
+   "archived": "local-only/nl/2024/windsurfer-lt-jaarprijs-2024-1027/bronnen/Uitslagen-Windsurfer-LT06-Giesbeek-2024.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/10/Uitslagen-Windsurfer-LT06-Giesbeek-2024.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-a.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-b.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-c.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-d.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-dames.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-jeugd.json",
+    "archive/nl/2024/windsurfer-lt-jaarprijs-2024-1027/uitslagen/windsurfer-lt-jaarprijs-2024-1027-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Uitslagen-LT-Jaarprijs-Race-1-2025-Almere.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "41d231361eaee4a44b883374762262e5a125e50750997185b4cfe02e423cad98",
+   "archived": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0406/bronnen/Uitslagen-LT-Jaarprijs-Race-1-2025-Almere.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2025/04/Uitslagen-LT-Jaarprijs-Race-1-2025-Almere.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-a.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-b.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-c.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-d.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0406/uitslagen/windsurfer-lt-jaarprijs-2025-0406-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Uitslag-Giesbeek.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "77854c06b89d537abc5f4beebb0fe696ebf3250b173e6530ca3daa8dd55d057f",
+   "archived": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0511/bronnen/Uitslag-Giesbeek.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2025/06/Uitslag-Giesbeek.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-a.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-b.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-c.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-d.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-dames.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0511/uitslagen/windsurfer-lt-jaarprijs-2025-0511-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Einduitslag-course-race-Paterwolde.pdf",
+   "received": "2026-12-05",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "740b354b549f96ef9c08342c6f02ed9a682a6b7860b739a28f92ddeb613f8fb8",
+   "archived": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0609/bronnen/Einduitslag-course-race-Paterwolde.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2025/06/Einduitslag-course-race-Paterwolde.pdf",
+   "notes": "bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url); verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-a.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-b.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-c.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-d.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-dames.json",
+    "archive/nl/2025/windsurfer-lt-jaarprijs-2025-0609/uitslagen/windsurfer-lt-jaarprijs-2025-0609-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/Final Lowlandcup.mht",
+   "received": "2026-12-05",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-05",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "663068d7f94fb93e4899e93905add4e5fe827ed859a31f3e46c37d4dcc92df68",
+   "archived": "archive/nl/2007/lowlandcup-2007/bronnen/Final Lowlandcup.mht",
+   "url": "https://www.formulawindsurfing.org/wp-content/uploads/sites/5/old-files/news/070520/Final%20Lowlandcup.mht",
+   "notes": "Sailwave-uitslag als .mht (opgeslagen webpagina, 20 mei 2007) van de International Formula Windsurfing Class; verwerkt met tools/import_dagen.py",
+   "outputs": [
+    "archive/nl/2007/lowlandcup-2007/uitslagen/lowlandcup-2007-course-formula-gold.json"
+   ]
   }
  ]
 }

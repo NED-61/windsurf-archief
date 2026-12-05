@@ -1,0 +1,34 @@
+{
+ "event_slug": "lowlandcup-2007",
+ "scope": "nl",
+ "name": "Lowlandcup 2007",
+ "series": "NK Course",
+ "year": 2007,
+ "stop_number": 1,
+ "stops_known": null,
+ "date": "2007-05-17",
+ "date_end": "2007-05-20",
+ "location": "Grevelingen",
+ "discipline": "course_race",
+ "classes": [
+  "lowlandcup-2007-course-formula-gold"
+ ],
+ "metadata_sources": [
+  {
+   "name": "International Formula Windsurfing Class: Lowlands Cup 2007",
+   "url": "https://www.formulawindsurfing.org/2007/05/20/2762/",
+   "used_for": "verslag van 20 mei 2007 met de link naar deze uitslag (4 dagen, 10 races). Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+  },
+  {
+   "name": "kalender 2007 (archief Adri Keet)",
+   "url": null,
+   "used_for": "'NK-BK Formula/Slalom Grevelingendam 17-20 mei 2007' (planning; zie nk-course-2007)"
+  }
+ ],
+ "notes": [
+  "Datum en plaats volgen uit de kalender van 2007 (NK-BK Formula/Slalom Grevelingendam, 17-20 mei; een planning) en de uitslag zelf ('final as of 14:48 on May 20, 2007'): AANNAME dat dit dezelfde wedstrijd is.",
+  "De tien races zijn R1-R10 van NK Course 2007 (zie data/seizoen_dagen.json, nagerekend): de Lowlandcup was de eerste wedstrijd van het NK Formula 2007, zoals de Lowlandcup 2006 dat in 2006 was."
+ ],
+ "organizer": "Nederlandse Vereniging van Wedstrijdsurfers",
+ "name_published": "Lowlandcup"
+}

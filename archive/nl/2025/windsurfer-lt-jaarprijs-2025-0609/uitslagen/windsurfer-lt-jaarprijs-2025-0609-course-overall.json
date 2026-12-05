@@ -1,0 +1,912 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2025-0609-course-overall",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2025, Paterswolde",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2025,
+  "stop_number": 3,
+  "stops_known": null,
+  "date": "2025-06-09",
+  "location": "Paterswolde",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Windsurfer LT",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "discards": 0,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Einduitslag-course-race-Paterwolde.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2025/06/Einduitslag-course-race-Paterwolde.pdf",
+  "file": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0609/bronnen/Einduitslag-course-race-Paterwolde.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '9-06-2025 LT Race 3: Paterswolde' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "42 riders; plaatsen oplopend vanaf 1 (gedeeld: 38); 4 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen; zonder gewichtsklasse: Chris Massenberg"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Paterswolde - Uitslag: Windsurfer LT' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks.",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) staat in de naamcel.",
+  "Zonder gewichtsklasse in de bron: Chris Massenberg (geen klasseletter in de naamcel en niet in een van de tabellen A-D).",
+  "Telt niet mee: 5 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "guido-willems",
+   "sail": "NED 216",
+   "name": "Guido Willems",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    1.0,
+    1.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "dion-van-laarhoven",
+   "sail": "NED 137",
+   "name": "DION Van Laarhoven",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    3.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "ron-hartog",
+   "sail": "NED 752",
+   "name": "Ron Hartog",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    2.0,
+    4.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "sam-van-diepen",
+   "sail": "NED 704",
+   "name": "Sam van Diepen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    4.0,
+    7.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 22.0
+  },
+  {
+   "rank": 5,
+   "person": "jan-reyer-van-de-griendt",
+   "sail": "NED 1616",
+   "name": "Jan Reyer van de Griendt",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    10.0,
+    3.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 25.0
+  },
+  {
+   "rank": 6,
+   "person": "hertbert-weynand",
+   "sail": "GER 97",
+   "name": "Herbert Weynand",
+   "nationality": "GER",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    7.0,
+    9.0,
+    6.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 31.0
+  },
+  {
+   "rank": 7,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 31",
+   "name": "Marcel van der Ploeg",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    5.0,
+    11.0,
+    13.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 33.0
+  },
+  {
+   "rank": 8,
+   "person": "marc-lameij",
+   "sail": "NED 767",
+   "name": "Marc Lameij",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    9.0,
+    8.0,
+    8.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 35.0
+  },
+  {
+   "rank": 9,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "name": "Paul van der Sluijs",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    12.0,
+    10.0,
+    10.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 39.0
+  },
+  {
+   "rank": 10,
+   "person": "wim-peter-van-tiggele",
+   "sail": "NED 447",
+   "name": "Wim-Peter van Tiggele",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    13.0,
+    16.0,
+    9.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 49.0
+  },
+  {
+   "rank": 11,
+   "person": "marco-ootes",
+   "sail": "NED 950",
+   "name": "Marco Ootes",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    8.0,
+    12.0,
+    20.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 53.0
+  },
+  {
+   "rank": 12,
+   "person": "wieger-van-brug",
+   "sail": "NED 1999",
+   "name": "Wieger van Brug",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    19.0,
+    6.0,
+    12.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 55.0
+  },
+  {
+   "rank": 13,
+   "person": "albert-meppelink",
+   "sail": "NED 165",
+   "name": "Albert Meppelink",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    15.0,
+    17.0,
+    11.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 55.0
+  },
+  {
+   "rank": 14,
+   "person": "hank-hendrikx",
+   "sail": "NED 937",
+   "name": "Hank Hendrikx",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    null,
+    5.0,
+    2.0,
+    8.0
+   ],
+   "race_remarks": {
+    "1": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 58.0
+  },
+  {
+   "rank": 15,
+   "person": "jurgen-van-laarhoven",
+   "sail": "NED 138",
+   "name": "Jurgen van Laarhoven",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    14.0,
+    13.0,
+    23.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 66.0
+  },
+  {
+   "rank": 16,
+   "person": "kees-tijsen",
+   "sail": "NED 1451",
+   "name": "Cees Tijsen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    17.0,
+    19.0,
+    15.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 66.0
+  },
+  {
+   "rank": 17,
+   "person": "pascal-van-corbach",
+   "sail": "NED 3826",
+   "name": "Pascal van Corbach",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    11.0,
+    21.0,
+    16.0,
+    20.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 68.0
+  },
+  {
+   "rank": 18,
+   "person": "robert-ten-dam",
+   "sail": "NED 7771",
+   "name": "Robert Ten Dam",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    6.0,
+    14.0,
+    24.0,
+    26.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 70.0
+  },
+  {
+   "rank": 19,
+   "person": "jeroen-onck",
+   "sail": "NED 145",
+   "name": "Jeroen Onck",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    18.0,
+    20.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 72.0
+  },
+  {
+   "rank": 20,
+   "person": "jurian-velthuis",
+   "sail": "NED 663",
+   "name": "Jurian Velthuis",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    16.0,
+    15.0,
+    27.0,
+    19.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 77.0
+  },
+  {
+   "rank": 21,
+   "person": "harold-korn",
+   "sail": "NED 179",
+   "name": "Harold Korn",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    22.0,
+    18.0,
+    19.0,
+    21.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 80.0
+  },
+  {
+   "rank": 22,
+   "person": "bart-grandiek",
+   "sail": "NED 417",
+   "name": "Bart Grandiek",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    20.0,
+    23.0,
+    14.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 81.0
+  },
+  {
+   "rank": 23,
+   "person": "jeroen-hendrikx",
+   "sail": "NED 1199",
+   "name": "Jeroen Hendrikx",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    24.0,
+    26.0,
+    21.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 85.0
+  },
+  {
+   "rank": 24,
+   "person": "chris-massenberg",
+   "sail": "NED 1333",
+   "name": "Chris Massenberg",
+   "nationality": "NED",
+   "gender": "male",
+   "division": null,
+   "points": [
+    27.0,
+    22.0,
+    22.0,
+    23.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 94.0
+  },
+  {
+   "rank": 25,
+   "person": "rene-griffioen",
+   "sail": "NED 2223",
+   "name": "René Griffioen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    31.0,
+    24.0,
+    25.0,
+    22.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 102.0
+  },
+  {
+   "rank": 26,
+   "person": "simon-van-der-sluijs",
+   "sail": "NED 15",
+   "name": "Simon van der Sluijs",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    30.0,
+    30.0,
+    18.0,
+    27.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 105.0
+  },
+  {
+   "rank": 27,
+   "person": "lex-teeuwen",
+   "sail": "NED 144",
+   "name": "Lex Teeuwen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    28.0,
+    25.0,
+    28.0,
+    25.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 106.0
+  },
+  {
+   "rank": 28,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "name": "Erwin van der Wiel",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    25.0,
+    28.0,
+    26.0,
+    30.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 109.0
+  },
+  {
+   "rank": 29,
+   "person": "menno-kuiper",
+   "sail": "NED 148",
+   "name": "Menno Kuiper",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    21.0,
+    29.0,
+    null,
+    29.0
+   ],
+   "race_remarks": {
+    "3": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 122.0
+  },
+  {
+   "rank": 30,
+   "person": "stijn-storm-lameij",
+   "sail": "NED 67",
+   "name": "Stijn Storm Lameij",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    26.0,
+    32.0,
+    30.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 131.0
+  },
+  {
+   "rank": 31,
+   "person": "ingrid-van-overbeek",
+   "sail": "NED 328",
+   "name": "Ingrid van Overbeek",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    29.0,
+    31.0,
+    29.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 132.0
+  },
+  {
+   "rank": 32,
+   "person": "bas-leijen",
+   "sail": "NED 118",
+   "name": "Bas leijen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "C",
+   "points": [
+    23.0,
+    27.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 136.0
+  },
+  {
+   "rank": 33,
+   "person": "jannet-andries",
+   "sail": "NED 1148",
+   "name": "Jannet Andries",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    34.0,
+    33.0,
+    31.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 141.0
+  },
+  {
+   "rank": 34,
+   "person": "nina-boons",
+   "sail": "AUS 82",
+   "name": "Nina Boons",
+   "nationality": "AUS",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    35.0,
+    34.0,
+    32.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 144.0
+  },
+  {
+   "rank": 35,
+   "person": "tim-vermaesen",
+   "sail": "NED 318",
+   "name": "Tim Vermaesen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    32.0,
+    null,
+    null,
+    28.0
+   ],
+   "race_remarks": {
+    "2": "DNC",
+    "3": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 146.0
+  },
+  {
+   "rank": 36,
+   "person": "wouter-egas",
+   "sail": "NED 1222",
+   "name": "Wouter Egas",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    36.0,
+    35.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 157.0
+  },
+  {
+   "rank": 37,
+   "person": "hans-slijkhuis",
+   "sail": "NED 1952",
+   "name": "Hans Slijkhuis",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    33.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 162.0
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "NED 27",
+   "name": "Marga Stalman",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 172.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "NED 98",
+   "name": "Lucien van Delft",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 172.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "NED 202",
+   "name": "Fred Hastman",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 172.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "NED 1984",
+   "name": "Schato Franswa",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 172.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "NED 2891",
+   "name": "Harold Elfring",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 172.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

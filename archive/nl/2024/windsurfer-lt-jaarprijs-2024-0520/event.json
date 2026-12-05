@@ -1,0 +1,34 @@
+{
+ "event_slug": "windsurfer-lt-jaarprijs-2024-0520",
+ "scope": "nl",
+ "name": "Windsurfer LT Jaarprijs 2024, Kinselmeer",
+ "series": "Windsurfer LT Jaarprijs",
+ "year": 2024,
+ "stop_number": 2,
+ "stops_known": 6,
+ "date": "2024-05-20",
+ "date_end": null,
+ "location": "Kinselmeer",
+ "discipline": "course_race",
+ "classes": [
+  "windsurfer-lt-jaarprijs-2024-0520-course-overall",
+  "windsurfer-lt-jaarprijs-2024-0520-course-a",
+  "windsurfer-lt-jaarprijs-2024-0520-course-b",
+  "windsurfer-lt-jaarprijs-2024-0520-course-c",
+  "windsurfer-lt-jaarprijs-2024-0520-course-d",
+  "windsurfer-lt-jaarprijs-2024-0520-course-dames",
+  "windsurfer-lt-jaarprijs-2024-0520-course-jeugd"
+ ],
+ "metadata_sources": [
+  {
+   "name": "Windsurfer LT Nederland: Uitslagen",
+   "url": "https://windsurferclass.nl/uitslagen/",
+   "used_for": "datum, plaats en volgnummer: de pagina noemt '20-05-2024 LT Race 2: Kinselmeer' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+  }
+ ],
+ "notes": [
+  "Daguitslag van klassewedstrijd 2 van de Windsurfer LT Jaarprijs 2024 (Windsurfer LT Nederland). De races van deze dag tellen ook mee in het jaarklassement windsurfer-lt-jaarprijs-2024; welke races dat zijn staat in data/seizoen_dagen.json (afgeleid uit de punten per race en nagerekend)."
+ ],
+ "organizer": "Windsurfer LT Nederland",
+ "name_published": "LT Race 2: Kinselmeer"
+}

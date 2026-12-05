@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2025-0511-course-b",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2025, Giesbeek",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2025,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2025-05-11",
+  "location": "Giesbeek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse B",
+  "class_label_published": "Windsurfer LT / B",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Uitslag-Giesbeek.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2025/06/Uitslag-Giesbeek.pdf",
+  "file": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0511/bronnen/Uitslag-Giesbeek.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '11-05-2025 LT Race 2: Giesbeek' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "10 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 5 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2025-0511-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Uitslag: Windsurfer LT / B' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) staat in de naamcel.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2025-0511-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lennart-cnossen",
+   "sail": "NED 611",
+   "name": "Lennart Cnossen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    5.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "jan-reyer-van-de-griendt",
+   "sail": "NED 1616",
+   "name": "Jan Reyer van de Griendt",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    3.0,
+    2.0,
+    5.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 3,
+   "person": "hertbert-weynand",
+   "sail": "GER 97",
+   "name": "Herbert Weynand",
+   "nationality": "GER",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    4.0,
+    5.0,
+    2.0,
+    5.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "henk-griffioen",
+   "sail": "NED 378",
+   "name": "Henk Griffioen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    1.0,
+    4.0,
+    4.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 5,
+   "person": "jurian-velthuis",
+   "sail": "NED 663",
+   "name": "Jurian Velthuis",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    7.0,
+    6.0,
+    3.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 15.0
+  },
+  {
+   "rank": 6,
+   "person": "pascal-van-corbach",
+   "sail": "NED 3826",
+   "name": "Pascal Van Corbach",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    2.0,
+    8.0,
+    8.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 22.0
+  },
+  {
+   "rank": 7,
+   "person": "jeroen-onck",
+   "sail": "NED 145",
+   "name": "Jeroen Onck",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    8.0,
+    7.0,
+    9.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 28.0
+  },
+  {
+   "rank": 8,
+   "person": "rob-tiddens",
+   "sail": "NED 1713",
+   "name": "Rob Tiddens",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    9.0,
+    3.0,
+    6.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC",
+    "5": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 29.0
+  },
+  {
+   "rank": 9,
+   "person": "bert-teunissen",
+   "sail": "NED 531",
+   "name": "Bert Teunissen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "B",
+   "points": [
+    6.0,
+    10.0,
+    7.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC",
+    "5": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 34.0
+  },
+  {
+   "rank": 10,
+   "person": "ingrid-van-overbeek",
+   "sail": "NED 328",
+   "name": "Ingrid van Overbeek",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "B",
+   "points": [
+    10.0,
+    9.0,
+    10.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 35.0
+  }
+ ],
+ "detail": {}
+}

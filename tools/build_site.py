@@ -111,6 +111,18 @@ def load():
         e["results"].sort(key=lambda r: (e["order"].index(r["id"]) if r["id"] in e["order"] else 99, r["id"]))
         e["sortdate"] = e["date"] or f"{e['year']}-12-31"
         e["participants"] = len({x["person"] for r in e["results"] for x in r["entries"] if x.get("person")})
+    # wedstrijddag <-> seizoensklassement (data/seizoen_dagen.json, zie tools/seizoen.py; keuze van Max, 5 december 2026)
+    lf = ROOT / "data/seizoen_dagen.json"
+    for l in (json.loads(lf.read_text(encoding="utf-8"))["links"] if lf.exists() else []):
+        if l["stop"] not in results or l["season"] not in results: continue
+        sev, dev = events[results[l["stop"]]["_event"]], events[results[l["season"]]["_event"]]
+        v = list(l["races"].values())
+        l = {**l, "_span": v[0] if len(v) == 1 else f"{v[0]}-{v[-1]}", "_stop_ev": sev, "_season_ev": dev,
+             "_label": " ".join(x for x in (sev["location"], f"{int(sev['date'][8:])}-{int(sev['date'][5:7])}" if sev["date"] else "") if x) or sev["name"]}
+        results[l["stop"]]["_season_link"] = l
+        results[l["season"]].setdefault("_stop_links", []).append(l)
+    for r in results.values():
+        if r.get("_stop_links"): r["_stop_links"].sort(key=lambda l: r["format"]["races"].index(next(iter(l["races"].values()))))
     return P, events, results
 
 
@@ -587,13 +599,27 @@ def result_table_fleet(P, r, pre):
                     + (f'<td class="num">{esc(", ".join(fmt_pts(v) for v in (x.get("discard_points") or [])))}</td>' if has_dp else "")
                     + (f'<td class="num">{fmt_pts(x.get("total"))}</td>' if has_tot else "") + f'<td class="num tot stick">{fmt_pts(x.get("net"))}</td>'
                     + (f'<td>{esc(x.get("prize_published") or "")}</td>' if has_prize else "") + '</tr>')
+    # seizoensklassement: boven de racekolommen de wedstrijddagen die als eigen wedstrijd in het archief staan (data/seizoen_dagen.json)
+    stoprow = ""
+    if r.get("_stop_links") and has_pts:
+        owner = {sr: l for l in r["_stop_links"] for sr in l["races"].values()}
+        cells, i = [], 0
+        while i < len(races):
+            l, j = owner.get(races[i]), i
+            while j + 1 < len(races) and owner.get(races[j + 1]) is l: j += 1
+            lab = (f'<a href="{esc(l["stop"])}.html" title="{esc(l["_stop_ev"]["name"])}">{esc(l["_label"])}</a>') if l else ""
+            cells.append(f'<th scope="colgroup" colspan="{j - i + 1}" class="stop-h">{lab}</th>')
+            i = j + 1
+        left = 2 + sum(map(bool, (has_sail, has_bib, has_cat, has_div, has_eq)))
+        right = 1 + sum(map(bool, (has_dp, has_tot, has_prize)))
+        stoprow = f'<tr class="stops"><th colspan="{left}" class="stop-l">Wedstrijddag</th>{"".join(cells)}<th colspan="{right}"></th></tr>'
     sc = r["format"].get("scoring_system")
     cap = ("Punten per race; laagste netto wint." if has_pts else "Punten per race zijn voor dit klassement niet gepubliceerd; laagste netto wint.") + (" Weggelaten scores tussen haakjes." if any(x.get("discarded") for x in ents) else "")           + (f" Puntentelling: {esc(sc)}." if sc else "") + (" Een * achter de plaats is zo gepubliceerd." if any("*" in str(x.get("rank_published") or "") for x in ents) else "")
     if r["format"].get("code_points") is not None: cap += f' Bij een code zonder punten telt de bron {fmt_pts(r["format"]["code_points"])} punten.'
     nc = len(ents) - n_counted(r)
     if nc: cap += f" Niet in de tabel: {nc} ingeschreven {'rider' if nc == 1 else 'riders'} {nc_basis(r)} ({'heeft' if nc == 1 else 'hebben'} niet meegevaren)."
     return f"""<div class="tbl-wrap"><table class="res fleet">
-<thead><tr><th scope="col" class="rk">Pl.</th><th scope="col">Naam</th>{'<th scope="col">Zeilnr.</th>' if has_sail else ''}{'<th scope="col" class="num">Startnr.</th>' if has_bib else ''}{'<th scope="col">Categorie</th>' if has_cat else ''}{'<th scope="col">Divisie</th>' if has_div else ''}{'<th scope="col">Materiaal</th>' if has_eq else ''}{head}{'<th scope="col" class="num">Weggelaten</th>' if has_dp else ''}{'<th scope="col" class="num">Totaal</th>' if has_tot else ''}<th scope="col" class="num stick">Netto</th>{'<th scope="col">Prijs</th>' if has_prize else ''}</tr></thead>
+<thead>{stoprow}<tr><th scope="col" class="rk">Pl.</th><th scope="col">Naam</th>{'<th scope="col">Zeilnr.</th>' if has_sail else ''}{'<th scope="col" class="num">Startnr.</th>' if has_bib else ''}{'<th scope="col">Categorie</th>' if has_cat else ''}{'<th scope="col">Divisie</th>' if has_div else ''}{'<th scope="col">Materiaal</th>' if has_eq else ''}{head}{'<th scope="col" class="num">Weggelaten</th>' if has_dp else ''}{'<th scope="col" class="num">Totaal</th>' if has_tot else ''}<th scope="col" class="num stick">Netto</th>{'<th scope="col">Prijs</th>' if has_prize else ''}</tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <p class="tbl-cap">{cap}</p>"""
 
@@ -656,6 +682,24 @@ def source_html(r, ev):
     return "<p class='src'>Bron: " + "; ".join(dict.fromkeys(items)) + "</p>" if items else ""
 
 
+def seizoen_html(r, pre=""):
+    """Verwijzing tussen een wedstrijddag en het seizoensklassement waar die dag in zit (data/seizoen_dagen.json)."""
+    out = ""
+    l = r.get("_season_link")
+    if l:
+        verschil = f" In {len(l['known_differences'])} racecellen wijken de twee bronnen af (zie de toelichting onderaan)." if l.get("known_differences") else ""
+        out += (f"<p class='sibs'>Deze wedstrijddag telt mee voor het seizoensklassement <a href=\"{pre}{esc(l['season'])}.html\">{esc(l['_season_ev']['name'])}</a>: "
+                f"races {esc(l['_span'])} van dat klassement.{verschil}</p>")
+    ls = r.get("_stop_links") or []
+    if ls:
+        days = ", ".join(f'<a href="{pre}{esc(x["stop"])}.html">{esc(x["_stop_ev"]["name"])}</a> (races {esc(x["_span"])})' for x in ls)
+        covered = {sr for x in ls for sr in x["races"].values()}
+        rest = [c for c in r["format"].get("races") or [] if c not in covered]
+        out += (f"<p class='sibs'>Seizoensklassement over meerdere wedstrijddagen. Als eigen wedstrijd in het archief: {days}."
+                + (f" Van de andere {len(rest)} races staat de daguitslag niet in het archief." if rest else "") + "</p>")
+    return out
+
+
 def result_page(P, r, ev):
     pre = "../"
     notes = [n for n in r.get("notes", []) if "dubbele spaties" not in n]
@@ -671,6 +715,9 @@ def result_page(P, r, ev):
         result_table_speed(P, r, pre) if ft == "speed" else "<p>Dit formaat wordt nog niet getoond.</p>"))))
     siblings = [x for x in ev["results"] if x["id"] != r["id"]]
     sib = ("<p class='sibs'>Andere klassen: " + ", ".join(f'<a href="{esc(x["id"])}.html">{esc(class_label(x))}</a>' for x in siblings) + "</p>") if siblings else ""
+    sib += seizoen_html(r)
+    for l in ([r["_season_link"]] if r.get("_season_link") else []) + (r.get("_stop_links") or []):
+        if l.get("toelichting") and l["toelichting"] not in notes: notes.append(l["toelichting"])
     body = f"""{crumbs([("wedstrijden.html", "Wedstrijden")] + reeks_crumb(ev) + [(f"wedstrijd/{ev['slug']}.html", ev["name"]), (None, class_label(r))], 1)}
 <header class="ph">
   <h1>{esc(class_label(r))}{' (tussenstand)' if r.get('provisional') else ''}</h1>
@@ -731,6 +778,7 @@ def event_page(P, ev, events):
   <p class="lede">{event_meta_line(ev)}. {len(ev['results'])} {'klasse' if len(ev['results']) == 1 else 'klassen'}, {ev['participants']} riders.</p>
 </header>
 <div class="cls-grid">{''.join(cls)}</div>
+{''.join(seizoen_html(r, "../uitslag/") for r in ev["results"] if not extra_ranking(r))}
 {('<p class="awards">Prijzen: ' + '; '.join(f'{esc(x["award"])}: {esc(x["name"])}' for x in ev["awards"]) + '.</p>') if ev.get("awards") else ''}
 {('<p class="small">Fleet = groep die samen dezelfde races vaart (bijvoorbeeld long course of short course). Per categorie is er een eigen klassement; een overall-klassement telt de categorieën samen.</p>') if grouped else ''}
 <section class="block fotos" id="fotos" data-wedstrijd="{esc(ev['slug'])}" hidden>
@@ -1023,6 +1071,7 @@ def rider_page(P, pid, a, results, agg=()):
             pl =f'<span class="pl{" p1" if x["rank"] == 1 else ""}">{x["rank"]}</span> <span class="of">van {x["n"]}</span>' if x["rank"] else \
                  f'<span class="pl">{remark_html(x["remark"]) or "–"}</span>'
             sub = [f'<a href="../uitslag/{esc(r["id"])}.html">{esc(class_label(r))}</a>']
+            if r["format"].get("season_standings"): sub.append("seizoensklassement")
             if x["agg"]: sub.append("telt niet als extra start")
             if x["prov"]: sub.append("tussenstand")
             if x["division"] and norm(x["division"]) not in norm(class_label(r)): sub.append(esc(x["division"]))   # niet 'Heren · heren'

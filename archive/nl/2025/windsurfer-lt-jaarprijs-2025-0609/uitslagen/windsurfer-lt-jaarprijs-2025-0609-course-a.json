@@ -1,0 +1,257 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2025-0609-course-a",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2025, Paterswolde",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2025,
+  "stop_number": 3,
+  "stops_known": null,
+  "date": "2025-06-09",
+  "location": "Paterswolde",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse A",
+  "class_label_published": "Windsurfer LT / A",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "discards": 0,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Einduitslag-course-race-Paterwolde.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2025/06/Einduitslag-course-race-Paterwolde.pdf",
+  "file": "local-only/nl/2025/windsurfer-lt-jaarprijs-2025-0609/bronnen/Einduitslag-course-race-Paterwolde.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "datum, plaats en volgnummer: de pagina noemt '9-06-2025 LT Race 3: Paterswolde' en linkt naar deze pdf. Geraadpleegd op 5 december 2026 via een tekstweergave van de pagina (niet in de browser nagelezen)."
+   }
+  ],
+  "verified": "10 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 4 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2025-0609-course-overall",
+ "notes": [
+  "Gepubliceerd als 'Paterswolde - Uitslag: Windsurfer LT / A' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks.",
+  "Het lichaamsgewicht dat in de bron achter een deel van de namen staat is niet overgenomen. De gewichtsklasse (division) staat in de naamcel.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2025-0609-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "guido-willems",
+   "sail": "NED 216",
+   "name": "Guido Willems",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    1.0,
+    1.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "dion-van-laarhoven",
+   "sail": "NED 137",
+   "name": "DION Van Laarhoven",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    3.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "ron-hartog",
+   "sail": "NED 752",
+   "name": "Ron Hartog",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 4,
+   "person": "sam-van-diepen",
+   "sail": "NED 704",
+   "name": "Sam van Diepen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    4.0,
+    6.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "hank-hendrikx",
+   "sail": "NED 937",
+   "name": "Hank Hendrikx",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    null,
+    4.0,
+    2.0,
+    5.0
+   ],
+   "race_remarks": {
+    "1": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 22.0
+  },
+  {
+   "rank": 6,
+   "person": "wieger-van-brug",
+   "sail": "NED 1999",
+   "name": "Wieger van Brug",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    6.0,
+    5.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 24.0
+  },
+  {
+   "rank": 7,
+   "person": "kees-tijsen",
+   "sail": "NED 1451",
+   "name": "Cees Tijsen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    5.0,
+    7.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 25.0
+  },
+  {
+   "rank": 8,
+   "person": "stijn-storm-lameij",
+   "sail": "NED 67",
+   "name": "Stijn Storm Lameij",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    7.0,
+    8.0,
+    8.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 34.0
+  },
+  {
+   "rank": 9,
+   "person": "jannet-andries",
+   "sail": "NED 1148",
+   "name": "Jannet Andries",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    8.0,
+    9.0,
+    9.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 37.0
+  },
+  {
+   "rank": 10,
+   "person": "nina-boons",
+   "sail": "AUS 82",
+   "name": "Nina Boons",
+   "nationality": "AUS",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    9.0,
+    10.0,
+    10.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 40.0
+  }
+ ],
+ "detail": {}
+}
