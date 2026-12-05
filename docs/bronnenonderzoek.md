@@ -143,3 +143,27 @@ De volgorde hieronder kost het minst en levert het snelst iets op. Pas na stap 2
 Voor deze vraag is het levende web op. Wat er nog online staat, zijn verslagen op internationale klassensites. De eigen sites van de Nederlandse organisatoren uit 2000-2015 zijn weg. De gaten in het archief lopen dan ook langs **verdwenen sites, niet langs losse wedstrijden**: de uitslagenmap van hollandwindsurfing.nl, de oude Texel-site, windsurfing.nl van vóór 2010, de Funsporttour en de oude site van de Dutch Youth Regatta. Daarom moet het vervolg per site werken en niet per wedstrijd. Eén goed gelezen Wayback-map kan meer opleveren dan alle twaalf zoekers samen.
 
 Twee keuzes liggen nu bij Max. De eerste: horen top-lijstjes in het archief, of alleen volledige uitslagen? Van die keuze hangt af of de zes zeker ontbrekende wedstrijden er nu al in kunnen. De tweede: wil hij de gaten die echt leeg lijken, zoals NK Slalom 2008 en de Dutch Open Formula 2011, markeren als "geen uitslag gepubliceerd"? Dan hoeft niemand er nog eens naar te zoeken. Voor de jaren vóór 2000 is het web de verkeerde plek. Dat wordt een apart project met kranten en papieren jaarboeken, en het begint met een paar uur zelf zoeken in Delpher.
+
+## Ronde 2: dieper zoeken, alleen volledige uitslagen (5 december 2026, middag)
+
+Max: "alleen volledige resultaten, zoek dieper". Wat dat opleverde, en waar het staat.
+
+**Waar de bestanden staan.** Alle gevonden originelen staan op de pc in `inbox/los/bronnenonderzoek-2026-12-05/`, in de mappen `web/`, `wayback/`, `nvw-commoncrawl/` en `commoncrawl/<site>/`. Er staat een LEESMIJ bij. De inbox gaat niet in git, en een deel bevat privégegevens (gewicht, geboortejaar). De overzichten met links staan in `research_notes/Ontbrekende Nederlandse windsurfuitslagen 2/`:
+- `gevonden-uitslagen.md`: 27 van gewone websites. Daarvan zijn er 17 echt nieuw en 10 al als wedstrijddag geïmporteerd (zie `tools/import_dagen.py`).
+- `gevonden-wayback.md`: 75 uit de Wayback Machine. Vooral de Holland Windsurfing Serie 2006-2011 (dagen en standen), ONK Techno 293 2008-2010, ONK Jeugd 2006/2007, North Sea Cup 2009 (volledig), de Funsporttour 2002-2003, de Lowland Funsporttour 2005 en de 2 Uren van Alphen.
+- `gevonden-nvw-commoncrawl.md`: NVW-uitslagen uit Common Crawl. Daarvan zijn er 30 nieuw: NK 2015 Course, Slalom, Techno, RS:X, Speed en Wave, de standen van 2016, NK Wave, Freestyle en KK Race 2017, en Raceboard en Shortboard 2018. Verder de Ronde om Texel 2015 (windsurf), de GPA 2021 en de clubwedstrijden van Surfclub Ter Aar (IJspegel Trofee en Techno Bokaal 2014-2016, HWS/STA 2016).
+
+Alles is op windsurfen gecontroleerd (klassenkolom en trefwoorden). De catamaranuitslagen van de Ronde om Texel zijn eruit gehaald.
+
+**Methodes die werkten** (de programma's staan in `tools/bronnenonderzoek/`):
+1. **Bestanden uitlezen** (`fetchdoc.py`): pdf, xls, doc, mht en html, om te tellen of een uitslag compleet is.
+2. **Wayback Machine.** Het origineel van een bewaard bestand krijg je met `web/<datum>id_/<adres>`; de gewone kijker toont pdf's vaak niet. Gebruik maar één langzaam ophaalprogramma (`wayback_crawl.py`, één verzoek per 7 seconden). Zes zoekers tegelijk werden binnen minuten geblokkeerd.
+3. **Common Crawl, zonder de zoekserver** (`cc_zipnum.py`). Die zoekserver gaf vaak 504. Het programma zoekt daarom in de indexbestanden op data.commoncrawl.org met range-verzoeken en haalt de bestanden zo uit de WARC-archieven. Daarmee kwamen de NVW-pdf's terug die de Wayback Machine niet had.
+4. **De mediabibliotheek van WordPress-sites** (`/wp-json/wp/v2/media?mime_type=application/pdf`): die geeft alle pdf's van een site.
+
+**Nog steeds weg:**
+- de NVW-uitslagen van september 2019 tot en met 2023 (57 bestanden; lijst in `nvw-ontbrekende-pdfs.md`)
+- de NK-einduitslagen van 2013 (`downloads/2013/`, nooit bewaard)
+- GPA 2015-2020
+
+Niet in de Wayback Machine, niet in Common Crawl, niet op archive.today, niet op Arquivo.pt. De NVW reageert niet op een verzoek. Kranten (Delpher) drukten vóór 2000 alleen top-lijstjes.
