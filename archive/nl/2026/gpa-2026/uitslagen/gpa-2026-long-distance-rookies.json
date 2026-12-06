@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2026-long-distance-rookies",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2026",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-10-04",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Rookies (korte baan)",
+  "class_label_published": "Korte baan : Rookies",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse, op tijd oplopend",
+  "time_basis": "gepubliceerde tijd (Time). Waar die tijd vanaf loopt staat niet in de bron: de wedstrijd duurde volgens de wedstrijdregels 2u30 plus het rondje afmaken, de snelste tijd is 1:20:00. Geen aantal rondes in de bron.",
+  "rank_basis": "gepubliceerd per klasse"
+ },
+ "source": {
+  "name": "Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+  "file": "archive/nl/2026/gpa-2026/bronnen/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels van de pdf (Place Bib Name Category Time); een naam over twee regels samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "WSCA: Wedstrijdregels GPA 2026",
+    "url": "https://www.wsca.nl/wp-content/uploads/2026/09/Wedstrijdregels-GPA-2026-20260823.pdf",
+    "used_for": "datum (zondag 4 oktober 2026), klassen (Open windfoil, iQ Foil, Windsurfer LT/Kona One, Wing, Open windsurf, Rookies op de korte baan), wedstrijdduur 2u30 plus het rondje afmaken (geraadpleegd 6 december 2026)"
+   }
+  ],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; tijden oplopend; de Rookies staan niet in de overall-lijst (eigen korte baan); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'GPA 2026 - Korte baan : Rookies (deelnemers zonder wedstrijd ervaring)' (uitslag-pdf van 4 oktober 2026 op hollandwindsurfing.nl).",
+  "Achter een naam staat '(Supported by ...)': de naam van de begeleider is weggelaten uit name, de gepubliceerde tekst staat in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kian-van-grasstek",
+   "sail": null,
+   "bib": "1",
+   "name": "Kian Van Grasstek",
+   "name_published": "Kian Van Grasstek (Supported by S. Grasstek)",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "2:19:16",
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "ymke-de-bruijne",
+   "sail": null,
+   "bib": "21",
+   "name": "Ymke De Bruijne",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "2:22:37",
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "anthony-halma",
+   "sail": null,
+   "bib": "146",
+   "name": "Tony Halma",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "2:51:17",
+   "remark": null
+  }
+ ],
+ "detail": {}
+}

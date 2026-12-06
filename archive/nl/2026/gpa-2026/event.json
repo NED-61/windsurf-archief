@@ -1,0 +1,33 @@
+{
+ "event_slug": "gpa-2026",
+ "scope": "nl",
+ "name": "Grote Prijs van Aalsmeer 2026",
+ "series": "Grote Prijs van Aalsmeer",
+ "year": 2026,
+ "stop_number": null,
+ "stops_known": null,
+ "date": "2026-10-04",
+ "date_end": null,
+ "location": "Westeinderplassen, Aalsmeer",
+ "discipline": "long_distance",
+ "classes": [
+  "gpa-2026-long-distance-rookies",
+  "gpa-2026-long-distance-open-windsurf-max-9-5m2",
+  "gpa-2026-long-distance-windsurfer-lt-kona-one"
+ ],
+ "metadata_sources": [
+  {
+   "name": "WSCA: Wedstrijdregels GPA 2026",
+   "url": "https://www.wsca.nl/wp-content/uploads/2026/09/Wedstrijdregels-GPA-2026-20260823.pdf",
+   "used_for": "datum (zondag 4 oktober 2026), klassen (Open windfoil, iQ Foil, Windsurfer LT/Kona One, Wing, Open windsurf, Rookies op de korte baan), wedstrijdduur 2u30 plus het rondje afmaken (geraadpleegd 6 december 2026)"
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "GPA = Grote Prijs van Aalsmeer, jaarlijks georganiseerd door Wind Surf Club Aalsmeer.",
+  "De uitslag-pdf komt van hollandwindsurfing.nl en bevat alleen de klassen Open windsurf tot max 9,5 m², Windsurfers LT/Kona One, Wing en de Rookies op de korte baan. De foilklassen uit de wedstrijdregels (Open windfoil en iQ Foil) staan er niet in en zijn niet gevonden; in het archief staan dus alleen de windsurfklassen uit deze pdf.",
+  "De klasse Wing staat ook in de pdf (1 deelnemer) maar is niet opgenomen: wingen is geen windsurfen (zelfde keuze als bij de GPA 2025)."
+ ],
+ "organizer": "Wind Surf Club Aalsmeer (WSCA)",
+ "short_name": "GPA 2026"
+}

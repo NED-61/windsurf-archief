@@ -108,3 +108,82 @@ def tables(path):
     if out["titles"]: out["title"] = out["titles"][0]
     if len(out["titles"]) > 1: out["subtitle"] = out["titles"][1]
     return out
+
+
+def tables_wrapped(path, row_gap=11.0):
+    """Like tables(), for printouts with left-aligned cells whose text wraps over several lines (newer Sailwave with Club and
+    Boat Team columns, e.g. IJspegel Trofee 2026): the header continues on the lines below it ('Boat' / 'Name'), a row starts with
+    a rank ('1st') and continues on the lines directly below it (closer than row_gap pt). Each word goes to the column whose heading
+    starts at or left of it; the words of a cell are joined in reading order ('(4.0' + 'OCS)' = '(4.0 OCS)'). Per row also 'words'
+    (line within the row, x0, text, column index), so that text that wraps across neighbouring columns (a long name) can be rebuilt."""
+    with pdfplumber.open(path) as pdf:
+        pages = [lines_of(page, tol=2.0) for page in pdf.pages]
+    out = {"title": "", "subtitle": "", "titles": [], "notes": [], "codes": {}, "tables": []}
+    cur, cap, row, last_top, in_header = None, None, None, None, False
+    for lines in pages:
+        last_top = None
+        for k, ws in enumerate(lines):
+            txt = " ".join(w["text"] for w in ws)
+            top = ws[0]["top"]
+            gap = (top - last_top) if last_top is not None else 99
+            m = CAP.search(txt)
+            if m:
+                cap = (m, heading); row = None; in_header = False; last_top = top; continue
+            nxt = " ".join(w["text"] for w in lines[k + 1]) if k + 1 < len(lines) else ""
+            if CAP.search(nxt):                                  # the line above a caption is the heading of the next table
+                heading = txt; row = None; last_top = top; continue
+            if ws[0]["text"].lower() in RANK_HEADS and any(RACE.match(w["text"]) for w in ws):
+                cols = [{"name": w["text"], "x0": w["x0"]} for w in ws]
+                if cap is None and cur is not None and [c["name"].split()[0] for c in cols] == [c.split()[0] for c in cur["header"]]:
+                    in_header = True; row = None; last_top = top; continue          # header repeated on the next page
+                mm, head = cap if cap else (None, "")
+                cur = {"heading": head, "caption": mm.group(0) if mm else "", "sailed": mm.group(1) if mm else None,
+                       "discards": mm.group(2) if mm else None, "to_count": mm.group(3) if mm else None,
+                       "entries": int(mm.group(4)) if mm else None, "scoring": mm.group(5).strip() if mm else None,
+                       "header": None, "races": [], "rows": [], "loose_lines": [], "_cols": cols}
+                out["tables"].append(cur); cap = None; row = None; in_header = True; last_top = top; continue
+            if cur is None:
+                out["titles"].append(txt); last_top = top; continue
+            if "Sailwave" in txt or txt.startswith("www."):
+                row = None; last_top = top; continue
+            col_of = lambda w: max((c for c in cur["_cols"] if c["x0"] <= w["x0"] + 3), key=lambda c: c["x0"], default=cur["_cols"][0])
+            if in_header and not RANKTOK.match(ws[0]["text"]):
+                for w in ws:
+                    c = col_of(w)
+                    if not RACE.match(c["name"]): c.setdefault("more", []).append(w["text"])
+                last_top = top; continue
+            in_header = False
+            if RANKTOK.match(ws[0]["text"]):
+                row = {"rank_published": ws[0]["text"], "rank": rank_of(ws[0]["text"]), "_cells": {c["name"]: [] for c in cur["_cols"]}, "words": [], "_line": 0}
+                cur["rows"].append(row); words = ws[1:]
+            elif row is not None and gap < row_gap:
+                words = ws; row["_line"] += 1
+            else:
+                cur["loose_lines"].append(txt); row = None; last_top = top; continue
+            for w in words:
+                c = col_of(w)
+                row["_cells"][c["name"]].append(w["text"])
+                row["words"].append({"line": row["_line"], "x0": round(w["x0"], 1), "text": w["text"], "col": cur["_cols"].index(c)})
+            last_top = top
+    for t in out["tables"]:
+        names = {c["name"]: " ".join([c["name"]] + c.get("more", [])) for c in t["_cols"]}
+        t["header"] = [names[c["name"]] for c in t["_cols"]]
+        allraces = [c["name"] for c in t["_cols"] if RACE.match(c["name"])]
+        for r in t["rows"]:
+            r["cells"] = {names[k]: " ".join(v) for k, v in r.pop("_cells").items()}; r.pop("_line")
+            r["cells"][t["header"][0]] = r["rank_published"]
+        t["races"] = [h for h in allraces if any(r["cells"].get(h) for r in t["rows"])]
+        for r in t["rows"]:
+            r.update(points=[], codes={}, discarded=[], total=None, net=None)
+            for h, v in r["cells"].items():
+                if h.lower() in ("total", "totaal"): r["total"] = float(v) if re.fullmatch(r"\d+(\.\d+)?", v) else None
+                if h.lower() in ("nett", "net", "netto"): r["net"] = float(v) if re.fullmatch(r"\d+(\.\d+)?", v) else None
+            for i, h in enumerate(t["races"], 1):
+                pts, code, disc = parse_cell(r["cells"].get(h, ""))
+                r["points"].append(pts)
+                if code: r["codes"][h] = code
+                if disc: r["discarded"].append(i)
+        del t["_cols"]
+    if out["titles"]: out["title"] = out["titles"][0]
+    if len(out["titles"]) > 1: out["subtitle"] = out["titles"][1]
+    return out

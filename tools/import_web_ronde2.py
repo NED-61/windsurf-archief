@@ -18,6 +18,7 @@ import archive as A
 import import_los as L
 import import_keet as K
 import import_sailwave_ronde2 as SR          # before SRC below: this import sets L.SRC/K.SRC to its own name
+import sailwave_pdftext as P
 
 SRC = "import_web_ronde2"
 L.SRC = SRC
@@ -32,6 +33,21 @@ EVENTS = {
         files=[("2003-ONK-Courserace-ronde1-Almere.pdf", "https://www.formulawindsurfing.org/wp-content/uploads/sites/5/old-files/news/030423_1/results.pdf")], meta=[],
         notes=["Eerste ronde van het Open Nederlands Kampioenschap Courserace 2003 (tweede paasdag). De bron heet 'Tussenstand ONK 21 april 2003' met onderaan 'Uitslag Almere 21-04-2003': de stand na deze ene wedstrijddag. De eindstand van het ONK 2003 en de andere rondes zijn niet gevonden.",
                "De pdf stond bij een nieuwsbericht van 23 april 2003 op de site van de Formula Windsurfing Class (map old-files/news/030423_1)."]),
+    "gpa-2026": dict(year=2026, name="Grote Prijs van Aalsmeer 2026", short_name="GPA 2026", series="Grote Prijs van Aalsmeer", discipline="long_distance",
+        date="2026-10-04", date_end=None, location="Westeinderplassen, Aalsmeer", organizer="Wind Surf Club Aalsmeer (WSCA)",
+        files=[("2026-Grote-Prijs-van-Aalsmeer.pdf", "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf")],
+        meta=[{"name": "WSCA: Wedstrijdregels GPA 2026", "url": "https://www.wsca.nl/wp-content/uploads/2026/09/Wedstrijdregels-GPA-2026-20260823.pdf",
+               "used_for": "datum (zondag 4 oktober 2026), klassen (Open windfoil, iQ Foil, Windsurfer LT/Kona One, Wing, Open windsurf, Rookies op de korte baan), wedstrijdduur 2u30 plus het rondje afmaken (geraadpleegd 6 december 2026)"}],
+        notes=["GPA = Grote Prijs van Aalsmeer, jaarlijks georganiseerd door Wind Surf Club Aalsmeer.",
+               "De uitslag-pdf komt van hollandwindsurfing.nl en bevat alleen de klassen Open windsurf tot max 9,5 m², Windsurfers LT/Kona One, Wing en de Rookies op de korte baan. De foilklassen uit de wedstrijdregels (Open windfoil en iQ Foil) staan er niet in en zijn niet gevonden; in het archief staan dus alleen de windsurfklassen uit deze pdf.",
+               "De klasse Wing staat ook in de pdf (1 deelnemer) maar is niet opgenomen: wingen is geen windsurfen (zelfde keuze als bij de GPA 2025)."]),
+    "ijspegel-trofee-2026": dict(year=2026, name="IJspegel Trofee 2026", series="IJspegel Trofee", discipline="course_race",
+        date="2026-11-15", date_end=None, location="Ter Aar", organizer="Surfclub Ter Aar (SCTA)",
+        files=[("2026-IJspegel-Trofee-raceboards.pdf", "https://hollandwindsurfing.nl/wp-content/uploads/2026/11/IJspegeltroffee-2026-uitslagen-Raceboards.pdf"),
+               ("2026-IJspegel-Trofee-foils.pdf", "https://hollandwindsurfing.nl/wp-content/uploads/2026/11/IJspegeltroffee-2026-uitslagen-Foils-1.pdf")], meta=[],
+        notes=["Twee Sailwave-uitslagen (afgedrukt als pdf): 'Raceboards' met de klassen Division II A, Division II C, Raceboard, Techno 293 en Windsurfer, en 'Foils' met één klasse Foil.",
+               "Datum: beide pdf's zijn afgedrukt op zondag 15 november 2026 (rond 15 uur, volgens de pdf-gegevens); de uitslag zelf noemt geen datum. AANNAME: de wedstrijd was die dag.",
+               "In de kop van de raceboard-uitslag staat 'IJSpegel Trofee 2025'. De titel in de pdf-gegevens ('Sailwave results for IJspegel at Surfclub Ter Aar 2026'), de afdrukdatum en de bestandsnaam zeggen 2026: de kop is kennelijk blijven staan uit het Sailwave-bestand van vorig jaar."]),
 }
 
 
@@ -159,7 +175,145 @@ def build_2003():
     return out
 
 
-BUILDERS = [("nk-course-2003-0421", build_2003)]
+# ---------------------------------------------------------------- Grote Prijs van Aalsmeer 2026
+GPA_CATS = {"Open Windsurf tot max 9.5m2": ("open-windsurf-max-9-5m2", "Open windsurf tot max 9,5 m²"),
+            "Windsurfers LT/Kona One": ("windsurfer-lt-kona-one", "Windsurfer LT / Kona One"),
+            "Korte baan : Rookies": ("rookies", "Rookies (korte baan)"), "Wing": (None, None)}
+GPA_ROW = re.compile(r"^(\d+) (\d+) (.+?) (" + "|".join(re.escape(c) for c in GPA_CATS) + r") (\d+:\d\d:\d\d|DSQ|DNF|DNS|OCS)$")
+
+
+def build_gpa_2026():
+    slug = "gpa-2026"
+    src = bron(slug)
+    with pdfplumber.open(src) as pdf:
+        lines = [ln for pg in pdf.pages for ln in (pg.extract_text() or "").splitlines()]
+    blocks, cur, carry = [], None, ""
+    for ln in lines:
+        if ln.startswith("Place Bib Name"):
+            if cur is None: cur = {"head": "overall", "rows": []}; blocks.append(cur)
+            continue
+        if ln.startswith("GPA 2026 - "):
+            cur = {"head": ln[len("GPA 2026 - "):], "rows": []}; blocks.append(cur); continue
+        m = GPA_ROW.match(ln)
+        if m:
+            name_pub = clean(f"{carry} {m[3]}") if carry else m[3]
+            cur["rows"].append(dict(place=int(m[1]), bib=m[2], name_pub=name_pub, cat=m[4], time=m[5])); carry = ""; continue
+        carry = ln.strip()                                         # a name that wraps over two lines: the first part stands on its own line
+    assert blocks[0]["head"] == "overall" and not carry, (blocks[0]["head"], carry)
+    overall = blocks[0]["rows"]
+    assert [r["place"] for r in overall] == list(range(1, len(overall) + 1))
+    over_by_bib = {r["bib"]: r for r in overall}
+    out = []
+    for b in blocks[1:]:
+        cat = next(c for c in GPA_CATS if b["head"].startswith(c))
+        cslug, label = GPA_CATS[cat]
+        rows = b["rows"]
+        assert all(r["cat"] == cat for r in rows) and [r["place"] for r in rows] == list(range(1, len(rows) + 1)), b["head"]
+        if cslug is None: continue                                  # Wing: no windsurfing
+        in_overall = all(r["bib"] in over_by_bib and over_by_bib[r["bib"]]["time"] == r["time"] and over_by_bib[r["bib"]]["name_pub"] == r["name_pub"] for r in rows)
+        if cat != "Korte baan : Rookies": assert in_overall, cat
+        entries = []
+        for r in rows:
+            m = re.match(r"^(.+?) \((Supported by .+)\)$", r["name_pub"])
+            name = m[1] if m else r["name_pub"]
+            ok = re.fullmatch(r"\d+:\d\d:\d\d", r["time"])
+            e = {"rank": r["place"] if ok else None, "person": None, "sail": None, "bib": r["bib"], "name": name}
+            if m: e["name_published"] = r["name_pub"]
+            if not ok: e["rank_published"] = r["place"]
+            if r["bib"] in over_by_bib and cat != "Korte baan : Rookies": e["overall_rank"] = over_by_bib[r["bib"]]["place"]
+            e.update(total=None, net=None, laps=None, time=r["time"] if ok else None, remark=None if ok else r["time"])
+            entries.append(e)
+        times = [e["time"] for e in entries if e["time"]]
+        n_ok = len(times)
+        chk = [f"{len(entries)} riders", "plaatsen 1 tot en met " + str(len(entries)) + " zonder gaten", "tijden oplopend" if times == sorted(times, key=lambda t: [int(x) for x in t.split(':')]) else "AFWIJKING: tijden niet oplopend",
+               "elke rider staat met dezelfde tijd en hetzelfde startnummer in de overall-lijst bovenaan de pdf" if cat != "Korte baan : Rookies" else "de Rookies staan niet in de overall-lijst (eigen korte baan)",
+               "geen dubbele namen" if len({e["name"].lower() for e in entries}) == len(entries) else "DUBBELE NAMEN"]
+        fmt = {"type": "long_distance", "ranking": "zoals gepubliceerd: per klasse, op tijd oplopend",
+               "time_basis": "gepubliceerde tijd (Time). Waar die tijd vanaf loopt staat niet in de bron: de wedstrijd duurde volgens de wedstrijdregels 2u30 plus het rondje afmaken, de snelste tijd is 1:20:00. Geen aantal rondes in de bron.",
+               "rank_basis": "gepubliceerd per klasse"}
+        notes = [f"Gepubliceerd als 'GPA 2026 - {b['head']}' (uitslag-pdf van 4 oktober 2026 op hollandwindsurfing.nl)."]
+        if cat != "Korte baan : Rookies": notes.append("Bovenaan de pdf staat een overall-lijst over de lange baan (alle klassen samen, met de Wing); de plaats daarin staat in overall_rank.")
+        if any(e.get("remark") for e in entries): notes.append("DSQ staat in de bron met een plaats (" + ", ".join(f"{e['name']}: {e['rank_published']}" for e in entries if e.get("remark")) + "); in het archief zonder plaats, de gepubliceerde plaats in rank_published.")
+        if any(e.get("name_published") for e in entries): notes.append("Achter een naam staat '(Supported by ...)': de naam van de begeleider is weggelaten uit name, de gepubliceerde tekst staat in name_published.")
+        out.append(doc(slug, f"gpa-2026-long-distance-{cslug}", label, cat, None, entries, fmt, "pdf",
+                       "pdfplumber: tekstregels van de pdf (Place Bib Name Category Time); een naam over twee regels samengevoegd", chk, notes))
+    return out
+
+
+# ---------------------------------------------------------------- IJspegel Trofee 2026, Ter Aar
+PARTICLES = {"van", "der", "den", "de", "het", "ten", "ter", "te", "op", "in", "'t", "vd", "v"}
+
+
+def title_name(n):
+    """'Georges VAN WENSVEEN' -> 'Georges van Wensveen': words in capitals get normal spelling, particles in lower case."""
+    out = []
+    for i, w in enumerate(n.split()):
+        if w.isupper() and len(w) > 1 or w.isupper() and w.isalpha():
+            w = w.lower() if (i > 0 and w.lower() in PARTICLES) else "-".join(x.capitalize() for x in w.lower().split("-"))
+        out.append(w)
+    return " ".join(out)
+
+
+def span_text(row, lo, hi):
+    """Words of a row in columns lo..hi-1, in reading order (a cell that wraps over neighbouring columns)."""
+    return " ".join(w["text"] for w in sorted((w for w in row["words"] if lo <= w["col"] < hi), key=lambda w: (w["line"], w["x0"])))
+
+
+IJS_CLASSES = {"Division-II A (6,8m2)": ("division-ii-a", "Division II A (6,8 m²)", None), "Division-II C (9,5m2)": ("division-ii-c", "Division II C (9,5 m²)", None),
+               "Raceboard (9,5m2)": ("raceboard", "Raceboard (9,5 m²)", "raceboard"), "Techno293": ("techno-293", "Techno 293", "techno"),
+               "Windsurfer": ("windsurfer", "Windsurfer", None), "Foil": ("foil", "Foil", None)}
+
+
+def build_ijspegel_2026():
+    slug = "ijspegel-trofee-2026"
+    out = []
+    for i in range(2):
+        src = bron(slug, i)
+        d = P.tables_wrapped(src)
+        for t in d["tables"]:
+            h = t["header"]
+            ci = next(k for k, x in enumerate(h) if x == "Class")
+            si = next(k for k, x in enumerate(h) if x.startswith("Sail"))
+            ei = next(k for k, x in enumerate(h) if k > si and x.split()[0] in ("Boat", "HelmName", "CrewName", "Rating"))
+            pub = t["heading"][:-len(" Class")] if t["heading"].endswith(" Class") else {r["cells"]["Class"] for r in t["rows"]}.pop()
+            cslug, cls, equip = IJS_CLASSES[pub]
+            entries = []
+            for r in t["rows"]:
+                name_pub = span_text(r, 2, ci)
+                club = span_text(r, si + 1, ei) or None
+                sail_pub = span_text(r, si, si + 1)
+                bib = re.fullmatch(r"(?i)bib(?: (\d+))?", sail_pub)
+                e = {"rank": r["rank"], "person": None, "sail": None if bib else sail_pub, "name": title_name(name_pub)}
+                if e["name"] != name_pub: e["name_published"] = name_pub
+                if bib:
+                    e["bib"] = bib[1]; e["sail_published"] = sail_pub
+                if club: e["club"] = club
+                e.update(points=r["points"], race_remarks=r["codes"], discarded=r["discarded"], total=r["total"], net=r["net"], rank_published=r["rank_published"])
+                entries.append(e)
+            chk, ok = SR.checks(entries, t)
+            fmt = {"type": "fleet_racing", "races": t["races"], "discards": int(t["discards"]), "races_to_count": int(t["to_count"]),
+                   "scoring_system": f"{t['scoring']} (Sailwave 2.29.0), zoals gepubliceerd: '{t['caption']}'", "code_points_published": True}
+            titles = " - ".join(d["titles"])
+            notes = [f"Gepubliceerd als '{titles} - {t['heading']}' (Sailwave 2.29.0, afgedrukt als pdf).",
+                     "Namen staan in de bron met de achternaam in hoofdletters ('Lennart CNOSSEN'); in name in gewone schrijfwijze, de gepubliceerde naam in name_published. De vereniging staat in club."]
+            if any(e.get("bib") or e.get("sail_published") for e in entries):
+                notes.append("Waar in de kolom zeilnummer 'BIB nn' staat, is dat een startnummer (in bib); bij 'Bib' zonder nummer is er geen zeil- of startnummer.")
+            cps = sorted({p for e in entries for p, rc in zip(e["points"], t["races"]) if rc in e["race_remarks"] and p is not None})
+            if cps and cps != [float(len(entries) + 1)]:
+                notes.append(f"Codes tellen in de bron {', '.join(f'{c:g}' for c in cps)} punten (bij {len(entries)} inschrijvingen); zo overgenomen, de totalen kloppen ermee.")
+            if pub == "Foil": notes.append("De bron noemt alleen 'Foil' (uitslag 'IJspegeltroffee Foilers'), zonder te zeggen of het windfoils zijn.")
+            if t["races"] != [f"R{k}" for k in range(1, len(t["races"]) + 1)]:
+                notes.append(f"Deze klasse voer {len(t['races'])} races ({', '.join(t['races'])}); de racenummers zijn die van de hele wedstrijd.")
+            out.append(doc(slug, f"ijspegel-trofee-2026-{cslug}", cls, f"{t['heading'] or pub}", equip, entries, fmt, "pdf",
+                           P_METHOD_WRAPPED, chk, notes, i=i))
+            if not ok: out[-1]["_report"] = True
+    return out
+
+
+P_METHOD_WRAPPED = ("pdfplumber: woordposities (tools/sailwave_pdftext.py, tables_wrapped; Sailwave-uitslag als pdf afgedrukt, cellen links uitgelijnd en over "
+                    "meer regels): elk woord bij de kolom waarvan de kop erop of links ervan begint; een naam die over twee kolommen loopt in leesvolgorde samengevoegd")
+
+BUILDERS = [("nk-course-2003-0421", build_2003), ("gpa-2026", build_gpa_2026), ("ijspegel-trofee-2026", build_ijspegel_2026)]
 
 
 def register_sources(dry, results):
@@ -196,7 +350,7 @@ def event_doc(slug, rs):
     notes = ["Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md)."] + ev["notes"]
     return {**old, "event_slug": slug, "scope": "nl", "name": ev["name"], "series": ev["series"], "year": ev["year"], "stop_number": ev.get("stop_number"), "stops_known": None,
             "date": ev["date"], "date_end": ev["date_end"], "location": ev["location"], "discipline": ev["discipline"], "classes": [r["id"] for r in rs],
-            "metadata_sources": ev["meta"], "notes": notes, "organizer": ev["organizer"]}
+            "metadata_sources": ev["meta"], "notes": notes, "organizer": ev["organizer"], **({"short_name": ev["short_name"]} if ev.get("short_name") else {})}
 
 
 def main():
@@ -209,7 +363,7 @@ def main():
     results = [r for rs in per_event.values() for r in rs]
     for r in results:
         for e in counting.uncounted(r): e["counted"] = False
-        if "AFWIJKING" in r["source"]["verified"] or "DUBBEL" in r["source"]["verified"]: report.append(f"LET OP {r['id']}: {r['source']['verified']}")
+        if r.pop("_report", False) or "AFWIJKING" in r["source"]["verified"] or "DUBBEL" in r["source"]["verified"]: report.append(f"LET OP {r['id']}: {r['source']['verified']}")
     moved = register_sources(a.dry_run, results)
     for r in results: del r["_slug"]
     counts, log, pend = L.link_people(results, a.dry_run)

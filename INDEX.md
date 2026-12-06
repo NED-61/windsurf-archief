@@ -706,10 +706,19 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | DAM-X 2026 | Out - Men | fleet_racing | 40 | Fabian Blanke | complete | gecontroleerd | archive/nl/2026/dam-x-2026/uitslagen/dam-x-2026-slalom-out-men.json |
 | DAM-X 2026 | Out - Profleet | fleet_racing | 27 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2026/dam-x-2026/uitslagen/dam-x-2026-slalom-out-profleet.json |
 | DAM-X 2026 | Out - Youth Pro | fleet_racing | 13 | Peyton Dits | complete | gecontroleerd | archive/nl/2026/dam-x-2026/uitslagen/dam-x-2026-slalom-out-youth-pro.json |
+| Grote Prijs van Aalsmeer 2026 | Open windsurf tot max 9,5 m² | long_distance | 5 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-open-windsurf-max-9-5m2.json |
+| Grote Prijs van Aalsmeer 2026 | Rookies (korte baan) | long_distance | 3 | Kian Van Grasstek | complete | gecontroleerd | archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-rookies.json |
+| Grote Prijs van Aalsmeer 2026 | Windsurfer LT / Kona One | long_distance | 8 | Paul Van Der Sluijs | complete | gecontroleerd | archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-windsurfer-lt-kona-one.json |
 | Holland Windsurfing Serie 2026, Ter Aar | Division-II A (max. 6.8m2) | fleet_racing | 3 | Lennart Cnossen (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-division-ii-a-max-6-8m2.json |
 | Holland Windsurfing Serie 2026, Ter Aar | Division-II C (max. 9.5m2) | fleet_racing | 3 | Marc De Barse (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-division-ii-c-max-9-5m2.json |
 | Holland Windsurfing Serie 2026, Ter Aar | Raceboard | fleet_racing | 4 | Jan Willem Baan (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-raceboard.json |
 | Holland Windsurfing Serie 2026, Ter Aar | Windsurfer | fleet_racing | 12 | Marcel van der Ploeg (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-windsurfer.json |
+| IJspegel Trofee 2026 | Division II A (6,8 m²) | fleet_racing | 3 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-a.json |
+| IJspegel Trofee 2026 | Division II C (9,5 m²) | fleet_racing | 1 | Georges van Wensveen | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-c.json |
+| IJspegel Trofee 2026 | Foil | fleet_racing | 6 | Thijs Dijkstra | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-foil.json |
+| IJspegel Trofee 2026 | Raceboard (9,5 m²) | fleet_racing | 4 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-raceboard.json |
+| IJspegel Trofee 2026 | Techno 293 | fleet_racing | 1 | Kian van Grasstek | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-techno-293.json |
+| IJspegel Trofee 2026 | Windsurfer | fleet_racing | 11 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-windsurfer.json |
 | NK Course 2026 | Foil | fleet_racing | 26 | Merlijn Boswijk | complete | gecontroleerd | archive/nl/2026/nk-course-2026/uitslagen/nk-2026-course-foil.json |
 | NK Slalom 2026 (Brouwersdam) | Fin | fleet_racing | 40 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2026/nk-slalom-2026/uitslagen/nk-2026-slalom-fin.json |
 | NK Slalom 2026 (Brouwersdam) | Foil | fleet_racing | 16 | Amado vrieswijk | complete | gecontroleerd | archive/nl/2026/nk-slalom-2026/uitslagen/nk-2026-slalom-foil.json |
@@ -1247,4 +1256,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1059 bron(nen), 431 verwerkt._
+_Registry: 1062 bron(nen), 434 verwerkt._

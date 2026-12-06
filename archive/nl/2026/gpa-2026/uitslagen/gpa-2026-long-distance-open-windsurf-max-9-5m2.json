@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2026-long-distance-open-windsurf-max-9-5m2",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2026",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-10-04",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Open windsurf tot max 9,5 m²",
+  "class_label_published": "Open Windsurf tot max 9.5m2",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse, op tijd oplopend",
+  "time_basis": "gepubliceerde tijd (Time). Waar die tijd vanaf loopt staat niet in de bron: de wedstrijd duurde volgens de wedstrijdregels 2u30 plus het rondje afmaken, de snelste tijd is 1:20:00. Geen aantal rondes in de bron.",
+  "rank_basis": "gepubliceerd per klasse"
+ },
+ "source": {
+  "name": "Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+  "file": "archive/nl/2026/gpa-2026/bronnen/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels van de pdf (Place Bib Name Category Time); een naam over twee regels samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "WSCA: Wedstrijdregels GPA 2026",
+    "url": "https://www.wsca.nl/wp-content/uploads/2026/09/Wedstrijdregels-GPA-2026-20260823.pdf",
+    "used_for": "datum (zondag 4 oktober 2026), klassen (Open windfoil, iQ Foil, Windsurfer LT/Kona One, Wing, Open windsurf, Rookies op de korte baan), wedstrijdduur 2u30 plus het rondje afmaken (geraadpleegd 6 december 2026)"
+   }
+  ],
+  "verified": "5 riders; plaatsen 1 tot en met 5 zonder gaten; tijden oplopend; elke rider staat met dezelfde tijd en hetzelfde startnummer in de overall-lijst bovenaan de pdf; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'GPA 2026 - Open Windsurf tot max 9.5m2' (uitslag-pdf van 4 oktober 2026 op hollandwindsurfing.nl).",
+  "Bovenaan de pdf staat een overall-lijst over de lange baan (alle klassen samen, met de Wing); de plaats daarin staat in overall_rank."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lennart-cnossen",
+   "sail": null,
+   "bib": "180",
+   "name": "Lennart Cnossen",
+   "overall_rank": 1,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "1:20:00",
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "erwin-van-der-wiel",
+   "sail": null,
+   "bib": "100",
+   "name": "Erwin Van Der Wiel",
+   "overall_rank": 2,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "1:22:55",
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "harold-elfring",
+   "sail": null,
+   "bib": "125",
+   "name": "Harold Elfring",
+   "overall_rank": 3,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "1:25:50",
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "wim-peter-van-tiggele",
+   "sail": null,
+   "bib": "30",
+   "name": "Wim-Peter Van Tiggele",
+   "overall_rank": 6,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "1:34:34",
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "giny-cnossen",
+   "sail": null,
+   "bib": "8",
+   "name": "Giny Cnossen",
+   "overall_rank": 9,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "1:51:22",
+   "remark": null
+  }
+ ],
+ "detail": {}
+}

@@ -15536,6 +15536,69 @@
     "archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula.json",
     "archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-longboard.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-Grote-Prijs-van-Aalsmeer.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "583b405882ec490e381b2029e91b2cd0093218589ed07d5b501a67a02e9f9f71",
+   "archived": "archive/nl/2026/gpa-2026/bronnen/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/Grote-prijs-van-Aalsmeer-2026-Uitslag-20261004.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py",
+   "outputs": [
+    "archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-open-windsurf-max-9-5m2.json",
+    "archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-rookies.json",
+    "archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-windsurfer-lt-kona-one.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-IJspegel-Trofee-raceboards.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "547c7aae47666e6a583c962cbb21c4b1bbd18bfb59e8687f5b605f2eb070e93f",
+   "archived": "archive/nl/2026/ijspegel-trofee-2026/bronnen/IJspegeltroffee-2026-uitslagen-Raceboards.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/11/IJspegeltroffee-2026-uitslagen-Raceboards.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py",
+   "outputs": [
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-a.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-c.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-foil.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-raceboard.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-techno-293.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-IJspegel-Trofee-foils.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "2f196d1ae6a6b0922e017972a9709046db6f0494e6ad33d2181530d3cac76fab",
+   "archived": "archive/nl/2026/ijspegel-trofee-2026/bronnen/IJspegeltroffee-2026-uitslagen-Foils-1.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/11/IJspegeltroffee-2026-uitslagen-Foils-1.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py",
+   "outputs": [
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-a.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-c.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-foil.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-raceboard.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-techno-293.json",
+    "archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-windsurfer.json"
+   ]
   }
  ]
 }

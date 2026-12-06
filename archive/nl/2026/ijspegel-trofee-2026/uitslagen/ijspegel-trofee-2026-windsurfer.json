@@ -1,0 +1,310 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2026-windsurfer",
+ "event": {
+  "name": "IJspegel Trofee 2026",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-11-15",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "Windsurfer Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave 2.29.0), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 11, Scoring system: Appendix A'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "IJspegeltroffee-2026-uitslagen-Raceboards.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/11/IJspegeltroffee-2026-uitslagen-Raceboards.pdf",
+  "file": "archive/nl/2026/ijspegel-trofee-2026/bronnen/IJspegeltroffee-2026-uitslagen-Raceboards.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py, tables_wrapped; Sailwave-uitslag als pdf afgedrukt, cellen links uitgelijnd en over meer regels): elk woord bij de kolom waarvan de kop erop of links ervan begint; een naam die over twee kolommen loopt in leesvolgorde samengevoegd",
+  "metadata_sources": [],
+  "verified": "11 riders (bron: Entries 11); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'IJspegel - Surfclub - Ter Aar - IJSpegel Trofee 2025 - Windsurfer Class' (Sailwave 2.29.0, afgedrukt als pdf).",
+  "Namen staan in de bron met de achternaam in hoofdletters ('Lennart CNOSSEN'); in name in gewone schrijfwijze, de gepubliceerde naam in name_published. De vereniging staat in club.",
+  "Waar in de kolom zeilnummer 'BIB nn' staat, is dat een startnummer (in bib); bij 'Bib' zonder nummer is er geen zeil- of startnummer.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kevin-mevissen",
+   "sail": "1179",
+   "name": "Kevin Mevissen",
+   "name_published": "Kevin MEVISSEN",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "leroy-wevers",
+   "sail": "904",
+   "name": "Leroy Wevers",
+   "name_published": "Leroy WEVERS",
+   "club": "WSDP, WINDSURFING DELFT PLANE",
+   "points": [
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 11.0,
+   "net": 8.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "albert-meppelink",
+   "sail": "165",
+   "name": "Albert Meppelink",
+   "name_published": "Albert MEPPELINK",
+   "club": "WSVAC, WSV ALMERE CENTRAAL",
+   "points": [
+    7.0,
+    3.0,
+    3.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 13.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "marcel-van-der-ploeg",
+   "sail": "031",
+   "name": "Marcel van der Ploeg",
+   "name_published": "Marcel VAN DER PLOEG",
+   "club": "VW, VOORNSE WINDSURFERS",
+   "points": [
+    2.0,
+    8.0,
+    6.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 27.0,
+   "net": 19.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "roij-van-koolwijk",
+   "sail": "767",
+   "name": "Roij van Koolwijk",
+   "name_published": "Roij VAN KOOLWIJK",
+   "club": "JTS, JUMPTEAM SCHEVENINGEN",
+   "points": [
+    4.0,
+    6.0,
+    5.0,
+    9.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 28.0,
+   "net": 19.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "leverne-van-wanum",
+   "sail": "1105",
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne VAN WANUM",
+   "club": "SCTA, Surfclub ter Aar",
+   "points": [
+    5.0,
+    4.0,
+    9.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 33.0,
+   "net": 24.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "giny-cnossen",
+   "sail": null,
+   "name": "Giny Cnossen",
+   "name_published": "Giny CNOSSEN",
+   "bib": "08",
+   "sail_published": "BIB 08",
+   "club": "De doodrijvers",
+   "points": [
+    9.0,
+    7.0,
+    7.0,
+    3.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 35.0,
+   "net": 26.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "henk-griffioen",
+   "sail": "378",
+   "name": "Henk Griffioen",
+   "club": "De doodrijvers",
+   "points": [
+    12.0,
+    12.0,
+    4.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 39.0,
+   "net": 27.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "andre-korver",
+   "sail": "2811",
+   "name": "André Korver",
+   "name_published": "André KORVER",
+   "club": "WSVG, WSV GIESBEEK",
+   "points": [
+    8.0,
+    5.0,
+    8.0,
+    7.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 36.0,
+   "net": 28.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": "paul-snoek",
+   "sail": null,
+   "name": "Paul Snoek",
+   "name_published": "Paul SNOEK",
+   "bib": "04",
+   "sail_published": "BIB 04",
+   "club": "SCTA, Surfclub ter Aar",
+   "points": [
+    6.0,
+    9.0,
+    10.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 49.0,
+   "net": 37.0,
+   "rank_published": "10th"
+  },
+  {
+   "rank": 11,
+   "person": null,
+   "sail": "281",
+   "name": "Bobbie Korver",
+   "name_published": "Bobbie KORVER",
+   "club": "WSVG, WSV GIESBEEK",
+   "points": [
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 60.0,
+   "net": 48.0,
+   "rank_published": "11th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

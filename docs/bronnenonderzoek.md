@@ -211,6 +211,8 @@ In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenom
 
 **Lading 4b: losse uitslagen van het web** (`tools/import_web_ronde2.py`):
 - NK Course 2003, Almere, 21 april 2003 (ronde 1 van het Open NK Courserace). Vloten Formula (43), Formula jeugd (13) en Longboard (3); het eerste jaar 2003 in het archief. In de bron staat per race de plaats in een gezamenlijke start van de vloten, niet de punten. De punten zijn de plaats binnen de eigen vloot; daarmee klopt het gepubliceerde totaal bij alle 59 riders. Beide staan in het archief: de punten in points, de gepubliceerde plaats in places_published.
+- Grote Prijs van Aalsmeer 2026, 4 oktober: Open windsurf tot 9,5 m² (5), Windsurfer LT/Kona One (8) en Rookies op de korte baan (3), met tijden. De pdf van hollandwindsurfing.nl heeft geen foilklassen; die staan wel in de wedstrijdregels, maar zijn niet gevonden. De Wing is niet opgenomen (geen windsurfen).
+- IJspegel Trofee 2026, Ter Aar, 15 november: Division II A (3), Division II C (1), Raceboard (4), Techno 293 (1), Windsurfer (11) en Foil (6). In de kop staat '2025', maar de pdf-gegevens en de afdrukdatum zeggen 2026. Gelezen met een nieuwe functie voor Sailwave-afdrukken waarin cellen over meer regels lopen (`tools/sailwave_pdftext.py`, tables_wrapped).
 
 **Bewust niet ingevoerd** uit de NVW-map:
 - *Al in het archief:* Overall-Klassement-Shortboard 2018, de tussenstanden ONK 2019, NK Slalom 2017 en 2018.
