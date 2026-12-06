@@ -1,0 +1,257 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2008-course-formula-windsurfing",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2008",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2008,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula Windsurfing",
+  "class_label_published": "Formula Windsurfing Klasse",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "KGPA2008"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:1, Discards:0, To count:1, Entries:13, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20090330080700_wsca.nl_sailwave_kgpa2008.htm",
+  "url": "https://web.archive.org/web/20090330080700/http://www.wsca.nl/sailwave/kgpa2008.htm#bic_techno",
+  "file": "archive/nl/2008/gpa-2008/bronnen/20090330080700_wsca.nl_sailwave_kgpa2008.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "13 riders (bron: Entries 13); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto niet herrekend: de racekolom is de plaats over alle klassen samen, Total de plaats in de klasse (zie notes); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Grote Prijs van Aalsmeer 2008 - Formula Windsurfing Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-03-30), oorspronkelijk http://www.wsca.nl/sailwave/kgpa2008.htm#bic_techno.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "De kolom 'KGPA2008' is de plaats in de finishvolgorde over alle klassen samen; 'Total' is de plaats binnen de klasse (zo gepubliceerd). Datum niet op de pagina; het verslag op wedstrijdsurfen.nl ('KGPA gevaren met veel wind') is van 12 oktober 2008.",
+  "Tekst op de pagina: Uitslag in klassen",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dennis-littel",
+   "sail": "13",
+   "name": "Dennis Littel",
+   "division": "Heren",
+   "points": [
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "dirk-doppenberg",
+   "sail": "51",
+   "name": "Dirk Doppenberg",
+   "division": "Heren",
+   "points": [
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 2.0,
+   "net": 2.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "klaas-sybrand-jissink",
+   "sail": "42",
+   "name": "Klaas Sybrand Jissink",
+   "division": "Heren",
+   "points": [
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 3.0,
+   "net": 3.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "marc-de-jong",
+   "sail": "103",
+   "name": "Marc de Jong",
+   "division": "Heren",
+   "points": [
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 4.0,
+   "net": 4.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "jakob-snip",
+   "sail": "689",
+   "name": "Jakob Snip",
+   "division": "Heren",
+   "points": [
+    20.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 5.0,
+   "net": 5.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "sebastiaan-grasstek",
+   "sail": "1828",
+   "name": "Sebastiaan van Grasstek",
+   "division": "Heren",
+   "points": [
+    21.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 6.0,
+   "net": 6.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "femke-van-der-valk",
+   "sail": "19",
+   "name": "Femke van der Valk",
+   "division": "Dames",
+   "points": [
+    29.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 7.0,
+   "net": 7.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "rolien-colers",
+   "sail": "BEL74",
+   "name": "Rolien Colers",
+   "division": "Dames",
+   "points": [
+    30.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 8.0,
+   "net": 8.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "mark-kientz",
+   "sail": "130",
+   "name": "Mark Kientz",
+   "division": "Heren",
+   "points": [
+    31.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 9.0,
+   "net": 9.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "822",
+   "name": "Merel van Zelst",
+   "division": "Dames",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "KGPA2008": "DNC"
+   },
+   "discarded": [],
+   "total": 14.0,
+   "net": 14.0,
+   "rank_published": "10th",
+   "counted": false
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "538",
+   "name": "Pieter Eliëns",
+   "division": "Heren",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "KGPA2008": "DNC"
+   },
+   "discarded": [],
+   "total": 14.0,
+   "net": 14.0,
+   "rank_published": "10th",
+   "counted": false
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "828",
+   "name": "Johan van der Lippe",
+   "division": "Heren",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "KGPA2008": "DNC"
+   },
+   "discarded": [],
+   "total": 14.0,
+   "net": 14.0,
+   "rank_published": "10th",
+   "counted": false
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "113",
+   "name": "Pieter Bartlema",
+   "division": "Heren",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "KGPA2008": "DNC"
+   },
+   "discarded": [],
+   "total": 14.0,
+   "net": 14.0,
+   "rank_published": "10th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

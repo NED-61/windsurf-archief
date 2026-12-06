@@ -1,0 +1,536 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0420-course-techno-293",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Reeuwijk",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 3,
+  "stops_known": null,
+  "date": "2008-04-20",
+  "location": "Reeuwijk",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "Techno293 Groep",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:23, Scoring system:Appendix A'"
+ },
+ "source": {
+  "name": "20080916182138_ollandwindsurfing.nl_80_uploads_results_html_7BB72199A9-0BD9-4AD5-9CEE-658AC7089968_7D.htm",
+  "url": "https://web.archive.org/web/20080916182138/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BB72199A9-0BD9-4AD5-9CEE-658AC7089968%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0420/bronnen/20080916182138_ollandwindsurfing.nl_80_uploads_results_html_7BB72199A9-0BD9-4AD5-9CEE-658AC7089968_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "23 riders (bron: Entries 23); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2008 - Reeuwijk, 20 april - Techno293 Groep' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BB72199A9-0BD9-4AD5-9CEE-658AC7089968%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 3), georganiseerd door WSC Reeuwijk. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Finislijsten in de groepen Techno293 en Open"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "carlijn-vermeulen",
+   "sail": "33",
+   "name": "Carlijn Vermeulen",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 9.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Marc van Santen",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    4.0,
+    3.0,
+    6.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 16.0,
+   "net": 10.0
+  },
+  {
+   "rank": 3,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "division": "Techno293 Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    24.0,
+    2.0,
+    3.0,
+    3.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 14.0
+  },
+  {
+   "rank": 4,
+   "person": "kjell-de-bruyn",
+   "sail": "BEL21",
+   "name": "Kjell de Bruyn",
+   "division": "Techno293",
+   "club": "ZSC Broechem",
+   "points": [
+    3.0,
+    8.0,
+    4.0,
+    5.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 22.0,
+   "net": 14.0
+  },
+  {
+   "rank": 5,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "division": "Techno293 Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    4.0,
+    8.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 24.0,
+   "net": 16.0
+  },
+  {
+   "rank": 6,
+   "person": "kiran-badloe",
+   "sail": "194",
+   "name": "Kiran Badloe",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    7.0,
+    12.0,
+    5.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 31.0,
+   "net": 19.0
+  },
+  {
+   "rank": 7,
+   "person": "evelien-rietdijk",
+   "sail": "411",
+   "name": "Evelien Rietdijk",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    14.0,
+    5.0,
+    2.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 35.0,
+   "net": 21.0
+  },
+  {
+   "rank": 8,
+   "person": "jort-min",
+   "sail": "707",
+   "name": "Jort Min",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    11.0,
+    6.0,
+    7.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 29.0
+  },
+  {
+   "rank": 9,
+   "person": "bert-peters",
+   "sail": "124",
+   "name": "Bert Peters",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    6.0,
+    7.0,
+    10.0,
+    12.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 46.0,
+   "net": 34.0
+  },
+  {
+   "rank": 10,
+   "person": "maxim-truwant",
+   "sail": "BEL15",
+   "name": "Maxim Truwant",
+   "division": "Techno293",
+   "club": "WS Deinze",
+   "points": [
+    8.0,
+    11.0,
+    15.0,
+    10.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 53.0,
+   "net": 38.0
+  },
+  {
+   "rank": 11,
+   "person": "andrea-vanhoorne",
+   "sail": "BEL26",
+   "name": "Andrea Vanhoorne",
+   "division": "Techno293 Dame",
+   "club": "ZSC Broechem",
+   "points": [
+    10.0,
+    10.0,
+    11.0,
+    9.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 50.0,
+   "net": 39.0
+  },
+  {
+   "rank": 12,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    9.0,
+    9.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 71.0,
+   "net": 47.0
+  },
+  {
+   "rank": 13,
+   "person": "edward-filliers",
+   "sail": "BEL104",
+   "name": "Edward Filliers",
+   "division": "Techno293",
+   "club": "WS Deinze",
+   "points": [
+    15.0,
+    15.0,
+    13.0,
+    11.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 66.0,
+   "net": 51.0
+  },
+  {
+   "rank": 14,
+   "person": "melvin-rademaker",
+   "sail": "500",
+   "name": "Melvin Rademaker",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    9.0,
+    14.0,
+    16.0,
+    13.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 69.0,
+   "net": 52.0
+  },
+  {
+   "rank": 15,
+   "person": "imke-de-bruyn",
+   "sail": "BEL22",
+   "name": "Imke de Bruyn",
+   "division": "Techno293 Dame",
+   "club": "ZSC Broechem",
+   "points": [
+    12.0,
+    13.0,
+    14.0,
+    14.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 68.0,
+   "net": 53.0
+  },
+  {
+   "rank": 16,
+   "person": "max-wessel",
+   "sail": "182",
+   "name": "Max Wessel",
+   "division": "Techno293",
+   "club": "Hargen",
+   "points": [
+    18.0,
+    17.0,
+    12.0,
+    17.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 77.0,
+   "net": 59.0
+  },
+  {
+   "rank": 17,
+   "person": "jeroen-van-dongen",
+   "sail": "711",
+   "name": "Jeroen van Dongen",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    13.0,
+    16.0,
+    17.0,
+    16.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 76.0,
+   "net": 59.0
+  },
+  {
+   "rank": 18,
+   "person": "lisette-schoots",
+   "sail": "T4",
+   "name": "Lisette Schoots",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    16.0,
+    21.0,
+    24.0,
+    15.0,
+    19.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 95.0,
+   "net": 71.0
+  },
+  {
+   "rank": 19,
+   "person": "benjamin-desmet",
+   "sail": "BEL3",
+   "name": "Benjamin Desmet",
+   "division": "Techno293",
+   "club": "WS Deinze",
+   "points": [
+    21.0,
+    19.0,
+    19.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 93.0,
+   "net": 72.0
+  },
+  {
+   "rank": 20,
+   "person": "nathan-samson",
+   "sail": "BEL1",
+   "name": "Nathan Samson",
+   "division": "Techno293",
+   "club": "WS Deinze",
+   "points": [
+    17.0,
+    18.0,
+    20.0,
+    20.0,
+    20.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 95.0,
+   "net": 75.0
+  },
+  {
+   "rank": 21,
+   "person": "esmee-hartveld",
+   "sail": "T7",
+   "name": "Esmee Hartveld",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    20.0,
+    20.0,
+    18.0,
+    19.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 95.0,
+   "net": 75.0
+  },
+  {
+   "rank": 22,
+   "person": "jonathan-desmet",
+   "sail": "BEL5",
+   "name": "Jonathan Desmet",
+   "division": "Techno293",
+   "club": "WS Deinze",
+   "points": [
+    19.0,
+    22.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 113.0,
+   "net": 89.0
+  },
+  {
+   "rank": 23,
+   "person": "kevin-koomen",
+   "sail": "T1",
+   "name": "Kevin Koomen",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    22.0,
+    23.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 117.0,
+   "net": 93.0
+  }
+ ],
+ "detail": {}
+}

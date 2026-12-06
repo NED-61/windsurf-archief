@@ -1,0 +1,1041 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2011-0522-course-overall",
+ "event": {
+  "name": "Holland Windsurfing Serie 2011, Almere (Techno Talents Trophy)",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2011,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2011-05-22",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Overall",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20110526024245_rfen_Wedstrijdsurfen_Holland_20Windsurfing_Uitslagen_2011_HWS5Almere_202011Finishlijst.htm",
+  "url": "https://web.archive.org/web/20110526024245/http://www.hollandwindsurfing.nl:80/data/documents/Surfen/Wedstrijdsurfen/Holland%20Windsurfing/Uitslagen/2011/HWS5Almere%202011Finishlijst.htm",
+  "file": "archive/nl/2011/holland-windsurfing-serie-2011-0522/bronnen/20110526024245_rfen_Wedstrijdsurfen_Holland_20Windsurfing_Uitslagen_2011_HWS5Almere_202011Finishlijst.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "45 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2011 / Techno Talents Trophy - Almere, 22 mei 2011 - Overall' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2011-05-26), oorspronkelijk http://www.hollandwindsurfing.nl:80/data/documents/Surfen/Wedstrijdsurfen/Holland%20Windsurfing/Uitslagen/2011/HWS5Almere%202011Finishlijst.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Eén klassement over alle klassen (Overall); de klasse per rider staat in category.",
+  "Tekst op de pagina: Finishlijst Open en Techno klasse"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "matthijs-van-t-hoff",
+   "sail": "216",
+   "name": "Matthijs van 't Hoff",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    1.0,
+    2.0,
+    2.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 9.0,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "huig-jan-tak",
+   "sail": "465",
+   "name": "Huig Jan Tak",
+   "category": "BIC Techno Open",
+   "division": "Techno293",
+   "club": "WSV Binnenmaas",
+   "points": [
+    6.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 12.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "joris-van-essen",
+   "sail": "1111",
+   "name": "Joris van Essen",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 12.0,
+   "net": 9.0
+  },
+  {
+   "rank": 4,
+   "person": "huub-van-der-hoorn",
+   "sail": "149",
+   "name": "Huub van der Hoorn",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    6.0,
+    4.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 23.0,
+   "net": 17.0
+  },
+  {
+   "rank": 5,
+   "person": "sara-wennekes",
+   "sail": "203",
+   "name": "Sara Wennekes",
+   "category": "BIC Techno U17",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    3.0,
+    4.0,
+    7.0,
+    46.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 64.0,
+   "net": 18.0
+  },
+  {
+   "rank": 6,
+   "person": "sjors-hardholt",
+   "sail": "401",
+   "name": "Sjors Hardholt",
+   "category": "BIC Techno Open",
+   "division": "Techno293",
+   "club": "A'dam Windsurfing",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    46.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 67.0,
+   "net": 21.0
+  },
+  {
+   "rank": 7,
+   "person": "ramon-stolk",
+   "sail": "250",
+   "name": "Ramon Stolk",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    7.0,
+    46.0,
+    6.0,
+    5.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 71.0,
+   "net": 25.0
+  },
+  {
+   "rank": 8,
+   "person": "karel-de-clercq",
+   "sail": "BEL119",
+   "name": "Karel de Clercq",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WVG Beervelde",
+   "points": [
+    21.0,
+    11.0,
+    15.0,
+    6.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 61.0,
+   "net": 40.0
+  },
+  {
+   "rank": 9,
+   "person": "lars-van-someren",
+   "sail": "800",
+   "name": "Lars van Someren",
+   "category": "BIC Techno U15",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    12.0,
+    9.0,
+    12.0,
+    9.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 88.0,
+   "net": 42.0
+  },
+  {
+   "rank": 10,
+   "person": "jim-van-someren",
+   "sail": "600",
+   "name": "Jim van Someren",
+   "category": "BIC Techno U13",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    28.0,
+    12.0,
+    16.0,
+    7.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 72.0,
+   "net": 44.0
+  },
+  {
+   "rank": 11,
+   "person": "lorenz-de-clercq",
+   "sail": "BEL118",
+   "name": "Lorenz de Clercq",
+   "category": "BIC Techno U15",
+   "division": "Techno293",
+   "club": "WVG Beervelde",
+   "points": [
+    27.0,
+    15.0,
+    10.0,
+    10.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 108.0,
+   "net": 62.0
+  },
+  {
+   "rank": 12,
+   "person": "heirman-wietze",
+   "sail": "BEL91",
+   "name": "Heirman Wietze",
+   "category": "BIC Techno Open",
+   "division": "Techno293",
+   "club": "WVG Beervelde",
+   "points": [
+    24.0,
+    46.0,
+    19.0,
+    11.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 110.0,
+   "net": 64.0
+  },
+  {
+   "rank": 13,
+   "person": "max-van-der-storm",
+   "sail": "116",
+   "name": "Max van der Storm",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    10.0,
+    7.0,
+    8.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 117.0,
+   "net": 71.0
+  },
+  {
+   "rank": 14,
+   "person": "sam-wennekes",
+   "sail": "823",
+   "name": "Sam Wennekes",
+   "category": "BIC Techno U15",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    9.0,
+    46.0,
+    9.0,
+    8.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 118.0,
+   "net": 72.0
+  },
+  {
+   "rank": 15,
+   "person": "daniel-van-der-storm",
+   "sail": "181",
+   "name": "Daniël van der Storm",
+   "category": "BIC Techno U13",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    33.0,
+    14.0,
+    21.0,
+    12.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 126.0,
+   "net": 80.0
+  },
+  {
+   "rank": 16,
+   "person": "ian-versluis",
+   "sail": "402",
+   "name": "Ian Versluis",
+   "category": "BIC Techno U13",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    13.0,
+    10.0,
+    14.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 129.0,
+   "net": 83.0
+  },
+  {
+   "rank": 17,
+   "person": "mattias-van-de-velde",
+   "sail": "BEL86",
+   "name": "Mattias van de Velde",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WVG Beervelde",
+   "points": [
+    22.0,
+    46.0,
+    18.0,
+    13.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 145.0,
+   "net": 99.0
+  },
+  {
+   "rank": 18,
+   "person": "thomas-de-praetere",
+   "sail": "BEL122",
+   "name": "Thomas de Praetere",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WVG Beervelde",
+   "points": [
+    29.0,
+    13.0,
+    20.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 154.0,
+   "net": 108.0
+  },
+  {
+   "rank": 19,
+   "person": "els-grahavac",
+   "sail": "BEL115",
+   "name": "Els Grahavac",
+   "category": "BIC Techno U17",
+   "division": "Techno293 Dame T",
+   "club": "WW Inside/Outside",
+   "points": [
+    8.0,
+    46.0,
+    11.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 157.0,
+   "net": 111.0
+  },
+  {
+   "rank": 20,
+   "person": "ton-wessel",
+   "sail": "611",
+   "name": "Ton Wessel",
+   "category": "Open 9.5 m2",
+   "division": "Open Master",
+   "club": "Hargen/Nijmegen",
+   "points": [
+    11.0,
+    8.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 157.0,
+   "net": 111.0
+  },
+  {
+   "rank": 21,
+   "person": "max-wessel",
+   "sail": "182",
+   "name": "Max Wessel",
+   "category": "BIC Techno Open",
+   "division": "Techno293",
+   "club": "Hargen/Nijmegen",
+   "points": [
+    14.0,
+    46.0,
+    13.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 165.0,
+   "net": 119.0
+  },
+  {
+   "rank": 22,
+   "person": "deborah-buwalda",
+   "sail": "909",
+   "name": "Deborah Buwalda",
+   "category": "BIC Techno U17",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    23.0,
+    46.0,
+    17.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 178.0,
+   "net": 132.0
+  },
+  {
+   "rank": 23,
+   "person": "randy-zandbergen",
+   "sail": "347",
+   "name": "Randy Zandbergen",
+   "category": "Open 7.8 m2",
+   "division": "Open Master",
+   "club": "WV Leidschendam",
+   "points": [
+    31.0,
+    46.0,
+    22.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 191.0,
+   "net": 145.0
+  },
+  {
+   "rank": 24,
+   "person": "anne-lotte-tak",
+   "sail": "464",
+   "name": "Anne Lotte Tak",
+   "category": "BIC Techno U17",
+   "division": "Techno293 Dame T",
+   "club": "WSV Binnenmaas",
+   "points": [
+    15.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 199.0,
+   "net": 153.0
+  },
+  {
+   "rank": 25,
+   "person": "saskia-van-smoorenburg",
+   "sail": "733",
+   "name": "Saskia van Smoorenburg",
+   "category": "Open 9.5 m2",
+   "division": "Open Dame O",
+   "club": "SC Ter Aar",
+   "points": [
+    16.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 200.0,
+   "net": 154.0
+  },
+  {
+   "rank": 26,
+   "person": "jolijn-ten-bos",
+   "sail": "841",
+   "name": "Jolijn ten Bos",
+   "category": "BIC Techno U15",
+   "division": "Techno293 Dame T",
+   "club": "Amsterdam Windsurfing",
+   "points": [
+    17.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 201.0,
+   "net": 155.0
+  },
+  {
+   "rank": 27,
+   "person": "jos-lantman",
+   "sail": "A4",
+   "name": "Jos Lantman",
+   "category": "Open 9.5 m2",
+   "division": "Open",
+   "club": "WSC Aalsmeer",
+   "points": [
+    18.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 202.0,
+   "net": 156.0
+  },
+  {
+   "rank": 28,
+   "person": "isis-hoekstra",
+   "sail": "260",
+   "name": "Isis Hoekstra",
+   "category": "BIC Techno U15",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    19.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 203.0,
+   "net": 157.0
+  },
+  {
+   "rank": 29,
+   "person": "esmee-hartveld",
+   "sail": "225",
+   "name": "Esmée Hardveld",
+   "category": "BIC Techno Open",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    20.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 204.0,
+   "net": 158.0
+  },
+  {
+   "rank": 30,
+   "person": "sil-hoekstra",
+   "sail": "460",
+   "name": "Sil Hoekstra",
+   "category": "BIC Techno U13",
+   "division": "Techno293",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    25.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 209.0,
+   "net": 163.0
+  },
+  {
+   "rank": 31,
+   "person": "lucien-vdelst",
+   "sail": "67",
+   "name": "Luciën van Delst",
+   "category": "Open 9.5 m2",
+   "division": "Open Master",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    26.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 210.0,
+   "net": 164.0
+  },
+  {
+   "rank": 32,
+   "person": "jeroen-giesen",
+   "sail": "111",
+   "name": "Jeroen Giesen",
+   "category": "Open 7.8 m2",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    30.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 214.0,
+   "net": 168.0
+  },
+  {
+   "rank": 33,
+   "person": "stefan-oosterdorp",
+   "sail": "162",
+   "name": "Stefan Oostendorp",
+   "category": "Open 7.8 m2",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    32.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 216.0,
+   "net": 170.0
+  },
+  {
+   "rank": 34,
+   "person": "rick-oostendorp",
+   "sail": "163",
+   "name": "Rick Oostendorp",
+   "category": "BIC Techno U13",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "dion-van-laarhoven",
+   "sail": "137",
+   "name": "Dion van Laarhoven",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "coen-van-tilburg",
+   "sail": "1288",
+   "name": "Coen van Tilburg",
+   "category": "BIC Techno U17",
+   "division": "Techno293",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "floor-hardholt",
+   "sail": "501",
+   "name": "Floor Hardholt",
+   "category": "BIC Techno U17",
+   "division": "Techno293 Dame T",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "aad-fransen",
+   "sail": "3774",
+   "name": "Aad Fransen",
+   "category": "Open 7.8 m2",
+   "division": "Open Master",
+   "club": "WS Delft Plané",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "matthijs-van-essen",
+   "sail": "1313",
+   "name": "Matthijs van Essen",
+   "category": "Open 9.5 m2",
+   "division": "Open Master",
+   "club": "ZWVU",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "juliette-van-beek",
+   "sail": "135",
+   "name": "Juliette van Beek",
+   "category": "BIC Techno U17",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "aimee-vant-hoff",
+   "sail": "218",
+   "name": "Aimée van 't Hoff",
+   "category": "BIC Techno U15",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere-Centraal",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "ton-van-lingen",
+   "sail": "888",
+   "name": "Ton van Lingen",
+   "category": "Open 9.5 m2",
+   "division": "Open Master",
+   "club": "NVW",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "johan-commelin",
+   "sail": "Z4",
+   "name": "Johan Commelin",
+   "category": "Open 7.8 m2",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "ronald-giesen",
+   "sail": "11",
+   "name": "Ronald Giesen",
+   "category": "Open 7.8 m2",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  },
+  {
+   "rank": 34,
+   "person": "andries-warreman",
+   "sail": "362",
+   "name": "Andries Warreman",
+   "category": "Open 7.8 m2",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    46.0,
+    46.0,
+    46.0,
+    46.0,
+    46.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 230.0,
+   "net": 184.0
+  }
+ ],
+ "detail": {}
+}

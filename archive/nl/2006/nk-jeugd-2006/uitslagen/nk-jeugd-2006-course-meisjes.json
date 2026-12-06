@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "id": "nk-jeugd-2006-course-meisjes",
+ "event": {
+  "name": "Open NK Windsurfen Jeugd 2006",
+  "scope": "nl",
+  "series": "NK Jeugd",
+  "year": 2006,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Alphen aan den Rijn",
+  "discipline": "course_race",
+  "gender": "women",
+  "class": "Meisjes",
+  "class_label_published": "Meisjes Divisie",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9"
+  ],
+  "discards": 2,
+  "races_to_count": 7,
+  "scoring_system": "RvW Appendix A8.1 (Sailwave), zoals gepubliceerd: 'Sailed:9, Discards:2, To count:7, Entries:4, Scoring system:RvW Appendix A8.1, A8.2 en B8.8'"
+ },
+ "source": {
+  "name": "20100818063814_hollandwindsurfing.nl_uploads_results_html_C7EB4786-E1F0-4AB2-B9AE-540432B77CA4_.htm",
+  "url": "https://web.archive.org/web/20100818063814/http://www.hollandwindsurfing.nl/uploads/results/html/{C7EB4786-E1F0-4AB2-B9AE-540432B77CA4}.htm",
+  "file": "archive/nl/2006/nk-jeugd-2006/bronnen/20100818063814_hollandwindsurfing.nl_uploads_results_html_C7EB4786-E1F0-4AB2-B9AE-540432B77CA4_.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Open Nederlands Kampioenschap Windsurfen Jeugd 2006 - WSV Zegerplas, Alphen aan den Rijn - Meisjes Divisie' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-08-18), oorspronkelijk http://www.hollandwindsurfing.nl/uploads/results/html/{C7EB4786-E1F0-4AB2-B9AE-540432B77CA4}.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "carlijn-vermeulen",
+   "sail": "293",
+   "name": "Carlijn Vermeulen",
+   "division": "Meisjes",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    7
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "micha-jongejan",
+   "sail": "811",
+   "name": "Mischa Jongejan",
+   "division": "Meisjes",
+   "club": "WSV Zegerplas",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 17.0,
+   "net": 13.0
+  },
+  {
+   "rank": 3,
+   "person": "marinanne-van-breene",
+   "sail": "807",
+   "name": "Marianne van Breene",
+   "division": "Meisjes",
+   "club": "WSV Zegerplas",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7
+   ],
+   "total": 35.0,
+   "net": 25.0
+  },
+  {
+   "rank": 4,
+   "person": "evelien-rietdijk",
+   "sail": "411",
+   "name": "Evelien Rietdijk",
+   "division": "Meisjes",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 45.0,
+   "net": 35.0
+  }
+ ],
+ "detail": {}
+}

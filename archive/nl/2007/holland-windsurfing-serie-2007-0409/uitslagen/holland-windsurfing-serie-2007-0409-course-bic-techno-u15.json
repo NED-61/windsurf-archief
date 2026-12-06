@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2007-0409-course-bic-techno-u15",
+ "event": {
+  "name": "Holland Windsurfing Serie 2007, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2007,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2007-04-09",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U15",
+  "class_label_published": "BIC Techno U15 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:7, Discards:2, To count:5, Entries:5, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20100818063441_hollandwindsurfing.nl_uploads_results_html_88B96851-BF72-400B-99C7-7F9018B76EE9_.htm",
+  "url": "https://web.archive.org/web/20100818063441/http://www.hollandwindsurfing.nl/uploads/results/html/{88B96851-BF72-400B-99C7-7F9018B76EE9}.htm",
+  "file": "archive/nl/2007/holland-windsurfing-serie-2007-0409/bronnen/20100818063441_hollandwindsurfing.nl_uploads_results_html_88B96851-BF72-400B-99C7-7F9018B76EE9_.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "5 riders (bron: Entries 5); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2007 - WS Delft Plané   9 april 2007 - BIC Techno U15 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-08-18), oorspronkelijk http://www.hollandwindsurfing.nl/uploads/results/html/{88B96851-BF72-400B-99C7-7F9018B76EE9}.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2007 (stop 2), georganiseerd door WS Delft Plané. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Definitieve uitslag in de verschillende klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kiran-badloe",
+   "sail": "194",
+   "name": "Kiran Badloe",
+   "division": null,
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7
+   ],
+   "total": 9.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "tomas-van-zelst",
+   "sail": "228",
+   "name": "Tomas van Zelst",
+   "division": null,
+   "club": "WSV Almere Centraal",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    5
+   ],
+   "total": 18.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "job-jongejan",
+   "sail": "911",
+   "name": "Job Jongejan",
+   "division": null,
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    4.0,
+    3.0,
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 23.0,
+   "net": 15.0
+  },
+  {
+   "rank": 4,
+   "person": "bert-peters",
+   "sail": "124",
+   "name": "Bert Peters",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    3.0,
+    3.0,
+    4.0,
+    4.0,
+    5.0,
+    1.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5,
+    7
+   ],
+   "total": 25.0,
+   "net": 15.0
+  },
+  {
+   "rank": 5,
+   "person": "enrico-brehm",
+   "sail": "135",
+   "name": "Enrico Brem",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 30.0,
+   "net": 20.0
+  }
+ ],
+ "detail": {}
+}

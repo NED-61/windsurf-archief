@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-course-bic-techno-17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno 17+",
+  "class_label_published": "BIC Techno 17+ Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Dame/Master",
+   "Vereniging",
+   "STA",
+   "Plané",
+   "Ldam",
+   "ZPLAS",
+   "Alm",
+   "Reeuw",
+   "Aals",
+   "Drecht",
+   "Zplas"
+  ],
+  "season_standings": true,
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "url": "https://web.archive.org/web/20091029074912/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009/bronnen/20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "4 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (4 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - BIC Techno 17+ Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-10-29), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.",
+  "Tekst op de pagina: Einduitslag HWS 2009"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere Centraal",
+   "points": [
+    null,
+    null,
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    3.0,
+    5.0,
+    null,
+    5.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame T",
+    "Vereniging": "WSV Almere Centraal"
+   },
+   "discarded": [
+    9,
+    11
+   ],
+   "total": 21.0,
+   "net": 11.0
+  },
+  {
+   "rank": 2,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    3.0,
+    5.0,
+    3.0,
+    3.0,
+    2.0,
+    1.0,
+    2.0,
+    null,
+    1.0
+   ],
+   "race_remarks": {
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 20.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere Centraal",
+   "points": [
+    null,
+    null,
+    1.0,
+    5.0,
+    4.0,
+    1.0,
+    3.0,
+    2.0,
+    5.0,
+    null,
+    5.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame T",
+    "Vereniging": "WSV Almere Centraal"
+   },
+   "discarded": [
+    4,
+    9
+   ],
+   "total": 26.0,
+   "net": 16.0
+  },
+  {
+   "rank": 4,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Marc van Santen",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    null,
+    null,
+    5.0,
+    5.0,
+    1.0,
+    5.0,
+    5.0,
+    5.0,
+    1.0,
+    null,
+    5.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WV Leidschendam"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 32.0,
+   "net": 22.0
+  }
+ ],
+ "detail": {}
+}

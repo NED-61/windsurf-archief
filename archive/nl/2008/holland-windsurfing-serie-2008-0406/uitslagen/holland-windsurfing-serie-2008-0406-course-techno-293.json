@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0406-course-techno-293",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2008-04-06",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "Techno293 Groep",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:11, Scoring system:Appendix A'"
+ },
+ "source": {
+  "name": "20080916182047_ollandwindsurfing.nl_80_uploads_results_html_7B68EF2A07-E993-472D-B820-CDCBF84E6051_7D.htm",
+  "url": "https://web.archive.org/web/20080916182047/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B68EF2A07-E993-472D-B820-CDCBF84E6051%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0406/bronnen/20080916182047_ollandwindsurfing.nl_80_uploads_results_html_7B68EF2A07-E993-472D-B820-CDCBF84E6051_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "11 riders (bron: Entries 11); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2008 - Delft, 6 april - Techno293 Groep' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B68EF2A07-E993-472D-B820-CDCBF84E6051%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 2), georganiseerd door WS Delft Plané. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Finishlijsten"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kiran-badloe",
+   "sail": "194",
+   "name": "Kiran Badloe",
+   "division": "Techno293",
+   "points": [
+    1.0,
+    1.0,
+    3.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 8.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "carlijn-vermeulen",
+   "sail": "33",
+   "name": "Carlijn Vermeulen",
+   "division": "Techno293 Dame",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Marc van Santen",
+   "division": "Techno293",
+   "points": [
+    5.0,
+    3.0,
+    2.0,
+    8.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 21.0,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "evelien-rietdijk",
+   "sail": "411",
+   "name": "Evelien Rietdijk",
+   "division": "Techno293 Dame",
+   "points": [
+    3.0,
+    6.0,
+    4.0,
+    3.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 21.0,
+   "net": 15.0
+  },
+  {
+   "rank": 5,
+   "person": "melvin-rademaker",
+   "sail": "500",
+   "name": "Melvin Rademaker",
+   "division": "Techno293",
+   "points": [
+    4.0,
+    5.0,
+    7.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 24.0,
+   "net": 17.0
+  },
+  {
+   "rank": 6,
+   "person": "jort-min",
+   "sail": "707",
+   "name": "Jort Min",
+   "division": "Techno293",
+   "points": [
+    7.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 27.0,
+   "net": 20.0
+  },
+  {
+   "rank": 7,
+   "person": "johan-schalken",
+   "sail": "517",
+   "name": "Johan Schalken",
+   "division": "Techno293",
+   "points": [
+    6.0,
+    8.0,
+    6.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 33.0,
+   "net": 25.0
+  },
+  {
+   "rank": 8,
+   "person": "bert-peters",
+   "sail": "124",
+   "name": "Bert Peters",
+   "division": "Techno293",
+   "points": [
+    8.0,
+    7.0,
+    8.0,
+    7.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 30.0
+  },
+  {
+   "rank": 9,
+   "person": "kevin-koomen",
+   "sail": "T1",
+   "name": "Kevin Koomen",
+   "division": "Techno293",
+   "points": [
+    12.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 48.0,
+   "net": 36.0
+  },
+  {
+   "rank": 10,
+   "person": "casper-steenweg",
+   "sail": "P1",
+   "name": "Casper Steenweg",
+   "division": "Techno293",
+   "points": [
+    12.0,
+    12.0,
+    10.0,
+    10.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 56.0,
+   "net": 44.0
+  },
+  {
+   "rank": 11,
+   "person": "nienke-nederlof",
+   "sail": "784",
+   "name": "Nienke Nederlof",
+   "division": "Techno293 Dame",
+   "points": [
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 60.0,
+   "net": 48.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,102 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-0705-course-bic-techno-17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009, Reeuwijk",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": 5,
+  "stops_known": null,
+  "date": "2009-07-05",
+  "location": "Reeuwijk",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno 17+",
+  "class_label_published": "BIC Techno 17+ Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:3, Discards:0, To count:3, Entries:3, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090708081221_ollandwindsurfing.nl_80_uploads_results_html_7B27EFF0AA-B880-4908-AE6D-015F7D6A5B8E_7D.htm",
+  "url": "https://web.archive.org/web/20090708081221/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B27EFF0AA-B880-4908-AE6D-015F7D6A5B8E%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009-0705/bronnen/20090708081221_ollandwindsurfing.nl_80_uploads_results_html_7B27EFF0AA-B880-4908-AE6D-015F7D6A5B8E_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - Reeuwijk, 5 juli - BIC Techno 17+ Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-07-08), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B27EFF0AA-B880-4908-AE6D-015F7D6A5B8E%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2009 (stop 5), georganiseerd door WSC Reeuwijk. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 3.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere Centraal",
+   "points": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 6.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere Centraal",
+   "points": [
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 9.0,
+   "net": 9.0
+  }
+ ],
+ "detail": {}
+}

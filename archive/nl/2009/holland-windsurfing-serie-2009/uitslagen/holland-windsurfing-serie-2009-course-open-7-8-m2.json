@@ -1,0 +1,516 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-course-open-7-8-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 7.8 m2",
+  "class_label_published": "Open 7.8 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Dame/Master",
+   "Vereniging",
+   "STA",
+   "Plané",
+   "Ldam",
+   "ZPLAS",
+   "Alm",
+   "Reeuw",
+   "Aals",
+   "Drecht",
+   "Zplas"
+  ],
+  "season_standings": true,
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "url": "https://web.archive.org/web/20091029074912/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009/bronnen/20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "15 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (15 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - Open 7.8 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-10-29), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.",
+  "Tekst op de pagina: Einduitslag HWS 2009"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ronald-giesen",
+   "sail": "Z11",
+   "name": "Ronald Giesen",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    1.0,
+    null,
+    1.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    7.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    6,
+    11
+   ],
+   "total": 18.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "andries-warreman",
+   "sail": "Z1",
+   "name": "Andries Warreman",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    4.0,
+    2.0,
+    5.0,
+    2.0,
+    5.0,
+    8.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 58.0,
+   "net": 26.0
+  },
+  {
+   "rank": 3,
+   "person": "cees-van-dongen",
+   "sail": "T7",
+   "name": "Cees van Dongen",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    1.0,
+    16.0,
+    4.0,
+    16.0,
+    16.0,
+    4.0
+   ],
+   "race_remarks": {
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 89.0,
+   "net": 57.0
+  },
+  {
+   "rank": 4,
+   "person": "vincent-langendam",
+   "sail": "D441",
+   "name": "Vincent Langendam",
+   "division": "Open",
+   "club": "WS Drechtstreek",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WS Drechtstreek"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 100.0,
+   "net": 68.0
+  },
+  {
+   "rank": 5,
+   "person": "ben-boon",
+   "sail": "Z2",
+   "name": "Ben Boon",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    1.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 113.0,
+   "net": 81.0
+  },
+  {
+   "rank": 6,
+   "person": "mark-kientz",
+   "sail": "130",
+   "name": "Mark Kientz",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    2.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 114.0,
+   "net": 82.0
+  },
+  {
+   "rank": 7,
+   "person": "marco-van-der-leer",
+   "sail": "D44",
+   "name": "Marco van der Leer",
+   "division": "Open",
+   "club": "WS Drechtstreek",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    2.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WS Drechtstreek"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 114.0,
+   "net": 82.0
+  },
+  {
+   "rank": 8,
+   "person": "ber-van-loon",
+   "sail": "4930",
+   "name": "Ber van Loon",
+   "division": "Open Master",
+   "club": "WSC Reeuwijk",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    2.0,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "WSC Reeuwijk"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 114.0,
+   "net": 82.0
+  },
+  {
+   "rank": 9,
+   "person": "charles-de-roos",
+   "sail": "Z15",
+   "name": "Charles de Roos",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    2.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 114.0,
+   "net": 82.0
+  },
+  {
+   "rank": 10,
+   "person": "jan-donker",
+   "sail": "R1",
+   "name": "Jan Donker",
+   "division": "Open Master",
+   "club": "WSC Reeuwijk",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    3.0,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "WSC Reeuwijk"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 115.0,
+   "net": 83.0
+  },
+  {
+   "rank": 11,
+   "person": "wim-van-tiggele",
+   "sail": "D3188",
+   "name": "Wim van Tiggele",
+   "division": "Open Master",
+   "club": "SV Windkracht",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    4.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Master",
+    "Vereniging": "SV Windkracht"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 116.0,
+   "net": 84.0
+  },
+  {
+   "rank": 12,
+   "person": "johan-commelin",
+   "sail": "Z4",
+   "name": "Johan Commelin",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    5.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 117.0,
+   "net": 85.0
+  },
+  {
+   "rank": 13,
+   "person": "robby-de-heij",
+   "sail": "Z16",
+   "name": "Robby de Heij",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    5.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 117.0,
+   "net": 85.0
+  },
+  {
+   "rank": 14,
+   "person": "anouk-de-hoog",
+   "sail": "Z3",
+   "name": "Anouk de Hoog",
+   "division": "Open Dame O",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    6.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame O",
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 118.0,
+   "net": 86.0
+  },
+  {
+   "rank": 15,
+   "person": "bart-van-leeuwen",
+   "sail": "Z20",
+   "name": "Bart van Leeuwen",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    16.0,
+    6.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WSV Zegerplas"
+   },
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 118.0,
+   "net": 86.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2007-0930-course-open-9-5-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2007, Alphen aan den Rijn",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2007,
+  "stop_number": 8,
+  "stops_known": null,
+  "date": "2007-09-30",
+  "location": "Alphen aan den Rijn",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 9.5 m2",
+  "class_label_published": "Open 9.5 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:7, Discards:2, To count:5, Entries:6, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20080916182123_ollandwindsurfing.nl_80_uploads_results_html_7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5_7D.htm",
+  "url": "https://web.archive.org/web/20080916182123/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5%7D.htm",
+  "file": "archive/nl/2007/holland-windsurfing-serie-2007-0930/bronnen/20080916182123_ollandwindsurfing.nl_80_uploads_results_html_7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2007 - WSV Zegerplas, 30 september 2007 - Open 9.5 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2007 (stop 8), georganiseerd door WSV Zegerplas. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ton-wessel",
+   "sail": "B1",
+   "name": "Ton Wessel",
+   "division": "Master",
+   "club": "WSC De Berendonck",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    6
+   ],
+   "total": 8.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "jaap-nispeling",
+   "sail": "4416",
+   "name": "Jaap Nispeling",
+   "division": "Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    3.0,
+    2.0,
+    7.0,
+    2.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    3
+   ],
+   "total": 19.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "robert-jan-van-velzen",
+   "sail": "240",
+   "name": "Robbert-Jan van Velzen 240",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    4.0,
+    3.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 21.0,
+   "net": 14.0
+  },
+  {
+   "rank": 4,
+   "person": "saskia-van-smoorenburg",
+   "sail": "733",
+   "name": "Saskia van Smoorenburg",
+   "division": "Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    4.0,
+    3.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    4
+   ],
+   "total": 25.0,
+   "net": 17.0
+  },
+  {
+   "rank": 5,
+   "person": "huug-peters",
+   "sail": "193",
+   "name": "Huug Peters",
+   "division": "Master",
+   "club": "WV Leidschendam",
+   "points": [
+    5.0,
+    6.0,
+    4.0,
+    6.0,
+    6.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    4
+   ],
+   "total": 37.0,
+   "net": 25.0
+  },
+  {
+   "rank": 6,
+   "person": "randy-zandbergen",
+   "sail": "347",
+   "name": "Randy Zandbergen",
+   "division": "Master",
+   "club": "WV Leidschendam",
+   "points": [
+    6.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    7
+   ],
+   "total": 39.0,
+   "net": 26.0
+  }
+ ],
+ "detail": {}
+}

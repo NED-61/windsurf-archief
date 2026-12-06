@@ -1,0 +1,137 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0518-course-open-9-5-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Almere",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2008-05-18",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 9.5 m2",
+  "class_label_published": "Open 9.5 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:4, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20080916182011_ollandwindsurfing.nl_80_uploads_results_html_7B2596F861-13EA-487A-BCA2-ACF7F9B424F7_7D.htm",
+  "url": "https://web.archive.org/web/20080916182011/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B2596F861-13EA-487A-BCA2-ACF7F9B424F7%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0518/bronnen/20080916182011_ollandwindsurfing.nl_80_uploads_results_html_7B2596F861-13EA-487A-BCA2-ACF7F9B424F7_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2008 - Almere, 18 mei - Open 9.5 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B2596F861-13EA-487A-BCA2-ACF7F9B424F7%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 4), georganiseerd door WSV Almere Centraal. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ton-wessel",
+   "sail": "611",
+   "name": "Ton Wessel",
+   "division": "Open Master",
+   "club": "Hargen",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 6.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "robert-jan-van-velzen",
+   "sail": "240",
+   "name": "Robbert-Jan van Velzen",
+   "division": "Open",
+   "club": "WV Leidschendam",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 9.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "huug-peters",
+   "sail": "193",
+   "name": "Huug Peters",
+   "division": "Open Master",
+   "club": "WV Leidschendam",
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 17.0,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "randy-zandbergen",
+   "sail": "347",
+   "name": "Randy Zandbergen",
+   "division": "Open Master",
+   "club": "WV Leidschendam",
+   "points": [
+    4.0,
+    3.0,
+    3.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 19.0,
+   "net": 14.0
+  }
+ ],
+ "detail": {}
+}

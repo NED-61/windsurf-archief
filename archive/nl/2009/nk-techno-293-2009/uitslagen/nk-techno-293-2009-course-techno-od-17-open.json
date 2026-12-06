@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "id": "nk-techno-293-2009-course-techno-od-17-open",
+ "event": {
+  "name": "Open NK Techno 293 2009",
+  "scope": "nl",
+  "series": "NK Techno 293",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2009-06-06",
+  "location": "Brouwersdam en Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno OD 17+ Open",
+  "class_label_published": "Techno OD 17+ Open Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Woonplaats",
+   "6/6 (1)",
+   "6/6 (2)",
+   "6/6 (3)",
+   "6/6 (4)",
+   "7/6 (1)",
+   "7/6 (2)",
+   "13/9 (1)",
+   "13/9 (2)",
+   "13/9 (3)",
+   "13/9 (4)",
+   "13/9 (5)"
+  ],
+  "discards": 2,
+  "races_to_count": 9,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:11, Discards:2, To count:9, Entries:4, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
+  "url": "https://web.archive.org/web/20090922184505/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BB8F84856-5048-44F9-A067-1DE479CE1709%7D.htm",
+  "file": "archive/nl/2009/nk-techno-293-2009/bronnen/20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (4 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Open Nederlands Techno 293 Kampioenschap 2009 - Brouwersdam (NED), 6-7 Juni, Aalsmeer 13 september - Techno OD 17+ Open Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-09-22), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BB8F84856-5048-44F9-A067-1DE479CE1709%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Uitslag"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maurice-van-grasstek",
+   "sail": "NED 279",
+   "name": "Maurice van Grasstek",
+   "division": "Bic Techno 17+",
+   "points": [
+    null,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    2.0,
+    3.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {
+    "Woonplaats": "Rijsenhout"
+   },
+   "discarded": [
+    4,
+    5
+   ],
+   "total": 23.0,
+   "net": 17.0
+  },
+  {
+   "rank": 2,
+   "person": "lilian-de-geus",
+   "sail": "NED 171",
+   "name": "Lilian de Geus",
+   "division": "Bic Techno 17+",
+   "points": [
+    null,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    2.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {
+    "Woonplaats": "WSV Almere Centraal"
+   },
+   "discarded": [
+    8,
+    9
+   ],
+   "total": 34.0,
+   "net": 24.0
+  },
+  {
+   "rank": 3,
+   "person": "marc-v-santen",
+   "sail": "NED 211",
+   "name": "Marc van Santen",
+   "division": "Bic Techno 17+",
+   "points": [
+    null,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {
+    "Woonplaats": "Leidschendam"
+   },
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 37.0,
+   "net": 27.0
+  },
+  {
+   "rank": 4,
+   "person": "esther-de-geus",
+   "sail": "NED 172",
+   "name": "Esther de Geus",
+   "division": "Bic Techno 17+",
+   "points": [
+    null,
+    3.0,
+    3.0,
+    1.0,
+    1.0,
+    3.0,
+    1.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {
+    "Woonplaats": "Almere"
+   },
+   "discarded": [
+    8,
+    9
+   ],
+   "total": 37.0,
+   "net": 27.0
+  }
+ ],
+ "detail": {}
+}

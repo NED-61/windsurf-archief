@@ -1,0 +1,347 @@
+{
+ "schema_version": 1,
+ "id": "north-sea-cup-2009-course-bic-techno-od",
+ "event": {
+  "name": "North Sea Cup 2009",
+  "scope": "nl",
+  "series": "North Sea Cup",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2009-06-06",
+  "location": "Brouwersdam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Bic Techno OD",
+  "class_label_published": "Bic Techno OD Groep",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 1,
+  "races_to_count": 5,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:6, Discards:1, To count:5, Entries:14, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090709071319_ollandwindsurfing.nl_80_uploads_results_html_7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB_7D.htm",
+  "url": "https://web.archive.org/web/20090709071319/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB%7D.htm",
+  "file": "archive/nl/2009/north-sea-cup-2009/bronnen/20090709071319_ollandwindsurfing.nl_80_uploads_results_html_7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "14 riders (bron: Entries 14); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NORTHSEACUP 2009 - Brouwersdam (NED), 6-7 Juni - Bic Techno OD Groep' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-07-09), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Final result"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kiran-badloe",
+   "sail": "NED 194",
+   "name": "Kiran Badloe",
+   "division": "Bic Techno OD",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 6.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "jort-min",
+   "sail": "NED 707",
+   "name": "Jort Min",
+   "division": "Bic Techno OD",
+   "points": [
+    2.0,
+    2.0,
+    15.0,
+    2.0,
+    2.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 31.0,
+   "net": 16.0
+  },
+  {
+   "rank": 3,
+   "person": "lilian-de-geus",
+   "sail": "NED 171",
+   "name": "Lilian de Geus",
+   "division": "Bic Techno OD Dame T",
+   "points": [
+    5.0,
+    3.0,
+    3.0,
+    4.0,
+    3.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": 24.0,
+   "net": 18.0
+  },
+  {
+   "rank": 4,
+   "person": "esther-de-geus",
+   "sail": "NED 172",
+   "name": "Esther de Geus",
+   "division": "Bic Techno OD Dame T",
+   "points": [
+    4.0,
+    9.0,
+    2.0,
+    3.0,
+    7.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 28.0,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "monika-kraszewska",
+   "sail": "POL 120",
+   "name": "Monika Kraszewska",
+   "division": "Bic Techno OD Dame T",
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    6.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 27.0,
+   "net": 21.0
+  },
+  {
+   "rank": 6,
+   "person": "lisette-schoots",
+   "sail": "NED 93",
+   "name": "Lisette Schoots",
+   "division": "Bic Techno OD Dame T",
+   "points": [
+    8.0,
+    6.0,
+    5.0,
+    5.0,
+    8.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 36.0,
+   "net": 28.0
+  },
+  {
+   "rank": 7,
+   "person": "maurice-van-grasstek",
+   "sail": "NED 279",
+   "name": "Maurice van Grasstek",
+   "division": "Bic Techno OD",
+   "points": [
+    9.0,
+    5.0,
+    9.0,
+    7.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 43.0,
+   "net": 34.0
+  },
+  {
+   "rank": 8,
+   "person": "leon-row",
+   "sail": "NED 244",
+   "name": "Leon Row",
+   "division": "Bic Techno OD",
+   "points": [
+    10.0,
+    7.0,
+    6.0,
+    9.0,
+    9.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 51.0,
+   "net": 41.0
+  },
+  {
+   "rank": 9,
+   "person": "bjorn-coucke",
+   "sail": "BEL 135",
+   "name": "Bjorn Coucke",
+   "division": "Bic Techno OD",
+   "points": [
+    7.0,
+    8.0,
+    8.0,
+    11.0,
+    11.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": 57.0,
+   "net": 45.0
+  },
+  {
+   "rank": 10,
+   "person": "filip-biernacki",
+   "sail": "POL 121",
+   "name": "Filip Biernacki",
+   "division": "Bic Techno OD",
+   "points": [
+    15.0,
+    10.0,
+    15.0,
+    15.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 61.0,
+   "net": 46.0
+  },
+  {
+   "rank": 11,
+   "person": "bert-peters",
+   "sail": "NED 124",
+   "name": "Bert Peters",
+   "division": "Bic Techno OD",
+   "points": [
+    15.0,
+    15.0,
+    7.0,
+    8.0,
+    10.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 64.0,
+   "net": 49.0
+  },
+  {
+   "rank": 12,
+   "person": "daan-meily",
+   "sail": "NED 484",
+   "name": "Daan Meily",
+   "division": "Bic Techno OD",
+   "points": [
+    11.0,
+    11.0,
+    10.0,
+    10.0,
+    12.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 65.0,
+   "net": 53.0
+  },
+  {
+   "rank": 13,
+   "person": "sjors-hardholt",
+   "sail": "NED 401",
+   "name": "Sjors Hardholt",
+   "division": "Bic Techno OD",
+   "points": [
+    12.0,
+    12.0,
+    15.0,
+    15.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 80.0,
+   "net": 65.0
+  },
+  {
+   "rank": 14,
+   "person": "basia-dmuchowska",
+   "sail": "POL 118",
+   "name": "Basia Dmuchowska",
+   "division": "Bic Techno OD Dame T",
+   "points": [
+    6.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 81.0,
+   "net": 66.0
+  }
+ ],
+ "detail": {}
+}

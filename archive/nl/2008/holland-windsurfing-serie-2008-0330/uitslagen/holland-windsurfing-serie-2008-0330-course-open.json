@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0330-course-open",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2008-03-30",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open",
+  "class_label_published": "Open Groep",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 1,
+  "races_to_count": 5,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed:6, Discards:1, To count:5, Entries:7, Scoring system:Appendix A'"
+ },
+ "source": {
+  "name": "20080916182310_ollandwindsurfing.nl_80_uploads_results_html_7BF3FF5CF6-89AA-404B-A957-1E6C60C3F829_7D.htm",
+  "url": "https://web.archive.org/web/20080916182310/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BF3FF5CF6-89AA-404B-A957-1E6C60C3F829%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0330/bronnen/20080916182310_ollandwindsurfing.nl_80_uploads_results_html_7BF3FF5CF6-89AA-404B-A957-1E6C60C3F829_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2008 - Ter Aar, 30 maart - Open Groep' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BF3FF5CF6-89AA-404B-A957-1E6C60C3F829%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 1), georganiseerd door Surfclub Ter Aar. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Finishlijsten"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "nick-van-der-hoorn",
+   "sail": "147",
+   "name": "Nick van der Hoorn",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "robert-jan-van-velzen",
+   "sail": "240",
+   "name": "Robbert-Jan van Velzen",
+   "division": "Open",
+   "club": "WV Leidschendam",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 16.0,
+   "net": 11.0
+  },
+  {
+   "rank": 3,
+   "person": "elco-vlaar",
+   "sail": "108",
+   "name": "Elco Vlaar",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    3.0,
+    6.0,
+    5.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 22.0,
+   "net": 16.0
+  },
+  {
+   "rank": 4,
+   "person": "mark-kientz",
+   "sail": "130",
+   "name": "Mark Kientz",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    3.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 24.0,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "johan-vd-lippe",
+   "sail": "828",
+   "name": "Johan van der Lippe",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    8.0,
+    8.0,
+    2.0,
+    2.0,
+    8.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 31.0,
+   "net": 23.0
+  },
+  {
+   "rank": 6,
+   "person": "jaap-nispeling",
+   "sail": "4416",
+   "name": "Jaap Nispeling",
+   "division": "Open Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    6.0,
+    4.0,
+    5.0,
+    6.0,
+    3.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": 32.0,
+   "net": 24.0
+  },
+  {
+   "rank": 7,
+   "person": "saskia-van-smoorenburg",
+   "sail": "733",
+   "name": "Saskia van Smoorenburg",
+   "division": "Open Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    6.0,
+    7.0,
+    7.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 37.0,
+   "net": 30.0
+  }
+ ],
+ "detail": {}
+}

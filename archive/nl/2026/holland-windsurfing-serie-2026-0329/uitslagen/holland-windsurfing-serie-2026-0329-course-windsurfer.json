@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-0329-course-windsurfer",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2026-03-29",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "WindSurfing + Windsurfer Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20260722043617_hollandwindsurfing.nl_wedstrijddag_uitslagen_2026-hws-1-ter-aar-windsurf-klasses_",
+  "url": "https://web.archive.org/web/20260722043617/https://hollandwindsurfing.nl/wedstrijddag/uitslagen/2026-hws-1-ter-aar-windsurf-klasses/",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026-0329/bronnen/20260722043617_hollandwindsurfing.nl_wedstrijddag_uitslagen_2026-hws-1-ter-aar-windsurf-klasses_",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "12 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2026 - 2026 HWS 1 – Ter Aar Windsurf klasses - WindSurfing + Windsurfer Class' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2026-07-22), oorspronkelijk https://hollandwindsurfing.nl/wedstrijddag/uitslagen/2026-hws-1-ter-aar-windsurf-klasses/.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2026 (stop 1), georganiseerd door Surfclub Ter Aar. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Results are final as of  7:33 on March 31, 2026"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 031",
+   "name": "Marcel van der Ploeg (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "VW. VOORNSE WINDSURFERS",
+   "points": [
+    3.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 9.0,
+   "net": 6.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "wim-peter-van-tiggele",
+   "sail": "NED 447",
+   "name": "Wim-Peter van Tiggele (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "Windkracht Dordrecht",
+   "points": [
+    2.0,
+    1.0,
+    4.0,
+    2.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 22.0,
+   "net": 9.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "henk-griffioen",
+   "sail": "NED 378",
+   "name": "Henk Griffioen (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "Watersportvereniging vinkeveen abcoude",
+   "points": [
+    4.0,
+    5.0,
+    3.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 17.0,
+   "net": 12.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "leroy-wevers",
+   "sail": "NED 904",
+   "name": "Leroy Wevers (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WSDP. WINDSURFING DELFT PLANE",
+   "points": [
+    8.0,
+    2.0,
+    2.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 12.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "leverne-van-wanum-w",
+   "sail": "NED 20",
+   "name": "Leverne van Wanum (W)",
+   "nationality": "NED",
+   "division": null,
+   "club": "SCTA. Surfclub ter Aar",
+   "points": [
+    1.0,
+    6.0,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 22.0,
+   "net": 16.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "ingard-borgel",
+   "sail": "GER 640",
+   "name": "Ingard Borgel (W)",
+   "nationality": "GER",
+   "division": null,
+   "club": "WCJ. Windsurfing Club Jade e. V.",
+   "points": [
+    5.0,
+    4.0,
+    6.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 24.0,
+   "net": 18.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "stijn-lameij-m",
+   "sail": "NED 599",
+   "name": "Stijn Lameij (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WSDP. WINDSURFING DELFT PLANE",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 34.0,
+   "net": 27.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "davey-van-balen",
+   "sail": "NED 079",
+   "name": "Davey Van Balen (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WSDP. WINDSURFING DELFT PLANE",
+   "points": [
+    6.0,
+    8.0,
+    8.0,
+    9.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 44.0,
+   "net": 31.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "elise-philipsen-w",
+   "sail": "NED 78",
+   "name": "Elise Philipsen (W)",
+   "nationality": "NED",
+   "division": null,
+   "club": "Windkracht Dordrecht",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    8.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 48.0,
+   "net": 35.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": "nina-boons-w",
+   "sail": "BEL 82",
+   "name": "Nina Boons (W)",
+   "nationality": "BEL",
+   "division": null,
+   "club": "WOS. WATERSPORT OOSTENDE SPUIKOM",
+   "points": [
+    12.0,
+    11.0,
+    10.0,
+    11.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 51.0,
+   "net": 39.0,
+   "rank_published": "10th"
+  },
+  {
+   "rank": 11,
+   "person": "anthony-halma",
+   "sail": "NED 289",
+   "name": "Anthony Halma (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WSDP. WINDSURFING DELFT PLANE",
+   "points": [
+    10.0,
+    10.0,
+    11.0,
+    10.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 54.0,
+   "net": 41.0,
+   "rank_published": "11th"
+  },
+  {
+   "rank": 12,
+   "person": "hetty-van-stenis-w",
+   "sail": "NED 05",
+   "name": "Hetty van Stenis (W)",
+   "nationality": "NED",
+   "division": null,
+   "club": "Windkracht Dordrecht",
+   "points": [
+    11.0,
+    12.0,
+    12.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 61.0,
+   "net": 48.0,
+   "rank_published": "12th"
+  }
+ ],
+ "detail": {}
+}

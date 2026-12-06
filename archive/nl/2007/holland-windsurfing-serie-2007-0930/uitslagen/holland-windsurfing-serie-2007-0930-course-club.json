@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2007-0930-course-club",
+ "event": {
+  "name": "Holland Windsurfing Serie 2007, Alphen aan den Rijn",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2007,
+  "stop_number": 8,
+  "stops_known": null,
+  "date": "2007-09-30",
+  "location": "Alphen aan den Rijn",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Club",
+  "class_label_published": "Club Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:7, Discards:2, To count:5, Entries:8, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20080916182123_ollandwindsurfing.nl_80_uploads_results_html_7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5_7D.htm",
+  "url": "https://web.archive.org/web/20080916182123/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5%7D.htm",
+  "file": "archive/nl/2007/holland-windsurfing-serie-2007-0930/bronnen/20080916182123_ollandwindsurfing.nl_80_uploads_results_html_7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "8 riders (bron: Entries 8); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2007 - WSV Zegerplas, 30 september 2007 - Club Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2007 (stop 8), georganiseerd door WSV Zegerplas. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "mark-kientz",
+   "sail": "Z218",
+   "name": "Mark Kientz",
+   "division": "club A",
+   "club": "WSV Zegerplas",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 7.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "frank-van-zuijlen",
+   "sail": "Z7",
+   "name": "Frank van Zuijlen",
+   "division": "club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    7
+   ],
+   "total": 24.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "andries-warreman",
+   "sail": "Z1",
+   "name": "Andries Warreman",
+   "division": "club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    5.0,
+    7.0,
+    5.0,
+    3.0,
+    3.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 29.0,
+   "net": 17.0
+  },
+  {
+   "rank": 4,
+   "person": "jolien-surink",
+   "sail": "Z2",
+   "name": "Jolien Surink",
+   "division": "club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    6.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    7
+   ],
+   "total": 36.0,
+   "net": 21.0
+  },
+  {
+   "rank": 5,
+   "person": "rene-jansen",
+   "sail": "Z4",
+   "name": "René Jansen",
+   "division": "club A",
+   "club": "WSV Zegerplas",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    5
+   ],
+   "total": 42.0,
+   "net": 24.0
+  },
+  {
+   "rank": 6,
+   "person": "marc-oostendorp",
+   "sail": "Z5",
+   "name": "Marc Oostendorp",
+   "division": "club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    7.0,
+    6.0,
+    7.0,
+    5.0,
+    5.0,
+    3.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    7
+   ],
+   "total": 42.0,
+   "net": 26.0
+  },
+  {
+   "rank": 7,
+   "person": "mariska-van-der-wiel",
+   "sail": "Z3",
+   "name": "Mariska van der Wiel",
+   "division": "club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    6.0,
+    6.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 51.0,
+   "net": 33.0
+  },
+  {
+   "rank": 8,
+   "person": "marion-de-groot",
+   "sail": "Z6",
+   "name": "Marion de Groot",
+   "division": "club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    5.0,
+    6.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    5
+   ],
+   "total": 51.0,
+   "net": 33.0
+  }
+ ],
+ "detail": {}
+}

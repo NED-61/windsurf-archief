@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-course-formula",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula",
+  "class_label_published": "Formula Klasse",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Dame/Master",
+   "Vereniging",
+   "STA",
+   "Plané",
+   "Ldam",
+   "ZPLAS",
+   "Alm",
+   "Reeuw",
+   "Aals",
+   "Drecht",
+   "Zplas"
+  ],
+  "season_standings": true,
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "url": "https://web.archive.org/web/20091029074912/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009/bronnen/20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "2 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (2 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - Formula Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-10-29), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.",
+  "Tekst op de pagina: Einduitslag HWS 2009"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "rick-roering",
+   "sail": "23",
+   "name": "Rick Roering",
+   "division": "Open",
+   "club": "WSC Aalsmeer",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "Vereniging": "WSC Aalsmeer"
+   },
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": "ronald-vd-poel",
+   "sail": "21",
+   "name": "Ronald van der Poel",
+   "division": "Open",
+   "club": "WSC Aalsmeer",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    2.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "Vereniging": "WSC Aalsmeer"
+   },
+   "discarded": [],
+   "total": 2.0,
+   "net": 2.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,281 @@
+{
+ "schema_version": 1,
+ "id": "nk-techno-293-2008-course-meisjes-u17",
+ "event": {
+  "name": "Open NK Techno 293 2008",
+  "scope": "nl",
+  "series": "NK Techno 293",
+  "year": 2008,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2008-05-18",
+  "location": "Almere en Aalsmeer",
+  "discipline": "course_race",
+  "gender": "women",
+  "class": "Meisjes U17",
+  "class_label_published": "Meisjes U17 Divisie",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Alm (1)",
+   "Alm (2)",
+   "Alm (3)",
+   "Alm (4)",
+   "Alm (5)",
+   "Aal (1)",
+   "Aal (2)",
+   "Aal (3)",
+   "Aal (4)",
+   "Aal (5)"
+  ],
+  "discards": 3,
+  "races_to_count": 7,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:10, Discards:3, To count:7, Entries:8, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20080911210519_ollandwindsurfing.nl_80_uploads_results_html_7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF_7D.htm",
+  "url": "https://web.archive.org/web/20080911210519/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF%7D.htm",
+  "file": "archive/nl/2008/nk-techno-293-2008/bronnen/20080911210519_ollandwindsurfing.nl_80_uploads_results_html_7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "8 riders (bron: Entries 8); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Open Nederlands Techno 293 Kampioenschap 2008 - Almere, 18 mei en Aalsmeer 7 september - Meisjes U17 Divisie' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-11), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Uitslagen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lisette-schoots",
+   "sail": "939",
+   "name": "Lisette Schoots",
+   "division": "Meisjes U17 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    9.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    3.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    8,
+    9
+   ],
+   "total": 31.0,
+   "net": 14.0
+  },
+  {
+   "rank": 2,
+   "person": "andrea-vanhoorne",
+   "sail": "BEL26",
+   "name": "Andrea Vanhoorne",
+   "division": "Meisjes U17 Dame",
+   "club": "ZSC Broechem",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 51.0,
+   "net": 24.0
+  },
+  {
+   "rank": 3,
+   "person": "imke-de-bruyn",
+   "sail": "BEL22",
+   "name": "Imke de Bruyn",
+   "division": "Meisjes U17 Dame",
+   "club": "ZSC Broechem",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    1.0,
+    2.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 56.0,
+   "net": 29.0
+  },
+  {
+   "rank": 4,
+   "person": "morgan-van-cleven",
+   "sail": "BEL11",
+   "name": "Morgan van Cleven",
+   "division": "Meisjes U17 Dame",
+   "club": "Zeilclub marine",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    4.0,
+    4.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 60.0,
+   "net": 33.0
+  },
+  {
+   "rank": 5,
+   "person": "lilian-schoots",
+   "sail": "959",
+   "name": "Lilian Schoots",
+   "division": "Meisjes U17 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    5.0,
+    5.0,
+    5.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3,
+    4
+   ],
+   "total": 70.0,
+   "net": 43.0
+  },
+  {
+   "rank": 6,
+   "person": "esmee-hartveld",
+   "sail": "225",
+   "name": "Esmée Hartveld",
+   "division": "Meisjes U17 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    9.0,
+    2.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    3,
+    4
+   ],
+   "total": 83.0,
+   "net": 56.0
+  },
+  {
+   "rank": 7,
+   "person": "rose-brennan",
+   "sail": "292",
+   "name": "Rose Brennan",
+   "division": "Meisjes U17 Dame",
+   "club": "WV Leidschendam",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 90.0,
+   "net": 63.0
+  },
+  {
+   "rank": 7,
+   "person": "eelke-meily",
+   "sail": "148",
+   "name": "Eelke Meily",
+   "division": "Meisjes U17 Dame",
+   "club": "WV Leidschendam",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 90.0,
+   "net": 63.0
+  }
+ ],
+ "detail": {}
+}

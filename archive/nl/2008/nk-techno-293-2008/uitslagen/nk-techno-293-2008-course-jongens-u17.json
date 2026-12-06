@@ -1,0 +1,505 @@
+{
+ "schema_version": 1,
+ "id": "nk-techno-293-2008-course-jongens-u17",
+ "event": {
+  "name": "Open NK Techno 293 2008",
+  "scope": "nl",
+  "series": "NK Techno 293",
+  "year": 2008,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2008-05-18",
+  "location": "Almere en Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Jongens U17",
+  "class_label_published": "Jongens U17 Divisie",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Alm (1)",
+   "Alm (2)",
+   "Alm (3)",
+   "Alm (4)",
+   "Alm (5)",
+   "Aal (1)",
+   "Aal (2)",
+   "Aal (3)",
+   "Aal (4)",
+   "Aal (5)"
+  ],
+  "discards": 3,
+  "races_to_count": 7,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:10, Discards:3, To count:7, Entries:16, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20080911210519_ollandwindsurfing.nl_80_uploads_results_html_7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF_7D.htm",
+  "url": "https://web.archive.org/web/20080911210519/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF%7D.htm",
+  "file": "archive/nl/2008/nk-techno-293-2008/bronnen/20080911210519_ollandwindsurfing.nl_80_uploads_results_html_7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "16 riders (bron: Entries 16); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Open Nederlands Techno 293 Kampioenschap 2008 - Almere, 18 mei en Aalsmeer 7 september - Jongens U17 Divisie' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-11), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B4C732FF5-9CCA-47A0-A6CC-FC87E764AFAF%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Uitslagen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kiran-badloe",
+   "sail": "194",
+   "name": "Kiran Badloe",
+   "division": "Jongens U17",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    3.0,
+    3.0,
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3,
+    5
+   ],
+   "total": 17.0,
+   "net": 9.0
+  },
+  {
+   "rank": 2,
+   "person": "jort-min",
+   "sail": "707",
+   "name": "Jort Min",
+   "division": "Jongens U17",
+   "club": "WSV Almere Centraal",
+   "points": [
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 22.0,
+   "net": 13.0
+  },
+  {
+   "rank": 3,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Jongens U17",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    2.0,
+    2.0,
+    4.0,
+    4.0,
+    17.0,
+    4.0,
+    7.0,
+    6.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    8,
+    10
+   ],
+   "total": 59.0,
+   "net": 27.0
+  },
+  {
+   "rank": 4,
+   "person": "melvin-rademaker",
+   "sail": "500",
+   "name": "Melvin Rademaker",
+   "division": "Jongens U17",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    5.0,
+    5.0,
+    3.0,
+    5.0,
+    6.0,
+    6.0,
+    6.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 49.0,
+   "net": 31.0
+  },
+  {
+   "rank": 5,
+   "person": "jeroen-van-dongen",
+   "sail": "711",
+   "name": "Jeroen van Dongen",
+   "division": "Jongens U17",
+   "club": "SC Ter Aar",
+   "points": [
+    6.0,
+    7.0,
+    7.0,
+    6.0,
+    7.0,
+    5.0,
+    7.0,
+    5.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3,
+    5
+   ],
+   "total": 59.0,
+   "net": 38.0
+  },
+  {
+   "rank": 6,
+   "person": "joris-van-essen",
+   "sail": "1111",
+   "name": "Joris van Essen",
+   "division": "Jongens U17",
+   "club": "SC Ter Aar",
+   "points": [
+    7.0,
+    8.0,
+    17.0,
+    17.0,
+    17.0,
+    4.0,
+    5.0,
+    4.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    4,
+    5
+   ],
+   "total": 91.0,
+   "net": 40.0
+  },
+  {
+   "rank": 7,
+   "person": "kjell-de-bruyn",
+   "sail": "BEL21",
+   "name": "Kjell de Bruyn",
+   "division": "Jongens U17",
+   "club": "ZSC Broechem",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 93.0,
+   "net": 42.0
+  },
+  {
+   "rank": 8,
+   "person": "bert-peters",
+   "sail": "124",
+   "name": "Bert Peters",
+   "division": "Jongens U17",
+   "club": "WV Leidschendam",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    6.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 108.0,
+   "net": 57.0
+  },
+  {
+   "rank": 9,
+   "person": "job-jongejan",
+   "sail": "911",
+   "name": "Job Jongejan",
+   "division": "Jongens U17",
+   "club": "WV Leidschendam",
+   "points": [
+    9.0,
+    6.0,
+    6.0,
+    7.0,
+    3.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 116.0,
+   "net": 65.0
+  },
+  {
+   "rank": 10,
+   "person": "kevin-cats",
+   "sail": "710",
+   "name": "Kevin Cats",
+   "division": "Jongens U17",
+   "club": "SC Ter Aar",
+   "points": [
+    8.0,
+    17.0,
+    8.0,
+    17.0,
+    17.0,
+    9.0,
+    9.0,
+    9.0,
+    10.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    4,
+    5
+   ],
+   "total": 121.0,
+   "net": 70.0
+  },
+  {
+   "rank": 11,
+   "person": "bjorn-coucke",
+   "sail": "BEL135",
+   "name": "Bjorn Coucke",
+   "division": "Jongens U17",
+   "club": "VVW Inside-Outside Oostende",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    7.0,
+    10.0,
+    8.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 125.0,
+   "net": 74.0
+  },
+  {
+   "rank": 12,
+   "person": "leon-row",
+   "sail": "244",
+   "name": "Leon Row",
+   "division": "Jongens U17",
+   "club": "WSV Almere Centraal",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    11.5,
+    8.0,
+    10.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 132.5,
+   "net": 81.5
+  },
+  {
+   "rank": 13,
+   "person": "benjamin-desmet",
+   "sail": "BEL133",
+   "name": "Benjamin Desmet",
+   "division": "Jongens U17",
+   "club": "VIJF",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    8.0,
+    11.0,
+    11.0,
+    11.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 143.0,
+   "net": 92.0
+  },
+  {
+   "rank": 14,
+   "person": "jonathan-desmet",
+   "sail": "BEL118",
+   "name": "Jonathan Desmet",
+   "division": "Jongens U17",
+   "club": "VIJF",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    10.0,
+    17.0,
+    13.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 159.0,
+   "net": 108.0
+  },
+  {
+   "rank": 15,
+   "person": "nathan-samson",
+   "sail": "BEL1",
+   "name": "Nathan Samson",
+   "division": "Jongens U17",
+   "club": "WS Deinze",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    11.5,
+    17.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 164.5,
+   "net": 113.5
+  },
+  {
+   "rank": 16,
+   "person": "daan-meily",
+   "sail": "484",
+   "name": "Daan Meily",
+   "division": "Jongens U17",
+   "club": "WV Leidschendam",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    12.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 165.0,
+   "net": 114.0
+  }
+ ],
+ "detail": {}
+}

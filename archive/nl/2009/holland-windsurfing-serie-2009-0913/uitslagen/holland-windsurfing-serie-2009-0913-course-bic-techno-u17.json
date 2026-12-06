@@ -1,0 +1,326 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-0913-course-bic-techno-u17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009, Aalsmeer",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": 6,
+  "stops_known": null,
+  "date": "2009-09-13",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U17",
+  "class_label_published": "BIC Techno U17 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:13, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090922184510_ollandwindsurfing.nl_80_uploads_results_html_7BCCC31A79-DFE9-4A73-95E2-418311DCEB4D_7D.htm",
+  "url": "https://web.archive.org/web/20090922184510/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BCCC31A79-DFE9-4A73-95E2-418311DCEB4D%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009-0913/bronnen/20090922184510_ollandwindsurfing.nl_80_uploads_results_html_7BCCC31A79-DFE9-4A73-95E2-418311DCEB4D_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "13 riders (bron: Entries 13); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - Aalsmeer, 13 september - BIC Techno U17 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-09-22), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BCCC31A79-DFE9-4A73-95E2-418311DCEB4D%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2009 (stop 6), georganiseerd door WSC Aalsmeer. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jort-min",
+   "sail": "707",
+   "name": "Jort Min",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    4.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 9.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "kiran-badloe",
+   "sail": "194",
+   "name": "Kiran Badloe",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "lisette-schoots",
+   "sail": "93",
+   "name": "Lisette Schoots",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    1.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 16.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "daan-meily",
+   "sail": "484",
+   "name": "Daan Meily",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    6.0,
+    5.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 14.0
+  },
+  {
+   "rank": 5,
+   "person": "max-wessel",
+   "sail": "182",
+   "name": "Max Wessel",
+   "division": "Techno293",
+   "club": "WSC Hargen",
+   "points": [
+    5.0,
+    2.0,
+    5.0,
+    8.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 31.0,
+   "net": 20.0
+  },
+  {
+   "rank": 6,
+   "person": "kevin-cats",
+   "sail": "710",
+   "name": "Kevin Cats",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    8.0,
+    7.0,
+    9.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 33.0,
+   "net": 24.0
+  },
+  {
+   "rank": 7,
+   "person": "sjors-hardholt",
+   "sail": "401",
+   "name": "Sjors Hardholt",
+   "division": "Techno293",
+   "club": "A'dam Windsurfing",
+   "points": [
+    8.0,
+    9.0,
+    6.0,
+    5.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 37.0,
+   "net": 28.0
+  },
+  {
+   "rank": 8,
+   "person": "bert-peters",
+   "sail": "124",
+   "name": "Bert Peters",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    7.0,
+    11.0,
+    9.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 39.0,
+   "net": 28.0
+  },
+  {
+   "rank": 9,
+   "person": "bjorn-coucke",
+   "sail": "BEL135",
+   "name": "Bjorn Coucke",
+   "division": "Techno293",
+   "club": "VIJF",
+   "points": [
+    9.0,
+    7.0,
+    8.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 29.0
+  },
+  {
+   "rank": 10,
+   "person": "jeroen-van-dongen",
+   "sail": "711",
+   "name": "Jeroen van Dongen",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    10.0,
+    6.0,
+    10.0,
+    10.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 44.0,
+   "net": 34.0
+  },
+  {
+   "rank": 11,
+   "person": "sietske-overweg",
+   "sail": "L1",
+   "name": "Sietske Overweg",
+   "division": "Techno293 Dame T",
+   "club": "WV Leidschendam",
+   "points": [
+    12.0,
+    10.0,
+    12.0,
+    11.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 55.0,
+   "net": 43.0
+  },
+  {
+   "rank": 12,
+   "person": "rose-brennan",
+   "sail": "292",
+   "name": "Rose Brennan",
+   "division": "Techno293 Dame T",
+   "club": "WV Leidschendam",
+   "points": [
+    11.0,
+    12.0,
+    11.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 58.0,
+   "net": 46.0
+  },
+  {
+   "rank": 13,
+   "person": "jeroen-giesen",
+   "sail": "111",
+   "name": "Jeroen Giesen",
+   "division": "Techno293",
+   "club": "WSV Zegerplas",
+   "points": [
+    13.0,
+    13.0,
+    13.0,
+    14.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 67.0,
+   "net": 53.0
+  }
+ ],
+ "detail": {}
+}

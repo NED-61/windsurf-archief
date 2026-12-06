@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "id": "nk-techno-293-2010-course-techno-open",
+ "event": {
+  "name": "Open NK BIC Techno 2010",
+  "scope": "nl",
+  "series": "NK Techno 293",
+  "year": 2010,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2010-06-20",
+  "location": "Almere en Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno Open",
+  "class_label_published": "Techno Open Divisie",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Alm (1)",
+   "Alm (2)",
+   "Alm (3)",
+   "Alm (4)",
+   "Alm (5)",
+   "Aalsm (1)",
+   "Aalsm (2)",
+   "Aalsm (3)",
+   "Aalsm (4)",
+   "Aalsm (5)"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20101028103518_ments_Surfen_Wedstrijdsurfen_Holland_20Windsurfing_Uitslagen_2010_ONK_20Techno_202010e.htm",
+  "url": "https://web.archive.org/web/20101028103518/http://www.knwv.nl:80/data/documents/Surfen/Wedstrijdsurfen/Holland%20Windsurfing/Uitslagen/2010/ONK%20Techno%202010e.htm",
+  "file": "archive/nl/2010/nk-techno-293-2010/bronnen/20101028103518_ments_Surfen_Wedstrijdsurfen_Holland_20Windsurfing_Uitslagen_2010_ONK_20Techno_202010e.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "4 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Open Nederlands Kampioenschap BIC Techno 2010 - Almere 20 juni,  Aalsmeer 26 september - Techno Open Divisie' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-10-28), oorspronkelijk http://www.knwv.nl:80/data/documents/Surfen/Wedstrijdsurfen/Holland%20Windsurfing/Uitslagen/2010/ONK%20Techno%202010e.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Uitslag ONK Techno 2010"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lisette-schoots",
+   "sail": "93",
+   "name": "Lisette Schoots",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    3.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": 16.0,
+   "net": 13.0
+  },
+  {
+   "rank": 2,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    9
+   ],
+   "total": 20.0,
+   "net": 17.0
+  },
+  {
+   "rank": 3,
+   "person": "max-wessel",
+   "sail": "182",
+   "name": "Max Wessel",
+   "division": "Techno293",
+   "club": "Hargen",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    3.0,
+    1.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    10
+   ],
+   "total": 27.0,
+   "net": 23.0
+  },
+  {
+   "rank": 4,
+   "person": "esmee-hartveld",
+   "sail": "225",
+   "name": "Esmée Hartveld",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 42.0,
+   "net": 37.0
+  }
+ ],
+ "detail": {}
+}

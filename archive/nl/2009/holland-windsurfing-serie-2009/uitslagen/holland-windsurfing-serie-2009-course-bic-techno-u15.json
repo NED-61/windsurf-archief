@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-course-bic-techno-u15",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U15",
+  "class_label_published": "BIC Techno U15 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Dame/Master",
+   "Vereniging",
+   "STA",
+   "Plané",
+   "Ldam",
+   "ZPLAS",
+   "Alm",
+   "Reeuw",
+   "Aals",
+   "Drecht",
+   "Zplas"
+  ],
+  "season_standings": true,
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "url": "https://web.archive.org/web/20091029074912/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009/bronnen/20091029074912_ollandwindsurfing.nl_80_uploads_results_html_7B8F5820BB-9D50-46C8-A55F-A994AB2F5032_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "11 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (11 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - BIC Techno U15 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-10-29), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F5820BB-9D50-46C8-A55F-A994AB2F5032%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.",
+  "Tekst op de pagina: Einduitslag HWS 2009"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joris-van-essen",
+   "sail": "1111",
+   "name": "Joris van Essen",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    1.0,
+    12.0,
+    1.0,
+    2.0,
+    1.0,
+    3.0,
+    1.0,
+    2.0,
+    12.0
+   ],
+   "race_remarks": {
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    4,
+    11
+   ],
+   "total": 35.0,
+   "net": 11.0
+  },
+  {
+   "rank": 2,
+   "person": "matthijs-van-t-hoff",
+   "sail": "216",
+   "name": "Matthijs van 't Hoff",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    null,
+    null,
+    3.0,
+    1.0,
+    2.0,
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WSV Almere Centraal"
+   },
+   "discarded": [
+    3,
+    6
+   ],
+   "total": 19.0,
+   "net": 13.0
+  },
+  {
+   "rank": 3,
+   "person": "huub-van-der-hoorn",
+   "sail": "147",
+   "name": "Huub van der Hoorn",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    2.0,
+    12.0,
+    12.0,
+    1.0,
+    3.0,
+    1.0,
+    3.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    4,
+    5
+   ],
+   "total": 37.0,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "lilian-schoots",
+   "sail": "931",
+   "name": "Lilian Schoots",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    4.0,
+    12.0,
+    3.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame T",
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    4,
+    9
+   ],
+   "total": 44.0,
+   "net": 27.0
+  },
+  {
+   "rank": 5,
+   "person": "sara-wennekes",
+   "sail": "203",
+   "name": "Sara Wennekes",
+   "division": "Techno293 Dame T",
+   "club": "WSV Almere Centraal",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    4.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame T",
+    "Vereniging": "WSV Almere Centraal"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 84.0,
+   "net": 60.0
+  },
+  {
+   "rank": 6,
+   "person": "sam-wennekes",
+   "sail": "823",
+   "name": "Sam Wennekes",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    6.0,
+    12.0,
+    6.0
+   ],
+   "race_remarks": {
+    "Vereniging": "WSV Almere Centraal"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 96.0,
+   "net": 72.0
+  },
+  {
+   "rank": 7,
+   "person": "eelke-meily",
+   "sail": "148",
+   "name": "Eelke Meily",
+   "division": "Techno293 Dame T",
+   "club": "WV Leidschendam",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    9.0,
+    12.0,
+    5.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame T",
+    "Vereniging": "WV Leidschendam"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 98.0,
+   "net": 74.0
+  },
+  {
+   "rank": 8,
+   "person": "birger-coucke",
+   "sail": "BEL134",
+   "name": "Birger Coucke",
+   "division": "Techno293",
+   "club": "VIJF",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    7.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {
+    "Vereniging": "VIJF"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 103.0,
+   "net": 79.0
+  },
+  {
+   "rank": 9,
+   "person": "evalien-van-der-valk",
+   "sail": "T111",
+   "name": "Evalien van der Valk",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    8.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {
+    "Dame/Master": "Dame T",
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 104.0,
+   "net": 80.0
+  },
+  {
+   "rank": 10,
+   "person": "ian-versluis",
+   "sail": "T1",
+   "name": "Ian Versluis",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    10.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 106.0,
+   "net": 82.0
+  },
+  {
+   "rank": 11,
+   "person": "rik-scholte",
+   "sail": "T11",
+   "name": "Rik Scholte",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    11.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {
+    "Vereniging": "SC Ter Aar"
+   },
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 107.0,
+   "net": 83.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,127 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2007-0930-course-bic-techno-17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2007, Alphen aan den Rijn",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2007,
+  "stop_number": 8,
+  "stops_known": null,
+  "date": "2007-09-30",
+  "location": "Alphen aan den Rijn",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno 17+",
+  "class_label_published": "BIC Techno 17+ Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:7, Discards:2, To count:5, Entries:3, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20080916182123_ollandwindsurfing.nl_80_uploads_results_html_7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5_7D.htm",
+  "url": "https://web.archive.org/web/20080916182123/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5%7D.htm",
+  "file": "archive/nl/2007/holland-windsurfing-serie-2007-0930/bronnen/20080916182123_ollandwindsurfing.nl_80_uploads_results_html_7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2007 - WSV Zegerplas, 30 september 2007 - BIC Techno 17+ Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B98CF3F26-B2A4-40BB-910C-D957CA9F19F5%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2007 (stop 8), georganiseerd door WSV Zegerplas. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "mark-jansen",
+   "sail": "38",
+   "name": "Mark Jansen",
+   "division": null,
+   "club": "WSV Almere Centraal",
+   "points": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    6
+   ],
+   "total": 10.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "joep-clasquin",
+   "sail": "509",
+   "name": "Joep Clasquin",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 12.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "johan-schalken",
+   "sail": "517",
+   "name": "Johan Schalken",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 20.0,
+   "net": 14.0
+  }
+ ],
+ "detail": {}
+}

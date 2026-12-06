@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2007-0429-course-open-9-5-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2007, Leidschendam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2007,
+  "stop_number": 3,
+  "stops_known": null,
+  "date": "2007-04-29",
+  "location": "Leidschendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 9.5 m2",
+  "class_label_published": "Open 9.5 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:3, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20100818064302_hollandwindsurfing.nl_uploads_results_html_2544393F-A17E-4548-BE2E-835F141DD317_.htm",
+  "url": "https://web.archive.org/web/20100818064302/http://www.hollandwindsurfing.nl/uploads/results/html/{2544393F-A17E-4548-BE2E-835F141DD317}.htm",
+  "file": "archive/nl/2007/holland-windsurfing-serie-2007-0429/bronnen/20100818064302_hollandwindsurfing.nl_uploads_results_html_2544393F-A17E-4548-BE2E-835F141DD317_.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2007 - WSV Leidschendam,  29 april 2007 - Open 9.5 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-08-18), oorspronkelijk http://www.hollandwindsurfing.nl/uploads/results/html/{2544393F-A17E-4548-BE2E-835F141DD317}.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2007 (stop 3), georganiseerd door WV Leidschendam. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag per klasse"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "robert-jan-van-velzen",
+   "sail": "240",
+   "name": "Robbert-Jan van Velzen",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "randy-zandbergen",
+   "sail": "347",
+   "name": "Randy Zandbergen",
+   "division": "Master",
+   "club": "WV Leidschendam",
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 12.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "huug-peters",
+   "sail": "193",
+   "name": "Huug Peters",
+   "division": "Master",
+   "club": "WV Leidschendam",
+   "points": [
+    3.0,
+    2.0,
+    3.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 10.0
+  }
+ ],
+ "detail": {}
+}

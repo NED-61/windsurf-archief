@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0831-course-open-9-5-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Dordrecht",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 7,
+  "stops_known": null,
+  "date": "2008-08-31",
+  "location": "Dordrecht",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 9.5 m2",
+  "class_label_published": "Open 9.5 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:3, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20080916182259_ollandwindsurfing.nl_80_uploads_results_html_7BED4DA092-8D2E-4A9C-9832-68FE88D01553_7D.htm",
+  "url": "https://web.archive.org/web/20080916182259/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BED4DA092-8D2E-4A9C-9832-68FE88D01553%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0831/bronnen/20080916182259_ollandwindsurfing.nl_80_uploads_results_html_7BED4DA092-8D2E-4A9C-9832-68FE88D01553_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2008 - Dordrecht, 31 augustus - Open 9.5 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BED4DA092-8D2E-4A9C-9832-68FE88D01553%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 7), georganiseerd door WSV Drechtstreek. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "saskia-van-smoorenburg",
+   "sail": "733",
+   "name": "Saskia van Smoorenburg",
+   "division": "Open Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 6.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "robert-jan-van-velzen",
+   "sail": "514",
+   "name": "Robbert-Jan van Velzen",
+   "division": "Open",
+   "club": "WV Leidschendam",
+   "points": [
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "jurgen-hoitzing",
+   "sail": "747",
+   "name": "Jurgen Hoitzing",
+   "division": "Open",
+   "club": "WS Delft Plané",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 14.0,
+   "net": 11.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2010-reeuwijk-course-open-7-8-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2010, Reeuwijk",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2010,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": null,
+  "location": "Reeuwijk",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 7.8 m2",
+  "class_label_published": "Open 7.8 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20100512164438_ollandwindsurfing.nl_80_uploads_results_html_7B2E2ADB48-D992-4376-B7CD-14D3F493F2F8_7D.htm",
+  "url": "https://web.archive.org/web/20100512164438/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B2E2ADB48-D992-4376-B7CD-14D3F493F2F8%7D.htm",
+  "file": "archive/nl/2010/holland-windsurfing-serie-2010-reeuwijk/bronnen/20100512164438_ollandwindsurfing.nl_80_uploads_results_html_7B2E2ADB48-D992-4376-B7CD-14D3F493F2F8_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "10 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2010 - WSC Reeuwijk 2010 - Open 7.8 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-05-12), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B2E2ADB48-D992-4376-B7CD-14D3F493F2F8%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2010 (stop 4), georganiseerd door WSC Reeuwijk. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "De datum staat niet op de pagina. Stop 4 volgt uit de volgorde van de kolommen in de stand van het seizoen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "nick-van-der-hoorn",
+   "sail": "147",
+   "name": "Nick van der Hoorn",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "mark-roeloffs",
+   "sail": "R2",
+   "name": "Mark Roeloffs",
+   "division": "Open",
+   "club": "WSC Reeuwijk",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 11.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "wim-van-tiggele",
+   "sail": "44",
+   "name": "Wim van Tiggele",
+   "division": "Open Master",
+   "club": "SV Windkracht",
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 16.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "ber-van-loon",
+   "sail": "4930",
+   "name": "Ber van Loon",
+   "division": "Open",
+   "club": "WSC Reeuwijk",
+   "points": [
+    5.0,
+    3.0,
+    3.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 15.0
+  },
+  {
+   "rank": 5,
+   "person": "cees-van-dongen",
+   "sail": "T7",
+   "name": "Cees van Dongen",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    7.0,
+    9.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 30.0,
+   "net": 21.0
+  },
+  {
+   "rank": 6,
+   "person": "aad-fransen",
+   "sail": "3774",
+   "name": "Aad Fransen",
+   "division": "Open Master",
+   "club": "WSD Plané",
+   "points": [
+    6.0,
+    5.0,
+    7.0,
+    8.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 31.0,
+   "net": 23.0
+  },
+  {
+   "rank": 7,
+   "person": "randy-zandbergen",
+   "sail": "347",
+   "name": "Randy Zandbergen",
+   "division": "Open Master",
+   "club": "WV Leidschendam",
+   "points": [
+    7.0,
+    8.0,
+    5.0,
+    6.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 35.0,
+   "net": 26.0
+  },
+  {
+   "rank": 8,
+   "person": "ronald-giesen",
+   "sail": "747",
+   "name": "Ronald Giesen",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    8.0,
+    6.0,
+    8.0,
+    7.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 37.0,
+   "net": 29.0
+  },
+  {
+   "rank": 9,
+   "person": "andries-warreman",
+   "sail": "Z11",
+   "name": "Andries Warreman",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    9.0,
+    9.0,
+    6.0,
+    9.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 31.0
+  },
+  {
+   "rank": 10,
+   "person": "vincent-van-empel",
+   "sail": "R1",
+   "name": "Vincent van Empel",
+   "division": "Open",
+   "club": "WSC Reeuwijk",
+   "points": [
+    10.0,
+    10.0,
+    11.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 51.0,
+   "net": 40.0
+  }
+ ],
+ "detail": {}
+}

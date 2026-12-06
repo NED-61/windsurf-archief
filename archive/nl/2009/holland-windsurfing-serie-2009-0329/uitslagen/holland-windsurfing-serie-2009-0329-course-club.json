@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-0329-course-club",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2009-03-29",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Club",
+  "class_label_published": "Club Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:7, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090402054432_ollandwindsurfing.nl_80_uploads_results_html_7BACDE4316-1474-461B-9017-ADCC21FCCC94_7D.htm",
+  "url": "https://web.archive.org/web/20090402054432/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BACDE4316-1474-461B-9017-ADCC21FCCC94%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009-0329/bronnen/20090402054432_ollandwindsurfing.nl_80_uploads_results_html_7BACDE4316-1474-461B-9017-ADCC21FCCC94_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - Ter Aar, 29 maart 2009 - Club Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-04-02), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BACDE4316-1474-461B-9017-ADCC21FCCC94%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2009 (stop 1), georganiseerd door Surfclub Ter Aar. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "nick-van-der-hoorn",
+   "sail": "147",
+   "name": "Nick van der Hoorn",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 13.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "johan-vd-lippe",
+   "sail": "828",
+   "name": "Johan van der Lippe",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 15.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "sebastiaan-kentrop",
+   "sail": "429",
+   "name": "Sebastiaan Kentrop",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 20.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "merel-van-lammeren",
+   "sail": "101",
+   "name": "Merel van Lammeren",
+   "division": "Open Dame O",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    4.0,
+    5.0,
+    4.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 25.0,
+   "net": 17.0
+  },
+  {
+   "rank": 5,
+   "person": "robin-koeleman",
+   "sail": "144",
+   "name": "Robin Koeleman",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 27.0,
+   "net": 19.0
+  },
+  {
+   "rank": 6,
+   "person": "rik-scholte",
+   "sail": "T5",
+   "name": "Rik Scholte",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    6.0,
+    6.0,
+    6.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 34.0,
+   "net": 26.0
+  },
+  {
+   "rank": 7,
+   "person": "avelon-hunneman",
+   "sail": "T179",
+   "name": "Avelon Hunneman",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    7.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 39.0,
+   "net": 31.0
+  }
+ ],
+ "detail": {}
+}

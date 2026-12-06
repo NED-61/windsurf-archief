@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2007-0916-course-bic-techno-u17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2007, Aalsmeer",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2007,
+  "stop_number": 7,
+  "stops_known": null,
+  "date": "2007-09-16",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U17",
+  "class_label_published": "BIC Techno U17 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:7, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20080916182057_ollandwindsurfing.nl_80_uploads_results_html_7B71839DBC-6832-4C9E-A758-C2A1B42CAA14_7D.htm",
+  "url": "https://web.archive.org/web/20080916182057/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B71839DBC-6832-4C9E-A758-C2A1B42CAA14%7D.htm",
+  "file": "archive/nl/2007/holland-windsurfing-serie-2007-0916/bronnen/20080916182057_ollandwindsurfing.nl_80_uploads_results_html_7B71839DBC-6832-4C9E-A758-C2A1B42CAA14_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Serie 2007 - WSC Aalsmeer, 16 september 2007 - BIC Techno U17 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B71839DBC-6832-4C9E-A758-C2A1B42CAA14%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2007 (stop 7), georganiseerd door WSC Aalsmeer. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Mark van Santen",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    8.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 12.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "carlijn-vermeulen",
+   "sail": "293",
+   "name": "Carlijn Vermeulen",
+   "division": "Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    8.0,
+    8.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 23.0,
+   "net": 15.0
+  },
+  {
+   "rank": 3,
+   "person": "melvin-rademaker",
+   "sail": "500",
+   "name": "Melvin Rademaker",
+   "division": null,
+   "club": "WSV Zegerplas",
+   "points": [
+    8.0,
+    3.0,
+    5.0,
+    2.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 26.0,
+   "net": 18.0
+  },
+  {
+   "rank": 4,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "division": "Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    8.0,
+    2.0,
+    3.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 29.0,
+   "net": 21.0
+  },
+  {
+   "rank": 5,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "division": "Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    8.0,
+    4.0,
+    4.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 32.0,
+   "net": 24.0
+  },
+  {
+   "rank": 6,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    8.0,
+    5.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 37.0,
+   "net": 29.0
+  },
+  {
+   "rank": 7,
+   "person": "fresia-contino",
+   "sail": "173",
+   "name": "Fresia Cousiño",
+   "division": "Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 32.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0518-course-bic-techno-17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Almere",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2008-05-18",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno 17+",
+  "class_label_published": "BIC Techno 17+ Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:6, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20080916182011_ollandwindsurfing.nl_80_uploads_results_html_7B2596F861-13EA-487A-BCA2-ACF7F9B424F7_7D.htm",
+  "url": "https://web.archive.org/web/20080916182011/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B2596F861-13EA-487A-BCA2-ACF7F9B424F7%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0518/bronnen/20080916182011_ollandwindsurfing.nl_80_uploads_results_html_7B2596F861-13EA-487A-BCA2-ACF7F9B424F7_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2008 - Almere, 18 mei - BIC Techno 17+ Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B2596F861-13EA-487A-BCA2-ACF7F9B424F7%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 4), georganiseerd door WSV Almere Centraal. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "carlijn-vermeulen",
+   "sail": "33",
+   "name": "Carlijn Vermeulen",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 8.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Marc van Santen",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    1.0,
+    1.0,
+    4.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 10.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "division": "Techno293 Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    3.0,
+    2.0,
+    2.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 17.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "division": "Techno293 Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    4.0,
+    4.0,
+    3.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 18.0,
+   "net": 14.0
+  },
+  {
+   "rank": 5,
+   "person": "joep-clasquin",
+   "sail": "509",
+   "name": "Joep Clasquin",
+   "division": "Techno293",
+   "club": "WSD Plané",
+   "points": [
+    5.0,
+    5.0,
+    7.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 24.0,
+   "net": 17.0
+  },
+  {
+   "rank": 6,
+   "person": "maarten-dijkstra",
+   "sail": "L118",
+   "name": "Maarten Dijkstra",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    7.0,
+    7.0,
+    5.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 31.0,
+   "net": 24.0
+  }
+ ],
+ "detail": {}
+}

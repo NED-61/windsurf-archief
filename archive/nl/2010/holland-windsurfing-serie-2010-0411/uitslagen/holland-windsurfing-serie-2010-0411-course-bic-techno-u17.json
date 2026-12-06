@@ -1,0 +1,135 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2010-0411-course-bic-techno-u17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2010, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2010,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2010-04-11",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U17",
+  "class_label_published": "BIC Techno U17 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20100414124533_ollandwindsurfing.nl_80_uploads_results_html_7BCBCA8443-C76F-4775-8E56-BD4F09491EFD_7D.htm",
+  "url": "https://web.archive.org/web/20100414124533/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BCBCA8443-C76F-4775-8E56-BD4F09491EFD%7D.htm",
+  "file": "archive/nl/2010/holland-windsurfing-serie-2010-0411/bronnen/20100414124533_ollandwindsurfing.nl_80_uploads_results_html_7BCBCA8443-C76F-4775-8E56-BD4F09491EFD_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "4 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2010 - Delft Plané, 11 april 2010 - BIC Techno U17 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-04-14), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BCBCA8443-C76F-4775-8E56-BD4F09491EFD%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2010 (stop 2), georganiseerd door WS Delft Plané. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jeroen-van-dongen",
+   "sail": "711",
+   "name": "Jeroen van Dongen",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 6.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "kevin-cats",
+   "sail": "710",
+   "name": "Kevin Cats",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    1.0,
+    2.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 11.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "sjors-hardholt",
+   "sail": "401",
+   "name": "Sjors Hardholt",
+   "division": "Techno293",
+   "club": "A'dam Windsurfing",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 13.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "jeroen-giesen",
+   "sail": "111",
+   "name": "Jeroen Giesen",
+   "division": "Techno293",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 22.0,
+   "net": 17.0
+  }
+ ],
+ "detail": {}
+}

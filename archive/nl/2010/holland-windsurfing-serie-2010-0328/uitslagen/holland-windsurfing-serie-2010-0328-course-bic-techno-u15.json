@@ -1,0 +1,100 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2010-0328-course-bic-techno-u15",
+ "event": {
+  "name": "Holland Windsurfing Serie 2010, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2010,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2010-03-28",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U15",
+  "class_label_published": "BIC Techno U15 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20100818063457_ollandwindsurfing.nl_80_uploads_results_html_7B8F7CA78C-70AF-47F3-AFAC-7CA9C6BDD485_7D.htm",
+  "url": "https://web.archive.org/web/20100818063457/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F7CA78C-70AF-47F3-AFAC-7CA9C6BDD485%7D.htm",
+  "file": "archive/nl/2010/holland-windsurfing-serie-2010-0328/bronnen/20100818063457_ollandwindsurfing.nl_80_uploads_results_html_7B8F7CA78C-70AF-47F3-AFAC-7CA9C6BDD485_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "2 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2010 - Ter Aar 28 maart 2010 - BIC Techno U15 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-08-18), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B8F7CA78C-70AF-47F3-AFAC-7CA9C6BDD485%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2010 (stop 1), georganiseerd door Surfclub Ter Aar. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "huub-van-der-hoorn",
+   "sail": "149",
+   "name": "Huub van der Hoorn",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 7.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "ian-versluis",
+   "sail": "402",
+   "name": "Ian Versluis",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    5
+   ],
+   "total": 16.0,
+   "net": 10.0
+  }
+ ],
+ "detail": {}
+}

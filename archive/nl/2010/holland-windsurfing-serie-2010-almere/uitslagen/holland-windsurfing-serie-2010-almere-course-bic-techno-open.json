@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2010-almere-course-bic-techno-open",
+ "event": {
+  "name": "Holland Windsurfing Serie 2010, Almere",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2010,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno Open",
+  "class_label_published": "BIC Techno Open Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20100623021220_ollandwindsurfing.nl_80_uploads_results_html_7B720FB851-DC14-4238-8870-D168EFCBB9D8_7D.htm",
+  "url": "https://web.archive.org/web/20100623021220/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B720FB851-DC14-4238-8870-D168EFCBB9D8%7D.htm",
+  "file": "archive/nl/2010/holland-windsurfing-serie-2010-almere/bronnen/20100623021220_ollandwindsurfing.nl_80_uploads_results_html_7B720FB851-DC14-4238-8870-D168EFCBB9D8_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2010 - WSV Almere-Centraal - BIC Techno Open Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2010-06-23), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B720FB851-DC14-4238-8870-D168EFCBB9D8%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2010, georganiseerd door WSV Almere Centraal. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "De datum staat niet op de pagina.",
+  "Tekst op de pagina: Uitslag"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lisette-schoots",
+   "sail": "93",
+   "name": "Lisette Schoots",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 7.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "max-wessel",
+   "sail": "182",
+   "name": "Max Wessel",
+   "division": "Techno293",
+   "club": "Hargen",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 15.0,
+   "net": 12.0
+  }
+ ],
+ "detail": {}
+}

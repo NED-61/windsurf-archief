@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2007-course-raceboard-rs-x-d",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2007",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2007,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2007-10-07",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard/RS:X -D",
+  "class_label_published": "Raceboard/RS:X -D Klasse",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "KGPA2007"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:1, Discards:0, To count:1, Entries:3, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20080916181936_ollandwindsurfing.nl_80_uploads_results_html_7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F_7D.htm",
+  "url": "https://web.archive.org/web/20080916181936/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F%7D.htm",
+  "file": "archive/nl/2007/gpa-2007/bronnen/20080916181936_ollandwindsurfing.nl_80_uploads_results_html_7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Grote Prijs van Aalsmeer - 7 oktober 2007 - Raceboard/RS:X -D Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Eén race (kolom 'KGPA2007'); Total is de score in de klasse, zo gepubliceerd.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "saskia-van-smoorenburg",
+   "sail": "Ned 733",
+   "name": "Saskia van Smoorenburg",
+   "division": "Dames",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": "merel-van-lammeren",
+   "sail": "101",
+   "name": "Merel van Lammeren",
+   "division": "Dames",
+   "points": [
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 2.0,
+   "net": 2.0
+  },
+  {
+   "rank": 3,
+   "person": "renske-molenwijk",
+   "sail": "NED 874",
+   "name": "Renske Molenwijk",
+   "division": "Dames",
+   "points": [
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 3.0,
+   "net": 3.0
+  }
+ ],
+ "detail": {}
+}

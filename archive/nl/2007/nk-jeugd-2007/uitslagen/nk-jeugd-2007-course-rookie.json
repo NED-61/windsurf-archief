@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "id": "nk-jeugd-2007-course-rookie",
+ "event": {
+  "name": "Open NK Courseracing Jeugd 2007",
+  "scope": "nl",
+  "series": "NK Jeugd",
+  "year": 2007,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2007-10-14",
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Rookie",
+  "class_label_published": "Rookie Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "scoring_system": "ISAF RRS 2005-2008 - Appendix B (Sailwave), zoals gepubliceerd: 'Sailed:7, Discards:2, To count:5, Entries:7, Scoring system:ISAF RRS 2005-2008 - Appendix B'"
+ },
+ "source": {
+  "name": "20080916182017_ollandwindsurfing.nl_80_uploads_results_html_7B26880B9C-94E3-4550-933D-6F005AC6553A_7D.htm",
+  "url": "https://web.archive.org/web/20080916182017/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B26880B9C-94E3-4550-933D-6F005AC6553A%7D.htm",
+  "file": "archive/nl/2007/nk-jeugd-2007/bronnen/20080916182017_ollandwindsurfing.nl_80_uploads_results_html_7B26880B9C-94E3-4550-933D-6F005AC6553A_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Open Nederlands Kampioenschap Courseracing Jeugd 2007 - 14 oktober 2007 - Rookie Fleet' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B26880B9C-94E3-4550-933D-6F005AC6553A%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Leidschendam"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "",
+   "sail": "671",
+   "name": "",
+   "division": "Open",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    6
+   ],
+   "total": 10.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "-2",
+   "sail": "4649",
+   "name": "",
+   "division": "U15",
+   "points": [
+    3.0,
+    2.0,
+    4.0,
+    2.0,
+    2.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    7
+   ],
+   "total": 19.0,
+   "net": 11.0
+  },
+  {
+   "rank": 3,
+   "person": "-3",
+   "sail": "X2",
+   "name": "",
+   "division": "U15",
+   "points": [
+    2.0,
+    4.0,
+    2.0,
+    4.0,
+    3.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    4
+   ],
+   "total": 20.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "-4",
+   "sail": "X1",
+   "name": "",
+   "division": "U15",
+   "points": [
+    4.0,
+    3.0,
+    3.0,
+    3.0,
+    4.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    6
+   ],
+   "total": 25.0,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "-5",
+   "sail": "X4",
+   "name": "",
+   "division": "Open",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    1.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 49.0,
+   "net": 33.0
+  },
+  {
+   "rank": 6,
+   "person": "-6",
+   "sail": "X7",
+   "name": "",
+   "division": "U15",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    6.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 54.0,
+   "net": 38.0
+  },
+  {
+   "rank": 7,
+   "person": "-7",
+   "sail": "T1",
+   "name": "",
+   "division": "U15",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 56.0,
+   "net": 40.0
+  }
+ ],
+ "detail": {}
+}

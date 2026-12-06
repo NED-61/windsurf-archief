@@ -1,0 +1,130 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-0329-course-division-ii-c-max-9-5m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2026-03-29",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division-II C (max. 9.5m2)",
+  "class_label_published": "WindSurfing + Division-II C (max. 9.5m2) Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "scoring_system": "Sailwave"
+ },
+ "source": {
+  "name": "20260722043617_hollandwindsurfing.nl_wedstrijddag_uitslagen_2026-hws-1-ter-aar-windsurf-klasses_",
+  "url": "https://web.archive.org/web/20260722043617/https://hollandwindsurfing.nl/wedstrijddag/uitslagen/2026-hws-1-ter-aar-windsurf-klasses/",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026-0329/bronnen/20260722043617_hollandwindsurfing.nl_wedstrijddag_uitslagen_2026-hws-1-ter-aar-windsurf-klasses_",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2026 - 2026 HWS 1 – Ter Aar Windsurf klasses - WindSurfing + Division-II C (max. 9.5m2) Class' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2026-07-22), oorspronkelijk https://hollandwindsurfing.nl/wedstrijddag/uitslagen/2026-hws-1-ter-aar-windsurf-klasses/.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2026 (stop 1), georganiseerd door Surfclub Ter Aar. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Results are final as of  7:33 on March 31, 2026",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-barse",
+   "sail": "NED 263",
+   "name": "Marc De Barse (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WSCR. WSC REEUWIJK",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 9.0,
+   "net": 5.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "name": "Erwin van der Wiel (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WVA",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 6.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": "NED 211",
+   "name": "Brian Kasto (M)",
+   "nationality": "NED",
+   "division": null,
+   "club": "WVO. WV OOSTVOORNE",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 16.0,
+   "rank_published": "3rd",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

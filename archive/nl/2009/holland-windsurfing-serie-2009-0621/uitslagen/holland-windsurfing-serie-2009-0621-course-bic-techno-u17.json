@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2009-0621-course-bic-techno-u17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2009, Almere",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2009,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2009-06-21",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno U17",
+  "class_label_published": "BIC Techno U17 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:4, Discards:1, To count:3, Entries:7, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090709071419_ollandwindsurfing.nl_80_uploads_results_html_7B7DF46D26-9D2E-47B2-9562-D18AA207C78C_7D.htm",
+  "url": "https://web.archive.org/web/20090709071419/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B7DF46D26-9D2E-47B2-9562-D18AA207C78C%7D.htm",
+  "file": "archive/nl/2009/holland-windsurfing-serie-2009-0621/bronnen/20090709071419_ollandwindsurfing.nl_80_uploads_results_html_7B7DF46D26-9D2E-47B2-9562-D18AA207C78C_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2009 - Almere, 21 juni - BIC Techno U17 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-07-09), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B7DF46D26-9D2E-47B2-9562-D18AA207C78C%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2009 (stop 4), georganiseerd door WSV Almere Centraal. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jort-min",
+   "sail": "707",
+   "name": "Jort Min",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    4.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 7.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "bert-peters",
+   "sail": "124",
+   "name": "Bert Peters",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    3.0,
+    1.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 10.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "lisette-schoots",
+   "sail": "93",
+   "name": "Lisette Schoots",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 4,
+   "person": "leon-row",
+   "sail": "244",
+   "name": "Leon Row",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    4.0,
+    7.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 17.0,
+   "net": 10.0
+  },
+  {
+   "rank": 5,
+   "person": "max-wessel",
+   "sail": "182",
+   "name": "Max Wessel",
+   "division": "Techno293",
+   "club": "WSC Hargen",
+   "points": [
+    5.0,
+    3.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 23.0,
+   "net": 15.0
+  },
+  {
+   "rank": 6,
+   "person": "kevin-cats",
+   "sail": "710",
+   "name": "Kevin Cats",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    6.0,
+    5.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 22.0,
+   "net": 16.0
+  },
+  {
+   "rank": 7,
+   "person": "sjors-hardholt",
+   "sail": "401",
+   "name": "Sjors Hardholt",
+   "division": "Techno293",
+   "club": "A'dam Windsurfing",
+   "points": [
+    7.0,
+    6.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 24.0,
+   "net": 17.0
+  }
+ ],
+ "detail": {}
+}

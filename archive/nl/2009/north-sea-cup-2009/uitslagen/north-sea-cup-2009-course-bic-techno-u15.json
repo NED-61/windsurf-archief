@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "id": "north-sea-cup-2009-course-bic-techno-u15",
+ "event": {
+  "name": "North Sea Cup 2009",
+  "scope": "nl",
+  "series": "North Sea Cup",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2009-06-06",
+  "location": "Brouwersdam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Bic Techno U15",
+  "class_label_published": "Bic Techno U15 Groep",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 1,
+  "races_to_count": 5,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:6, Discards:1, To count:5, Entries:6, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20090709071319_ollandwindsurfing.nl_80_uploads_results_html_7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB_7D.htm",
+  "url": "https://web.archive.org/web/20090709071319/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB%7D.htm",
+  "file": "archive/nl/2009/north-sea-cup-2009/bronnen/20090709071319_ollandwindsurfing.nl_80_uploads_results_html_7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NORTHSEACUP 2009 - Brouwersdam (NED), 6-7 Juni - Bic Techno U15 Groep' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2009-07-09), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B9F6B8D7B-0EC3-48B6-8D18-8C5F8757B8EB%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Tekst op de pagina: Final result"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joris-van-essen",
+   "sail": "NED 1111",
+   "name": "Joris van Essen",
+   "division": "Bic Techno U15",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 8.0,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "matthijs-van-t-hoff",
+   "sail": "NED 216",
+   "name": "Matthijs van 't Hoff",
+   "division": "Bic Techno U15",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": 11.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "patrycia-lis",
+   "sail": "POL 502",
+   "name": "Patrycia Lis",
+   "division": "Bic Techno U15 Dame T",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 17.0,
+   "net": 14.0
+  },
+  {
+   "rank": 4,
+   "person": "eelke-meily",
+   "sail": "NED 148",
+   "name": "Eelke Meily",
+   "division": "Bic Techno U15 Dame T",
+   "points": [
+    7.0,
+    7.0,
+    4.0,
+    4.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 33.0,
+   "net": 26.0
+  },
+  {
+   "rank": 5,
+   "person": "klaudia-scablinska",
+   "sail": "POL 500",
+   "name": "Klaudia Scablinska",
+   "division": "Bic Techno U15 Dame T",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 36.0,
+   "net": 29.0
+  },
+  {
+   "rank": 6,
+   "person": "lilian-schoots",
+   "sail": "NED 931",
+   "name": "Lilian Schoots",
+   "division": "Bic Techno U15 Dame T",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 39.0,
+   "net": 32.0
+  }
+ ],
+ "detail": {}
+}

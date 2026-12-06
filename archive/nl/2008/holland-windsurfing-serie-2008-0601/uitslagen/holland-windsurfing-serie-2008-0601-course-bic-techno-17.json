@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2008-0601-course-bic-techno-17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2008, Leidschendam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2008,
+  "stop_number": 5,
+  "stops_known": null,
+  "date": "2008-06-01",
+  "location": "Leidschendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno 17+",
+  "class_label_published": "BIC Techno 17+ Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:5, Scoring system:Appendix A en B'"
+ },
+ "source": {
+  "name": "20080916182255_ollandwindsurfing.nl_80_uploads_results_html_7BDE771EF2-565D-43FB-A679-5C4FE504F1AA_7D.htm",
+  "url": "https://web.archive.org/web/20080916182255/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BDE771EF2-565D-43FB-A679-5C4FE504F1AA%7D.htm",
+  "file": "archive/nl/2008/holland-windsurfing-serie-2008-0601/bronnen/20080916182255_ollandwindsurfing.nl_80_uploads_results_html_7BDE771EF2-565D-43FB-A679-5C4FE504F1AA_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "5 riders (bron: Entries 5); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2008 - Leidschendam 1 juni 2008 - BIC Techno 17+ Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BDE771EF2-565D-43FB-A679-5C4FE504F1AA%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2008 (stop 5), georganiseerd door WV Leidschendam. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in de diverse klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "carlijn-vermeulen",
+   "sail": "33",
+   "name": "Carlijn Vermeulen",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "evelien-rietdijk",
+   "sail": "411",
+   "name": "Evelien Rietdijk",
+   "division": "Techno293 Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 14.0,
+   "net": 10.0
+  },
+  {
+   "rank": 3,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "division": "Techno293 Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    3.0,
+    4.0,
+    5.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 17.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "maarten-dijkstra",
+   "sail": "L118",
+   "name": "Maarten Dijkstra",
+   "division": "Techno293",
+   "club": "WV Leidschendam",
+   "points": [
+    4.0,
+    3.0,
+    3.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 18.0,
+   "net": 13.0
+  },
+  {
+   "rank": 5,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "division": "Techno293 Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    5.0,
+    5.0,
+    4.0,
+    2.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 21.0,
+   "net": 16.0
+  }
+ ],
+ "detail": {}
+}

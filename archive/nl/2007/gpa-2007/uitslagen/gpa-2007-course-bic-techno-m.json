@@ -1,0 +1,81 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2007-course-bic-techno-m",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2007",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2007,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2007-10-07",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "BIC Techno - M",
+  "class_label_published": "BIC Techno - M Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "KGPA2007"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "My scoring system (Sailwave), zoals gepubliceerd: 'Sailed:1, Discards:0, To count:1, Entries:2, Scoring system:My scoring system'"
+ },
+ "source": {
+  "name": "20080916181936_ollandwindsurfing.nl_80_uploads_results_html_7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F_7D.htm",
+  "url": "https://web.archive.org/web/20080916181936/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F%7D.htm",
+  "file": "archive/nl/2007/gpa-2007/bronnen/20080916181936_ollandwindsurfing.nl_80_uploads_results_html_7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Grote Prijs van Aalsmeer - 7 oktober 2007 - BIC Techno - M Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2008-09-16), oorspronkelijk http://www.hollandwindsurfing.nl:80/uploads/results/html/%7B0A63E5C0-02C7-4836-BF89-D738C3C09A5F%7D.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Eén race (kolom 'KGPA2007'); Total is de score in de klasse, zo gepubliceerd.",
+  "Tekst op de pagina: Uitslagen in de diverse klassen",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "carlijn-vermeulen",
+   "sail": "NED 293",
+   "name": "Carlijn Vermeulen",
+   "division": "Meisjes",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": null,
+   "sail": "822",
+   "name": "Merel van Zelst",
+   "division": "Meisjes",
+   "points": [
+    3.0
+   ],
+   "race_remarks": {
+    "KGPA2007": "DNF"
+   },
+   "discarded": [],
+   "total": 3.0,
+   "net": 3.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}
