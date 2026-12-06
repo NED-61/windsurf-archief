@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "id": "sneekweek-2022-windsurfer-lt-tot-85-kg",
+ "event": {
+  "name": "Sneekweek 2022",
+  "scope": "nl",
+  "series": "Sneekweek",
+  "year": 2022,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer LT tot 85 kg",
+  "class_label_published": "Windsurfer LT tot 85 Kg",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "discards": 1,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "windsurfer-lt-tot-85-kg",
+  "url": "https://www.sneekweek.nl/uitslagen/2022/sneekweek/windsurfer-lt-tot-85-kg",
+  "file": "archive/nl/2022/sneekweek-2022/bronnen/windsurfer-lt-tot-85-kg.html",
+  "type": "web",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "11 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 10 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Uitslag Windsurfer LT tot 85 Kg, Sneekweek 2022 - Sneekweek', bijgewerkt op 2022-08-12 08:29 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ron-hartog",
+   "sail": "752",
+   "name": "Ron Hartog",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    null,
+    1.0
+   ],
+   "race_remarks": {
+    "9": "OCS"
+   },
+   "discarded": [
+    9
+   ],
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "marga-stalman",
+   "sail": "27",
+   "name": "Marga Stalman",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    6.0,
+    3.0,
+    4.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 3,
+   "person": "jan-reyer-van-de-griendt",
+   "sail": "1616",
+   "name": "Reyer Van De Griendt",
+   "points": [
+    4.0,
+    3.0,
+    3.0,
+    5.0,
+    2.0,
+    6.0,
+    1.0,
+    5.0,
+    4.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    10
+   ],
+   "total": null,
+   "net": 33.0
+  },
+  {
+   "rank": 4,
+   "person": "hank-hendrikx",
+   "sail": "937",
+   "name": "Hank Hendrikx",
+   "points": [
+    5.0,
+    11.0,
+    4.0,
+    4.0,
+    4.0,
+    7.0,
+    7.0,
+    4.0,
+    2.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 42.0
+  },
+  {
+   "rank": 5,
+   "person": "kees-van-spronsen",
+   "sail": "208",
+   "name": "Kees Van Spronsen",
+   "points": [
+    3.0,
+    6.0,
+    null,
+    7.0,
+    7.0,
+    2.0,
+    3.0,
+    7.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {
+    "3": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 45.0
+  },
+  {
+   "rank": 6,
+   "person": "frans-wiersema",
+   "sail": "2",
+   "name": "Frans Wiersema",
+   "points": [
+    10.0,
+    4.0,
+    5.0,
+    3.0,
+    5.0,
+    5.0,
+    5.0,
+    3.0,
+    null,
+    6.0
+   ],
+   "race_remarks": {
+    "9": "OCS"
+   },
+   "discarded": [
+    9
+   ],
+   "total": null,
+   "net": 46.0
+  },
+  {
+   "rank": 7,
+   "person": "wieger-van-brug",
+   "sail": "1999",
+   "name": "Wieger Van Brug",
+   "points": [
+    7.0,
+    5.0,
+    7.0,
+    6.0,
+    3.0,
+    4.0,
+    6.0,
+    6.0,
+    7.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    10
+   ],
+   "total": null,
+   "net": 51.0
+  },
+  {
+   "rank": 8,
+   "person": "michel-kunkeler",
+   "sail": "1578",
+   "name": "Michel Kunkeler",
+   "points": [
+    8.0,
+    9.0,
+    9.0,
+    9.0,
+    8.0,
+    8.0,
+    10.0,
+    10.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 67.0
+  },
+  {
+   "rank": 9,
+   "person": "tjibbe-warmerdam",
+   "sail": "48",
+   "name": "Tjibbe Warmerdam",
+   "points": [
+    6.0,
+    8.0,
+    6.0,
+    11.0,
+    null,
+    9.0,
+    8.0,
+    9.0,
+    5.0,
+    7.0
+   ],
+   "race_remarks": {
+    "5": "DNS"
+   },
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 69.0
+  },
+  {
+   "rank": 10,
+   "person": "hannah-van-der-sluijs",
+   "sail": "184",
+   "name": "Hannah Van Der Sluijs",
+   "points": [
+    11.0,
+    10.0,
+    8.0,
+    10.0,
+    9.0,
+    10.0,
+    9.0,
+    8.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "9": "DNF",
+    "10": "DNS"
+   },
+   "discarded": [
+    9
+   ],
+   "total": null,
+   "net": 87.0
+  },
+  {
+   "rank": 11,
+   "person": "bert-teunissen",
+   "sail": "531",
+   "name": "Bert Teunissen",
+   "points": [
+    9.0,
+    7.0,
+    null,
+    8.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "3": "DNF",
+    "5": "DNS",
+    "6": "DNS",
+    "7": "DNS",
+    "8": "DNS",
+    "9": "DNS",
+    "10": "DNS"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 96.0
+  }
+ ],
+ "detail": {}
+}

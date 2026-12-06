@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "id": "sneekweek-2025-windsurfer-lt-dames",
+ "event": {
+  "name": "Sneekweek 2025",
+  "scope": "nl",
+  "series": "Sneekweek",
+  "year": 2025,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": "women",
+  "class": "Windsurfer LT dames",
+  "class_label_published": "Windsurfer LT - Dames",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "discards": 1,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "windsurfer-lt-dames",
+  "url": "https://www.sneekweek.nl/uitslagen/2025/sneekweek/windsurfer-lt-dames",
+  "file": "archive/nl/2025/sneekweek-2025/bronnen/windsurfer-lt-dames.html",
+  "type": "web",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "7 riders; plaatsen oplopend vanaf 1 (gedeeld: 6); 9 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Uitslag Windsurfer LT - Dames, Sneekweek 2025 - Sneekweek', bijgewerkt op 2025-08-07 17:17 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marga-stalman",
+   "sail": "7",
+   "name": "Marga Stalman",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    null
+   ],
+   "race_remarks": {
+    "9": "OCS"
+   },
+   "discarded": [
+    9
+   ],
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "pascal-van-corbach",
+   "sail": "3826",
+   "name": "Pascale Van Corbach",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    2.0,
+    2.0,
+    3.0,
+    4.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 20.0
+  },
+  {
+   "rank": 3,
+   "person": "hannah-van-der-sluijs",
+   "sail": "184",
+   "name": "Hannah Van Der Sluijs",
+   "points": [
+    4.0,
+    null,
+    2.0,
+    3.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {
+    "2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 24.0
+  },
+  {
+   "rank": 4,
+   "person": "femke-stalman",
+   "sail": "48",
+   "name": "Femke Stalman",
+   "points": [
+    3.0,
+    null,
+    null,
+    4.0,
+    4.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {
+    "2": "DNF",
+    "3": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 27.0
+  },
+  {
+   "rank": 5,
+   "person": "giny-cnossen",
+   "sail": "1950",
+   "name": "Giny Cnossen",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "UFD",
+    "5": "UFD",
+    "6": "DNC",
+    "7": "RET"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 57.0
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "2892",
+   "name": "Margreet Elfring",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 64.0,
+   "counted": false
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "328",
+   "name": "Ingrid Van Overbeek",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 64.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

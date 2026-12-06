@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "id": "sneekweek-2022-windsurfer-lt-tot-85-kg-lb",
+ "event": {
+  "name": "Sneekweek 2022",
+  "scope": "nl",
+  "series": "Sneekweek",
+  "year": 2022,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer LT tot 85 kg, lb",
+  "class_label_published": "Windsurfer LT tot 85 Kg lb",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1"
+  ],
+  "discards": 0,
+  "scoring_system": "RRS 2021-2024 Appendix A - Lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "windsurfer-lt-tot-85-kg-lb",
+  "url": "https://www.sneekweek.nl/uitslagen/2022/sneekweek/windsurfer-lt-tot-85-kg-lb",
+  "file": "archive/nl/2022/sneekweek-2022/bronnen/windsurfer-lt-tot-85-kg-lb.html",
+  "type": "web",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "11 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 1 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Sneekweek | Alle wedstrijd uitslagen vanaf 2009', bijgewerkt op 2022-08-11 11:20 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "Teruggehaald uit Common Crawl (de pagina staat niet meer in deze vorm op sneekweek.nl).",
+  "Wat 'lb' betekent staat niet in de bron; het is een losse race naast de reguliere races van deze klasse in dezelfde Sneekweek."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marga-stalman",
+   "sail": "27",
+   "name": "Marga Stalman",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": "jan-reyer-van-de-griendt",
+   "sail": "1616",
+   "name": "Reyer van de Griendt",
+   "points": [
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 2.0
+  },
+  {
+   "rank": 3,
+   "person": "ron-hartog",
+   "sail": "752",
+   "name": "Ron Hartog",
+   "points": [
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 4,
+   "person": "hank-hendrikx",
+   "sail": "937",
+   "name": "Hank Hendrikx",
+   "points": [
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 5,
+   "person": "wieger-van-brug",
+   "sail": "1999",
+   "name": "Wieger van Brug",
+   "points": [
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 5.0
+  },
+  {
+   "rank": 6,
+   "person": "tjibbe-warmerdam",
+   "sail": "48",
+   "name": "Tjebbe Warmerdam",
+   "points": [
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 7,
+   "person": "kees-van-spronsen",
+   "sail": "208",
+   "name": "Kees Van Spronsen",
+   "points": [
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 8,
+   "person": "frans-wiersema",
+   "sail": "2",
+   "name": "Frans Wiersema",
+   "points": [
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 9,
+   "person": "hannah-van-der-sluijs",
+   "sail": "184",
+   "name": "Hannah van der Sluijs",
+   "points": [
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 9.0
+  },
+  {
+   "rank": 10,
+   "person": "bert-teunissen",
+   "sail": "531",
+   "name": "Bert Teunissen",
+   "points": [
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 10.0
+  },
+  {
+   "rank": 11,
+   "person": "michel-kunkeler",
+   "sail": "1578",
+   "name": "Michel Kunkeler",
+   "points": [
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 11.0
+  }
+ ],
+ "detail": {}
+}

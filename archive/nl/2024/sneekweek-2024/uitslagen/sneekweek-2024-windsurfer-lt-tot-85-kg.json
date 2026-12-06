@@ -1,0 +1,590 @@
+{
+ "schema_version": 1,
+ "id": "sneekweek-2024-windsurfer-lt-tot-85-kg",
+ "event": {
+  "name": "Sneekweek 2024",
+  "scope": "nl",
+  "series": "Sneekweek",
+  "year": 2024,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer LT tot 85 kg",
+  "class_label_published": "Windsurfer LT tot 85kg",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "discards": 1,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "windsurfer-lt-tot-85kg",
+  "url": "https://www.sneekweek.nl/uitslagen/2024/sneekweek/windsurfer-lt-tot-85kg",
+  "file": "archive/nl/2024/sneekweek-2024/bronnen/windsurfer-lt-tot-85kg.html",
+  "type": "web",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "22 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 9 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Uitslag Windsurfer LT tot 85kg, Sneekweek 2024 - Sneekweek', bijgewerkt op 2024-08-08 16:21 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "stephan-van-den-berg",
+   "sail": "1054",
+   "name": "Stephan Van Den Berg",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 10.0
+  },
+  {
+   "rank": 2,
+   "person": "peter-van-schie",
+   "sail": "92",
+   "name": "Peter Van Schie",
+   "points": [
+    3.0,
+    2.0,
+    1.0,
+    1.0,
+    3.0,
+    2.0,
+    6.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 20.0
+  },
+  {
+   "rank": 3,
+   "person": "sam-van-diepen",
+   "sail": "704",
+   "name": "Sam Van Diepen",
+   "points": [
+    2.0,
+    3.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    3.0,
+    8.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    8
+   ],
+   "total": null,
+   "net": 29.0
+  },
+  {
+   "rank": 4,
+   "person": "lennart-cnossen",
+   "sail": "611",
+   "name": "Lennart Cnossen",
+   "points": [
+    5.0,
+    6.0,
+    3.0,
+    3.0,
+    5.0,
+    3.0,
+    8.0,
+    5.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 37.0
+  },
+  {
+   "rank": 5,
+   "person": "jan-schombara",
+   "sail": "343",
+   "name": "Jan Schombara",
+   "points": [
+    6.0,
+    5.0,
+    6.0,
+    5.0,
+    2.0,
+    8.0,
+    7.0,
+    6.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 40.0
+  },
+  {
+   "rank": 6,
+   "person": "wieger-van-brug",
+   "sail": "1999",
+   "name": "Wieger Van Brug",
+   "points": [
+    4.0,
+    4.0,
+    9.0,
+    9.0,
+    6.0,
+    6.0,
+    5.0,
+    3.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 46.0
+  },
+  {
+   "rank": 7,
+   "person": "jan-reyer-van-de-griendt",
+   "sail": "1616",
+   "name": "Jan Reyer Van De Griendt",
+   "points": [
+    11.0,
+    7.0,
+    5.0,
+    6.0,
+    11.0,
+    5.0,
+    10.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 57.0
+  },
+  {
+   "rank": 8,
+   "person": "hertbert-weynand",
+   "sail": "97",
+   "name": "Herbert Weynand",
+   "points": [
+    7.0,
+    8.0,
+    10.0,
+    7.0,
+    7.0,
+    10.0,
+    4.0,
+    9.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 60.0
+  },
+  {
+   "rank": 9,
+   "person": "marga-stalman",
+   "sail": "27",
+   "name": "Marga Stalman",
+   "points": [
+    17.0,
+    13.0,
+    7.0,
+    8.0,
+    8.0,
+    7.0,
+    9.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 72.0
+  },
+  {
+   "rank": 10,
+   "person": "pascal-van-corbach",
+   "sail": "3826",
+   "name": "Pascale Van Corbach",
+   "points": [
+    8.0,
+    10.0,
+    8.0,
+    16.0,
+    9.0,
+    9.0,
+    11.0,
+    14.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 84.0
+  },
+  {
+   "rank": 11,
+   "person": "dick-vos",
+   "sail": "468",
+   "name": "Dick Vos",
+   "points": [
+    12.0,
+    9.0,
+    13.0,
+    14.0,
+    16.0,
+    12.0,
+    13.0,
+    11.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 98.0
+  },
+  {
+   "rank": 12,
+   "person": "henk-griffioen",
+   "sail": "378",
+   "name": "Henk Griffioen",
+   "points": [
+    13.0,
+    14.0,
+    11.0,
+    13.0,
+    10.0,
+    11.0,
+    14.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    9
+   ],
+   "total": null,
+   "net": 98.0
+  },
+  {
+   "rank": 13,
+   "person": "kees-tijsen",
+   "sail": "1451",
+   "name": "Kees Tijsen",
+   "points": [
+    9.0,
+    11.0,
+    12.0,
+    12.0,
+    14.0,
+    13.0,
+    18.0,
+    15.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 98.0
+  },
+  {
+   "rank": 14,
+   "person": "anita-jansen",
+   "sail": "1132",
+   "name": "Anita Jansen",
+   "points": [
+    10.0,
+    15.0,
+    14.0,
+    15.0,
+    12.0,
+    14.0,
+    12.0,
+    13.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 101.0
+  },
+  {
+   "rank": 15,
+   "person": "femke-kamerling",
+   "sail": "13",
+   "name": "Femke Kamerling",
+   "points": [
+    16.0,
+    16.0,
+    16.0,
+    11.0,
+    13.0,
+    18.0,
+    15.0,
+    17.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 117.0
+  },
+  {
+   "rank": 16,
+   "person": "fred-hastman",
+   "sail": "202",
+   "name": "Fred Hastman",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 120.0
+  },
+  {
+   "rank": 17,
+   "person": "daniel-timmer",
+   "sail": "67",
+   "name": "Daniël Timmer",
+   "points": [
+    15.0,
+    18.0,
+    19.0,
+    18.0,
+    17.0,
+    15.0,
+    17.0,
+    18.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 135.0
+  },
+  {
+   "rank": 18,
+   "person": "jelle-de-kruijk",
+   "sail": "1902",
+   "name": "Jelle De Kruijk",
+   "points": [
+    18.0,
+    19.0,
+    18.0,
+    17.0,
+    18.0,
+    16.0,
+    19.0,
+    19.0,
+    19.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 144.0
+  },
+  {
+   "rank": 19,
+   "person": "giny-cnossen",
+   "sail": "68",
+   "name": "Giny Cnossen",
+   "points": [
+    20.0,
+    12.0,
+    17.0,
+    19.0,
+    19.0,
+    17.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC"
+   },
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 150.0
+  },
+  {
+   "rank": 20,
+   "person": "ingrid-van-overbeek",
+   "sail": "328",
+   "name": "Ingrid Van Overbeek",
+   "points": [
+    19.0,
+    20.0,
+    null,
+    20.0,
+    20.0,
+    null,
+    16.0,
+    16.0,
+    18.0
+   ],
+   "race_remarks": {
+    "3": "DNC",
+    "6": "DNC"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 152.0
+  },
+  {
+   "rank": 21,
+   "person": "bert-teunissen",
+   "sail": "531",
+   "name": "Bert Teunissen",
+   "points": [
+    14.0,
+    17.0,
+    15.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 161.0
+  },
+  {
+   "rank": 22,
+   "person": "albert-meppelink",
+   "sail": "165",
+   "name": "Albert Meppelink",
+   "points": [
+    null,
+    null,
+    null,
+    10.0,
+    15.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 163.0
+  }
+ ],
+ "detail": {}
+}

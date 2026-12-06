@@ -51,18 +51,43 @@ EVENTS = {
 }
 
 
+SNEEK_NOTES = ["De Sneekweek is de jaarlijkse zeilweek op het Sneekermeer (organisatie: Koninklijke Watersport Sneek, KWS), in de eerste week van augustus. De precieze data staan niet in de bron; daarom zonder datum.",
+               "Uitslagpagina's per klasse op sneekweek.nl, gemaakt met ZW-Scoring (Gerhard Bouma). Er staan ook andere klassen van de Sneekweek op (zeilboten); alleen de windsurfklassen zijn opgenomen."]
+for _y, _files in {
+    2022: [("2022-Sneekweek-LT-tot85.html", "https://www.sneekweek.nl/uitslagen/2022/sneekweek/windsurfer-lt-tot-85-kg"),
+           ("commoncrawl/nl_sneekweek/sneekweek.nl_uitslagen_2022_sneekweek_windsurfer-lt-boven-85-kg.html", "https://www.sneekweek.nl/uitslagen/2022/sneekweek/windsurfer-lt-boven-85-kg"),
+           ("commoncrawl/nl_sneekweek/sneekweek.nl_uitslagen_2022_sneekweek_windsurfer-lt-tot-85-kg-lb.html", "https://www.sneekweek.nl/uitslagen/2022/sneekweek/windsurfer-lt-tot-85-kg-lb"),
+           ("commoncrawl/nl_sneekweek/sneekweek.nl_uitslagen_2022_sneekweek_windsurfer-lt-boven-85-kg-lb.html", "https://www.sneekweek.nl/uitslagen/2022/sneekweek/windsurfer-lt-boven-85-kg-lb")],
+    2023: [("2023-Sneekweek-LT-tot85.html", "https://www.sneekweek.nl/uitslagen/2023/sneekweek/windsurfer-lt-tot-85kg"),
+           ("2023-Sneekweek-LT-vanaf85.html", "https://www.sneekweek.nl/uitslagen/2023/sneekweek/windsurfer-lt-85kg"),
+           ("commoncrawl/nl_sneekweek/sneekweek.nl_uitslagen_2023_sneekweek_windfoil-iqfoil.html", "https://www.sneekweek.nl/uitslagen/2023/sneekweek/windfoil-iqfoil")],
+    2024: [("2024-Sneekweek-LT-tot85.html", "https://www.sneekweek.nl/uitslagen/2024/sneekweek/windsurfer-lt-tot-85kg"),
+           ("2024-Sneekweek-LT-vanaf85.html", "https://www.sneekweek.nl/uitslagen/2024/sneekweek/windsurfer-lt-vanaf-85kg")],
+    2025: [("2025-Sneekweek-LT-tot80.html", "https://www.sneekweek.nl/uitslagen/2025/sneekweek/windsurfer-lt-tot-80kg"),
+           ("2025-Sneekweek-LT-dames.html", "https://www.sneekweek.nl/uitslagen/2025/sneekweek/windsurfer-lt-dames")]}.items():
+    EVENTS[f"sneekweek-{_y}"] = dict(year=_y, name=f"Sneekweek {_y}", series="Sneekweek", discipline="course_race", date=None, date_end=None,
+                                     location="Sneekermeer, Sneek", organizer="Koninklijke Watersport Sneek (KWS)", files=_files, meta=[], notes=list(SNEEK_NOTES))
+
+
 def ev_dir(slug):
     return ROOT / "archive/nl" / str(EVENTS[slug]["year"]) / slug
 
 
+def in_inbox(fname):
+    """A file in web/ (plain name) or elsewhere in the research folder ('commoncrawl/nl_sneekweek/...')."""
+    return (WEB.parent / fname) if "/" in fname else WEB / fname
+
+
 def dest_of(slug, fname, url):
-    return ev_dir(slug) / "bronnen" / (Path(url).name if url else fname)
+    name = Path(url).name if url else Path(fname).name
+    if not Path(name).suffix: name += ".html"                     # web page without extension ('.../windsurfer-lt-tot-85-kg')
+    return ev_dir(slug) / "bronnen" / name
 
 
 def bron(slug, i=0):
     fname, url = EVENTS[slug]["files"][i]
     d = dest_of(slug, fname, url)
-    return d if d.exists() else WEB / fname
+    return d if d.exists() else in_inbox(fname)
 
 
 def doc(slug, rid, cls, cls_pub, equipment, entries, fmt, stype, method, checks, notes, gender=None, i=0, **extra):
@@ -313,14 +338,91 @@ def build_ijspegel_2026():
 P_METHOD_WRAPPED = ("pdfplumber: woordposities (tools/sailwave_pdftext.py, tables_wrapped; Sailwave-uitslag als pdf afgedrukt, cellen links uitgelijnd en over "
                     "meer regels): elk woord bij de kolom waarvan de kop erop of links ervan begint; een naam die over twee kolommen loopt in leesvolgorde samengevoegd")
 
-BUILDERS = [("nk-course-2003-0421", build_2003), ("gpa-2026", build_gpa_2026), ("ijspegel-trofee-2026", build_ijspegel_2026)]
+# ---------------------------------------------------------------- Sneekweek 2022-2025 (ZW-Scoring web pages)
+import import_dagen as D
+SNEEK_CLASSES = [(r"(?i)Windsurfer LT (tot|<) ?85 ?kg lb$", "windsurfer-lt-tot-85-kg-lb", "Windsurfer LT tot 85 kg, lb", "LT"),
+                 (r"(?i)Windsurfer LT (boven|vanaf|>) ?85 ?kg lb$", "windsurfer-lt-vanaf-85-kg-lb", "Windsurfer LT vanaf 85 kg, lb", "LT"),
+                 (r"(?i)Windsurfer LT (tot|<) ?85 ?kg$", "windsurfer-lt-tot-85-kg", "Windsurfer LT tot 85 kg", "LT"),
+                 (r"(?i)Windsurfer LT (boven|vanaf|>) ?85 ?kg$", "windsurfer-lt-vanaf-85-kg", "Windsurfer LT vanaf 85 kg", "LT"),
+                 (r"(?i)Windsurfer LT tot ?80 ?kg$", "windsurfer-lt-tot-80-kg", "Windsurfer LT tot 80 kg", "LT"),
+                 (r"(?i)Windsurfer LT - Dames$", "windsurfer-lt-dames", "Windsurfer LT dames", "LT"),
+                 (r"(?i)Windfoil.*iQ ?FOiL|iQFOiL", "iqfoil", "iQFOiL", "foil")]
+SNEEK_CELL = re.compile(r"^(\()?([^()]+?)(\))?$")
+
+
+def read_sneek(path):
+    from bs4 import BeautifulSoup
+    s = BeautifulSoup(open(path, "rb").read().decode("utf-8", errors="replace"), "html.parser")
+    title = s.title.get_text(strip=True)
+    m = re.match(r"^Uitslag (.+?), Sneekweek (\d{4}) - Sneekweek$", title)
+    if m: cls_pub = m[1]
+    else:                                                              # older page layout: the class name in the intro sentence
+        txt = s.get_text(" ", strip=True)
+        cls_pub = re.search(r"Alle uitslagen van de klasse (.+?) voor de wedstrijd Sneekweek\.", txt)[1]
+    upd = re.search(r"Bijgewerkt op: (\d\d)-(\d\d)-(\d{4}) (\d\d:\d\d)", s.get_text(" ", strip=True))
+    rrs = re.search(r"(RRS \d{4}-\d{4} Appendix A - Lage punten)", s.get_text(" ", strip=True))
+    rows = [[c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])] for tr in s.find("table").find_all("tr")]
+    hdr, data = rows[0], [r for r in rows[1:] if r and r[0].strip()]
+    assert hdr[:4] in (["Nr.", "Zeilnummer", "Naam", "Punten"], ["No", "Zeilno", "Naam", "Punten"]), hdr
+    races = hdr[4:]
+    assert races == [str(i) for i in range(1, len(races) + 1)], races
+    return dict(title=title, cls_pub=cls_pub, updated=f"{upd[3]}-{upd[2]}-{upd[1]} {upd[4]}" if upd else None, rrs=rrs[1] if rrs else None, races=races, data=data)
+
+
+def build_sneek(slug):
+    ev = EVENTS[slug]
+    out = []
+    for i, (fname, url) in enumerate(ev["files"]):
+        src = bron(slug, i)
+        d = read_sneek(src)
+        cls_re, cslug, cls, equip = next(c for c in SNEEK_CLASSES if re.search(c[0], d["cls_pub"]))
+        cells = {k: [r[4 + j].strip() for r in d["data"]] for j, k in enumerate(d["races"])}
+        dropped = [k for k in d["races"] if all(c == "-" for c in cells[k])]
+        races = [k for k in d["races"] if k not in dropped]
+        assert not any(c == "-" for k in races for c in cells[k]), f"{fname}: deels '-' in een race"
+        entries, cities, rows = [], 0, {}
+        for n, r in enumerate(d["data"], 1):
+            name = r[2]
+            if "," in name: name = name.split(",")[0].strip(); cities += 1
+            e = {"rank": int(r[0]), "person": None, "sail": r[1] or None, "name": clean(name)}
+            pts, rem, disc, zw = [], {}, [], {}
+            for j, k in enumerate(races):
+                c = r[4 + d["races"].index(k)]
+                m = SNEEK_CELL.match(c)
+                assert m and bool(m[1]) == bool(m[3]), (fname, c)
+                v = m[2].strip()
+                if m[1]: disc.append(j + 1)
+                if re.fullmatch(r"\d+(\.\d+)?", v): pts.append(float(v)); zw[k] = v
+                else: pts.append(None); rem[k] = v.upper(); zw[k] = v.lower()
+            e.update(points=pts, race_remarks=rem, discarded=disc, total=None, net=float(r[3].replace(",", ".")))
+            entries.append(e); rows[n] = {"cells": zw}
+        discards = max(len(e["discarded"]) for e in entries)
+        chk, rule, dev = D.dag_checks(entries, {"races": races, "rows": rows}, discards)
+        fmt = {"type": "fleet_racing", "races": races, "discards": discards,
+               "scoring_system": (f"{d['rrs']} (ZW-Scoring)" if d["rrs"] else "lage punten (ZW-Scoring)") + f"; codes volgens regel {rule[0]}: {rule[1]}",
+               "code_points_published": False, "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."}
+        notes = [f"Gepubliceerd als '{d['title']}'" + (f", bijgewerkt op {d['updated']}" if d["updated"] else "") + " (ZW-Scoring).",
+                 "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes."]
+        if "/" in fname: notes.append("Teruggehaald uit Common Crawl (de pagina staat niet meer in deze vorm op sneekweek.nl).")
+        if dropped: notes.append(f"Race {', '.join(dropped)} staat in de bron met '-' bij iedereen (niet gevaren) en is weggelaten.")
+        if cities: notes.append("Achter sommige namen staat een woonplaats ('..., Zaandam'); die is niet overgenomen.")
+        if cslug.endswith("-lb"): notes.append("Wat 'lb' betekent staat niet in de bron; het is een losse race naast de reguliere races van deze klasse in dezelfde Sneekweek.")
+        if dev: notes.append("Afwijking in de bron, niet gecorrigeerd: " + ", ".join(f"{x['rider']} ({x['published']:g} gepubliceerd, {x['recomputed']:g} herrekend)" for x in dev) + ".")
+        r_ = doc(slug, f"{slug}-{cslug}", cls, d["cls_pub"], equip, entries, fmt, "web",
+                 "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten", chk, notes,
+                 gender="women" if cslug.endswith("dames") else None, i=i)
+        if dev: r_["detail"]["deviations"] = dev; r_["_report"] = True
+        out.append(r_)
+    return out
+
+BUILDERS = [("nk-course-2003-0421", build_2003), ("gpa-2026", build_gpa_2026), ("ijspegel-trofee-2026", build_ijspegel_2026)] + [(f"sneekweek-{y}", (lambda y=y: build_sneek(f"sneekweek-{y}"))) for y in (2022, 2023, 2024, 2025)]
 
 
 def register_sources(dry, results):
     reg = A.load(); today = str(date.today()); moved = 0
     for slug, ev in EVENTS.items():
         for fname, url in ev["files"]:
-            f, dest = WEB / fname, dest_of(slug, fname, url)
+            f, dest = in_inbox(fname), dest_of(slug, fname, url)
             if f.is_file():
                 h = sha(f)
                 if dry: print(f"(dry-run) {rel(f)} -> {rel(dest)}"); continue

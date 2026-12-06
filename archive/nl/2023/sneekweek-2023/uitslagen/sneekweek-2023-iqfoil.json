@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "id": "sneekweek-2023-iqfoil",
+ "event": {
+  "name": "Sneekweek 2023",
+  "scope": "nl",
+  "series": "Sneekweek",
+  "year": 2023,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "iQFOiL",
+  "class_label_published": "Windfoil / iQFoil",
+  "equipment": "foil"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "5"
+  ],
+  "discards": 0,
+  "scoring_system": "RRS 2021-2024 Appendix A - Lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "windfoil-iqfoil",
+  "url": "https://www.sneekweek.nl/uitslagen/2023/sneekweek/windfoil-iqfoil",
+  "file": "archive/nl/2023/sneekweek-2023/bronnen/windfoil-iqfoil.html",
+  "type": "web",
+  "retrieved": "2026-12-06",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "8 riders; plaatsen oplopend vanaf 1 (gedeeld: 6); 4 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Sneekweek | Alle wedstrijd uitslagen vanaf 2009', bijgewerkt op 2023-08-09 10:57 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "Teruggehaald uit Common Crawl (de pagina staat niet meer in deze vorm op sneekweek.nl).",
+  "Race 4 staat in de bron met '-' bij iedereen (niet gevaren) en is weggelaten.",
+  "Achter sommige namen staat een woonplaats ('..., Zaandam'); die is niet overgenomen.",
+  "Telt niet mee: 3 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "freerk-blom",
+   "sail": "25",
+   "name": "Freerk Blom",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "kas-de-wolf",
+   "sail": "39",
+   "name": "Kas De Wolf",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    null
+   ],
+   "race_remarks": {
+    "5": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 3,
+   "person": "sjoerd-brandt",
+   "sail": "50",
+   "name": "Sjoerd Brandt",
+   "points": [
+    4.0,
+    4.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 4,
+   "person": "aart-jan-van-zadelhoff",
+   "sail": "416",
+   "name": "Aart-Jan van Zadelhoff",
+   "points": [
+    3.0,
+    3.0,
+    null,
+    2.0
+   ],
+   "race_remarks": {
+    "3": "RET"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 5,
+   "person": "lotte-van-den-toorn",
+   "sail": "101",
+   "name": "Lotte van den Toorn",
+   "points": [
+    null,
+    null,
+    null,
+    4.0
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 31.0
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "199",
+   "name": "Vincent Jansen",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "5": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 36.0,
+   "counted": false
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "538",
+   "name": "Pieter Eliens",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "5": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 36.0,
+   "counted": false
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "7777",
+   "name": "Haldun Atar",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "5": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 36.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

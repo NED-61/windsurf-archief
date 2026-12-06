@@ -513,6 +513,10 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2022 | Dames | elimination | 6 | Femke van der Veen | complete | gecontroleerd | archive/nl/2022/nk-slalom-2022/uitslagen/nk-2022-slalom-dames.json |
 | NK Slalom 2022 | Heren | elimination | 21 | Jordy Vonk | complete | gecontroleerd | archive/nl/2022/nk-slalom-2022/uitslagen/nk-2022-slalom-heren.json |
 | NK Slalom 2022 | Jeugd | elimination | 30 | Max Baaijen | complete | gecontroleerd | archive/nl/2022/nk-slalom-2022/uitslagen/nk-2022-slalom-jeugd.json |
+| Sneekweek 2022 | Windsurfer LT tot 85 kg | fleet_racing | 11 | Ron Hartog | complete | gecontroleerd | archive/nl/2022/sneekweek-2022/uitslagen/sneekweek-2022-windsurfer-lt-tot-85-kg.json |
+| Sneekweek 2022 | Windsurfer LT tot 85 kg, lb | fleet_racing | 11 | Marga Stalman | complete | gecontroleerd | archive/nl/2022/sneekweek-2022/uitslagen/sneekweek-2022-windsurfer-lt-tot-85-kg-lb.json |
+| Sneekweek 2022 | Windsurfer LT vanaf 85 kg | fleet_racing | 11 | Harold Elfring | complete | gecontroleerd | archive/nl/2022/sneekweek-2022/uitslagen/sneekweek-2022-windsurfer-lt-vanaf-85-kg.json |
+| Sneekweek 2022 | Windsurfer LT vanaf 85 kg, lb | fleet_racing | 11 | Harold Elfring | complete | gecontroleerd | archive/nl/2022/sneekweek-2022/uitslagen/sneekweek-2022-windsurfer-lt-vanaf-85-kg-lb.json |
 
 ## nl / 2023
 
@@ -537,6 +541,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2023 | Heren | elimination | 32 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-heren.json |
 | NK Slalom 2023 | Heren jeugd | elimination | 25 | Sem Stroosma | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-heren-jeugd.json |
 | Ronde om Texel 2023 | Windsurf | long_distance | 35 | Max Castelein | complete | gecontroleerd | archive/nl/2023/ronde-om-texel-2023/uitslagen/ronde-om-texel-2023-long-distance-windsurf.json |
+| Sneekweek 2023 | Windsurfer LT tot 85 kg | fleet_racing | 19 | Stephan Van Den Berg | complete | gecontroleerd | archive/nl/2023/sneekweek-2023/uitslagen/sneekweek-2023-windsurfer-lt-tot-85-kg.json |
+| Sneekweek 2023 | Windsurfer LT vanaf 85 kg | fleet_racing | 19 | Albert Meppelink | complete | gecontroleerd | archive/nl/2023/sneekweek-2023/uitslagen/sneekweek-2023-windsurfer-lt-vanaf-85-kg.json |
+| Sneekweek 2023 | iQFOiL | fleet_racing | 8 | Freerk Blom | complete | gecontroleerd | archive/nl/2023/sneekweek-2023/uitslagen/sneekweek-2023-iqfoil.json |
 | Stonedam Foil Cup 2023 | Junior | fleet_racing | 15 | Peyton Dits | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-junior.json |
 | Stonedam Foil Cup 2023 | Marathon | fleet_racing | 31 | Kas de Wolf | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-marathon.json |
 | Stonedam Foil Cup 2023 | Senior | fleet_racing | 16 | Max Baaijen | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-senior.json |
@@ -585,6 +592,8 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Open NK Windsurfer LT 2024 | Medium | fleet_racing | 15 | Stephan van der Berg | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-medium.json |
 | Open NK Windsurfer LT 2024 | Overall | fleet_racing | 45 | Stephan van der Berg | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-overall.json |
 | Ronde om Texel 2024 | Windsurf | long_distance | 30 | Max Baaijen | complete | gecontroleerd | archive/nl/2024/ronde-om-texel-2024/uitslagen/ronde-om-texel-2024-long-distance-windsurf.json |
+| Sneekweek 2024 | Windsurfer LT tot 85 kg | fleet_racing | 22 | Stephan Van Den Berg | complete | gecontroleerd | archive/nl/2024/sneekweek-2024/uitslagen/sneekweek-2024-windsurfer-lt-tot-85-kg.json |
+| Sneekweek 2024 | Windsurfer LT vanaf 85 kg | fleet_racing | 9 | Marco Ootes | complete | gecontroleerd | archive/nl/2024/sneekweek-2024/uitslagen/sneekweek-2024-windsurfer-lt-vanaf-85-kg.json |
 | Stonedam Foil Cup 2024 | Dames | fleet_racing | 4 | Zara Rozeboom | complete | gecontroleerd | archive/nl/2024/stonedam-foil-cup-2024/uitslagen/stonedam-foil-cup-2024-foil-dames.json |
 | Stonedam Foil Cup 2024 | Heren | fleet_racing | 17 | Skip Brüll | complete | gecontroleerd | archive/nl/2024/stonedam-foil-cup-2024/uitslagen/stonedam-foil-cup-2024-foil-heren.json |
 | Stonedam Foil Cup 2024 | Jeugd | fleet_racing | 13 | Joep Havik | complete | gecontroleerd | archive/nl/2024/stonedam-foil-cup-2024/uitslagen/stonedam-foil-cup-2024-foil-jeugd.json |
@@ -660,6 +669,8 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NVW Cup 2025, Brouwersdam | Zo Groep 4 - Profleet Foil 2 | fleet_racing | 10 | Tim Janssen | complete | gecontroleerd | archive/nl/2025/nvw-cup-2025-0913/uitslagen/nvw-cup-2025-0913-slalom-zo-groep-4-profleet-foil-2.json |
 | NVW Cup 2025, Brouwersdam | Zo Groep 5 - Profleet Foil 2 | fleet_racing | 10 | Matthijs Pos | complete | gecontroleerd | archive/nl/2025/nvw-cup-2025-0913/uitslagen/nvw-cup-2025-0913-slalom-zo-groep-5-profleet-foil-2.json |
 | Ronde om Texel 2025 | Windsurf | long_distance | 26 | Merlijn Boswijk | complete | gecontroleerd | archive/nl/2025/ronde-om-texel-2025/uitslagen/ronde-om-texel-2025-long-distance-windsurf.json |
+| Sneekweek 2025 | Windsurfer LT dames | fleet_racing | 7 | Marga Stalman | complete | gecontroleerd | archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-dames.json |
+| Sneekweek 2025 | Windsurfer LT tot 80 kg | fleet_racing | 15 | Stephan Van Den Berg | complete | gecontroleerd | archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-tot-80-kg.json |
 | Stonedam Foil Cup 2025 | Heren & Dames 20+ | fleet_racing | 18 | Max Baaijen | complete | gecontroleerd | archive/nl/2025/stonedam-foil-cup-2025/uitslagen/stonedam-foil-cup-2025-foil-heren-dames-20plus.json |
 | Stonedam Foil Cup 2025 | Jeugd U20 | fleet_racing | 14 | Matt de Jong | complete | gecontroleerd | archive/nl/2025/stonedam-foil-cup-2025/uitslagen/stonedam-foil-cup-2025-foil-jeugd-u20.json |
 | WSH Windsurf Weekend 2025 | Division 2, Cat A | fleet_racing | 10 | Lennart CNOSSEN | complete | gecontroleerd | archive/nl/2025/wsh-windsurf-weekend-2025/uitslagen/wsh-windsurf-weekend-2025-course-division-2-cat-a.json |
@@ -1256,4 +1267,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1062 bron(nen), 434 verwerkt._
+_Registry: 1073 bron(nen), 445 verwerkt._
