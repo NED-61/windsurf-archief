@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2021-long-distance-rookies",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2021",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2021,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2021-10-03",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Rookies (geen wedstrijdervaring)",
+  "class_label_published": "Rookies, geen wedstrijdervaring",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "rondes aflopend, daarna finishtijd (één overall-lijst over alle klassen; massastart)",
+  "time_basis": "gepubliceerde 'Finish time' vanaf de massastart; bij één ronde kennelijk de tijd van die ene doorkomst (er staan tijden onder de 2,5 uur). Webscorer toont alleen een tijd als de rider evenveel rondes heeft als de eerste van die lijst, anders '-1 lap'; daarom heeft niet elke rider met één ronde een tijd (wel als hij of zij in een kleinere lijst van de pdf vooraan staat).",
+  "rank_basis": "afgeleid: plaats binnen de klasse volgens de volgorde van de gepubliceerde overall-lijst; de overall-plaats staat in overall_rank"
+ },
+ "source": {
+  "name": "Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+  "url": "https://www.wsca.nl/wp-content/uploads/2021/10/Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+  "file": "local-only/nl/2021/gpa-2021/bronnen/Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels van de Webscorer-pdf (Place Bib Racer name Category Age Gender Finish time Laps)",
+  "metadata_sources": [
+   {
+    "name": "WSCA: Notice of Race, online skippersmeeting Grote Prijs van Aalsmeer (2021)",
+    "url": "https://www.wsca.nl/wp-content/uploads/2021/10/20210925-GPA-NOR-vert-skippersmeeting-v1.pdf",
+    "used_for": "datum (3 oktober 2021), klassen, massastart, race van 2,5 uur plus de ronde afmaken, meeste rondes tellen, bij gelijk aantal de finishtijd; Rookies en jeugd op een eigen (gele) baan. Uit Common Crawl (CC-MAIN-2022-33)."
+   }
+  ],
+  "verified": "1 riders (1 met een plaats, 0 DNF); volgorde zoals in de overall-lijst: rondes aflopend; elke tijd staat in alle lijsten van de pdf gelijk; geen dubbele namen; volgorde gelijk aan de gepubliceerde lijsten per geslacht ('Male - Rookies, geen wedstrijdervaring')"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Klasse 'Rookies, geen wedstrijdervaring' in de Webscorer-uitslag (pdf). Klasseplaats afgeleid uit de overall-lijst; de overall-plaats staat in overall_rank.",
+  "In time de finishtijd zoals gepubliceerd (in welke lijst van de pdf dan ook); waar de bron alleen '-1 lap' geeft staat in time null en de gepubliceerde tekst in finish_published.",
+  "Startnummer in bib; geen zeilnummers gepubliceerd. Geslacht zoals gepubliceerd (M/F). De leeftijd uit de bron is niet overgenomen."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "mark-vink",
+   "sail": null,
+   "bib": "68",
+   "name": "Mark Vink",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": 1,
+   "time": "2:27:24",
+   "remark": null,
+   "overall_rank": 49,
+   "gender": "male"
+  }
+ ],
+ "detail": {}
+}

@@ -69,6 +69,19 @@ for _y, _files in {
                                      location="Sneekermeer, Sneek", organizer="Koninklijke Watersport Sneek (KWS)", files=_files, meta=[], notes=list(SNEEK_NOTES))
 
 
+EVENTS["gpa-2021"] = dict(year=2021, name="Grote Prijs van Aalsmeer 2021", short_name="GPA 2021", series="Grote Prijs van Aalsmeer", discipline="long_distance",
+    date="2021-10-03", date_end=None, location="Westeinderplassen, Aalsmeer", organizer="Wind Surf Club Aalsmeer (WSCA)", participants_reported=73,
+    private="origineel met de leeftijd van elke rider (ook minderjarigen): niet in git, leeftijd niet overgenomen",
+    files=[("commoncrawl/nl_wsca/wsca.nl_wp-content_uploads_2021_10_Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+            "https://www.wsca.nl/wp-content/uploads/2021/10/Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf")],
+    meta=[{"name": "WSCA: Notice of Race, online skippersmeeting Grote Prijs van Aalsmeer (2021)", "url": "https://www.wsca.nl/wp-content/uploads/2021/10/20210925-GPA-NOR-vert-skippersmeeting-v1.pdf",
+           "used_for": "datum (3 oktober 2021), klassen, massastart, race van 2,5 uur plus de ronde afmaken, meeste rondes tellen, bij gelijk aantal de finishtijd; Rookies en jeugd op een eigen (gele) baan. Uit Common Crawl (CC-MAIN-2022-33)."}],
+    notes=["GPA = Grote Prijs van Aalsmeer, jaarlijks georganiseerd door Wind Surf Club Aalsmeer.",
+           "Bron: de Webscorer-uitslag 'Final results' van zondag 3 oktober 2021 (bijgewerkt 16:44), als pdf op wsca.nl gezet en teruggehaald uit Common Crawl. Eén overall-lijst over alle klassen (73 racers) en lijsten per geslacht en klasse; de klasse-uitslagen zijn afgeleid uit de overall-lijst.",
+           "De klasse Wingfoil (7 racers) is niet opgenomen: wingen is geen windsurfen (zelfde keuze als bij de andere GPA's). Hun overall-plaatsen ontbreken daardoor in overall_rank.",
+           "De pdf bevat per rider de leeftijd (kolom Age, ook van minderjarigen); die is niet overgenomen en de pdf staat daarom in local-only/, niet in git."])
+
+
 def ev_dir(slug):
     return ROOT / "archive/nl" / str(EVENTS[slug]["year"]) / slug
 
@@ -81,7 +94,8 @@ def in_inbox(fname):
 def dest_of(slug, fname, url):
     name = Path(url).name if url else Path(fname).name
     if not Path(name).suffix: name += ".html"                     # web page without extension ('.../windsurfer-lt-tot-85-kg')
-    return ev_dir(slug) / "bronnen" / name
+    base = ROOT / "local-only/nl" / str(EVENTS[slug]["year"]) / slug if EVENTS[slug].get("private") else ev_dir(slug)
+    return base / "bronnen" / name
 
 
 def bron(slug, i=0):
@@ -415,7 +429,76 @@ def build_sneek(slug):
         out.append(r_)
     return out
 
-BUILDERS = [("nk-course-2003-0421", build_2003), ("gpa-2026", build_gpa_2026), ("ijspegel-trofee-2026", build_ijspegel_2026)] + [(f"sneekweek-{y}", (lambda y=y: build_sneek(f"sneekweek-{y}"))) for y in (2022, 2023, 2024, 2025)]
+# ---------------------------------------------------------------- Grote Prijs van Aalsmeer 2021 (Webscorer pdf)
+GPA21_CATS = {"RSX / Raceboard 7,8 + 9,5": ("rsx-raceboard", "RS:X / Raceboard 7,8 + 9,5 m²", None), "IQ Foil": ("iq-foil", "IQ Foil", "foil"),
+              "Foil": ("foil", "Foil", "foil"), "Windsurfer LT/ KONA ONE": ("windsurfer-lt-kona-one", "Windsurfer LT / Kona One", "LT"),
+              "Semi Open max. 9,5 / Formula": ("semi-open-formula", "Semi open tot max 9,5 m² / Formula", None),
+              "BIC Techno – xx t/m 16 jaar": ("bic-techno-t-m-16", "BIC Techno t/m 16 jaar", "techno"),
+              "Rookies, geen wedstrijdervaring": ("rookies", "Rookies (geen wedstrijdervaring)", None), "Wingfoil": (None, None, None)}
+GPA21_ROW_NOCAT = re.compile(r"^(\d+|-) (\d+) (.+?)(?: (\d+))? ([MF]) (\d+:\d\d:\d\d|-\d+ laps?|DNF) (\d+)$")
+GPA21_ROW = re.compile(r"^(\d+|-) (\d+) (.+?) (" + "|".join(re.escape(c) for c in sorted(GPA21_CATS, key=len, reverse=True)) + r")(?: (\d+))? ([MF]) (\d+:\d\d:\d\d|-\d+ laps?|DNF) (\d+)$")
+
+
+def build_gpa_2021():
+    slug = "gpa-2021"
+    src = bron(slug)
+    with pdfplumber.open(src) as pdf:
+        lines = [ln for pg in pdf.pages for ln in (pg.extract_text() or "").splitlines()]
+    blocks, cur = [], None
+    for ln in lines:
+        if ln in ("Overall",) or re.match(r"^(Female|Male) - ", ln):
+            cur = {"head": ln, "rows": []}; blocks.append(cur); continue
+        m = GPA21_ROW.match(ln)
+        if m and cur is not None:
+            cur["rows"].append(dict(place=None if m[1] == "-" else int(m[1]), bib=m[2], name=m[3], cat=m[4], gender=m[6], fin=m[7], laps=int(m[8]))); continue
+        m = GPA21_ROW_NOCAT.match(ln)                                  # a row whose class wrapped onto the line above (inside a class list)
+        if m and cur is not None and " - " in cur["head"]:
+            cur["rows"].append(dict(place=None if m[1] == "-" else int(m[1]), bib=m[2], name=m[3], cat=cur["head"].split(" - ", 1)[1], gender=m[5], fin=m[6], laps=int(m[7])))
+    overall = blocks[0]["rows"]
+    assert blocks[0]["head"] == "Overall" and len(overall) == 73, (blocks[0]["head"], len(overall))
+    placed = [r["place"] for r in overall if r["place"]]
+    assert placed == list(range(1, len(placed) + 1))
+    times = {}                                                       # a finish time shown for the rider in any list (Webscorer shows '-1 lap' when the list leader did more laps)
+    for b in blocks:
+        for r in b["rows"]:
+            if re.fullmatch(r"\d+:\d\d:\d\d", r["fin"]): times.setdefault(r["bib"], set()).add(r["fin"])
+    assert all(len(v) == 1 for v in times.values()), "verschillende tijden voor één rider"
+    laps_ok = all(a["laps"] >= b["laps"] for a, b in zip([r for r in overall if r["place"]], [r for r in overall if r["place"]][1:]))
+    out = []
+    for cat, (cslug, label, equip) in GPA21_CATS.items():
+        if cslug is None: continue
+        rows = [r for r in overall if r["cat"] == cat]
+        entries, k = [], 0
+        for r in rows:
+            fin = r["fin"] if re.fullmatch(r"\d+:\d\d:\d\d", r["fin"]) else None
+            t = next(iter(times.get(r["bib"], [None])))
+            if r["place"]: k += 1
+            e = {"rank": k if r["place"] else None, "person": None, "sail": None, "bib": r["bib"], "name": r["name"], "division": None, "total": None, "net": None,
+                 "laps": r["laps"], "time": t, "remark": None if r["place"] else r["fin"], "overall_rank": r["place"], "gender": "male" if r["gender"] == "M" else "female"}
+            if r["place"] and not t: e["finish_published"] = r["fin"]
+            entries.append(e)
+        chk = [f"{len(entries)} riders ({sum(1 for e in entries if e['rank'])} met een plaats, {sum(1 for e in entries if not e['rank'])} DNF)",
+               "volgorde zoals in de overall-lijst: rondes aflopend" + ("" if laps_ok else " AFWIJKING"),
+               "elke tijd staat in alle lijsten van de pdf gelijk",
+               "geen dubbele namen" if len({e["name"].lower() for e in entries}) == len(entries) else "DUBBELE NAMEN"]
+        sub = [b for b in blocks[1:] if b["head"].endswith(" - " + cat)]
+        for b in sub:                                                 # the published per-gender class list must follow the same order
+            mine = [e["bib"] for e in entries if e["gender"] == ("male" if b["head"].startswith("Male") else "female")]
+            if [r["bib"] for r in b["rows"]] != mine: chk.append(f"AFWIJKING: volgorde in '{b['head']}' wijkt af van de overall-lijst")
+        if sub: chk.append("volgorde gelijk aan de gepubliceerde lijsten per geslacht ('" + "', '".join(b["head"] for b in sub) + "')")
+        fmt = {"type": "long_distance", "ranking": "rondes aflopend, daarna finishtijd (één overall-lijst over alle klassen; massastart)",
+               "time_basis": "gepubliceerde 'Finish time' vanaf de massastart; bij één ronde kennelijk de tijd van die ene doorkomst (er staan tijden onder de 2,5 uur). Webscorer toont alleen een tijd als de rider evenveel rondes heeft als de eerste van die lijst, anders '-1 lap'; daarom heeft niet elke rider met één ronde een tijd (wel als hij of zij in een kleinere lijst van de pdf vooraan staat).",
+               "rank_basis": "afgeleid: plaats binnen de klasse volgens de volgorde van de gepubliceerde overall-lijst; de overall-plaats staat in overall_rank"}
+        notes = [f"Klasse '{cat}' in de Webscorer-uitslag (pdf). Klasseplaats afgeleid uit de overall-lijst; de overall-plaats staat in overall_rank.",
+                 "In time de finishtijd zoals gepubliceerd (in welke lijst van de pdf dan ook); waar de bron alleen '-1 lap' geeft staat in time null en de gepubliceerde tekst in finish_published.",
+                 "Startnummer in bib; geen zeilnummers gepubliceerd. Geslacht zoals gepubliceerd (M/F). De leeftijd uit de bron is niet overgenomen."]
+        if any(e["remark"] for e in entries): notes.append("DNF (0 rondes) zonder plaats.")
+        if any(len(e["name"].split()) == 1 for e in entries): notes.append("Eén rider staat in de bron alleen met een voornaam ('" + "', '".join(e["name"] for e in entries if len(e["name"].split()) == 1) + "').")
+        out.append(doc(slug, f"gpa-2021-long-distance-{cslug}", label, cat, equip, entries, fmt, "pdf",
+                       "pdfplumber: tekstregels van de Webscorer-pdf (Place Bib Racer name Category Age Gender Finish time Laps)", chk, notes))
+    return out
+
+BUILDERS = [("nk-course-2003-0421", build_2003), ("gpa-2026", build_gpa_2026), ("ijspegel-trofee-2026", build_ijspegel_2026), ("gpa-2021", build_gpa_2021)] + [(f"sneekweek-{y}", (lambda y=y: build_sneek(f"sneekweek-{y}"))) for y in (2022, 2023, 2024, 2025)]
 
 
 def register_sources(dry, results):
@@ -425,7 +508,7 @@ def register_sources(dry, results):
             f, dest = in_inbox(fname), dest_of(slug, fname, url)
             if f.is_file():
                 h = sha(f)
-                if dry: print(f"(dry-run) {rel(f)} -> {rel(dest)}"); continue
+                if dry: print(f"(dry-run) {rel(f)} -> {rel(dest)}" + (" (niet in git)" if ev.get("private") else "")); continue
                 if dest.exists():
                     if sha(dest) != h: sys.exit(f"{rel(dest)} bestaat al met andere inhoud")
                 else:
@@ -439,7 +522,7 @@ def register_sources(dry, results):
             if it is None:
                 it = {"ref": rel(f), "received": RECEIVED}; reg["items"].append(it)
             it.update({"type": dest.suffix.lstrip(".") or "web", "status": "verwerkt", "updated": today, "scope": "nl", "channel": "los", "kind": "uitslag", "sha256": h,
-                       "archived": rel(dest), "url": url, "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py",
+                       "archived": rel(dest), "url": url, "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py" + (f"; {ev['private']}" if ev.get("private") else ""),
                        "outputs": sorted(f"{rel(ev_dir(slug))}/uitslagen/{r['id']}.json" for r in results if r["_slug"] == slug)})
     if not dry: A.save(reg)
     return moved
@@ -452,7 +535,8 @@ def event_doc(slug, rs):
     notes = ["Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md)."] + ev["notes"]
     return {**old, "event_slug": slug, "scope": "nl", "name": ev["name"], "series": ev["series"], "year": ev["year"], "stop_number": ev.get("stop_number"), "stops_known": None,
             "date": ev["date"], "date_end": ev["date_end"], "location": ev["location"], "discipline": ev["discipline"], "classes": [r["id"] for r in rs],
-            "metadata_sources": ev["meta"], "notes": notes, "organizer": ev["organizer"], **({"short_name": ev["short_name"]} if ev.get("short_name") else {})}
+            "metadata_sources": ev["meta"], "notes": notes, "organizer": ev["organizer"], **({"short_name": ev["short_name"]} if ev.get("short_name") else {}),
+            **({"participants_reported": ev["participants_reported"]} if ev.get("participants_reported") else {})}
 
 
 def main():

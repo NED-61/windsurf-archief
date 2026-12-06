@@ -1,0 +1,39 @@
+{
+ "event_slug": "gpa-2021",
+ "scope": "nl",
+ "name": "Grote Prijs van Aalsmeer 2021",
+ "series": "Grote Prijs van Aalsmeer",
+ "year": 2021,
+ "stop_number": null,
+ "stops_known": null,
+ "date": "2021-10-03",
+ "date_end": null,
+ "location": "Westeinderplassen, Aalsmeer",
+ "discipline": "long_distance",
+ "classes": [
+  "gpa-2021-long-distance-rsx-raceboard",
+  "gpa-2021-long-distance-iq-foil",
+  "gpa-2021-long-distance-foil",
+  "gpa-2021-long-distance-windsurfer-lt-kona-one",
+  "gpa-2021-long-distance-semi-open-formula",
+  "gpa-2021-long-distance-bic-techno-t-m-16",
+  "gpa-2021-long-distance-rookies"
+ ],
+ "metadata_sources": [
+  {
+   "name": "WSCA: Notice of Race, online skippersmeeting Grote Prijs van Aalsmeer (2021)",
+   "url": "https://www.wsca.nl/wp-content/uploads/2021/10/20210925-GPA-NOR-vert-skippersmeeting-v1.pdf",
+   "used_for": "datum (3 oktober 2021), klassen, massastart, race van 2,5 uur plus de ronde afmaken, meeste rondes tellen, bij gelijk aantal de finishtijd; Rookies en jeugd op een eigen (gele) baan. Uit Common Crawl (CC-MAIN-2022-33)."
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "GPA = Grote Prijs van Aalsmeer, jaarlijks georganiseerd door Wind Surf Club Aalsmeer.",
+  "Bron: de Webscorer-uitslag 'Final results' van zondag 3 oktober 2021 (bijgewerkt 16:44), als pdf op wsca.nl gezet en teruggehaald uit Common Crawl. Eén overall-lijst over alle klassen (73 racers) en lijsten per geslacht en klasse; de klasse-uitslagen zijn afgeleid uit de overall-lijst.",
+  "De klasse Wingfoil (7 racers) is niet opgenomen: wingen is geen windsurfen (zelfde keuze als bij de andere GPA's). Hun overall-plaatsen ontbreken daardoor in overall_rank.",
+  "De pdf bevat per rider de leeftijd (kolom Age, ook van minderjarigen); die is niet overgenomen en de pdf staat daarom in local-only/, niet in git."
+ ],
+ "organizer": "Wind Surf Club Aalsmeer (WSCA)",
+ "short_name": "GPA 2021",
+ "participants_reported": 73
+}

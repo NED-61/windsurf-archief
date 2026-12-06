@@ -490,6 +490,13 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Grote Prijs van Aalsmeer 2021 | BIC Techno t/m 16 jaar | long_distance | 3 | Leverne Van Wanum | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-bic-techno-t-m-16.json |
+| Grote Prijs van Aalsmeer 2021 | Foil | long_distance | 15 | Max Baaijen | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-foil.json |
+| Grote Prijs van Aalsmeer 2021 | IQ Foil | long_distance | 17 | Skip Brull | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-iq-foil.json |
+| Grote Prijs van Aalsmeer 2021 | RS:X / Raceboard 7,8 + 9,5 m² | long_distance | 22 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-rsx-raceboard.json |
+| Grote Prijs van Aalsmeer 2021 | Rookies (geen wedstrijdervaring) | long_distance | 1 | Mark Vink | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-rookies.json |
+| Grote Prijs van Aalsmeer 2021 | Semi open tot max 9,5 m² / Formula | long_distance | 3 | Noortje Braam | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-semi-open-formula.json |
+| Grote Prijs van Aalsmeer 2021 | Windsurfer LT / Kona One | long_distance | 5 | Sandy | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-windsurfer-lt-kona-one.json |
 | NK Slalom 2021 | Dames | elimination | 10 | Femke van der Veen | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-dames.json |
 | NK Slalom 2021 | Heren | elimination | 15 | Jordy Vonk | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-heren.json |
 | NK Slalom 2021 | Jeugd | elimination | 27 | Kas de Wolf | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-jeugd.json |
@@ -1267,4 +1274,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1073 bron(nen), 445 verwerkt._
+_Registry: 1074 bron(nen), 446 verwerkt._

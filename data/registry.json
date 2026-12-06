@@ -15808,6 +15808,29 @@
     "archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-dames.json",
     "archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-tot-80-kg.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/nl_wsca/wsca.nl_wp-content_uploads_2021_10_Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "b56195fd300e8e040a0b62b415ee55b8e7058bb3d12ea1d1d8d78aff01ef9637",
+   "archived": "local-only/nl/2021/gpa-2021/bronnen/Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+   "url": "https://www.wsca.nl/wp-content/uploads/2021/10/Grote-Prijs-van-Aalsmeer-2021-Resources.ws_.RaceResults-Webscorer.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py; origineel met de leeftijd van elke rider (ook minderjarigen): niet in git, leeftijd niet overgenomen",
+   "outputs": [
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-bic-techno-t-m-16.json",
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-foil.json",
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-iq-foil.json",
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-rookies.json",
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-rsx-raceboard.json",
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-semi-open-formula.json",
+    "archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-windsurfer-lt-kona-one.json"
+   ]
   }
  ]
 }
