@@ -117,7 +117,7 @@ def load():
         if l["stop"] not in results or l["season"] not in results: continue
         sev, dev = events[results[l["stop"]]["_event"]], events[results[l["season"]]["_event"]]
         v = list(l["races"].values())
-        l = {**l, "_span": v[0] if len(v) == 1 else f"{v[0]}-{v[-1]}", "_stop_ev": sev, "_season_ev": dev,
+        l = {**l, "_span": v[0] if len(v) == 1 else f"{v[0]}-{v[-1]}", "_stop_ev": sev, "_season_ev": dev, "_stop_r": results[l["stop"]], "_season_r": results[l["season"]],
              "_label": " ".join(x for x in (sev["location"], f"{int(sev['date'][8:])}-{int(sev['date'][5:7])}" if sev["date"] else "") if x) or sev["name"]}
         results[l["stop"]]["_season_link"] = l
         results[l["season"]].setdefault("_stop_links", []).append(l)
@@ -682,20 +682,27 @@ def source_html(r, ev):
     return "<p class='src'>Bron: " + "; ".join(dict.fromkeys(items)) + "</p>" if items else ""
 
 
-def seizoen_html(r, pre=""):
-    """Verwijzing tussen een wedstrijddag en het seizoensklassement waar die dag in zit (data/seizoen_dagen.json)."""
+def named(ev, r):
+    """Naam van de wedstrijd, met de klasse erachter als de wedstrijd meer dan één klasse heeft ('NK Course 2018, Raceboard')."""
+    return ev["name"] + (f", {class_label(r)}" if sum(1 for x in ev["results"] if not extra_ranking(x)) > 1 else "")
+
+
+def seizoen_html(r, pre="", cls=False):
+    """Verwijzing tussen een wedstrijddag en het seizoensklassement waar die dag in zit (data/seizoen_dagen.json). Met cls (wedstrijdpagina met
+    meerdere klassen) staat de klasse van deze uitslag ervoor, zodat te zien is welke zin bij welke klasse hoort."""
     out = ""
+    lead = f"<strong>{esc(class_label(r))}</strong>: " if cls else ""
     l = r.get("_season_link")
     if l:
         verschil = f" In {len(l['known_differences'])} racecellen wijken de twee bronnen af (zie de toelichting onderaan)." if l.get("known_differences") else ""
-        out += (f"<p class='sibs'>Deze wedstrijddag telt mee voor het seizoensklassement <a href=\"{pre}{esc(l['season'])}.html\">{esc(l['_season_ev']['name'])}</a>: "
+        out += (f"<p class='sibs'>{lead}Deze wedstrijddag telt mee voor het seizoensklassement <a href=\"{pre}{esc(l['season'])}.html\">{esc(named(l['_season_ev'], l['_season_r']))}</a>: "
                 f"races {esc(l['_span'])} van dat klassement.{verschil}</p>")
     ls = r.get("_stop_links") or []
     if ls:
-        days = ", ".join(f'<a href="{pre}{esc(x["stop"])}.html">{esc(x["_stop_ev"]["name"])}</a> (races {esc(x["_span"])})' for x in ls)
+        days = ", ".join(f'<a href="{pre}{esc(x["stop"])}.html">{esc(named(x["_stop_ev"], x["_stop_r"]))}</a> (races {esc(x["_span"])})' for x in ls)
         covered = {sr for x in ls for sr in x["races"].values()}
         rest = [c for c in r["format"].get("races") or [] if c not in covered]
-        out += (f"<p class='sibs'>Seizoensklassement over meerdere wedstrijddagen. Als eigen wedstrijd in het archief: {days}."
+        out += (f"<p class='sibs'>{lead}Seizoensklassement over meerdere wedstrijddagen. Als eigen wedstrijd in het archief: {days}."
                 + (f" Van de andere {len(rest)} races staat de daguitslag niet in het archief." if rest else "") + "</p>")
     return out
 
@@ -778,7 +785,7 @@ def event_page(P, ev, events):
   <p class="lede">{event_meta_line(ev)}. {len(ev['results'])} {'klasse' if len(ev['results']) == 1 else 'klassen'}, {ev['participants']} riders.</p>
 </header>
 <div class="cls-grid">{''.join(cls)}</div>
-{''.join(seizoen_html(r, "../uitslag/") for r in ev["results"] if not extra_ranking(r))}
+{''.join(seizoen_html(r, "../uitslag/", sum(1 for x in ev["results"] if not extra_ranking(x)) > 1) for r in ev["results"] if not extra_ranking(r))}
 {('<p class="awards">Prijzen: ' + '; '.join(f'{esc(x["award"])}: {esc(x["name"])}' for x in ev["awards"]) + '.</p>') if ev.get("awards") else ''}
 {('<p class="small">Fleet = groep die samen dezelfde races vaart (bijvoorbeeld long course of short course). Per categorie is er een eigen klassement; een overall-klassement telt de categorieën samen.</p>') if grouped else ''}
 <section class="block fotos" id="fotos" data-wedstrijd="{esc(ev['slug'])}" hidden>
