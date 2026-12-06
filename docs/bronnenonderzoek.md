@@ -167,3 +167,18 @@ Alles is op windsurfen gecontroleerd (klassenkolom en trefwoorden). De catamaran
 - GPA 2015-2020
 
 Niet in de Wayback Machine, niet in Common Crawl, niet op archive.today, niet op Arquivo.pt. De NVW reageert niet op een verzoek. Kranten (Delpher) drukten vóór 2000 alleen top-lijstjes.
+
+### Nacht van 5 op 6 december 2026
+
+De programma's zijn 's nachts zonder AI doorgegaan (`tools/bronnenonderzoek/overnight.sh`). Ze haalden rustig bij de Wayback Machine op, volgden alle links naar uitslagbestanden in de opgehaalde pagina's (`link_follow.py`) en kopieerden alles meteen naar de inbox. In de inbox staan nu ruim 2000 Wayback-bestanden.
+
+`gevonden-wayback.md` telt nu **197 windsurfuitslagen**. Uitslagen zonder windsurfklasse (zeilwedstrijden, vaarbewijs) zijn eruit gefilterd. **43** daarvan zijn buitenlandse wedstrijden; die staan gemarkeerd. Nieuw sinds gisteren zijn onder meer:
+- Grote Prijs van Aalsmeer 2000 en 2001, en de KGPA 2008
+- de 2 Uren van Alphen 2004, 2006, 2010 en 2024
+- de Regiocup 2005
+- Grevelingendam 2005 en de slalomserie Grevelingen 2006
+- NK Formula Grevelingendam 2010
+- de Dutch Youth Regatta 2005 en 2009-2011, met windsurfklassen
+- de Delta Lloyd ONK Olympische Klassen
+- NK IJssurfen 2009 (windsurfers.nl)
+- ruim 20 extra Holland Windsurfing-uitslagen

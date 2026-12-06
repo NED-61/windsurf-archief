@@ -73,7 +73,12 @@ def log(msg):
 
 def get(url, deadline):
     wait = 120
+    tries = 0
     while time.time() < deadline:
+        tries += 1
+        if tries > 5:
+            log(f"skipped after 5 attempts: {url[:120]}")
+            return None
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=90) as r:
@@ -138,7 +143,7 @@ def main():
             # old NVW site: CMS pages without telling names (index.php?dx=..&ax=..): fetch every page, sort out the result tables afterwards
             best = {}
             for ts, orig in rows:
-                if SKIP.search(orig) or "/wp-" in orig or "/media/" in orig or "/LN/" in orig: continue
+                if SKIP.search(orig) or "/LN/" in orig or re.search(r"/(wp-includes|wp-admin|wp-json)/|/media/elementor", orig): continue
                 k = re.sub(r"^https?://(www\.)?", "", orig).replace(":80/", "/")
                 if k not in best or ts > best[k][0]: best[k] = (ts, orig)
             found = sorted(best.values(), key=lambda x: x[1])

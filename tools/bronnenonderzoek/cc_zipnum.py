@@ -114,6 +114,7 @@ def main():
     years = tuple(map(int, sys.argv[2].split("-"))) if len(sys.argv) > 2 else (2013, 2024)
     if len(sys.argv) > 3: OUT = sys.argv[3]
     page_re = re.compile(sys.argv[4], re.I) if len(sys.argv) > 4 else re.compile(r"uitslag|result|klassement|ranking|stand|sailwave|einduitslag", re.I)
+    only = re.compile(sys.argv[5], re.I) if len(sys.argv) > 5 else None      # optional: only urls matching this
     ZN = os.path.join(OUT, "zipnum")
     os.makedirs(ZN, exist_ok=True)
     want = {}
@@ -133,7 +134,7 @@ def main():
             except (ValueError, IndexError):
                 continue
             u = j.get("url", "")
-            if j.get("status") != "200": continue
+            if j.get("status") != "200" or (only and not only.search(u)): continue
             if DOCS.search(u) or "pdf" in (j.get("mime") or "") or ("html" in (j.get("mime") or "") and page_re.search(u)):
                 n += 1
                 want[re.sub(r"^https?://(www\.)?", "", u)] = (c, j)          # newest crawl wins
