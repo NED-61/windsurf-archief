@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "id": "onk-windsurfer-lt-2024-heavy",
+ "event": {
+  "name": "Open NK Windsurfer LT 2024",
+  "scope": "nl",
+  "series": "NK Windsurfer LT",
+  "year": 2024,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2024-09-06",
+  "location": "Workum",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Heavy",
+  "class_label_published": "Windsurfer LT / Heavy",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2021-2024 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Windsurfer-LT-Nederland-2024-ONK-Workum-Uitslagen-final.pdf",
+  "url": "https://windsurferclass.nl/wp-content/uploads/2024/09/Windsurfer-LT-Nederland-2024-ONK-Workum-Uitslagen-final.pdf",
+  "file": "archive/nl/2024/onk-windsurfer-lt-2024/bronnen/Windsurfer-LT-Nederland-2024-ONK-Workum-Uitslagen-final.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Uitslagen",
+    "url": "https://windsurferclass.nl/uitslagen/",
+    "used_for": "'6-8 september 2024 Open Dutch Championship Workum - Overall Results' met de link naar deze pdf (geraadpleegd 6 december 2026)"
+   }
+  ],
+  "verified": "15 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 7 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "onk-windsurfer-lt-2024-overall",
+ "notes": [
+  "Gepubliceerd als 'Windsurfer LT Nederland - Windsurfer LT Nederland 2024 - ONK Workum - Uitslag: Windsurfer LT / Heavy' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "De letter achter de naam (L, M, H) is de gewichtsgroep Light, Medium of Heavy; die staat in division.",
+  "Deelklassement van onk-windsurfer-lt-2024-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 31",
+   "name": "Marcel van der Ploeg",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    1.0,
+    1.0,
+    null,
+    4.0,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {
+    "3": "BFD"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 2,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "name": "Paul van der Sluijs",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    2.0,
+    3.0,
+    1.0,
+    3.0,
+    5.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 3,
+   "person": "albert-meppelink",
+   "sail": "NED 165",
+   "name": "Albert Meppelink",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    7.0,
+    8.0,
+    4.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 4,
+   "person": "harold-elfring",
+   "sail": "NED 2891",
+   "name": "Harold Elfring",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    null,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {
+    "1": "UFD"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "pascal-van-corbach",
+   "sail": "NED 3826",
+   "name": "Pascal van Corbach",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    4.0,
+    4.0,
+    5.0,
+    7.0,
+    7.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 32.0
+  },
+  {
+   "rank": 6,
+   "person": "marco-ootes",
+   "sail": "NED 950",
+   "name": "Marco Ootes",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    3.0,
+    5.0,
+    3.0,
+    6.0,
+    6.0,
+    9.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 32.0
+  },
+  {
+   "rank": 7,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "name": "Erwin van der Wiel",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    12.0,
+    12.0,
+    11.0,
+    5.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 42.0
+  },
+  {
+   "rank": 8,
+   "person": "jeroen-hendrikx",
+   "sail": "NED 1199",
+   "name": "Jeroen Hendrikx",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    5.0,
+    6.0,
+    null,
+    9.0,
+    11.0,
+    8.0,
+    9.0
+   ],
+   "race_remarks": {
+    "3": "BFD"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 48.0
+  },
+  {
+   "rank": 9,
+   "person": "jurgen-van-laarhoven",
+   "sail": "NED 138",
+   "name": "Jurgen van laarhoven",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    6.0,
+    7.0,
+    6.0,
+    12.0,
+    8.0,
+    11.0,
+    null
+   ],
+   "race_remarks": {
+    "7": "DNC"
+   },
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 50.0
+  },
+  {
+   "rank": 10,
+   "person": "harold-korn",
+   "sail": "NED 179",
+   "name": "Harold Korn",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    8.0,
+    11.0,
+    7.0,
+    13.0,
+    12.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 52.0
+  },
+  {
+   "rank": 11,
+   "person": "simon-van-der-sluijs",
+   "sail": "NED 15",
+   "name": "Simon van der Sluijs",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    13.0,
+    15.0,
+    null,
+    8.0,
+    10.0,
+    10.0,
+    8.0
+   ],
+   "race_remarks": {
+    "3": "BFD"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 64.0
+  },
+  {
+   "rank": 12,
+   "person": "noel-lacey",
+   "sail": "AUS 57",
+   "name": "Noel Lacey",
+   "nationality": "AUS",
+   "division": "Heavy",
+   "points": [
+    10.0,
+    13.0,
+    10.0,
+    11.0,
+    9.0,
+    12.0,
+    null
+   ],
+   "race_remarks": {
+    "7": "DNC"
+   },
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 65.0
+  },
+  {
+   "rank": 13,
+   "person": "lucien-vdelst",
+   "sail": "NED 98",
+   "name": "Lucien van Delst",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    10.0,
+    13.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "6": "DNC",
+    "7": "DNC"
+   },
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 66.0
+  },
+  {
+   "rank": 14,
+   "person": "wim-peter-van-tiggele",
+   "sail": "NED 447",
+   "name": "Wim Peter van Tiggele",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    11.0,
+    10.0,
+    8.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNF",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 77.0
+  },
+  {
+   "rank": 15,
+   "person": "menno-kuiper",
+   "sail": "NED 148",
+   "name": "Menno Kuiper",
+   "nationality": "NED",
+   "division": "Heavy",
+   "points": [
+    null,
+    14.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "3": "BFD",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 94.0
+  }
+ ],
+ "detail": {}
+}

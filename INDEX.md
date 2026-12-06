@@ -485,6 +485,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2021 | Dames | elimination | 10 | Femke van der Veen | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-dames.json |
 | NK Slalom 2021 | Heren | elimination | 15 | Jordy Vonk | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-heren.json |
 | NK Slalom 2021 | Jeugd | elimination | 27 | Kas de Wolf | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-jeugd.json |
+| NK Windsurfer LT Long Distance 2021 | Overall | fleet_racing | 45 | Fred Hastman | complete | gecontroleerd | archive/nl/2021/nk-windsurfer-lt-long-distance-2021/uitslagen/nk-windsurfer-lt-long-distance-2021-overall.json |
 | Regiocup, 31 oktober 2021 | Overall | fleet_racing | 34 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2021/regiocup-2021-1031/uitslagen/regiocup-2021-1031-slalom-overall.json |
 
 ## nl / 2022
@@ -562,6 +563,19 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Course 2024 | Formula Foil | fleet_racing | 34 | Freerk BLOM | complete | gecontroleerd | archive/nl/2024/nk-course-2024/uitslagen/nk-2024-course-formula-foil.json |
 | NK Slalom 2024 | Fin (Open & Youth) | elimination | 32 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2024/nk-slalom-2024/uitslagen/nk-2024-slalom-fin.json |
 | NK Slalom 2024 | Foil (Open & Youth) | elimination | 30 | Sem Stroosma | complete | gecontroleerd | archive/nl/2024/nk-slalom-2024/uitslagen/nk-2024-slalom-foil.json |
+| NK Windsurfer LT Long Distance 2024 | Dames | fleet_racing | 3 | Hannah van der Sluijs | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-dames.json |
+| NK Windsurfer LT Long Distance 2024 | Gewichtsklasse A | fleet_racing | 7 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-a.json |
+| NK Windsurfer LT Long Distance 2024 | Gewichtsklasse B | fleet_racing | 7 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-b.json |
+| NK Windsurfer LT Long Distance 2024 | Gewichtsklasse C | fleet_racing | 8 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-c.json |
+| NK Windsurfer LT Long Distance 2024 | Gewichtsklasse D | fleet_racing | 9 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-d.json |
+| NK Windsurfer LT Long Distance 2024 | Jeugd (U25) | fleet_racing | 2 | Hank Hendrikx | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-jeugd.json |
+| NK Windsurfer LT Long Distance 2024 | Overall | fleet_racing | 31 | Fred Hastman | complete | gecontroleerd | archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-overall.json |
+| Open NK Windsurfer LT 2024 | Dames | fleet_racing | 5 | Marga Stalman | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-dames.json |
+| Open NK Windsurfer LT 2024 | Heavy | fleet_racing | 15 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-heavy.json |
+| Open NK Windsurfer LT 2024 | Jeugd (U25) | fleet_racing | 4 | Sam van Diepen | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-jeugd.json |
+| Open NK Windsurfer LT 2024 | Light | fleet_racing | 15 | Peter van Schie | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-light.json |
+| Open NK Windsurfer LT 2024 | Medium | fleet_racing | 15 | Stephan van der Berg | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-medium.json |
+| Open NK Windsurfer LT 2024 | Overall | fleet_racing | 45 | Stephan van der Berg | complete | gecontroleerd | archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-overall.json |
 | Ronde om Texel 2024 | Windsurf | long_distance | 30 | Max Baaijen | complete | gecontroleerd | archive/nl/2024/ronde-om-texel-2024/uitslagen/ronde-om-texel-2024-long-distance-windsurf.json |
 | Stonedam Foil Cup 2024 | Dames | fleet_racing | 4 | Zara Rozeboom | complete | gecontroleerd | archive/nl/2024/stonedam-foil-cup-2024/uitslagen/stonedam-foil-cup-2024-foil-dames.json |
 | Stonedam Foil Cup 2024 | Heren | fleet_racing | 17 | Skip Brüll | complete | gecontroleerd | archive/nl/2024/stonedam-foil-cup-2024/uitslagen/stonedam-foil-cup-2024-foil-heren.json |
@@ -692,6 +706,17 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2026 (Brouwersdam) | Fin | fleet_racing | 40 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2026/nk-slalom-2026/uitslagen/nk-2026-slalom-fin.json |
 | NK Slalom 2026 (Brouwersdam) | Foil | fleet_racing | 16 | Amado vrieswijk | complete | gecontroleerd | archive/nl/2026/nk-slalom-2026/uitslagen/nk-2026-slalom-foil.json |
 | NK Slalom 2026, foil (Aalsmeer) | Foil | fleet_racing | 11 | Amado vrieswijk | partial | gecontroleerd | archive/nl/2026/nk-slalom-2026-0613/uitslagen/nk-2026-0613-slalom-foil.json |
+| NK Windsurfer LT 2026 | Dames | fleet_racing | 7 | Pascal Van Corbach | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-dames.json |
+| NK Windsurfer LT 2026 | Dames light | fleet_racing | 4 | Anita Jansen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-dames-light.json |
+| NK Windsurfer LT 2026 | Dames medium | fleet_racing | 3 | Pascal Van Corbach | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-dames-medium.json |
+| NK Windsurfer LT 2026 | Gewichtsklasse A | fleet_racing | 13 | Stephan van den Berg | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-a.json |
+| NK Windsurfer LT 2026 | Gewichtsklasse B | fleet_racing | 13 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-b.json |
+| NK Windsurfer LT 2026 | Gewichtsklasse C | fleet_racing | 12 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-c.json |
+| NK Windsurfer LT 2026 | Gewichtsklasse D | fleet_racing | 12 | Harold Elfring | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-d.json |
+| NK Windsurfer LT 2026 | Heavy | fleet_racing | 16 | Harold Elfring | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-heavy.json |
+| NK Windsurfer LT 2026 | Light | fleet_racing | 16 | Stephan van den Berg | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-light.json |
+| NK Windsurfer LT 2026 | Medium | fleet_racing | 17 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-medium.json |
+| NK Windsurfer LT 2026 | Overall | fleet_racing | 50 | Stephan van den Berg | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-overall.json |
 | Ronde om Texel 2026 | Windsurf | long_distance | 33 | Merlijn Boswijk | complete | gecontroleerd | archive/nl/2026/ronde-om-texel-2026/uitslagen/ronde-om-texel-2026-long-distance-windsurf.json |
 | Stonedam Foil Cup 2026 | Pro | fleet_racing | 24 | Sem Stroosma | complete | gecontroleerd | archive/nl/2026/stonedam-foil-cup-2026/uitslagen/stonedam-foil-cup-2026-foil-pro.json |
 | Stonedam Foil Cup 2026 | Recreational | fleet_racing | 14 | Seppe Wiersema | complete | gecontroleerd | archive/nl/2026/stonedam-foil-cup-2026/uitslagen/stonedam-foil-cup-2026-foil-recreational.json |
@@ -1214,4 +1239,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1054 bron(nen), 426 verwerkt._
+_Registry: 1058 bron(nen), 430 verwerkt._

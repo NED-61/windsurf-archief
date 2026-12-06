@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "id": "nk-windsurfer-lt-2026-a",
+ "event": {
+  "name": "NK Windsurfer LT 2026",
+  "scope": "nl",
+  "series": "NK Windsurfer LT",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-08-21",
+  "location": "Medemblik",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse A",
+  "class_label_published": "Windsurfer LT / A",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Results-NK2026.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/08/Results-NK2026.pdf",
+  "file": "local-only/nl/2026/nk-windsurfer-lt-2026/bronnen/Results-NK2026.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [],
+  "verified": "13 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 7 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "nk-windsurfer-lt-2026-overall",
+ "notes": [
+  "Gepubliceerd als 'Medemblik - Dutch Nationals - Uitslag: Windsurfer LT / A' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept (1 per rider).",
+  "Het lichaamsgewicht dat in de bron achter de namen staat is niet overgenomen; het origineel staat daarom niet in de openbare repository (local-only/).",
+  "Deelklassement van nk-windsurfer-lt-2026-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "stephan-van-den-berg",
+   "sail": "NED 1054",
+   "name": "Stephan van den Berg",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "fred-hastman",
+   "sail": "NED 202",
+   "name": "Fred Hastman",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    null,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {
+    "5": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 3,
+   "person": "lasse-brudek",
+   "sail": "GER 699",
+   "name": "Lasse Brudek",
+   "nationality": "GER",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 4,
+   "person": "jan-schombara",
+   "sail": "GER 184",
+   "name": "Jan Schombara",
+   "nationality": "GER",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    4.0,
+    3.0,
+    5.0,
+    4.0,
+    3.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "ron-vd-berg",
+   "sail": "NED 1059",
+   "name": "Ron van den Berg",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    5.0,
+    5.0,
+    6.0,
+    5.0,
+    4.0,
+    5.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 30.0
+  },
+  {
+   "rank": 6,
+   "person": "wieger-van-brug",
+   "sail": "NED 1999",
+   "name": "Wieger van Brug",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    6.0,
+    6.0,
+    3.0,
+    6.0,
+    5.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 32.0
+  },
+  {
+   "rank": 7,
+   "person": "ron-hartog",
+   "sail": "NED 752",
+   "name": "Ron Hartog",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    6.0,
+    6.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 40.0
+  },
+  {
+   "rank": 8,
+   "person": "kees-tijsen",
+   "sail": "NED 1451",
+   "name": "Kees Tijsen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    null,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "5": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 50.0
+  },
+  {
+   "rank": 9,
+   "person": "maurice-van-grasstek",
+   "sail": "NED 279",
+   "name": "Maurice van Grasstek",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    9.0,
+    9.0,
+    null,
+    null,
+    null,
+    8.0,
+    5.0
+   ],
+   "race_remarks": {
+    "3": "DNF",
+    "4": "DNF",
+    "5": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 59.0
+  },
+  {
+   "rank": 10,
+   "person": "giny-cnossen",
+   "sail": "NED 1950",
+   "name": "Giny Cnossen",
+   "nationality": "NED",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    10.0
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 80.0
+  },
+  {
+   "rank": 11,
+   "person": "bjorn-velthuis",
+   "sail": "NED 1908",
+   "name": "Bjorn Velthuis",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    11.0
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNF",
+    "4": "DNF",
+    "5": "DNF",
+    "6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 81.0
+  },
+  {
+   "rank": 12,
+   "person": "nina-boons",
+   "sail": "GER 82",
+   "name": "Nina Boons",
+   "nationality": "GER",
+   "gender": "female",
+   "division": "A",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    12.0
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNF",
+    "4": "DNF",
+    "5": "DNF",
+    "6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 82.0
+  },
+  {
+   "rank": 13,
+   "person": null,
+   "sail": "NED 92",
+   "name": "Peter van Schie",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "A",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNF",
+    "4": "DNF",
+    "5": "DNF",
+    "6": "DNF",
+    "7": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 84.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

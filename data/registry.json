@@ -15428,6 +15428,95 @@
    "outputs": [
     "archive/nl/2023/ronde-om-texel-2023/uitslagen/ronde-om-texel-2023-long-distance-windsurf.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2021-NK-LT-longdistance.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e2d16f64278d5307b4d9981a21d0a0da83649fa037785e80f5c6d112cd432a53",
+   "archived": "archive/nl/2021/nk-windsurfer-lt-long-distance-2021/bronnen/Einduitslag-NK-Windsurfer-2021-Long-Distance.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2021/09/Einduitslag-NK-Windsurfer-2021-Long-Distance.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_lt_ronde2.py",
+   "outputs": [
+    "archive/nl/2021/nk-windsurfer-lt-long-distance-2021/uitslagen/nk-windsurfer-lt-long-distance-2021-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2024-NK-LT-longdistance-Almere.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "94b37145e99d9c44c35b755cbcd0b2e030b6f319c57b7373e374df697906f838",
+   "archived": "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/bronnen/Resultaten-Windsurfer-LT-NK-Longdistance-2024-Almere-26-mei-2024-1.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/05/Resultaten-Windsurfer-LT-NK-Longdistance-2024-Almere-26-mei-2024-1.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_lt_ronde2.py",
+   "outputs": [
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-a.json",
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-b.json",
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-c.json",
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-d.json",
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-dames.json",
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-jeugd.json",
+    "archive/nl/2024/nk-windsurfer-lt-long-distance-2024/uitslagen/nk-windsurfer-lt-long-distance-2024-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2024-ONK-LT-Workum.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "b0097a1bc6ded7c4603f60d8d9c3b579763504224d7d447a36cb4b2d056ed67f",
+   "archived": "archive/nl/2024/onk-windsurfer-lt-2024/bronnen/Windsurfer-LT-Nederland-2024-ONK-Workum-Uitslagen-final.pdf",
+   "url": "https://windsurferclass.nl/wp-content/uploads/2024/09/Windsurfer-LT-Nederland-2024-ONK-Workum-Uitslagen-final.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_lt_ronde2.py",
+   "outputs": [
+    "archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-dames.json",
+    "archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-heavy.json",
+    "archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-jeugd.json",
+    "archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-light.json",
+    "archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-medium.json",
+    "archive/nl/2024/onk-windsurfer-lt-2024/uitslagen/onk-windsurfer-lt-2024-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-NK-Windsurfer-LT-Medemblik.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "065ee8394ee60aa87914a4bfbc96211819878117f5e5c5d6c0766cfce0436093",
+   "archived": "local-only/nl/2026/nk-windsurfer-lt-2026/bronnen/Results-NK2026.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/08/Results-NK2026.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_lt_ronde2.py; bevat per rider het lichaamsgewicht; daarom niet in git maar in local-only/ (het origineel staat ook op windsurferclass.nl, zie source.url)",
+   "outputs": [
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-a.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-b.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-c.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-d.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-dames-light.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-dames-medium.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-dames.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-heavy.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-light.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-medium.json",
+    "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-overall.json"
+   ]
   }
  ]
 }

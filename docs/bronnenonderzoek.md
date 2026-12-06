@@ -199,6 +199,16 @@ Alle 9 wedstrijddagen van 2016 en 2018 zijn aan hun seizoensstand gekoppeld (`da
 
 **Lading 3: Ronde om Texel, windsurfers** (`tools/import_texel_ronde2.py`). 2014 (Open NK Long Distance, 34 riders met tijden), 2015 (30 riders met tijden; de pagina van roundtexel.com en de pdf van de IWA zijn gelijk) en 2023 (35 riders, alleen plaatsen). De data komen uit de Notice of Race en een IWA-bericht (2014), de officiële verklaring van de Round Texel (2015) en NH Nieuws (2023). De 2023-pdf kapt namen af op 20 tekens; die zijn alleen aangevuld als precies één bekende rider zo begint. De Texel-pagina's van 2014 en 2016 op roundtexel.com bevatten alleen catamarans.
 
+**Lading 4: Windsurfer LT-kampioenschappen** (`tools/import_lt_ronde2.py`). 4 wedstrijden, 25 uitslagen:
+- NK Long Distance 2021 (45 riders, één race; datum en plaats staan niet in de bron).
+- NK Long Distance 2024, Almere (31 riders, met de klassen A-D, Dames en Jeugd).
+- Open NK 2024, Workum, 6-8 september (45 riders, 7 races, met Dames, Jeugd, Light, Medium en Heavy).
+- NK 2026, Medemblik, 21-23 augustus (50 riders, 7 races, met A-D, Dames, Light, Medium, Heavy, Woman light en Woman medium).
+
+Het totaalklassement is steeds de hoofduitslag. De andere tabellen zijn deelklassementen en tellen niet als extra start. Alle netto-scores kloppen met de racepunten. Ze zijn geen dubbel van de Jaarprijs 2024: alle 30 races daarvan vallen op de zes jaarprijsdagen die al in het archief stonden.
+
+In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenomen, en het origineel staat in local-only/ (niet in git). Dezelfde pdf bevat ook een tussenstand na dag 1; die is niet gebruikt.
+
 **Bewust niet ingevoerd** uit de NVW-map:
 - *Al in het archief:* Overall-Klassement-Shortboard 2018, de tussenstanden ONK 2019, NK Slalom 2017 en 2018.
 - *Niet betrouwbaar:*
