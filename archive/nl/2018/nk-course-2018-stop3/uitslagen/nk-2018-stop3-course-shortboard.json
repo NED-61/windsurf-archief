@@ -1,0 +1,276 @@
+{
+ "schema_version": 1,
+ "id": "nk-2018-stop3-course-shortboard",
+ "event": {
+  "name": "NK Course 2018 Aalsmeer september",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2018,
+  "stop_number": 3,
+  "stops_known": null,
+  "date": "2018-09-02",
+  "location": "Aalsmeer (Westeinderplassen)",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Shortboard",
+  "class_label_published": "NEDERLANDSKAMPIOENSHAP WINDSURFEN 2018 - DAGKLASSEMENT 2 SEPTEMBER 2018 - Shortboard Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 9, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "Dagklassement-Shortboard-2-september-2018.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Dagklassement-Shortboard-2-september-2018.pdf",
+  "file": "archive/nl/2018/nk-course-2018-stop3/bronnen/Dagklassement-Shortboard-2-september-2018.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Notice of Race Open Dutch Class Championships 2018 Shortboard and Raceboard",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+    "used_for": "wedstrijddagen 6 mei Gooimeer (Almere Centraal), 3 juni en 2 september Westeinderplassen (Windsurfclub Aalsmeer), 30 september Medemblik (Bestevaer), 28 oktober Gooimeer"
+   }
+  ],
+  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NEDERLANDSKAMPIOENSHAP WINDSURFEN 2018 - DAGKLASSEMENT 2 SEPTEMBER 2018 - Shortboard Fleet' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Dagklassement-Shortboard-2-september-2018.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026.",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kiran-badloe",
+   "sail": "NED 9",
+   "name": "Kiran Badloe",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 4.0,
+   "net": 3.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "luuc-van-opzeeland",
+   "sail": "NED 55",
+   "name": "Luuk van Opzeeland",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Youth",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 9.0,
+   "net": 6.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "sam-wennekes",
+   "sail": "NED 8",
+   "name": "Sam Wennekes",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Youth",
+   "points": [
+    4.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 12.0,
+   "net": 8.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "max-baaijen",
+   "sail": "NED 61",
+   "name": "Max Baaijen",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U15",
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 15.0,
+   "net": 11.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "koen-hessels",
+   "sail": "NED 881",
+   "name": "Koen Hessels",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U15",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 15.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "NED 505",
+   "name": "Bert Kamer",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 30.0,
+   "rank_published": "6th",
+   "counted": false
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "NED 207",
+   "name": "Marco van der Leer",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 30.0,
+   "rank_published": "6th",
+   "counted": false
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "NED 100",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "M",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 30.0,
+   "rank_published": "6th",
+   "counted": false
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "NED 465",
+   "name": "Huig-Jan Tak",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 30.0,
+   "rank_published": "6th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

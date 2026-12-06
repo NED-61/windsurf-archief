@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "id": "nk-2018-stop4-course-shortboard",
+ "event": {
+  "name": "NK Course 2018 Medemblik",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2018,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2018-09-30",
+  "location": "Medemblik",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Shortboard",
+  "class_label_published": "NEDERLANDSKAMPIOENSHAP RACEBOARD EN SHORTBOARD 2018 - Medemblik 30 sept 2018 - Shortboard Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 16, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "Uitslag-Medemblk-Shortboard.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Uitslag-Medemblk-Shortboard.pdf",
+  "file": "archive/nl/2018/nk-course-2018-stop4/bronnen/Uitslag-Medemblk-Shortboard.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Notice of Race Open Dutch Class Championships 2018 Shortboard and Raceboard",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+    "used_for": "wedstrijddagen 6 mei Gooimeer (Almere Centraal), 3 juni en 2 september Westeinderplassen (Windsurfclub Aalsmeer), 30 september Medemblik (Bestevaer), 28 oktober Gooimeer"
+   }
+  ],
+  "verified": "16 riders (bron: Entries 16); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NEDERLANDSKAMPIOENSHAP RACEBOARD EN SHORTBOARD 2018 - Medemblik 30 sept 2018 - Shortboard Fleet' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Uitslag-Medemblk-Shortboard.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "luuc-van-opzeeland",
+   "sail": "NED 55",
+   "name": "Luuk van Opzeeland",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Youth",
+   "points": [
+    5.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 3.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "floris-franken",
+   "sail": "NED 9999",
+   "name": "Floris Franken",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U17",
+   "points": [
+    6.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 15.0,
+   "net": 9.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "martijn-van-geemen",
+   "sail": "NED X",
+   "name": "Martijn van Geemen",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    7.0,
+    5.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 16.0,
+   "net": 9.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "marco-boone",
+   "sail": "NED 103",
+   "name": "Marco Boone",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    4.0,
+    2.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 15.0,
+   "net": 10.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "huig-jan-tak",
+   "sail": "NED 465",
+   "name": "Huig-Jan Tak",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    1.0,
+    7.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 21.0,
+   "net": 14.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "max-baaijen",
+   "sail": "NED 61",
+   "name": "Max Baaijen",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U15",
+   "points": [
+    3.0,
+    6.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 22.0,
+   "net": 15.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "marc-de-jong",
+   "sail": "NED 100",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "M",
+   "points": [
+    2.0,
+    8.0,
+    9.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 24.0,
+   "net": 15.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "marco-van-der-leer",
+   "sail": "NED 538",
+   "name": "Marco van der Leer",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    17.0,
+    11.0,
+    4.0,
+    8.0
+   ],
+   "race_remarks": {
+    "R1": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 23.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "adri-keet",
+   "sail": "NED 34",
+   "name": "Adri Keet",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    17.0,
+    4.0,
+    8.0,
+    17.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 46.0,
+   "net": 29.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": "jelle-van-der-veen",
+   "sail": "NED 225",
+   "name": "Jelle vd Veen",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U17",
+   "points": [
+    17.0,
+    9.0,
+    11.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R1": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 48.0,
+   "net": 31.0,
+   "rank_published": "10th"
+  },
+  {
+   "rank": 11,
+   "person": "jakob-kooij",
+   "sail": "NED 99",
+   "name": "Jakob Kooij",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    9.0,
+    17.0,
+    10.0,
+    17.0
+   ],
+   "race_remarks": {
+    "R2": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 53.0,
+   "net": 36.0,
+   "rank_published": "11th"
+  },
+  {
+   "rank": 12,
+   "person": "koen-hessels",
+   "sail": "NED 881",
+   "name": "Koen Hessels",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U15",
+   "points": [
+    17.0,
+    17.0,
+    13.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 56.0,
+   "net": 39.0,
+   "rank_published": "12th"
+  },
+  {
+   "rank": 13,
+   "person": "fabienne-hoogendam",
+   "sail": "NED 223",
+   "name": "Fabien Hoogendam",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "U17",
+   "points": [
+    17.0,
+    10.0,
+    12.0,
+    17.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 56.0,
+   "net": 39.0,
+   "rank_published": "13th"
+  },
+  {
+   "rank": 14,
+   "person": "ennio-dal-pont",
+   "sail": "NED 46",
+   "name": "Ennio Dalponte",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    8.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 59.0,
+   "net": 42.0,
+   "rank_published": "14th"
+  },
+  {
+   "rank": 15,
+   "person": "aart-jan-van-zadelhoff",
+   "sail": "NED 416",
+   "name": "Aart-Jan Zadelhof",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "GM",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 61.0,
+   "net": 44.0,
+   "rank_published": "15th"
+  },
+  {
+   "rank": 16,
+   "person": null,
+   "sail": "NED No",
+   "name": "Bas Brull",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 68.0,
+   "net": 51.0,
+   "rank_published": "16th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

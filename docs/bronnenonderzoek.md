@@ -182,3 +182,26 @@ De programma's zijn 's nachts zonder AI doorgegaan (`tools/bronnenonderzoek/over
 - de Delta Lloyd ONK Olympische Klassen
 - NK IJssurfen 2009 (windsurfers.nl)
 - ruim 20 extra Holland Windsurfing-uitslagen
+
+### Ingevoerd in het archief (6 december 2026)
+
+Max: "de bestaande bestanden uitzoeken wat bruikbaar is om het er in te zetten". Per lading: eerst proefdraaien, elke uitslag narekenen (aantal riders, plaatsen, netto = som min weglatingen), vergelijken met wat al in het archief staat (zelfde jaar en minstens 80% dezelfde riders = dubbel, dan overslaan), dan pas wegschrijven.
+
+**Lading 1: Sailwave-pagina's uit de Wayback Machine** (`tools/import_sailwave_ronde2.py`). 46 wedstrijden, 218 uitslagen, geen dubbele. De Holland Windsurfing Serie 2006-2011 (32 wedstrijddagen en de seizoensstanden 2006-2009), HWS 1 2026, North Sea Cup 2009, Open NK Techno 293 2008-2010, Open NK Jeugd 2006/2007, GPA 2007/2008 en Regiocup Midden 2008.
+
+**Lading 2: NVW-pdf's uit Common Crawl** (`tools/import_nvw_ronde2.py`). 16 wedstrijden, 26 uitslagen:
+- NK 2015: Course (Formula, 25 riders), Slalom (45), RS:X 8.5 (9) en Techno 293 (10; gevaren tijdens de Dutch Youth Regatta).
+- NK 2016 (NK Tour): de eindstand slalom (52) met de twee weekenden Aalsmeer (39, en een silver fleet van 8) en Stavoren (36). De stand Formula na de Grevelingen (12) met de weekenden Aalsmeer (Formula 9, Raceboard 4, Techno 293 7) en Grevelingen (9). Volgens het NVW-verslag ging de laatste Formula-wedstrijd (Almere) niet door; de stand na de Grevelingen is daarom als eindstand opgenomen.
+- OKK Course Race 2017: Foil (2), Formula (22), Raceboard (13).
+- NK Course 2018: de eindstand Raceboard (29), de einduitslagen per klasse (Men en Youth, voor Raceboard en Shortboard; deelklassementen, tellen niet als extra start) en de wedstrijddagen Almere 6 mei (Raceboard), Aalsmeer 3 juni (Raceboard), Aalsmeer 2 september (Shortboard) en Medemblik 30 september (Raceboard en Shortboard). Data en plaatsen komen uit de Notice of Race.
+
+Alle 9 wedstrijddagen van 2016 en 2018 zijn aan hun seizoensstand gekoppeld (`data/seizoen_dagen.json`). Elke race van de dag is cel voor cel gelijk aan de race in de seizoensstand. Op de site staat boven de racekolommen van het seizoen welke dag welke races waren.
+
+**Bewust niet ingevoerd** uit de NVW-map:
+- *Al in het archief:* Overall-Klassement-Shortboard 2018, de tussenstanden ONK 2019, NK Slalom 2017 en 2018.
+- *Niet betrouwbaar:*
+  - 'Dagklassement Raceboard 2 september 2018': plaats, totaal en netto zijn die van de seizoensstand, niet van de dag (Rick Roering 3-1-2-1 met totaal 18; Jan de Muyer 5-2-1-2 op plaats 11).
+  - ONK Wave 2015: bij mannen en vrouwen staan twee riders twee keer in de lijst (plaats 3 en 5, 4 en 6).
+- *Niet leesbaar:* NK Speed 2015 (de tabel is een plaatje).
+- *Geen uitslag:* Kampioenen 2013 en 2014 (overzichten).
+- *Nog te doen:* NK Wave 2016 (stand na 27 maart) en 2017 en NK Freestyle 2017. Dat zijn lijsten met alleen plaatsen; daar moet de site eerst een vorm voor krijgen.

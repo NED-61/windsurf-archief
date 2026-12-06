@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "id": "nk-2015-rsx-rsx-8-5",
+ "event": {
+  "name": "NK RS:X 2015",
+  "scope": "nl",
+  "series": "NK RS:X",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "RS:X 8.5",
+  "class_label_published": "RS:X 8.5",
+  "equipment": "rsx"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8"
+  ],
+  "discards": 1,
+  "races_to_count": 7,
+  "scoring_system": "lage punten; zoals gepubliceerd: 'Punten houden rekening met 1 aftrekwedstrijd'"
+ },
+ "source": {
+  "name": "NK-RSX-FINAL-results-2015.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-RSX-FINAL-results-2015.pdf",
+  "file": "archive/nl/2015/nk-rsx-2015/bronnen/NK-RSX-FINAL-results-2015.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels (lijst 'No Zeilno Naam Punten 1 2 ...'), van rechts naar links gelezen",
+  "metadata_sources": [],
+  "verified": "9 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'RS:X 8.5 - FINAL RESULTS - Punten houden rekening met 1 aftrekwedstrijd'.",
+  "Racekolommen heten in de bron 1, 2, 3, ...; hier R1, R2, R3, .... Weggelaten scores staan in de bron met een minteken of tussen haakjes; codes zonder punten staan als null in points en de code in race_remarks.",
+  "Alleen het netto totaal ('Punten'/'TOT') is gepubliceerd; total is daarom leeg.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-RSX-FINAL-results-2015.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sil-hoekstra",
+   "sail": "NED 25",
+   "name": "Sil Hoekstra",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    3.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 10.0
+  },
+  {
+   "rank": 2,
+   "person": "sam-wennekes",
+   "sail": "NED 29",
+   "name": "Sam Wennekes",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 3,
+   "person": "isis-hoekstra",
+   "sail": "NED 11",
+   "name": "Isis Hoekstra",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    3.0,
+    4.0,
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 20.0
+  },
+  {
+   "rank": 4,
+   "person": "ivo-bosscher",
+   "sail": "NED 383",
+   "name": "Ivo Bosscher",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    6.0,
+    6.0,
+    8.0,
+    5.0,
+    5.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 33.0
+  },
+  {
+   "rank": 5,
+   "person": "aimee-vant-hoff",
+   "sail": "NED 218",
+   "name": "Aimée van ‘t Hoff",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    7.0,
+    7.0,
+    9.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 38.0
+  },
+  {
+   "rank": 6,
+   "person": "huig-jan-tak",
+   "sail": "NED 464",
+   "name": "Huig-Jan Tak",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    5.0,
+    null,
+    4.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 40.0
+  },
+  {
+   "rank": 7,
+   "person": "luuc-van-opzeeland",
+   "sail": "NED 1999",
+   "name": "Luuc Van Opzeeland",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    4.0,
+    3.0,
+    5.0,
+    null,
+    8.0,
+    7.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {
+    "R4": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 43.0
+  },
+  {
+   "rank": 8,
+   "person": "daniel-van-der-storm",
+   "sail": "NED 181",
+   "name": "Daniel van der Storm",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    5.0,
+    6.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R1": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 45.0
+  },
+  {
+   "rank": 9,
+   "person": "arne-debeuf",
+   "sail": "BEL 96",
+   "name": "Arne Debeuf",
+   "nationality": "BEL",
+   "division": null,
+   "points": [
+    null,
+    8.0,
+    7.0,
+    8.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R1": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 59.0
+  }
+ ],
+ "detail": {}
+}

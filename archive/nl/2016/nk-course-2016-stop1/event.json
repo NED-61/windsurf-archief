@@ -1,0 +1,31 @@
+{
+ "event_slug": "nk-course-2016-stop1",
+ "scope": "nl",
+ "name": "NK Course 2016 Aalsmeer",
+ "series": "NK Course",
+ "year": 2016,
+ "stop_number": 1,
+ "stops_known": null,
+ "date": "2016-05-14",
+ "date_end": "2016-05-15",
+ "location": "Aalsmeer",
+ "discipline": "course_race",
+ "classes": [
+  "nk-2016-stop1-course-formula",
+  "nk-2016-stop1-course-raceboard",
+  "nk-2016-stop1-course-techno-293"
+ ],
+ "metadata_sources": [
+  {
+   "name": "NVW: Wedstrijden 2016 (verslag, november 2016)",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+   "used_for": "NK slalom 2016 in Aalsmeer en Stavoren, NK Formula Windsurfing in Aalsmeer en Grevelingen; de laatste wedstrijd (Almere) ging niet door; 12 deelnemers Formula"
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md): pdf van de NVW-site, teruggehaald uit Common Crawl; gepubliceerd als 'NK Tour 2016 - Results as on 15-5-2016'.",
+  "Eerste weekend van de NK Tour 2016 voor de course-klassen. Gepubliceerd als 'Tussenstand' per klasse na 15 mei: na dit weekend gelijk aan de uitslag van het weekend.",
+  "Locatie volgt uit het verslag van de NVW (Formula in Aalsmeer en Grevelingen) en de racenummering (R8-R11 sluit aan op de stand na de Grevelingen). AANNAME: de Techno 293 voer R1-R11 (ook op 14 mei)."
+ ],
+ "organizer": "Nederlandse Vereniging van Wedstrijdsurfers (NVW)"
+}

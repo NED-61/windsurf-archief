@@ -1,0 +1,95 @@
+{
+ "schema_version": 1,
+ "id": "nk-2017-course-foil",
+ "event": {
+  "name": "OKK Course Race 2017",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Foil",
+  "class_label_published": "OKK Course Race 2017 - Nederlandse Vereniging van Wedstrijdsurfers - Results are final as of 16:30 on October 22, 2017 - FOIL Class",
+  "equipment": "foil"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R5",
+   "R6",
+   "R7",
+   "R8"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 2, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "Final-results-KK-Race-2017.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/Final-results-KK-Race-2017.pdf",
+  "file": "archive/nl/2017/nk-course-2017/bronnen/Final-results-KK-Race-2017.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [],
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (1 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'OKK Course Race 2017 - Nederlandse Vereniging van Wedstrijdsurfers - Results are final as of 16:30 on October 22, 2017 - FOIL Class' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "De pdf heeft racekolommen R1, R2, R3, R4, R5, R6, R7, R8; deze klasse voer alleen R5, R6, R7, R8 (de andere kolommen zijn leeg).",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/Final-results-KK-Race-2017.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marco-boone",
+   "sail": "NED 103",
+   "name": "Marco Boone",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 4.0,
+   "net": 3.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "aart-jan-van-zadelhoff",
+   "sail": "NED A",
+   "name": "Aart-Jan van Zadelhoff",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    null
+   ],
+   "race_remarks": {
+    "R8": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 9.0,
+   "net": 6.0,
+   "rank_published": "2nd"
+  }
+ ],
+ "detail": {}
+}

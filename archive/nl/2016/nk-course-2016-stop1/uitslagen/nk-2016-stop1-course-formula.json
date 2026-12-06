@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "id": "nk-2016-stop1-course-formula",
+ "event": {
+  "name": "NK Course 2016 Aalsmeer",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2016,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2016-05-14",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula Windsurfing",
+  "class_label_published": "NK Tour 2016 - Nederlandse Vereniging van Wedstrijdsurfers - Results as on 15-5-2016 - Formula Windsurfing Class",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R8",
+   "R9",
+   "R10",
+   "R11"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 9, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "Tussenstand-Formual-Windsurfing-15-mei-2016.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Formual-Windsurfing-15-mei-2016.pdf",
+  "file": "archive/nl/2016/nk-course-2016-stop1/bronnen/Tussenstand-Formual-Windsurfing-15-mei-2016.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Wedstrijden 2016 (verslag, november 2016)",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+    "used_for": "NK slalom 2016 in Aalsmeer en Stavoren, NK Formula Windsurfing in Aalsmeer en Grevelingen; de laatste wedstrijd (Almere) ging niet door; 12 deelnemers Formula"
+   }
+  ],
+  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (3 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NK Tour 2016 - Nederlandse Vereniging van Wedstrijdsurfers - Results as on 15-5-2016 - Formula Windsurfing Class' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Formual-Windsurfing-15-mei-2016.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-jong",
+   "sail": "NED 100",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 6.0,
+   "net": 4.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "ennio-dal-pont",
+   "sail": "NED 46",
+   "name": "Ennio dal Pont",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    2.0,
+    3.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 7.0,
+   "net": 4.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "maurits-franken",
+   "sail": "NED 35",
+   "name": "Maurits Franken",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    3.0,
+    6.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 16.0,
+   "net": 10.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "tim-gibson",
+   "sail": "GBR 40",
+   "name": "Tim Gibson",
+   "nationality": "GBR",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    4.0,
+    2.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 16.0,
+   "net": 11.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "john-munten",
+   "sail": "NED 30",
+   "name": "John Munten",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    6.0,
+    5.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 18.0,
+   "net": 12.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "max-baaijen",
+   "sail": "NED 61",
+   "name": "Max Baaijen",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Junior U15",
+   "points": [
+    5.0,
+    7.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 24.0,
+   "net": 17.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "jan-witteveen",
+   "sail": "NED 22",
+   "name": "Jan Witteveen",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "points": [
+    null,
+    4.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R8": "DNF",
+    "R10": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 34.0,
+   "net": 24.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "vincent-jansen",
+   "sail": "NED 199",
+   "name": "Vincent Jansen",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "points": [
+    null,
+    null,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R8": "DNF",
+    "R9": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 34.0,
+   "net": 24.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": null,
+   "sail": "NED 818",
+   "name": "Cobus vd Stel",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R8": "DNF",
+    "R9": "DNF",
+    "R10": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 30.0,
+   "rank_published": "9th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

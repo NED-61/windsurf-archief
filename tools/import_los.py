@@ -80,9 +80,9 @@ EVENTS = {
                          {"name": "Windsurfvereniging Almere Centraal: Ronde om Texel gewonnen", "url": "https://www.almerecentraal.nl/ronde-om-texel-gewonnen",
                           "used_for": "Merlijn Boswijk wint na ruim 4 uur en een kwartier (bericht van 15 juni 2025)"}],
         "notes": ["Gepubliceerd als 'Results final - Windsurf long distance'. Datum: het uitslagbericht van watersport-tv is van zaterdag 14 juni 2025; de pdf is op 15 juni 2025 afgedrukt."]},
-    "nk-course-2018": {"year": 2018, "name": "NK Course 2018", "series": "NK Course", "date": None, "date_end": None, "location": None,
+    "nk-course-2018": {"year": 2018, "name": "NK Course 2018", "series": "NK Course", "date": "2018-05-06", "date_end": "2018-10-28", "location": "Almere, Aalsmeer en Medemblik",
         "discipline": "course_race", "name_published": "Nederlands Kampioenschap Shortboard 2018",
-        "meta_sources": [],
+        "meta_sources": [{"name": "NVW: Notice of Race Open Dutch Class Championships 2018 Shortboard and Raceboard", "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf", "used_for": "wedstrijddagen 6 mei Gooimeer (Almere Centraal), 3 juni en 2 september Westeinderplassen (Windsurfclub Aalsmeer), 30 september Medemblik (Bestevaer), 28 oktober Gooimeer"}],         # data en plaatsen: Notice of Race (bronnenonderzoek december 2026)
         "notes": ["Uitslag gepubliceerd als 'NEDERLANDSKAMPIOENSHAP SHORTBOARD 2018 - Overall klassement' (Sailwave, pdf van 31 oktober 2018): 12 races over meerdere wedstrijddagen. Data en locaties van de wedstrijddagen staan niet in de bron."]},
     "nk-course-2019": {"year": 2019, "name": "NK Course 2019", "series": "NK Course", "date": None, "date_end": None, "location": None,
         "discipline": "course_race", "name_published": "Nederlands Kampioenschap Raceboard en Shortboard 2019",
@@ -749,7 +749,7 @@ def build_course_2018():
     src = bron(slug, "Overall-Klassement-Shortboard.pdf")
     rows, meta = parse_sailwave(src, with_points=True)
     entries = sailwave_entries(rows, meta, "Class", "Division")
-    fmt = {"type": "fleet_racing", "races": meta["races"], "discards": meta["discards"], "races_to_count": meta["to_count"],
+    fmt = {"type": "fleet_racing", "races": meta["races"], "discards": meta["discards"], "races_to_count": meta["to_count"], "season_standings": True,
            "scoring_system": f"{meta['scoring']} (Sailwave); DNC = 42 punten (aantal inschrijvingen + 1), DNS = aantal starters van die wedstrijddag + 1 (10, 17, 22 of 23), zoals gepubliceerd"}
     notes = ["Gepubliceerd als '" + " - ".join(meta["titles"]) + "'. Eén overall-klassement voor alle shortboard-riders; de kolommen Class (Men, Youth (U20)) en Division (Master, GM, U15, U17, Women) staan in division en subdivision.",
              "Punten met een code staan in de bron als '42.0 DNC' of '10.0 DNS': de punten staan in points, de code in race_remarks.",
@@ -1144,9 +1144,12 @@ def event_doc(slug, rs):
     notes = [n for n in notes if n and not n.startswith(RETIRED)]
     for n in ev["notes"]:
         if n not in notes: notes.append(n)
+    mine = [r["id"] for r in rs]
+    others = [c for c in old.get("classes", []) if c not in mine and (ev_dir(slug) / "uitslagen" / f"{c}.json").exists()]   # uitslagen van andere importers
+    meta = ev["meta_sources"] + [m for m in old.get("metadata_sources", []) if m not in ev["meta_sources"]]
     doc = {**old, "event_slug": slug, "scope": "nl", "name": ev["name"], "series": ev["series"], "year": ev["year"],
            "stop_number": None, "stops_known": None, "date": ev["date"], "date_end": ev["date_end"], "location": ev["location"],
-           "discipline": ev["discipline"], "classes": [r["id"] for r in rs], "metadata_sources": ev["meta_sources"], "notes": notes}
+           "discipline": ev["discipline"], "classes": mine + others, "metadata_sources": meta, "notes": notes}
     for k in ("short_name", "organizer", "name_published", "title"):
         if ev.get(k): doc[k] = ev[k]
     return doc

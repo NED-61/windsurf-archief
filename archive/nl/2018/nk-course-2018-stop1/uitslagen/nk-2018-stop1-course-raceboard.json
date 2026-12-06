@@ -1,0 +1,298 @@
+{
+ "schema_version": 1,
+ "id": "nk-2018-stop1-course-raceboard",
+ "event": {
+  "name": "NK Course 2018 Almere",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2018,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2018-05-06",
+  "location": "Almere (Gooimeer)",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "Dutch Championships Course 2018 - Nederlandse Vereniging van Wedstrijdsurfers - Results are provisional as of 20:24 on May 6, 2018 - Raceboard Class",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2"
+  ],
+  "discards": 0,
+  "races_to_count": 2,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 2, Discards: 0, To count: 2, Entries: 14, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "result-Almere-6-5-18.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/05/result-Almere-6-5-18.pdf",
+  "file": "archive/nl/2018/nk-course-2018-stop1/bronnen/result-Almere-6-5-18.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Notice of Race Open Dutch Class Championships 2018 Shortboard and Raceboard",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+    "used_for": "wedstrijddagen 6 mei Gooimeer (Almere Centraal), 3 juni en 2 september Westeinderplassen (Windsurfclub Aalsmeer), 30 september Medemblik (Bestevaer), 28 oktober Gooimeer"
+   }
+  ],
+  "verified": "14 riders (bron: Entries 14); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (1 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Dutch Championships Course 2018 - Nederlandse Vereniging van Wedstrijdsurfers - Results are provisional as of 20:24 on May 6, 2018 - Raceboard Class' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/05/result-Almere-6-5-18.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2018-30) in het bronnenonderzoek van december 2026."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sam-wennekes",
+   "sail": "NED 29",
+   "name": "Sam Wennekes",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 2.0,
+   "net": 2.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "fred-hastman",
+   "sail": "NED 202",
+   "name": "Fred Hastman",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 4.0,
+   "net": 4.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "rick-roering",
+   "sail": "NED 23",
+   "name": "Rick Roering",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 7.0,
+   "net": 7.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "maurice-van-grasstek",
+   "sail": "NED 111",
+   "name": "Maurice van Grasstek",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 9.0,
+   "net": 9.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "name": "Paul van der Sluijs",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    8.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 11.0,
+   "net": 11.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "joost-vink",
+   "sail": "NED 148",
+   "name": "Joost Vink",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "RSX",
+   "points": [
+    6.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 14.0,
+   "net": 14.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "jurgen-van-cid-129-laarhoven",
+   "sail": "NED 138",
+   "name": "Jurgen vana a(cid:129) rhoven",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    5.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 16.0,
+   "net": 16.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "luc-schmitz",
+   "sail": "NED 115",
+   "name": "Luc Schmitz",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "RSX",
+   "points": [
+    9.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 16.0,
+   "net": 16.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "max-castelein",
+   "sail": "NED 1306",
+   "name": "Max Castelein",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "RSX",
+   "points": [
+    7.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 16.0,
+   "net": 16.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": "floris-franken",
+   "sail": "NED 9999",
+   "name": "Floris Franken",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "RSX",
+   "points": [
+    11.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 17.0,
+   "net": 17.0,
+   "rank_published": "10th"
+  },
+  {
+   "rank": 11,
+   "person": "tim-smits",
+   "sail": "NED 841",
+   "name": "Tim Smits",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 20.0,
+   "net": 20.0,
+   "rank_published": "11th"
+  },
+  {
+   "rank": 12,
+   "person": "sandy-bakmeijer",
+   "sail": "NED 410",
+   "name": "Sandy Bakmeije",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    13.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 25.0,
+   "net": 25.0,
+   "rank_published": "12th"
+  },
+  {
+   "rank": 13,
+   "person": "andy-zwanenburg",
+   "sail": "NED 305",
+   "name": "Andy Zwanenburg",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    12.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 25.0,
+   "net": 25.0,
+   "rank_published": "13th"
+  },
+  {
+   "rank": 14,
+   "person": "robin-brugman",
+   "sail": "NED 228",
+   "name": "Robin Brugman",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    null,
+    14.0
+   ],
+   "race_remarks": {
+    "R1": "DNF"
+   },
+   "discarded": [],
+   "total": 29.0,
+   "net": 29.0,
+   "rank_published": "14th"
+  }
+ ],
+ "detail": {}
+}

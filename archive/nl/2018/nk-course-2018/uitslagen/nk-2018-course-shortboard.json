@@ -8,8 +8,8 @@
   "year": 2018,
   "stop_number": null,
   "stops_known": null,
-  "date": null,
-  "location": null,
+  "date": "2018-05-06",
+  "location": "Almere, Aalsmeer en Medemblik",
   "discipline": "course_race",
   "gender": null,
   "class": "Shortboard",
@@ -33,6 +33,7 @@
   ],
   "discards": 3,
   "races_to_count": 9,
+  "season_standings": true,
   "scoring_system": "Appendix A (Sailwave); DNC = 42 punten (aantal inschrijvingen + 1), DNS = aantal starters van die wedstrijddag + 1 (10, 17, 22 of 23), zoals gepubliceerd"
  },
  "source": {
@@ -42,7 +43,13 @@
   "type": "pdf",
   "retrieved": "2026-10-02",
   "method": "pdfplumber: woordposities (tekst-pdf van een Sailwave-export via Excel); racecellen van rechts naar links gelezen, tekstkolommen op de dichtstbijzijnde kolomkop",
-  "metadata_sources": [],
+  "metadata_sources": [
+   {
+    "name": "NVW: Notice of Race Open Dutch Class Championships 2018 Shortboard and Raceboard",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+    "used_for": "wedstrijddagen 6 mei Gooimeer (Almere Centraal), 3 juni en 2 september Westeinderplassen (Windsurfclub Aalsmeer), 30 september Medemblik (Bestevaer), 28 oktober Gooimeer"
+   }
+  ],
   "verified": "41 riders (bron: Entries 41); plaatsen oplopend (gedeelde plaatsen toegestaan); rangschikking oplopend op netto; totaal en netto herrekend uit de racepunten: gelijk; geen dubbele namen"
  },
  "coverage": "complete",

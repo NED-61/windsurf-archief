@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "id": "nk-2016-stop2-course-formula",
+ "event": {
+  "name": "NK Course 2016 Grevelingen",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2016,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2016-06-18",
+  "location": "Grevelingen",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula Windsurfing",
+  "class_label_published": "NK Tour 2016 - Nederlandse Vereniging van Wedstrijdsurfers - weekendresults on 19-06-2016 - Formula Windsurfing Class",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 9, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "weekendresults-Greveingen.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/06/weekendresults-Greveingen.pdf",
+  "file": "archive/nl/2016/nk-course-2016-stop2/bronnen/weekendresults-Greveingen.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Wedstrijden 2016 (verslag, november 2016)",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+    "used_for": "NK slalom 2016 in Aalsmeer en Stavoren, NK Formula Windsurfing in Aalsmeer en Grevelingen; de laatste wedstrijd (Almere) ging niet door; 12 deelnemers Formula"
+   }
+  ],
+  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (5 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NK Tour 2016 - Nederlandse Vereniging van Wedstrijdsurfers - weekendresults on 19-06-2016 - Formula Windsurfing Class' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes of met een minteken; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bij 2 rider(s) staat in de kolom Nat geen landcode; het zeilnummer staat zoals gepubliceerd in sail, zonder nationality: 'X1', 'X4'.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/06/weekendresults-Greveingen.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-jong",
+   "sail": "NED 100",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 4.0,
+   "net": 3.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "maurits-franken",
+   "sail": "NED 35",
+   "name": "Maurits Franken",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "gender": "male",
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 10.0,
+   "net": 7.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "john-munten",
+   "sail": "NED 30",
+   "name": "John Munten",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "gender": "male",
+   "points": [
+    3.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 12.0,
+   "net": 8.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "tim-gibson",
+   "sail": "GBR 40",
+   "name": "Tim Gibson",
+   "nationality": "GBR",
+   "division": "Men",
+   "subdivision": "Master",
+   "gender": "male",
+   "points": [
+    4.0,
+    null,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 20.0,
+   "net": 10.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "floris-franken",
+   "sail": "NED 358",
+   "name": "Floris Franken",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Youth U17",
+   "gender": "male",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 21.0,
+   "net": 15.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "benno-hoogendam",
+   "sail": "X1",
+   "name": "Benno Hoogendam",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "gender": "male",
+   "points": [
+    8.0,
+    4.0,
+    6.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 28.0,
+   "net": 18.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "vincent-jansen",
+   "sail": "NED 199",
+   "name": "Vincent Jansen",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "gender": "male",
+   "points": [
+    7.0,
+    null,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 29.0,
+   "net": 19.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "cobus-van-der-stel",
+   "sail": "NED 818",
+   "name": "Cobus vd Stel",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "gender": "male",
+   "points": [
+    6.0,
+    6.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 32.0,
+   "net": 22.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "fabienne-hoogendam",
+   "sail": "X4",
+   "name": "Fabiënne Hoogendam",
+   "division": "Youth (U20)",
+   "subdivision": "Youth U17",
+   "gender": "female",
+   "points": [
+    9.0,
+    7.0,
+    8.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 34.0,
+   "net": 24.0,
+   "rank_published": "9th"
+  }
+ ],
+ "detail": {}
+}

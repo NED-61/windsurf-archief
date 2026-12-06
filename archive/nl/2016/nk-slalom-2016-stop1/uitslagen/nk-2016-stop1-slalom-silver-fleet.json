@@ -1,0 +1,252 @@
+{
+ "schema_version": 1,
+ "id": "nk-2016-stop1-slalom-silver-fleet",
+ "event": {
+  "name": "NK Slalom 2016 Aalsmeer",
+  "scope": "nl",
+  "series": "NK Slalom",
+  "year": 2016,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2016-05-14",
+  "location": "Aalsmeer",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Silver fleet",
+  "class_label_published": "Tussenstand Slalom Silverfleet 14 mei 2016 - Overall",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 2,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 6, Discards: 2, To count: 4, Entries: 8, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf",
+  "file": "archive/nl/2016/nk-slalom-2016-stop1/bronnen/Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Wedstrijden 2016 (verslag, november 2016)",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+    "used_for": "NK slalom 2016 in Aalsmeer en Stavoren, NK Formula Windsurfing in Aalsmeer en Grevelingen; de laatste wedstrijd (Almere) ging niet door; 12 deelnemers Formula"
+   }
+  ],
+  "verified": "8 riders (bron: Entries 8); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Tussenstand Slalom Silverfleet 14 mei 2016 - Overall' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bij 5 rider(s) staat in de kolom Nat geen landcode; het zeilnummer staat zoals gepubliceerd in sail, zonder nationality: 'X 5', 'X 2', 'X 3', 'X 4', 'X 1'.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "hugo-hekkenberg",
+   "sail": "X 5",
+   "name": "Hugo Hekkenberg",
+   "division": null,
+   "subdivision": "master",
+   "points": [
+    3.0,
+    0.7,
+    8.0,
+    0.7,
+    3.0,
+    0.7
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    3
+   ],
+   "total": 16.1,
+   "net": 5.1,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "henning-ter-horst",
+   "sail": "X 2",
+   "name": "Henning ter Horst",
+   "division": null,
+   "subdivision": "master",
+   "points": [
+    0.7,
+    2.0,
+    2.0,
+    2.0,
+    0.7,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 9.4,
+   "net": 5.4,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "jeroen-de-geus",
+   "sail": "NED 172",
+   "name": "Jeroen de Geus",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    2.0,
+    3.0,
+    0.7,
+    3.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 24.7,
+   "net": 8.7,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "ronald-vd-poel",
+   "sail": "NED 21",
+   "name": "Ronald van der Poel",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "grandmaster",
+   "points": [
+    5.0,
+    8.0,
+    8.0,
+    4.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 30.0,
+   "net": 14.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "fabienne-hoogendam",
+   "sail": "X 3",
+   "name": "Fabiënne Hoogendam",
+   "division": null,
+   "subdivision": "Youth U17",
+   "points": [
+    8.0,
+    8.0,
+    3.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 43.0,
+   "net": 27.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "benno-hoogendam",
+   "sail": "X 4",
+   "name": "Benno Hoogendam",
+   "division": null,
+   "subdivision": "grandmaster",
+   "points": [
+    4.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 44.0,
+   "net": 28.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "willem-ten-ham",
+   "sail": "ARU 404",
+   "name": "Willem ten Ham",
+   "nationality": "ARU",
+   "division": null,
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 48.0,
+   "net": 32.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 7,
+   "person": "fabian-van-stijn",
+   "sail": "X 1",
+   "name": "Fabian van Stijn",
+   "division": null,
+   "subdivision": "Youth U17",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 48.0,
+   "net": 32.0,
+   "rank_published": "7th"
+  }
+ ],
+ "detail": {}
+}

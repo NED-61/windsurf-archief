@@ -6,19 +6,31 @@
  "year": 2018,
  "stop_number": null,
  "stops_known": null,
- "date": null,
- "date_end": null,
- "location": null,
+ "date": "2018-05-06",
+ "date_end": "2018-10-28",
+ "location": "Almere, Aalsmeer en Medemblik",
  "classes": [
-  "nk-2018-course-shortboard"
+  "nk-2018-course-shortboard",
+  "nk-2018-course-raceboard",
+  "nk-2018-course-raceboard-men",
+  "nk-2018-course-raceboard-youth",
+  "nk-2018-course-shortboard-men",
+  "nk-2018-course-shortboard-youth"
  ],
  "notes": [
   "Metadata uit de bulklevering (inbox/bulk/2018/NK Course); niet geverifieerd tegen een officiële bron.",
   "Bulkmap 2018: mapnamen 'NK Course' en 'NK Slalom' kloppen met de media (foto's foil-courseracen, video slalom); de Info.txt-bestanden waren tussen de twee mappen verwisseld en zijn op inhoud toegewezen.",
   "Info.txt: 'Hele jaar 2018'; geen losse datum of locatie bekend.",
-  "Uitslag gepubliceerd als 'NEDERLANDSKAMPIOENSHAP SHORTBOARD 2018 - Overall klassement' (Sailwave, pdf van 31 oktober 2018): 12 races over meerdere wedstrijddagen. Data en locaties van de wedstrijddagen staan niet in de bron."
+  "Uitslag gepubliceerd als 'NEDERLANDSKAMPIOENSHAP SHORTBOARD 2018 - Overall klassement' (Sailwave, pdf van 31 oktober 2018): 12 races over meerdere wedstrijddagen. Data en locaties van de wedstrijddagen staan niet in de bron.",
+  "Wedstrijddagen volgens de Notice of Race: 6 mei Gooimeer (Almere), 3 juni en 2 september Westeinderplassen (Aalsmeer), 30 september Medemblik, 28 oktober Gooimeer. De dagen waarvan een uitslag gevonden is staan als eigen wedstrijd in het archief (bronnenonderzoek december 2026)."
  ],
  "discipline": "course_race",
- "metadata_sources": [],
+ "metadata_sources": [
+  {
+   "name": "NVW: Notice of Race Open Dutch Class Championships 2018 Shortboard and Raceboard",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+   "used_for": "wedstrijddagen 6 mei Gooimeer (Almere Centraal), 3 juni en 2 september Westeinderplassen (Windsurfclub Aalsmeer), 30 september Medemblik (Bestevaer), 28 oktober Gooimeer"
+  }
+ ],
  "name_published": "Nederlands Kampioenschap Shortboard 2018"
 }

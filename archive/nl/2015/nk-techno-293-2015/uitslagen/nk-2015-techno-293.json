@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "id": "nk-2015-techno-293",
+ "event": {
+  "name": "NK Techno 293 2015",
+  "scope": "nl",
+  "series": "NK Techno 293",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "results Dutch Youth Regatta 2015 - Techno 293",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "R10",
+   "R11",
+   "R12"
+  ],
+  "discards": 2,
+  "races_to_count": 10,
+  "scoring_system": "lage punten; zoals gepubliceerd: 'Final ranking after 12 races and 2 discards'; een code (dns) telt 11 punten (aantal riders + 1), afgeleid uit de punten"
+ },
+ "source": {
+  "name": "NK-Techno-FINAL-results-2015.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Techno-FINAL-results-2015.pdf",
+  "file": "archive/nl/2015/nk-techno-293-2015/bronnen/NK-Techno-FINAL-results-2015.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels (lijst 'No Zeilno Naam Punten 1 2 ...'), van rechts naar links gelezen",
+  "metadata_sources": [
+   {
+    "name": "NVW: Kampioenen in 2014",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/05/Kampioenen-2014.pdf",
+    "used_for": "het NK Techno wordt al jaren gevaren tijdens de Dutch Youth Regatta"
+   }
+  ],
+  "verified": "10 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen (code = 11 punten, aantal riders + 1): gelijk"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'results Dutch Youth Regatta 2015 - Techno 293 - Uitslag Techno 293 - Final ranking after 12 races and 2 discards'.",
+  "Racekolommen heten in de bron 1, 2, 3, ...; hier R1, R2, R3, .... Weggelaten scores staan in de bron met een minteken of tussen haakjes; codes zonder punten staan als null in points en de code in race_remarks.",
+  "Alleen het netto totaal ('Punten'/'TOT') is gepubliceerd; total is daarom leeg.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Techno-FINAL-results-2015.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026.",
+  "Telt niet mee: 3 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ian-versluis",
+   "sail": "NED 402",
+   "name": "Ian Versluis",
+   "nationality": "NED",
+   "division": null,
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    12
+   ],
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "jim-van-someren",
+   "sail": "NED 600",
+   "name": "Jim van Someren",
+   "nationality": "NED",
+   "division": null,
+   "gender": "male",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    5.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    4
+   ],
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 3,
+   "person": "jona-kuhlmann",
+   "sail": "GER 944",
+   "name": "Jonas Kuhlmann",
+   "nationality": "GER",
+   "division": null,
+   "gender": "male",
+   "points": [
+    6.0,
+    4.0,
+    7.0,
+    7.0,
+    5.0,
+    7.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    4
+   ],
+   "total": null,
+   "net": 40.0
+  },
+  {
+   "rank": 4,
+   "person": "joost-vink",
+   "sail": "NED 148",
+   "name": "Joost Vink",
+   "nationality": "NED",
+   "division": null,
+   "gender": "male",
+   "points": [
+    3.0,
+    5.0,
+    4.0,
+    4.0,
+    6.0,
+    3.0,
+    5.0,
+    4.0,
+    4.0,
+    5.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    5
+   ],
+   "total": null,
+   "net": 41.0
+  },
+  {
+   "rank": 5,
+   "person": "luc-schmitz",
+   "sail": "NED 115",
+   "name": "Luc Schmitz",
+   "nationality": "NED",
+   "division": null,
+   "gender": "male",
+   "points": [
+    4.0,
+    3.0,
+    6.0,
+    1.0,
+    4.0,
+    5.0,
+    7.0,
+    7.0,
+    7.0,
+    6.0,
+    5.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7,
+    8
+   ],
+   "total": null,
+   "net": 43.0
+  },
+  {
+   "rank": 6,
+   "person": "floris-franken",
+   "sail": "NED 9999",
+   "name": "Floris Franken",
+   "nationality": "NED",
+   "division": null,
+   "gender": "male",
+   "points": [
+    5.0,
+    7.0,
+    3.0,
+    6.0,
+    7.0,
+    4.0,
+    6.0,
+    6.0,
+    5.0,
+    4.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    5
+   ],
+   "total": null,
+   "net": 49.0
+  },
+  {
+   "rank": 7,
+   "person": "marina-round",
+   "sail": "GBR 224",
+   "name": "Marina Round",
+   "nationality": "GBR",
+   "division": null,
+   "gender": "female",
+   "points": [
+    7.0,
+    6.0,
+    5.0,
+    3.0,
+    3.0,
+    6.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    10
+   ],
+   "total": null,
+   "net": 52.0
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "GER 174",
+   "name": "Olivia Wöll",
+   "nationality": "GER",
+   "division": null,
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS",
+    "R8": "DNS",
+    "R9": "DNS",
+    "R10": "DNS",
+    "R11": "DNS",
+    "R12": "DNS"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 110.0,
+   "counted": false
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "GER 753",
+   "name": "Eike Elias Drawe",
+   "nationality": "GER",
+   "division": null,
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS",
+    "R8": "DNS",
+    "R9": "DNS",
+    "R10": "DNS",
+    "R11": "DNS",
+    "R12": "DNS"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 110.0,
+   "counted": false
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "NZL 99",
+   "name": "Matthew Curts",
+   "nationality": "NZL",
+   "division": null,
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS",
+    "R8": "DNS",
+    "R9": "DNS",
+    "R10": "DNS",
+    "R11": "DNS",
+    "R12": "DNS"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 110.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

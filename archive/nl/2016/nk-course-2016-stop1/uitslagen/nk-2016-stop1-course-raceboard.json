@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "id": "nk-2016-stop1-course-raceboard",
+ "event": {
+  "name": "NK Course 2016 Aalsmeer",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2016,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2016-05-14",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "NK Tour 2016 - Nederlandse Vereniging van Wedstrijdsurfers - Results as on 15-5-2016 - Raceboard Class",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R8",
+   "R9",
+   "R10",
+   "R11"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 4, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "Tussenstand-Raceboard-15-mei-2016.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Raceboard-15-mei-2016.pdf",
+  "file": "archive/nl/2016/nk-course-2016-stop1/bronnen/Tussenstand-Raceboard-15-mei-2016.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [
+   {
+    "name": "NVW: Wedstrijden 2016 (verslag, november 2016)",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+    "used_for": "NK slalom 2016 in Aalsmeer en Stavoren, NK Formula Windsurfing in Aalsmeer en Grevelingen; de laatste wedstrijd (Almere) ging niet door; 12 deelnemers Formula"
+   }
+  ],
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (3 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NK Tour 2016 - Nederlandse Vereniging van Wedstrijdsurfers - Results as on 15-5-2016 - Raceboard Class' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Raceboard-15-mei-2016.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sandy-bakmeijer",
+   "sail": "NED 410",
+   "name": "Sandy Bakmeijer",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    1.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 7.0,
+   "net": 4.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "huig-jan-tak",
+   "sail": "NED 465",
+   "name": "Huig-Jan Tak",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "RS:X",
+   "points": [
+    null,
+    1.0,
+    1.0,
+    null
+   ],
+   "race_remarks": {
+    "R8": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 12.0,
+   "net": 7.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "stefan-oosterdorp",
+   "sail": "NED 162",
+   "name": "Stefan Oosterdorp",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    null,
+    2.0,
+    3.0,
+    null
+   ],
+   "race_remarks": {
+    "R8": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 15.0,
+   "net": 10.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": null,
+   "sail": "NED 733",
+   "name": "Saskia van Smoorenburg",
+   "nationality": "NED",
+   "division": "Women",
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R8": "DNF",
+    "R9": "DNF",
+    "R10": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 15.0,
+   "rank_published": "4th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

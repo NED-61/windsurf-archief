@@ -1,0 +1,983 @@
+{
+ "schema_version": 1,
+ "id": "nk-2015-course-formula",
+ "event": {
+  "name": "NK Course 2015",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula Windsurfing",
+  "class_label_published": "NK Tour 2015 - Nederlandse Vereniging van Wedstrijdsurfers - FINAL resuls NK courserace 2015 - Formula Windsurfing Class",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "R10",
+   "R11"
+  ],
+  "discards": 3,
+  "races_to_count": 8,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 11, Discards: 3, To count: 8, Entries: 25, Scoring system: Appendix A'"
+ },
+ "source": {
+  "name": "NK-Courserace-FINAL-results-2015.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Courserace-FINAL-results-2015.pdf",
+  "file": "archive/nl/2015/nk-course-2015/bronnen/NK-Courserace-FINAL-results-2015.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden; racekolommen die voor de hele klasse leeg zijn, zijn niet gevaren door die klasse",
+  "metadata_sources": [],
+  "verified": "25 riders (bron: Entries 25); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (22 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'NK Tour 2015 - Nederlandse Vereniging van Wedstrijdsurfers - FINAL resuls NK courserace 2015 - Formula Windsurfing Class' (Sailwave, afgedrukt als pdf).",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Bron: pdf van de NVW-site (https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Courserace-FINAL-results-2015.pdf), niet meer online; teruggehaald uit Common Crawl (CC-MAIN-2019-04) in het bronnenonderzoek van december 2026.",
+  "Telt niet mee: 3 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "teade-de-jong",
+   "sail": "NED 777",
+   "name": "Teade de Jong",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    4.0,
+    3.0,
+    null,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {
+    "R3": "DNF"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 37.0,
+   "net": 13.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "dennis-littel",
+   "sail": "NED 13",
+   "name": "Dennis Litttel",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    1.0,
+    1.0,
+    6.0,
+    4.0,
+    4.0,
+    5.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7,
+    8,
+    10
+   ],
+   "total": 28.0,
+   "net": 13.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "pieter-eliens",
+   "sail": "NED 538",
+   "name": "Pieter Eliens",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    6.0,
+    null,
+    4.0,
+    4.0,
+    4.0,
+    3.0,
+    2.0,
+    5.0,
+    5.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    1,
+    2,
+    8
+   ],
+   "total": 54.0,
+   "net": 26.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "adri-keet",
+   "sail": "NED 34",
+   "name": "Adri Keet",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    2.0,
+    4.0,
+    3.0,
+    null,
+    5.0,
+    4.0,
+    3.0,
+    9.0,
+    11.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "discarded": [
+    4,
+    8,
+    9
+   ],
+   "total": 67.0,
+   "net": 30.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "marc-de-jong",
+   "sail": "NED 100",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    5.0,
+    2.0,
+    2.0,
+    2.0,
+    7.0,
+    6.0,
+    null,
+    8.0,
+    3.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R7": "DNF"
+   },
+   "discarded": [
+    5,
+    7,
+    8
+   ],
+   "total": 64.0,
+   "net": 32.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "ingmar-daldorf",
+   "sail": "NED 191",
+   "name": "Ingmar Daldorf",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    3.0,
+    5.0,
+    5.0,
+    5.0,
+    3.0,
+    8.0,
+    7.0,
+    7.0,
+    9.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    7,
+    9
+   ],
+   "total": 58.0,
+   "net": 34.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "coen-swijnenburg",
+   "sail": "NED 262",
+   "name": "Coen Swijnenburg",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    null,
+    null,
+    6.0,
+    6.0,
+    8.0,
+    11.0,
+    8.0,
+    2.0,
+    2.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF"
+   },
+   "discarded": [
+    1,
+    2,
+    6
+   ],
+   "total": 95.0,
+   "net": 50.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "pieter-bartlema",
+   "sail": "NED 77",
+   "name": "Pieter Bartlema",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    7.0,
+    6.0,
+    7.0,
+    null,
+    6.0,
+    13.0,
+    null,
+    6.0,
+    12.0,
+    null,
+    11.0
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R7": "DNF",
+    "R10": "DNS"
+   },
+   "discarded": [
+    4,
+    7,
+    10
+   ],
+   "total": 117.0,
+   "net": 68.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "nick-de-ruyter",
+   "sail": "NED 188",
+   "name": "Nick de Ruyter",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    11.0,
+    8.0,
+    8.0,
+    8.0,
+    9.0,
+    7.0,
+    11.0,
+    10.0,
+    10.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    10,
+    11
+   ],
+   "total": 134.0,
+   "net": 71.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": "maurits-franken",
+   "sail": "NED 358",
+   "name": "Maurits Franken",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    8.0,
+    7.0,
+    9.0,
+    10.0,
+    10.0,
+    12.0,
+    12.0,
+    14.0,
+    14.0,
+    11.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    8,
+    9
+   ],
+   "total": 117.0,
+   "net": 77.0,
+   "rank_published": "10th"
+  },
+  {
+   "rank": 11,
+   "person": "john-munten",
+   "sail": "NED 30",
+   "name": "John Munten",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    null,
+    null,
+    10.0,
+    11.0,
+    13.0,
+    9.0,
+    10.0,
+    11.0,
+    6.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    10,
+    11
+   ],
+   "total": 156.0,
+   "net": 87.0,
+   "rank_published": "11th"
+  },
+  {
+   "rank": 12,
+   "person": "ennio-dal-pont",
+   "sail": "NED 46",
+   "name": "Ennio dal Pont",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    9.0,
+    9.0,
+    12.0,
+    7.0,
+    11.0,
+    null,
+    null,
+    null,
+    null,
+    10.0,
+    8.0
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 170.0,
+   "net": 92.0,
+   "rank_published": "12th"
+  },
+  {
+   "rank": 13,
+   "person": "cobus-van-der-stel",
+   "sail": "NED 818",
+   "name": "Cobus vd Stel",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    15.0,
+    null,
+    16.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R7": "DNF",
+    "R9": "DNF",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    10,
+    11
+   ],
+   "total": 202.0,
+   "net": 133.0,
+   "rank_published": "13th"
+  },
+  {
+   "rank": 14,
+   "person": "giedrius-liutkus",
+   "sail": "LTU 11",
+   "name": "Giedrius Liutkus",
+   "nationality": "LTU",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    14.0,
+    5.0,
+    3.0,
+    7.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 211.0,
+   "net": 133.0,
+   "rank_published": "14th"
+  },
+  {
+   "rank": 15,
+   "person": "thom-vd-sande",
+   "sail": "NED 184",
+   "name": "Thom van der Sande",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    10.0,
+    13.0,
+    15.0,
+    null,
+    12.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R9": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 212.0,
+   "net": 134.0,
+   "rank_published": "15th"
+  },
+  {
+   "rank": 16,
+   "person": "jan-witteveen",
+   "sail": "NED 22",
+   "name": "Jan Witteveen",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    5.0,
+    4.0,
+    12.0,
+    13.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 216.0,
+   "net": 138.0,
+   "rank_published": "16th"
+  },
+  {
+   "rank": 17,
+   "person": "twan-verseput",
+   "sail": "NED 127",
+   "name": "Twan Verseput",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    null,
+    null,
+    11.0,
+    9.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R5": "DNF",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 227.0,
+   "net": 149.0,
+   "rank_published": "17th"
+  },
+  {
+   "rank": 18,
+   "person": "arne-debeuf",
+   "sail": "BEL 96",
+   "name": "Arne Debeuf",
+   "nationality": "BEL",
+   "division": "Youth (U20)",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    9.0,
+    13.0,
+    8.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNF",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 229.0,
+   "net": 151.0,
+   "rank_published": "18th"
+  },
+  {
+   "rank": 19,
+   "person": "marco-baaijen",
+   "sail": "NED 146",
+   "name": "Marco Baaijen",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "points": [
+    10.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 234.0,
+   "net": 156.0,
+   "rank_published": "19th"
+  },
+  {
+   "rank": 20,
+   "person": "max-baaijen",
+   "sail": "NED 61",
+   "name": "Max Baaijen",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Junior U15",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    12.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNE",
+    "R4": "DNF",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    6,
+    7,
+    8
+   ],
+   "total": 236.0,
+   "net": 158.0,
+   "rank_published": "20th"
+  },
+  {
+   "rank": 21,
+   "person": "sil-hoekstra",
+   "sail": "NED 131",
+   "name": "Sil Hoekstra",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "subdivision": "Youth U17",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 249.0,
+   "net": 171.0,
+   "rank_published": "21st"
+  },
+  {
+   "rank": 22,
+   "person": "tomas-van-zelst",
+   "sail": "NED 5381",
+   "name": "Tomas van Zelst",
+   "nationality": "NED",
+   "division": "Men",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    7.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 256.0,
+   "net": 178.0,
+   "rank_published": "22nd"
+  },
+  {
+   "rank": 23,
+   "person": null,
+   "sail": "BEL 26",
+   "name": "Andrea Vanhoorne",
+   "nationality": "BEL",
+   "division": "Women",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNF",
+    "R11": "DNF"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 264.0,
+   "net": 186.0,
+   "rank_published": "23rd",
+   "counted": false
+  },
+  {
+   "rank": 24,
+   "person": null,
+   "sail": "GBR 40",
+   "name": "Tim Gibson",
+   "nationality": "GBR",
+   "division": "Men",
+   "subdivision": "Master",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 286.0,
+   "net": 208.0,
+   "rank_published": "24th",
+   "counted": false
+  },
+  {
+   "rank": 24,
+   "person": null,
+   "sail": "NED 222",
+   "name": "Erik Smeets",
+   "nationality": "NED",
+   "division": "Men",
+   "subdivision": "Grandmaster",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3
+   ],
+   "total": 286.0,
+   "net": 208.0,
+   "rank_published": "24th",
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

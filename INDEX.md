@@ -380,6 +380,10 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | Grevelingencup 2015 | Overall | fleet_racing | 40 | Jordy Vonk | complete | gecontroleerd | archive/nl/2015/grevelingencup-2015/uitslagen/grevelingencup-2015-slalom-overall.json |
+| NK Course 2015 | Formula Windsurfing | fleet_racing | 25 | Teade de Jong | complete | gecontroleerd | archive/nl/2015/nk-course-2015/uitslagen/nk-2015-course-formula.json |
+| NK RS:X 2015 | RS:X 8.5 | fleet_racing | 9 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2015/nk-rsx-2015/uitslagen/nk-2015-rsx-rsx-8-5.json |
+| NK Slalom 2015 | Overall | fleet_racing | 45 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2015/nk-slalom-2015/uitslagen/nk-2015-slalom-overall.json |
+| NK Techno 293 2015 | Techno 293 | fleet_racing | 10 | Ian Versluis | complete | gecontroleerd | archive/nl/2015/nk-techno-293-2015/uitslagen/nk-2015-techno-293.json |
 | North Sea Cup 2015 | Bic Techno | fleet_racing | 23 | Jim van Someren | complete | gecontroleerd | archive/nl/2015/north-sea-cup-2015/uitslagen/north-sea-cup-2015-course-bic-techno.json |
 | North Sea Cup 2015 | Formula | fleet_racing | 23 | Dennis Littel | complete | gecontroleerd | archive/nl/2015/north-sea-cup-2015/uitslagen/north-sea-cup-2015-course-formula.json |
 | North Sea Cup 2015 | RSX - Raceboard | fleet_racing | 14 | Sam Wennekes | complete | gecontroleerd | archive/nl/2015/north-sea-cup-2015/uitslagen/north-sea-cup-2015-course-rsx-raceboard.json |
@@ -389,6 +393,15 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| NK Course 2016 | Formula Windsurfing | fleet_racing | 12 | Marc de Jong | complete | gecontroleerd | archive/nl/2016/nk-course-2016/uitslagen/nk-2016-course-formula.json |
+| NK Course 2016 Aalsmeer | Formula Windsurfing | fleet_racing | 9 | Marc de Jong | complete | gecontroleerd | archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-formula.json |
+| NK Course 2016 Aalsmeer | Raceboard | fleet_racing | 4 | Sandy Bakmeijer | complete | gecontroleerd | archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-raceboard.json |
+| NK Course 2016 Aalsmeer | Techno 293 | fleet_racing | 7 | Floris Franken | complete | gecontroleerd | archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-techno-293.json |
+| NK Course 2016 Grevelingen | Formula Windsurfing | fleet_racing | 9 | Marc de Jong | complete | gecontroleerd | archive/nl/2016/nk-course-2016-stop2/uitslagen/nk-2016-stop2-course-formula.json |
+| NK Slalom 2016 | Overall | fleet_racing | 52 | Jordy Vonk | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016/uitslagen/nk-2016-slalom-overall.json |
+| NK Slalom 2016 Aalsmeer | Overall | fleet_racing | 39 | Jordy Vonk | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop1/uitslagen/nk-2016-stop1-slalom-overall.json |
+| NK Slalom 2016 Aalsmeer | Silver fleet | fleet_racing | 8 | Hugo Hekkenberg | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop1/uitslagen/nk-2016-stop1-slalom-silver-fleet.json |
+| NK Slalom 2016 Stavoren | Overall | fleet_racing | 36 | Jordy Vonk | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop2/uitslagen/nk-2016-stop2-slalom-overall.json |
 | North Sea Cup 2016 | Bic Techno | fleet_racing | 21 | Thomas Broucke | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-bic-techno.json |
 | North Sea Cup 2016 | Formula | fleet_racing | 13 | Giedrius Liutkus | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-formula.json |
 | North Sea Cup 2016 | Raceboard | fleet_racing | 11 | Huig-Jan Tak | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-raceboard.json |
@@ -399,6 +412,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 |---|---|---|---|---|---|---|---|
 | NK Slalom 2017 | Heren (divisies Heren, Jeugd, Master) | elimination | 45 | Jordy Vonk | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-heren.json |
 | NK Slalom 2017 | NK Slalom 2017 - Vrouwen | elimination | 7 | Esther de Geus | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-dames.json |
+| OKK Course Race 2017 | Foil | fleet_racing | 2 | Marco Boone | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-foil.json |
+| OKK Course Race 2017 | Formula Windsurfing | fleet_racing | 22 | Pieter Eliens | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-formula.json |
+| OKK Course Race 2017 | Raceboard | fleet_racing | 13 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-raceboard.json |
 | Regiocup Zuid, 10 september 2017 | Overall | fleet_racing | 31 | Tomas van Zelst | complete | gecontroleerd | archive/nl/2017/regiocup-zuid-2017-0910/uitslagen/regiocup-zuid-2017-0910-slalom-overall.json |
 | Regiocup Zuid, 6-7 mei 2017 | Overall | fleet_racing | 39 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2017/regiocup-zuid-2017-0506/uitslagen/regiocup-zuid-2017-0506-slalom-overall.json |
 | Ronde om Texel 2017 | Windsurf | long_distance | 36 | Dennis Littel | complete | gecontroleerd | archive/nl/2017/ronde-om-texel-2017/uitslagen/ronde-om-texel-2017-long-distance-windsurf.json |
@@ -407,7 +423,17 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| NK Course 2018 | Raceboard | fleet_racing | 29 | Rick Roering | complete | gecontroleerd | archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-raceboard.json |
+| NK Course 2018 | Raceboard Men | fleet_racing | 15 | Rick Roering | complete | gecontroleerd | archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-raceboard-men.json |
+| NK Course 2018 | Raceboard Youth (U20) | fleet_racing | 14 | Joost Vink | complete | gecontroleerd | archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-raceboard-youth.json |
 | NK Course 2018 | Shortboard | fleet_racing | 41 | Luuk van Opzeeland | complete | gecontroleerd | archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-shortboard.json |
+| NK Course 2018 | Shortboard Men | fleet_racing | 27 | Marc de Jong | complete | gecontroleerd | archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-shortboard-men.json |
+| NK Course 2018 | Shortboard Youth (U20) | fleet_racing | 14 | Luuk van Opzeeland | complete | gecontroleerd | archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-shortboard-youth.json |
+| NK Course 2018 Aalsmeer juni | Raceboard | fleet_racing | 17 | Rick Roering | complete | gecontroleerd | archive/nl/2018/nk-course-2018-stop2/uitslagen/nk-2018-stop2-course-raceboard.json |
+| NK Course 2018 Aalsmeer september | Shortboard | fleet_racing | 9 | Kiran Badloe | complete | gecontroleerd | archive/nl/2018/nk-course-2018-stop3/uitslagen/nk-2018-stop3-course-shortboard.json |
+| NK Course 2018 Almere | Raceboard | fleet_racing | 14 | Sam Wennekes | complete | gecontroleerd | archive/nl/2018/nk-course-2018-stop1/uitslagen/nk-2018-stop1-course-raceboard.json |
+| NK Course 2018 Medemblik | Raceboard | fleet_racing | 12 | Rick Roering | complete | gecontroleerd | archive/nl/2018/nk-course-2018-stop4/uitslagen/nk-2018-stop4-course-raceboard.json |
+| NK Course 2018 Medemblik | Shortboard | fleet_racing | 16 | Luuk van Opzeeland | complete | gecontroleerd | archive/nl/2018/nk-course-2018-stop4/uitslagen/nk-2018-stop4-course-shortboard.json |
 | NK Slalom 2018 | Men | elimination | 17 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2018/nk-slalom-2018/uitslagen/nk-2018-slalom-heren.json |
 | NK Slalom 2018 | Woman | elimination | 6 | Esther de Geus | complete | gecontroleerd | archive/nl/2018/nk-slalom-2018/uitslagen/nk-2018-slalom-dames.json |
 | Ronde om Texel 2018 | Windsurf | long_distance | 35 | Kiran Badloe | complete | gecontroleerd | archive/nl/2018/ronde-om-texel-2018/uitslagen/ronde-om-texel-2018-long-distance-windsurf.json |
@@ -1185,4 +1211,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1025 bron(nen), 397 verwerkt._
+_Registry: 1050 bron(nen), 422 verwerkt._

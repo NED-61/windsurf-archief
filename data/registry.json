@@ -14940,6 +14940,426 @@
    "outputs": [
     "archive/nl/2008/regiocup-midden-2008/uitslagen/regiocup-midden-2008-course-overall.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/NK-Courserace-FINAL-results-2015.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "65538b24c009d35f348c7a15e43e205afb15bad6349b5b529543fab1bc5c1814",
+   "archived": "archive/nl/2015/nk-course-2015/bronnen/NK-Courserace-FINAL-results-2015.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Courserace-FINAL-results-2015.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2015/nk-course-2015/uitslagen/nk-2015-course-formula.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/NK-Slalom-FINAL-results-2015.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "c2a4e0a34a3450098c000fc50ae1c4912fc784d22791f08ed72d702345344119",
+   "archived": "archive/nl/2015/nk-slalom-2015/bronnen/NK-Slalom-FINAL-results-2015.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Slalom-FINAL-results-2015.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2015/nk-slalom-2015/uitslagen/nk-2015-slalom-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/NK-RSX-FINAL-results-2015.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "7af7fe7f75805c6886b504e05f1b9921315e76df324bb71a027d9e940b19f3f4",
+   "archived": "archive/nl/2015/nk-rsx-2015/bronnen/NK-RSX-FINAL-results-2015.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-RSX-FINAL-results-2015.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2015/nk-rsx-2015/uitslagen/nk-2015-rsx-rsx-8-5.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/NK-Techno-FINAL-results-2015.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9bba5a64d084a10e0089dbf19ea6f0f5915a0c93a7160e29d2edcc7699071ed1",
+   "archived": "archive/nl/2015/nk-techno-293-2015/bronnen/NK-Techno-FINAL-results-2015.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/02/NK-Techno-FINAL-results-2015.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2015/nk-techno-293-2015/uitslagen/nk-2015-techno-293.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Resultaat-slalom-na-Stavoren.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "45ffbdb016bfed7d4efa2b81043413e043c8f77b461ee027cb7489226eabf954",
+   "archived": "archive/nl/2016/nk-slalom-2016/bronnen/Resultaat-slalom-na-Stavoren.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/08/Resultaat-slalom-na-Stavoren.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-slalom-2016/uitslagen/nk-2016-slalom-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Tussenstand-Salom-14-mei-2016.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "c8e90e08950a0f3a46d1fea27cb57322064094e82c0a8dbb4c5885fdb23db7c0",
+   "archived": "archive/nl/2016/nk-slalom-2016-stop1/bronnen/Tussenstand-Salom-14-mei-2016.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Salom-14-mei-2016.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-slalom-2016-stop1/uitslagen/nk-2016-stop1-slalom-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "49728e22cbfc9979dd0a975455eb3864198be712169c42c46589b32e1190d6c2",
+   "archived": "archive/nl/2016/nk-slalom-2016-stop1/bronnen/Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Salom-Silverrfleet-14-mei-2016.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-slalom-2016-stop1/uitslagen/nk-2016-stop1-slalom-silver-fleet.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/weekendresultaat-Stavoren.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "c1298d2d714a1c49e52201365e0e9d6a837b9a7636b59cf6c686e5f50acf38c9",
+   "archived": "archive/nl/2016/nk-slalom-2016-stop2/bronnen/weekendresultaat-Stavoren.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/08/weekendresultaat-Stavoren.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-slalom-2016-stop2/uitslagen/nk-2016-stop2-slalom-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Overall-na-Grevelingen.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9ac7493d931be333520d8e10ee85dc196b8160b9503793b716d252e4d022b7f7",
+   "archived": "archive/nl/2016/nk-course-2016/bronnen/Overall-na-Grevelingen.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/06/Overall-na-Grevelingen.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-course-2016/uitslagen/nk-2016-course-formula.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Tussenstand-Formual-Windsurfing-15-mei-2016.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "57cc2aad603bf1cfab7108353aaef7e1f6a6a31393c04d37d2dde0448c69331f",
+   "archived": "archive/nl/2016/nk-course-2016-stop1/bronnen/Tussenstand-Formual-Windsurfing-15-mei-2016.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Formual-Windsurfing-15-mei-2016.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-formula.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Tussenstand-Raceboard-15-mei-2016.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "2da3e6c220cd7d3a24bca5001f87d32030c86e134cf76cb54fb32b992e7b133a",
+   "archived": "archive/nl/2016/nk-course-2016-stop1/bronnen/Tussenstand-Raceboard-15-mei-2016.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Raceboard-15-mei-2016.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Tussenstand-Techno-15-mei-2016.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e7726b4b654d5653b84ee32c17e977e9078ad39524f3d1f7baed21e7182586aa",
+   "archived": "archive/nl/2016/nk-course-2016-stop1/bronnen/Tussenstand-Techno-15-mei-2016.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/05/Tussenstand-Techno-15-mei-2016.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-techno-293.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/weekendresults-Greveingen.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "d1c687a1d2f1176d2d4e9f207fd307611dfb61a81b8e9c23252c37dc8c958b60",
+   "archived": "archive/nl/2016/nk-course-2016-stop2/bronnen/weekendresults-Greveingen.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/06/weekendresults-Greveingen.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2016/nk-course-2016-stop2/uitslagen/nk-2016-stop2-course-formula.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Final-results-KK-Race-2017.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "17ab6dfa929a62c3600dd796bfdc5367b4d3b00e4a2225e90f8dc48561dd2d76",
+   "archived": "archive/nl/2017/nk-course-2017/bronnen/Final-results-KK-Race-2017.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/Final-results-KK-Race-2017.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-foil.json",
+    "archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-formula.json",
+    "archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Overall-Klassement-Raceboard.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "07022b435028ca9efa9867216e9bb16f2b2020d0d39e2e8014248b63f335b41a",
+   "archived": "archive/nl/2018/nk-course-2018/bronnen/Overall-Klassement-Raceboard.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/10/Overall-Klassement-Raceboard.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Einduitslag-Raceboard-2018.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "d567d51cbc8b1e81bf7df8c25af481dff85b61beb97045fdfd66109f8946fe82",
+   "archived": "archive/nl/2018/nk-course-2018/bronnen/Einduitslag-Raceboard-2018.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/10/Einduitslag-Raceboard-2018.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-raceboard-men.json",
+    "archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-raceboard-youth.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Einduitslag-Shortoard-2018.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "5af83eceb81b8235f06eb88969f3eb6cd5eac748c1d782aaf620a7085f30cf54",
+   "archived": "archive/nl/2018/nk-course-2018/bronnen/Einduitslag-Shortoard-2018.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/10/Einduitslag-Shortoard-2018.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-shortboard-men.json",
+    "archive/nl/2018/nk-course-2018/uitslagen/nk-2018-course-shortboard-youth.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/result-Almere-6-5-18.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "141b94af158efa0fcb84cb42603ea7ad6e646669bb2fa35fd214ca30c734670c",
+   "archived": "archive/nl/2018/nk-course-2018-stop1/bronnen/result-Almere-6-5-18.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/05/result-Almere-6-5-18.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2018-30); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018-stop1/uitslagen/nk-2018-stop1-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Uitslag-Raceboard-Aalsmeer-3-juni-2018.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "8742a8138e038094c680c07a56e15cd874a804bb580a8eaf46a6086d3f2470a6",
+   "archived": "archive/nl/2018/nk-course-2018-stop2/bronnen/Uitslag-Raceboard-Aalsmeer-3-juni-2018.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/06/Uitslag-Raceboard-Aalsmeer-3-juni-2018.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018-stop2/uitslagen/nk-2018-stop2-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Dagklassement-Shortboard-2-september-2018.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9642b1db8dac7a564d477e020c4f27ce2319d9cae5dcd44882274c29533660d2",
+   "archived": "archive/nl/2018/nk-course-2018-stop3/bronnen/Dagklassement-Shortboard-2-september-2018.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Dagklassement-Shortboard-2-september-2018.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018-stop3/uitslagen/nk-2018-stop3-course-shortboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Uitslag-Medemblk-Raceboard.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "4ce08e8c2806fd58056c9ef37d0fd2648bd7079c4e4033002fc2e6dd2f58a973",
+   "archived": "archive/nl/2018/nk-course-2018-stop4/bronnen/Uitslag-Medemblk-Raceboard.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Uitslag-Medemblk-Raceboard.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018-stop4/uitslagen/nk-2018-stop4-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Uitslag-Medemblk-Shortboard.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "49c29a5d081d1b4c87e2f5016ff42143e830aa838492009adff917b7fcccceeb",
+   "archived": "archive/nl/2018/nk-course-2018-stop4/bronnen/Uitslag-Medemblk-Shortboard.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/09/Uitslag-Medemblk-Shortboard.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py",
+   "outputs": [
+    "archive/nl/2018/nk-course-2018-stop4/uitslagen/nk-2018-stop4-course-shortboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/2016-Verslag-wedstrijden-2016.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "info",
+   "sha256": "b17b04561650f51aae01c821a2c766be39d590373a086b78ef65f7d58ff4e127",
+   "archived": "archive/nl/2016/nk-slalom-2016/bronnen/2016-Verslag-wedstrijden-2016.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py (alleen als metadata gebruikt)"
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "info",
+   "sha256": "3c529f16f64cc803539e38fc4e5da17a85830a827f08765721383908b7df7aed",
+   "archived": "archive/nl/2018/nk-course-2018/bronnen/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/02/NOR-ONK-Race-and-shortboard-FINAL.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py (alleen als metadata gebruikt)"
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/nvw-commoncrawl/Kampioenen-2014.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "info",
+   "sha256": "c835a0151aa9f837c1f746a63377f848ff9518a62793e8131e951572da895481",
+   "archived": "archive/nl/2015/nk-techno-293-2015/bronnen/Kampioenen-2014.pdf",
+   "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/05/Kampioenen-2014.pdf",
+   "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py (alleen als metadata gebruikt)"
   }
  ]
 }
