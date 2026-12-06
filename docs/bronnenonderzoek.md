@@ -197,6 +197,8 @@ Max: "de bestaande bestanden uitzoeken wat bruikbaar is om het er in te zetten".
 
 Alle 9 wedstrijddagen van 2016 en 2018 zijn aan hun seizoensstand gekoppeld (`data/seizoen_dagen.json`). Elke race van de dag is cel voor cel gelijk aan de race in de seizoensstand. Op de site staat boven de racekolommen van het seizoen welke dag welke races waren.
 
+**Lading 3: Ronde om Texel, windsurfers** (`tools/import_texel_ronde2.py`). 2014 (Open NK Long Distance, 34 riders met tijden), 2015 (30 riders met tijden; de pagina van roundtexel.com en de pdf van de IWA zijn gelijk) en 2023 (35 riders, alleen plaatsen). De data komen uit de Notice of Race en een IWA-bericht (2014), de officiële verklaring van de Round Texel (2015) en NH Nieuws (2023). De 2023-pdf kapt namen af op 20 tekens; die zijn alleen aangevuld als precies één bekende rider zo begint. De Texel-pagina's van 2014 en 2016 op roundtexel.com bevatten alleen catamarans.
+
 **Bewust niet ingevoerd** uit de NVW-map:
 - *Al in het archief:* Overall-Klassement-Shortboard 2018, de tussenstanden ONK 2019, NK Slalom 2017 en 2018.
 - *Niet betrouwbaar:*

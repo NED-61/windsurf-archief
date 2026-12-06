@@ -15360,6 +15360,74 @@
    "archived": "archive/nl/2015/nk-techno-293-2015/bronnen/Kampioenen-2014.pdf",
    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2018/05/Kampioenen-2014.pdf",
    "notes": "bronnenonderzoek december 2026: NVW-pdf teruggehaald uit Common Crawl (CC-MAIN-2019-04); verwerkt met tools/import_nvw_ronde2.py (alleen als metadata gebruikt)"
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/com_internationalwindsurfing/internationalwindsurfing.com_userfiles_documents_Open_Dutch_Championship_Long_Distance_Round_Texel_Results_2014.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "d8865242cb17e0491fca4031d828d1cd925dc2ebb9a2d44ffef21657d4220c4e",
+   "archived": "archive/nl/2014/ronde-om-texel-2014/bronnen/Open_Dutch_Championship_Long_Distance_Round_Texel_Results_2014.pdf",
+   "url": "http://www.internationalwindsurfing.com/userfiles/documents/Open_Dutch_Championship_Long_Distance_Round_Texel_Results_2014.pdf",
+   "notes": "bronnenonderzoek december 2026; teruggehaald uit Common Crawl (CC-MAIN-2018-43); verwerkt met tools/import_texel_ronde2.py",
+   "outputs": [
+    "archive/nl/2014/ronde-om-texel-2014/uitslagen/ronde-om-texel-2014-long-distance-windsurf.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/com_roundtexel/roundtexel.com_results-2015_results-round-texel-race-2015-windsurfing_.html",
+   "received": "2026-12-06",
+   "type": "web",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9a7db811d3bc2a5524dfd1812881d44c7f24b239cb724d30de2114b63389bc9e",
+   "archived": "archive/nl/2015/ronde-om-texel-2015/bronnen/results-round-texel-race-2015-windsurfing.html",
+   "url": "https://roundtexel.com/results-2015/results-round-texel-race-2015-windsurfing/",
+   "notes": "bronnenonderzoek december 2026; teruggehaald uit Common Crawl (CC-MAIN-2019-51); verwerkt met tools/import_texel_ronde2.py",
+   "outputs": [
+    "archive/nl/2015/ronde-om-texel-2015/uitslagen/ronde-om-texel-2015-long-distance-windsurf.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/com_internationalwindsurfing/internationalwindsurfing.com_userfiles_documents_Results_Round_Texel_Race_2015_Windsurfing.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "08da74f7d3566d10af3a0247f0bdac39ef4d2d1cae9c1b0bc3928d4cb40825f3",
+   "archived": "archive/nl/2015/ronde-om-texel-2015/bronnen/Results_Round_Texel_Race_2015_Windsurfing.pdf",
+   "url": "https://internationalwindsurfing.com/userfiles/documents/Results_Round_Texel_Race_2015_Windsurfing.pdf",
+   "notes": "bronnenonderzoek december 2026; teruggehaald uit Common Crawl (CC-MAIN-2022-40); tweede bron van dezelfde uitslag; verwerkt met tools/import_texel_ronde2.py",
+   "outputs": [
+    "archive/nl/2015/ronde-om-texel-2015/uitslagen/ronde-om-texel-2015-long-distance-windsurf.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2023-Ronde-om-Texel-windsurf.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "363373516df30e9500eb7d0b81afe619d4c521a74437a8fd69399b006a8c30b7",
+   "archived": "archive/nl/2023/ronde-om-texel-2023/bronnen/2023-Windsurf.pdf",
+   "url": "https://roundtexel.com/wp-content/uploads/2026/10/2023-Windsurf.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_texel_ronde2.py",
+   "outputs": [
+    "archive/nl/2023/ronde-om-texel-2023/uitslagen/ronde-om-texel-2023-long-distance-windsurf.json"
+   ]
   }
  ]
 }

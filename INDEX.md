@@ -374,6 +374,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2014 | Overall | fleet_racing | 29 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2014/nk-slalom-2014/uitslagen/nk-2014-slalom-overall.json |
 | North Sea Cup 2014 | Formula | fleet_racing | 14 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-formula.json |
 | North Sea Cup 2014 | Raceboard, RS-X | fleet_racing | 8 | Karl Lamens | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-raceboard-rsx.json |
+| Ronde om Texel 2014 | Windsurf | long_distance | 34 | Dennis Little | complete | gecontroleerd | archive/nl/2014/ronde-om-texel-2014/uitslagen/ronde-om-texel-2014-long-distance-windsurf.json |
 
 ## nl / 2015
 
@@ -388,6 +389,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | North Sea Cup 2015 | Formula | fleet_racing | 23 | Dennis Littel | complete | gecontroleerd | archive/nl/2015/north-sea-cup-2015/uitslagen/north-sea-cup-2015-course-formula.json |
 | North Sea Cup 2015 | RSX - Raceboard | fleet_racing | 14 | Sam Wennekes | complete | gecontroleerd | archive/nl/2015/north-sea-cup-2015/uitslagen/north-sea-cup-2015-course-rsx-raceboard.json |
 | Regiocup 2015 (slalom) | Overall | fleet_racing | 21 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2015/regiocup-2015/uitslagen/regiocup-2015-slalom-overall.json |
+| Ronde om Texel 2015 | Windsurf | long_distance | 30 | Casper Bouman | complete | gecontroleerd | archive/nl/2015/ronde-om-texel-2015/uitslagen/ronde-om-texel-2015-long-distance-windsurf.json |
 
 ## nl / 2016
 
@@ -525,6 +527,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2023 | Dames | elimination | 5 | Femke van der Veen | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-dames.json |
 | NK Slalom 2023 | Heren | elimination | 32 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-heren.json |
 | NK Slalom 2023 | Heren jeugd | elimination | 25 | Sem Stroosma | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-heren-jeugd.json |
+| Ronde om Texel 2023 | Windsurf | long_distance | 35 | Max Castelein | complete | gecontroleerd | archive/nl/2023/ronde-om-texel-2023/uitslagen/ronde-om-texel-2023-long-distance-windsurf.json |
 | Stonedam Foil Cup 2023 | Junior | fleet_racing | 15 | Peyton Dits | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-junior.json |
 | Stonedam Foil Cup 2023 | Marathon | fleet_racing | 31 | Kas de Wolf | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-marathon.json |
 | Stonedam Foil Cup 2023 | Senior | fleet_racing | 16 | Max Baaijen | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-senior.json |
@@ -1211,4 +1214,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1050 bron(nen), 422 verwerkt._
+_Registry: 1054 bron(nen), 426 verwerkt._
