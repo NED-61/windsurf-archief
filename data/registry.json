@@ -15517,6 +15517,25 @@
     "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-medium.json",
     "archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-overall.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2003-ONK-Courserace-ronde1-Almere.pdf",
+   "received": "2026-12-06",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-06",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "7a7b026cb7a3c917634aed4fb9cdf657b487a1d7b15b1e62bc9701c85d362be3",
+   "archived": "archive/nl/2003/nk-course-2003-0421/bronnen/results.pdf",
+   "url": "https://www.formulawindsurfing.org/wp-content/uploads/sites/5/old-files/news/030423_1/results.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde2.py",
+   "outputs": [
+    "archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula-jeugd.json",
+    "archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula.json",
+    "archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-longboard.json"
+   ]
   }
  ]
 }

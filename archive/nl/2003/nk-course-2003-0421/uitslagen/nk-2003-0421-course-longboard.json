@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "id": "nk-2003-0421-course-longboard",
+ "event": {
+  "name": "NK Course 2003, Almere",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2003,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2003-04-21",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Longboard",
+  "class_label_published": "Longboard Fleet",
+  "equipment": "longboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten; zoals gepubliceerd: 'Longboard Fleet - Sailed: 5 Discards: 1 Ratings: None'. Punten per race = plaats binnen de vloot; DNC = aantal inschrijvingen + 1 (4), een andere code = aantal starters van de vloot in die race + 1 (afgeleid)",
+  "code_points_published": false,
+  "code_points": 4.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt.",
+  "points_published": "per race alleen de plaats in de gezamenlijke start van alle vloten (in places_published); de punten in points zijn de plaatsen binnen de eigen vloot, afgeleid. Het gepubliceerde totaal (Pts) staat in net."
+ },
+ "source": {
+  "name": "results.pdf",
+  "url": "https://www.formulawindsurfing.org/wp-content/uploads/sites/5/old-files/news/030423_1/results.pdf",
+  "file": "archive/nl/2003/nk-course-2003-0421/bronnen/results.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels van de Sailwave-pdf (Pos Fleet Class Sail Competitor Nat R1-R6 Pts)",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); rangschikking oplopend op netto; netto herrekend met plaats binnen de vloot, DNC = 4 (aantal inschrijvingen + 1) en een andere code = aantal starters van de vloot in die race + 1, 1 slechtste score(s) weggelaten: gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Nederlandse Vereniging van Wedstrijdsurfers - Open Nederlands Kampioenschap Courserace 2003 - Tussenstand ONK 21 april 2003 - Longboard Fleet' (Sailwave, als pdf).",
+  "De racekolommen in de bron geven de plaats in de gezamenlijke start van alle vloten, niet de punten. De punten zijn de plaats binnen de eigen vloot; daarmee klopt het gepubliceerde totaal (Pts) bij elke rider. Overgenomen: in points de plaats binnen de vloot (afgeleid), in places_published de gepubliceerde plaats.",
+  "De kolom Class staat in division (Men, Master, Espoir, Women; Junior en Youth bij de jeugd); (M) en (W) staan in gender. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Welke races van deze vloot samen met welke Formula-race zijn gestart, staat niet in de bron; de racenummers zijn die van deze vloot.",
+  "1 weglating; de bron geeft niet aan welke race is weggelaten (afgeleid: de slechtste score)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "johan-vd-lippe",
+   "sail": "828",
+   "name": "Johan vd Lippe",
+   "nationality": "NED",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "41",
+    "39",
+    "33",
+    "2",
+    "1"
+   ],
+   "total": null,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "jelle-vermeulen",
+   "sail": "253",
+   "name": "Jelle Vermeulen",
+   "nationality": "NED",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "42",
+    "36",
+    "34",
+    "3",
+    "2"
+   ],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "priscilla-houtkamp",
+   "sail": "204",
+   "name": "Priscilla Houtkamp",
+   "nationality": "NED",
+   "division": "Women",
+   "gender": "female",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "43",
+    "41",
+    "35",
+    "1",
+    "3"
+   ],
+   "total": null,
+   "net": 10.0
+  }
+ ],
+ "detail": {}
+}

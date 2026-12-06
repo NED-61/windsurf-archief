@@ -209,6 +209,9 @@ Het totaalklassement is steeds de hoofduitslag. De andere tabellen zijn deelklas
 
 In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenomen, en het origineel staat in local-only/ (niet in git). Dezelfde pdf bevat ook een tussenstand na dag 1; die is niet gebruikt.
 
+**Lading 4b: losse uitslagen van het web** (`tools/import_web_ronde2.py`):
+- NK Course 2003, Almere, 21 april 2003 (ronde 1 van het Open NK Courserace). Vloten Formula (43), Formula jeugd (13) en Longboard (3); het eerste jaar 2003 in het archief. In de bron staat per race de plaats in een gezamenlijke start van de vloten, niet de punten. De punten zijn de plaats binnen de eigen vloot; daarmee klopt het gepubliceerde totaal bij alle 59 riders. Beide staan in het archief: de punten in points, de gepubliceerde plaats in places_published.
+
 **Bewust niet ingevoerd** uit de NVW-map:
 - *Al in het archief:* Overall-Klassement-Shortboard 2018, de tussenstanden ONK 2019, NK Slalom 2017 en 2018.
 - *Niet betrouwbaar:*

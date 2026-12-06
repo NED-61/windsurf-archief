@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "id": "nk-2003-0421-course-formula-jeugd",
+ "event": {
+  "name": "NK Course 2003, Almere",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2003,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2003-04-21",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula jeugd",
+  "class_label_published": "Formula (Youth) Fleet",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten; zoals gepubliceerd: 'Formula (Youth) Fleet - Sailed: 3 Discards: 0 Ratings: None'. Punten per race = plaats binnen de vloot; DNC = aantal inschrijvingen + 1 (14), een andere code = aantal starters van de vloot in die race + 1 (afgeleid)",
+  "code_points_published": false,
+  "code_points": 14.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt.",
+  "points_published": "per race alleen de plaats in de gezamenlijke start van alle vloten (in places_published); de punten in points zijn de plaatsen binnen de eigen vloot, afgeleid. Het gepubliceerde totaal (Pts) staat in net."
+ },
+ "source": {
+  "name": "results.pdf",
+  "url": "https://www.formulawindsurfing.org/wp-content/uploads/sites/5/old-files/news/030423_1/results.pdf",
+  "file": "archive/nl/2003/nk-course-2003-0421/bronnen/results.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: tekstregels van de Sailwave-pdf (Pos Fleet Class Sail Competitor Nat R1-R6 Pts)",
+  "metadata_sources": [],
+  "verified": "13 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); rangschikking oplopend op netto; netto herrekend met plaats binnen de vloot, DNC = 14 (aantal inschrijvingen + 1) en een andere code = aantal starters van de vloot in die race + 1: gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Nederlandse Vereniging van Wedstrijdsurfers - Open Nederlands Kampioenschap Courserace 2003 - Tussenstand ONK 21 april 2003 - Formula (Youth) Fleet' (Sailwave, als pdf).",
+  "De racekolommen in de bron geven de plaats in de gezamenlijke start van alle vloten, niet de punten. De punten zijn de plaats binnen de eigen vloot; daarmee klopt het gepubliceerde totaal (Pts) bij elke rider. Overgenomen: in points de plaats binnen de vloot (afgeleid), in places_published de gepubliceerde plaats.",
+  "De kolom Class staat in division (Men, Master, Espoir, Women; Junior en Youth bij de jeugd); (M) en (W) staan in gender. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Welke races van deze vloot samen met welke Formula-race zijn gestart, staat niet in de bron; de racenummers zijn die van deze vloot.",
+  "Riders met alleen DNC staan in de bron op de laatste gedeelde plaats; ze tellen in het archief niet als deelnemer (zie counted).",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "vincent-lange",
+   "sail": "122",
+   "name": "Vincent Langer",
+   "nationality": "GER",
+   "division": "Junior",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "33",
+    "32",
+    "29"
+   ],
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "dorian-van-rijsselberge",
+   "sail": "82",
+   "name": "Dorian v Rijsselberghe",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "34",
+    "33",
+    "30"
+   ],
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "sebastiaan-grasstek",
+   "sail": "41",
+   "name": "Sebastiaan Grasstek",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    3.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "35",
+    "37",
+    "32"
+   ],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 4,
+   "person": "dirk-snoek",
+   "sail": "150",
+   "name": "Dirk Snoek",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    4.0,
+    3.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "places_published": [
+    "36",
+    "34",
+    "39"
+   ],
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 5,
+   "person": "teade-de-jong",
+   "sail": "777",
+   "name": "Teade de Jong",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    6.0,
+    null,
+    6.0
+   ],
+   "race_remarks": {
+    "R2": "DSQ"
+   },
+   "places_published": [
+    "39",
+    "DSQ",
+    "38"
+   ],
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 6,
+   "person": "nikki-van-riel",
+   "sail": "4",
+   "name": "Nikki van Riel",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "female",
+   "points": [
+    7.0,
+    null,
+    5.0
+   ],
+   "race_remarks": {
+    "R2": "DNC"
+   },
+   "places_published": [
+    "40",
+    "DNC",
+    "37"
+   ],
+   "total": null,
+   "net": 26.0
+  },
+  {
+   "rank": 7,
+   "person": "bjorn-vd-meer",
+   "sail": "414",
+   "name": "Bjorn vd Meer",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    5.0,
+    null,
+    8.0
+   ],
+   "race_remarks": {
+    "R2": "DNC"
+   },
+   "places_published": [
+    "37",
+    "DNC",
+    "40"
+   ],
+   "total": null,
+   "net": 27.0
+  },
+  {
+   "rank": 8,
+   "person": "marcel-veenstra",
+   "sail": "238",
+   "name": "Marcel Veenstra",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    3.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC"
+   },
+   "places_published": [
+    "DNC",
+    "DNC",
+    "31"
+   ],
+   "total": null,
+   "net": 31.0
+  },
+  {
+   "rank": 9,
+   "person": "ilse-hoogeveen",
+   "sail": "8",
+   "name": "Ilse Hoogeveen",
+   "nationality": "NED",
+   "division": "Junior",
+   "gender": "female",
+   "points": [
+    8.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "places_published": [
+    "44",
+    "DNC",
+    "DNC"
+   ],
+   "total": null,
+   "net": 36.0
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "441",
+   "name": "Iris van Riel",
+   "nationality": "NED",
+   "division": "Junior",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "places_published": [
+    "DNC",
+    "DNC",
+    "DNC"
+   ],
+   "total": null,
+   "net": 42.0,
+   "counted": false
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "83",
+   "name": "Janet Ziekenoppasser",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "places_published": [
+    "DNC",
+    "DNC",
+    "DNC"
+   ],
+   "total": null,
+   "net": 42.0,
+   "counted": false
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "98",
+   "name": "Reinoud Ziekenoppasser",
+   "nationality": "NED",
+   "division": "Junior",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "places_published": [
+    "DNC",
+    "DNC",
+    "DNC"
+   ],
+   "total": null,
+   "net": 42.0,
+   "counted": false
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "1",
+   "name": "Robby de Wit",
+   "nationality": "NED",
+   "division": "Youth",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "places_published": [
+    "DNC",
+    "DNC",
+    "DNC"
+   ],
+   "total": null,
+   "net": 42.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

@@ -46,6 +46,14 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Course 2002 | Longboard | series_standings | 14 | Marga Stalman | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-longboard.json |
 | NK Course 2002 | Techno | series_standings | 15 | Dorian v Rijsselberghe | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-techno.json |
 
+## nl / 2003
+
+| Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
+|---|---|---|---|---|---|---|---|
+| NK Course 2003, Almere | Formula | fleet_racing | 43 | Ben vd Steen | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula.json |
+| NK Course 2003, Almere | Formula jeugd | fleet_racing | 13 | Vincent Langer | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula-jeugd.json |
+| NK Course 2003, Almere | Longboard | fleet_racing | 3 | Johan vd Lippe | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-longboard.json |
+
 ## nl / 2004
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
@@ -1239,4 +1247,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1058 bron(nen), 430 verwerkt._
+_Registry: 1059 bron(nen), 431 verwerkt._
