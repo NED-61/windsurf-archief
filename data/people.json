@@ -44655,7 +44655,9 @@
   {
    "id": "marco-baaijen",
    "name": "Marco Baaijen",
-   "aliases": [],
+   "aliases": [
+    "Marco Baayen"
+   ],
    "appearances": [
     {
      "event": "gpa-2024-long-distance-windfoil-max-9-5m2",
@@ -44764,19 +44766,24 @@
      "sail": "NED 461",
      "division": "Men",
      "match": "naam"
-    }
-   ]
-  },
-  {
-   "id": "marco-baayen",
-   "name": "Marco Baayen",
-   "aliases": [],
-   "appearances": [
+    },
     {
      "event": "regiocup-midden-2008-course-overall",
      "name": "Marco Baayen",
      "sail": "NED 1128",
-     "division": null
+     "division": null,
+     "match": "bevestigd"
+    }
+   ],
+   "confirmed": [
+    {
+     "names": [
+      "Marco Baaijen",
+      "Marco Baayen"
+     ],
+     "by": "gebruiker",
+     "date": "2026-12-07",
+     "note": "zelfde persoon (bevestigd in gesprek); 'Marco Baayen' (marco-baayen) samengevoegd"
     }
    ]
   },
@@ -82129,15 +82136,6 @@
    "similarity": 0.88,
    "source": "import_sailwave_ronde2",
    "reason": "'Rolien Colers' (gpa-2008-course-formula-windsurfing) lijkt op 'Rolien Caers', zonder gelijk zeilnummer"
-  },
-  {
-   "people": [
-    "marco-baayen",
-    "marco-baaijen"
-   ],
-   "similarity": 0.88,
-   "source": "import_sailwave_ronde2",
-   "reason": "'Marco Baayen' (regiocup-midden-2008-course-overall) lijkt op 'Marco Baaijen', zonder gelijk zeilnummer"
   },
   {
    "people": [
