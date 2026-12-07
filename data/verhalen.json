@@ -1,6 +1,849 @@
 {
  "toelichting": "Korte verhalen bij wedstrijden, getoond op de wedstrijdpagina (tools/build_site.py, verhaal_html). Alles moet uit een uitslag in het archief of een genoemde bron komen; niets verzinnen. Algemeen over de hele wedstrijd (niet rond één rider of de schrijver van een verslag), luchtig maar duidelijk. Verslagen van anderen alleen samenvatten in eigen woorden. Links: [tekst](rider:id), [tekst](wedstrijd:slug) of [tekst](https://...).",
  "verhalen": {
+  "nk-course-1999-1010": {
+   "kop": "Het eerste NK op formula-materiaal",
+   "tekst": [
+    "In oktober 1999 werd bij Surfclub Gooimeer in Huizen voor het eerst een Open NK Formula Windsurfing gevaren. Volgens het watersportverbond (toen nog KNWV) deden er 51 surfers mee; in de uitslag in dit archief staan er 40.",
+    "Op zaterdag was er zo weinig wind dat er maar één race lukte. Zondag trok de wind iets aan en kwamen er drie races bij. Met vier races was het kampioenschap geldig. [Adri Keet](rider:adri-keet) won de eerste drie en werd kampioen, voor [Ron Ruiter](rider:ron-ruiter) en [Ronald de Jong](rider:ronald-de-jong). De laatste race was voor [Stefan Gideonse](rider:stefan-gideonse), die vierde werd."
+   ],
+   "bronnen": [
+    [
+     "KNWV: wedstrijduitslagen 1999",
+     "https://web.archive.org/web/20000116021709/http://knwv.nl/asp/windsurfen/wedstrijdsurfen/wedstrijduitslagen.asp"
+    ]
+   ]
+  },
+  "regiocup-midden-2004-0403": {
+   "kop": "Wie op het water bleef, had geluk",
+   "tekst": [
+    "De eerste Regiocup Midden van 2004 begon rustig, en daarom werd er een formulabaan uitgelegd. Vlak voor de eerste start trok de wind flink aan. Veel riders gingen naar de kant voor een kleiner zeil en misten daardoor de start. Wie op het water bleef, had geluk: de wind zakte weer iets in.",
+    "In de tweede en derde race stond er 15 tot 20 knopen. [Adri Keet](rider:adri-keet) won de eerste drie races. De vierde, met iets minder wind, was voor [Ron Ruiter](rider:ron-ruiter). Volgens de NVW deden er ruim twintig riders mee; de uitslag in dit archief is die van divisie A, met elf riders."
+   ],
+   "bronnen": [
+    [
+     "NVW: Adri Keet wint eerste Regiocup in Almere",
+     "https://web.archive.org/web/20050404060011/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=310&ix=8"
+    ]
+   ]
+  },
+  "regiocup-noord-2004-0418": {
+   "kop": "Eén keer formula, daarna snel over op slalom",
+   "tekst": [
+    "Het plan op het Tjeukemeer was formula, maar de wind trok steeds verder aan. Bij de eerste start was [Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge) zo ongeveer de enige die op tijd bij de lijn lag. De rest was volgens het verslag zo druk met de omstandigheden dat ze de start vergaten. Maar vier riders haalden de finish: Adriaan van Rijsselberghe en [Marc de Jong](rider:marc-de-jong) in divisie A, [Dorian van Rijsselberghe](rider:dorian-van-rijsselberge) en [Teade de Jong](rider:teade-de-jong) in divisie B.",
+    "In overleg met de riders ging het daarna verder met slalom: drie races voor de pauze en vier erna. [Pieter Eliens](rider:pieter-eliens) won er vijf en daarmee ook de dag. Achter hem eindigden Marc de Jong, Adriaan van Rijsselberghe, [Remco Bakker](rider:remco-bakker) en [Markus Bouman](rider:markus-bouman). In divisie B was het vooral de vraag wie de gijp haalde. Daar won Dorian van Rijsselberghe."
+   ],
+   "bronnen": [
+    [
+     "NVW: Pieter Eliens wint tweede regiocup, verslag van Jan Witteveen",
+     "https://web.archive.org/web/20040717012358/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=17&lx=31&px=100&tx=1&xx=1"
+    ]
+   ]
+  },
+  "regiocup-zuid-2004-0418": {
+   "kop": "Acht races met windkracht 7 in de vlagen",
+   "tekst": [
+    "Op het Veerse Meer begon de Regiocup Zuid van 2004 met een stevige wind, met uitschieters tot windkracht 7. Dat werd dus slalom: acht races op één dag.",
+    "Bij de A's ging het steeds tussen de Zeeuw [Stefan Gideonse](rider:stefan-gideonse) en de Belg [Gregory Maes](rider:gregory-maes). Gideonse won vijf races, Maes drie, en dat was ook de volgorde aan het eind. [Alexander Verhage](rider:alexander-verhage) werd zeven keer derde en eindigde op plaats drie. Bij de B's won [Peter van Alten](rider:peter-van-alten), ook met vijf gewonnen races."
+   ],
+   "bronnen": [
+    [
+     "NVW: Stefan Gideonse wint eerste regiocup op 't Veerse Meer",
+     "https://web.archive.org/web/20040717111624/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=20&lx=31&px=100&tx=1&xx=1"
+    ]
+   ]
+  },
+  "nk-course-2005": {
+   "kop": "Dennis Littel kampioen na vijf wedstrijden",
+   "cijfers": [
+    [
+     "11 van 23",
+     "races gewonnen door Dennis Littel, tot en met Medemblik"
+    ],
+    [
+     "5",
+     "wedstrijden, van Muiderzand tot Vlieland"
+    ]
+   ],
+   "tekst": [
+    "[Dennis Littel](rider:dennis-littel) werd in 2005 Nederlands kampioen. De stand op deze pagina is die na Medemblik, de vierde van de vijf wedstrijden. Bij de laatste, op Vlieland, hoefde Littel alleen nog aan de start te verschijnen.",
+    "Het seizoen begon bij Muiderzand met veel zon en weinig wind. Op zaterdag kon er pas aan het eind van de middag worden gestart, toen een deel van de riders alweer had afgetuigd. [Ramses Landman](rider:ramses-landman) won de eerste race, Littel de tweede. Op zondag zakte de wind in en draaide hij negentig graden, precies toen de riders bij de start verschenen. Er kwam geen race meer bij.",
+    "Op de [Grevelingen](wedstrijd:lowland-funsporttour-2005) waaide het in mei juist vier dagen lang. In Hargen aan Zee was het weer rustig: op zaterdag lukte er één race voordat er zeemist kwam opzetten. [Joeri van Dijk](rider:joeri-van-dijk) was daar met weinig wind op zijn best en won drie van de vijf races. In Medemblik werden er zeven gevaren. [Casper Bouman](rider:casper-bouman) won er twee, [Ron Ruiter](rider:ron-ruiter) één en Littel de laatste vier. De jeugdtitel ging naar [Markus Bouman](rider:markus-bouman).",
+    "De finale op Vlieland werd een feest met heel weinig wind. De eerste dag zat iedereen in de mist te wachten, de tweede dag kwam er één race, gewonnen door [Roy van Koolwijk](rider:roy-van-koolwijk). De laatste dag was het een tactisch spel: één foutje kostte zo vijf tot tien plaatsen. Voor freewave waaide het te zacht. [Ben van der Steen](rider:ben-vd-steen) en Niek van der Linde stonden daar vooraf gelijk, en zo werden ze allebei Nederlands kampioen."
+   ],
+   "bronnen": [
+    [
+     "NVW: verslag NK Muiderzand 2005",
+     "https://web.archive.org/web/20070502040939/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=90&tx=1&px=1&xx=1"
+    ],
+    [
+     "NVW: verslag NK Grevelingendam 2005",
+     "https://web.archive.org/web/20070502041111/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=98&tx=1&px=1&xx=1"
+    ],
+    [
+     "NVW: Hargen aan Zee 2005",
+     "https://web.archive.org/web/20070502041002/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=110&tx=1&px=1&xx=1"
+    ],
+    [
+     "NVW: Marcus Bouman jeugdkampioen NK 2005 (6 september 2005)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: NK Vlieland groot feest, met helaas erg minimale wind (9 oktober 2005)",
+     "https://web.archive.org/web/20051221060909/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=202&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "lowland-funsporttour-2005": {
+   "kop": "Vier dagen wind op de Grevelingendam",
+   "cijfers": [
+    [
+     "6 van 9",
+     "formularaces gewonnen door Dennis Littel"
+    ],
+    [
+     "7 naar 30",
+     "knopen wind, binnen een uur"
+    ]
+   ],
+   "tekst": [
+    "De Funsporttour trof het: vier dagen op de Grevelingendam en elke dag wind. De wedstrijd telde mee voor het Nederlandse en het Belgische kampioenschap. Er werd formula en freewave gevaren, en er waren ook kiteboarders.",
+    "[Dennis Littel](rider:dennis-littel) won op donderdag alle drie de formularaces. Vrijdag waaide het genoeg voor freewave, en aan het eind van de dag volgden nog twee formularaces. In de eerste daarvan raakte Littel bij de start de startboot en kon hij niet verder; [Ben van der Steen](rider:ben-vd-steen) won. De tweede was weer voor Littel.",
+    "Zaterdag begon met een zwak windje en een formulabaan. Binnen een uur ging het van 7 knopen uit het zuidwesten naar 30 knopen uit het noordwesten. De race ging niet door, de organisatie moest tenten vastzetten en losgeslagen boeien ophalen, en de freewavers konden los. Er deden zoveel jongeren mee dat ze een eigen finale kregen. Die werd twee keer gewonnen door Roeland de Rijker.",
+    "Op zondag kwamen er nog vier formularaces bij. Littel won de eerste twee, Van der Steen de laatste twee. Het was zwaar: in de ochtend moest de wedstrijdleiding zes riders naar de kant slepen. Littel won het evenement, voor Van der Steen en [Ramses Landman](rider:ramses-landman), en ging ook aan de leiding in het [NK](wedstrijd:nk-course-2005)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Funsporttour treft het met de wind (11 mei 2005)",
+     "https://web.archive.org/web/20050524220551/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=149&px=100&lx=31&tx=1&xx=1"
+    ],
+    [
+     "NVW: verslag NK Grevelingendam 2005",
+     "https://web.archive.org/web/20070502041111/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=98&tx=1&px=1&xx=1"
+    ]
+   ]
+  },
+  "cool-shoe-crossing-2005": {
+   "kop": "Slalom met rakken van twee kilometer",
+   "tekst": [
+    "De eerste Cool Shoe Crossing was geen gewone slalom. De baan was een enorme acht over de hele breedte van de Grevelingen, met rakken van ongeveer twee kilometer. De NVW noemde het achteraf een zware slalom.",
+    "Er werden acht heats gevaren. [Pat van Hoof](rider:pat-van-hoof) won er vier en werd eerste, [Koen Sonck](rider:koen-sonck) won er twee en werd tweede. De andere twee heats waren voor [Pieter Bartlema](rider:pieter-bartlema), die derde werd, en voor [Job Verbunt](rider:job-verbunt)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Cool Shoe Crossing werd zware slalom (5 juni 2005)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006": {
+   "kop": "Het jaar van de nieuwe jeugdplank",
+   "cijfers": [
+    [
+     "8",
+     "wedstrijden"
+    ],
+    [
+     "71",
+     "surfers in het klassement"
+    ]
+   ],
+   "tekst": [
+    "De Holland Windsurfing Serie ging in 2006 over acht wedstrijden, van Ter Aar in maart tot Alphen aan den Rijn in oktober. [Nick van der Hoorn](rider:nick-van-der-hoorn) en [Sebastiaan Kentrop](rider:sebastiaan-kentrop), allebei van Surfclub Ter Aar, vochten het hele seizoen om de eerste plaats. Van der Hoorn won vijf van de acht wedstrijden en ook het jaarklassement. [Elco Vlaar](rider:elco-vlaar) werd derde.",
+    "Voor de jeugd was het een overgangsjaar. De Aloha, jarenlang de vaste jeugdplank, werd niet meer gemaakt en de BIC Techno 293 kwam ervoor in de plaats. In 2006 mochten ze nog allebei meedoen. [Vincent Langendam](rider:vincent-langendam) won de jeugdklasse op een Aloha, voor [Carlijn Vermeulen](rider:carlijn-vermeulen) op een Techno.",
+    "De voorspelde wind bleef bij de finale op de Zegerplas weg. De wedstrijdleiding kreeg er met moeite vier races uit. Een eerdere race telde niet, omdat er een boei was weggedreven. De tombola na afloop maakte veel goed, vooral als iemand een prijs trok waar hij niets mee kon."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "nk-course-2006": {
+   "kop": "Littel houdt zijn titel",
+   "cijfers": [
+    [
+     "8 van 21",
+     "races gewonnen door Dennis Littel"
+    ],
+    [
+     "9 punten",
+     "verschil met Ron Ruiter"
+    ]
+   ],
+   "tekst": [
+    "Het NK van 2006 begon met een weekend zonder wind. In april zaten de deelnemers met muziek en zitzakken in de loungetent en werd er geen race gevaren.",
+    "Eind mei lukte het op de [Grevelingen](wedstrijd:lowlandcup-2006) wel. Van de negen races won [Dennis Littel](rider:dennis-littel) er vijf. In juli volgden in Hargen aan Zee nog eens negen races. Op zaterdag was het daar warm en zakte de wind steeds verder in: de eerste race duurde een ruim kwartier, de laatste voor de snelsten al 25 minuten. [Casper Bouman](rider:casper-bouman) was die dag de beste. Zondag stond er 15 tot 19 knopen. [Ron Ruiter](rider:ron-ruiter) won het weekend, voor Bouman en Littel.",
+    "De finale was eind augustus op het Tjeukemeer bij Rohel. Op vrijdag en zaterdag liet de wind het afweten, maar er kwamen toch nog drie races bij. Littel won er één, [Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge) de andere twee. Littel bleef kampioen, negen punten voor Ruiter. [Roy van Koolwijk](rider:roy-van-koolwijk) werd derde."
+   ],
+   "bronnen": [
+    [
+     "NVW: Eerste NK-weekend windloos (23 april 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: Verslag NK FW Grevelingendam (28 mei 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: NK Hargen in wisselende omstandigheden (9 juli 2006)",
+     "https://web.archive.org/web/20060719120810/http://www.wedstrijdsurfen.nl/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=300&px=100&lx=31&tx=1&xx=1"
+    ],
+    [
+     "NVW: Dennis Littel wint finale NK Windsurfen (27 augustus 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: Einduitslag NK Formula 2006 (27 augustus 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006-0326": {
+   "kop": "Tot 27 knopen bij de eerste start van de Techno",
+   "tekst": [
+    "Het seizoen van 2006 begon met zon en met wind die op de Langeraarse Plas aantrok van 10 naar 27 knopen. Het was ook de eerste wedstrijd in de serie voor de BIC Techno 293, de nieuwe plank voor de jeugd tot 17 jaar.",
+    "Voor de meeste jeugd was het die dag te veel wind. Veel volwassenen stapten er daarom zelf op, met een zeil van 7,8 m², en dat ging verrassend hard. Van de eerste elf in de uitslag voeren er acht op een Techno. Het eerste klassieke raceboard stond pas op plaats zeven.",
+    "[Johan van der Lippe](rider:johan-vd-lippe) won op zijn Techno drie van de vijf races en de dag. De andere twee waren voor [Marco Kraaijenzank](rider:marco-kraaijenzank) op een RS:X, de nieuwe olympische plank. [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) werd derde."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006-0409": {
+   "kop": "Van der Hoorn wint zes van de zeven",
+   "tekst": [
+    "In de Delftse Hout stond [Nick van der Hoorn](rider:nick-van-der-hoorn) voor het eerst bovenaan in een daguitslag van de serie. Hij won zes van de zeven races. Alleen in de tweede was [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) sneller.",
+    "Iedereen was benieuwd hoe de nieuwe BIC Techno het zou doen op een kleine plas met matige, vlagerige wind. Veel volwassenen stonden weer op hun Mistral One Design, en die plank bezette de eerste vijf plaatsen.",
+    "Bij de jeugd was de oude Aloha van [Vincent Langendam](rider:vincent-langendam) onder deze omstandigheden net iets sneller dan de Techno van [Carlijn Vermeulen](rider:carlijn-vermeulen). Zij was wel de snelste van alle jeugdsurfers op een Techno."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006-0423": {
+   "kop": "Vier races met weinig wind",
+   "tekst": [
+    "In Reeuwijk was de wind zwak tot matig. [Nick van der Hoorn](rider:nick-van-der-hoorn) won twee van de vier races, werd twee keer tweede en won de dag. De andere races waren voor [Remco van Hoek](rider:remco-van-hoek) en [Sebastiaan Kentrop](rider:sebastiaan-kentrop). Kentrop werd tweede, Van Hoek derde.",
+    "[Merel van Lammeren](rider:merel-van-lammeren) was als vijfde de beste vrouw, nog voor [Stefan Roest](rider:stefan-roest) op een RS:X. Bij de jeugd bleek de oude Aloha met licht weer nog altijd iets sneller dan de nieuwe BIC Techno. [Vincent Langendam](rider:vincent-langendam) won op een Aloha, voor [Carlijn Vermeulen](rider:carlijn-vermeulen) en [Evelien Rietdijk](rider:evelien-rietdijk) op een Techno."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "2-uren-van-alphen-2006": {
+   "kop": "Hagel aan de ene kant, zon aan de andere",
+   "tekst": [
+    "De 27ste 2 Uren van Alphen werd een zware wedstrijd. De wind kwam uit allerlei richtingen en viel soms helemaal weg. Aan de ene kant van de Zegerplas hagelde het bij de wedstrijdboot, terwijl het publiek bij het clubgebouw in de zon zat.",
+    "[Dick Hoekstra](rider:dick-hoekstra) nam bij de start de leiding en gaf die niet meer weg. Het was zijn zesde overwinning in Alphen. [Paul Motshagen](rider:paul-motshagen) werd tweede. [Nick van der Hoorn](rider:nick-van-der-hoorn) werd derde en won de klasse tot 7,8 m².",
+    "Bij de jeugd ging het lang gelijk op tussen [Vincent Langendam](rider:vincent-langendam) op een Aloha en [Carlijn Vermeulen](rider:carlijn-vermeulen) op een BIC Techno, die hier voor het eerst meedeed. In de laatste ronden ging Vermeulen erlangs."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006-0507": {
+   "kop": "Van der Lippe is terug en wint",
+   "tekst": [
+    "Er was zon en veel wind voorspeld, maar in Leidschendam werd het vooral vlagerig. De wind trok aan en viel dan weer weg. [Johan van der Lippe](rider:johan-vd-lippe) had de vorige twee wedstrijden overgeslagen. Nu was hij er weer, en hij won drie van de vijf races.",
+    "Surfclub Ter Aar bezette de eerste vier plaatsen. Achter Van der Lippe werden [Nick van der Hoorn](rider:nick-van-der-hoorn) tweede, [Sebastiaan Kentrop](rider:sebastiaan-kentrop) derde en [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) vierde.",
+    "Bij de jeugd werd [Vincent Langendam](rider:vincent-langendam) elfde in de totale uitslag en [Carlijn Vermeulen](rider:carlijn-vermeulen) veertiende. Met een zeil van 6,6 m² op zijn oude Aloha bleef Langendam zelfs een plank met 9,5 m² voor."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006-0521": {
+   "kop": "Zes van de zeven voor Van der Hoorn in Dordrecht",
+   "tekst": [
+    "Op het Spaarbekken in Dordrecht stond windkracht 4, met uitschieters tot 22 knopen. Vooraan vochten vier Mistrals met de Lightning van [Robbert-Jan van Velzen](rider:robert-jan-van-velzen), die met een zeil van 9,5 m² voer.",
+    "[Nick van der Hoorn](rider:nick-van-der-hoorn) verloor alleen de tweede race, aan Van Velzen. De andere zes won hij. [Sebastiaan Kentrop](rider:sebastiaan-kentrop) werd vijf keer tweede en eindigde ook als tweede, voor Van Velzen.",
+    "[Vincent Langendam](rider:vincent-langendam) werd op zijn Aloha zevende tussen de volwassenen en bleef daarmee zijn eigen clubvoorzitter [Jaap Nispeling](rider:jaap-nispeling) net voor."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "cool-shoe-crossing-2006": {
+   "kop": "Drie races, drie keer Van Rijsselberghe",
+   "tekst": [
+    "De tweede [Cool Shoe Crossing](wedstrijd:cool-shoe-crossing-2005) werd gevaren in tropische omstandigheden, op 10 juni bij de Kabbelaarsbank aan de Brouwersdam. Volgens de NVW hadden zich 59 riders ingeschreven.",
+    "[Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge) won alle drie de races. Achter hem scheelde het weinig: [Patrick van Mol](rider:patrick-van-mol) had 13 punten, [Martijn van Citteren](rider:martijn-van-citteren) 14 en [Kay van Berlo](rider:kay-van-berlo) 15. De laatste twee voeren nog bij de junioren."
+   ],
+   "bronnen": [
+    [
+     "NVW: Cool Shoe Crossing in tropische omstandigheden gevaren (12 juni 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2006-0611": {
+   "kop": "Om en om, tot de laatste race",
+   "tekst": [
+    "Met zon en een verkoelend windje lag er op de Langeraarse Plas een baan waar je snel rond was. [Sebastiaan Kentrop](rider:sebastiaan-kentrop) en [Nick van der Hoorn](rider:nick-van-der-hoorn) wonnen om en om een race. Na zeven races stond het vier tegen drie, en dus won Kentrop de dag.",
+    "[Elco Vlaar](rider:elco-vlaar) werd derde. [Merel van Lammeren](rider:merel-van-lammeren) was als vierde de beste vrouw, net voor [Jaap Nispeling](rider:jaap-nispeling). Ook vijf beginners van Surfclub Ter Aar voeren die dag mee."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "nk-jeugd-2006": {
+   "kop": "De titels gaan naar Almere en Ter Aar",
+   "cijfers": [
+    [
+     "19",
+     "deelnemers"
+    ],
+    [
+     "9",
+     "races op twee dagen"
+    ]
+   ],
+   "tekst": [
+    "Het NK Jeugd werd in 2006 gevaren op de BIC Techno 293, de opvolger van de Aloha. Niemand wist vooraf hoeveel surfers die nieuwe plank al zouden hebben. Het werden er negentien, en ze kwamen niet alleen uit Zuid-Holland.",
+    "Er waren twee wedstrijddagen op de Zegerplas in Alphen aan den Rijn: 10 september en 8 oktober. De wedstrijdleiding had een uitdagende baan uitgelegd, en veel deelnemers hadden in het begin moeite om die te onthouden. Op de tweede dag zakte de wind na de eerste races weg, maar in de laatste races kon er weer geplaneerd worden.",
+    "[Mark Jansen](rider:mark-jansen) uit Almere won bij de jongens alle negen races. [Carlijn Vermeulen](rider:carlijn-vermeulen) uit Ter Aar won er bij de meisjes acht; alleen in de zevende was [Micha Jongejan](rider:micha-jongejan) sneller. Wie er van die twee de snelste was? Als je jongens en meisjes samen telt, kwam Vermeulen zes keer als eerste binnen en Jansen drie keer. Ze kregen allebei de kampioenswimpel van de burgemeester.",
+    "De laatste dag viel samen met de finale van de [Holland Windsurfing Serie](wedstrijd:holland-windsurfing-serie-2006)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Eerste dag NK Bic Techno gevaren (10 september 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: Carlijn Vermeulen en Mark Jansen winnen NK Bic Techno Jeugd (8 oktober 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "mastergames-2006": {
+   "kop": "Lengte loopt",
+   "tekst": [
+    "Er stond heel weinig wind, maar de slalom van de Mastergames ging gewoon door. Dat was een kans voor de lange planken. Volgens de NVW won bij de seniors, de masters en de wedstrijdsurfers steeds iemand op een raceboard.",
+    "In vier van de vijf klassen won de winnaar ook meteen allebei de races: [Jan-Willem Baan](rider:jan-willem-baan) bij de seniors, [Peter Bonne](rider:peter-bonne) bij de masters, [Peter Claes](rider:peter-claes) bij de wedstrijdsurfers en [Marlies Schepers](rider:marlies-schepers) bij de dames. Alleen bij de kids wisselde het. Daar won [Kjell de Bruyn](rider:kjell-de-bruyn), voor [Henry de Rudder](rider:henry-de-rudder)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Raceboards winnen op Mastergames (24 september 2006)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007": {
+   "kop": "Negen wedstrijden, 74 surfers",
+   "cijfers": [
+    [
+     "74",
+     "surfers in het hele seizoen"
+    ],
+    [
+     "31",
+     "daarvan op een BIC Techno"
+    ]
+   ],
+   "tekst": [
+    "De Holland Windsurfing Serie ging in 2007 over negen wedstrijden, van Ter Aar in maart tot Alphen aan den Rijn in oktober. In totaal kwamen er 74 surfers aan de start. Van hen voeren er 31 op een BIC Techno, de jeugdklasse die steeds meer surfers trok.",
+    "[Nick van der Hoorn](rider:nick-van-der-hoorn) won het algemeen klassement en was in vijf van de negen wedstrijden de beste. De andere vier waren voor [Robbert-Jan van Velzen](rider:robert-jan-van-velzen), die tweede werd, en [Sebastiaan Kentrop](rider:sebastiaan-kentrop), allebei twee keer.",
+    "Bij de Techno's wonnen [Kiran Badloe](rider:kiran-badloe) (onder 15), [Carlijn Vermeulen](rider:carlijn-vermeulen) (onder 17) en [Mark Jansen](rider:mark-jansen) (17 en ouder). Van der Hoorn won ook de open klasse tot 7,8 m², Van Velzen die tot 9,5 m². [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) was de beste vrouw en [Randy Zandbergen](rider:randy-zandbergen) de beste master."
+   ],
+   "bronnen": [
+    [
+     "NVW: Finale Holland Windsurfing - Alphen (28 oktober 2007)",
+     "https://web.archive.org/web/20071109102553/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=490&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0325": {
+   "kop": "Zon en een stevige oostenwind",
+   "tekst": [
+    "Met zon en oostenwind van kracht 4 tot 5 was de Langeraarse Plas een mooie plek om het seizoen te openen. Nieuw waren de surfers uit Almere. Zij hadden de serie leren kennen bij het [NK Jeugd](wedstrijd:nk-jeugd-2006) van het jaar ervoor.",
+    "Ook nieuw: elke klasse kreeg een eigen uitslag. [Sebastiaan Kentrop](rider:sebastiaan-kentrop) won de klasse tot 7,8 m² en [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) die tot 9,5 m². Bij de BIC Techno's onder 17 won [Marc van Santen](rider:marc-v-santen) alle vier de races. Hij kwam in het hele veld als vijfde binnen.",
+    "De tweeling [Esther](rider:esther-de-geus) en [Lilian de Geus](rider:lilian-de-geus) uit Almere eindigde met precies evenveel punten. Esther had één betere uitslag en werd daarom vijfde, Lilian zesde. In de lijst van het hele veld stond Lilian juist hoger."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0409": {
+   "kop": "Drie winnaars in zeven races",
+   "tekst": [
+    "Een goede wind, met vlagen tot 16 knopen, en een vlotte baan: in Delft konden er zeven races worden gevaren. De raceboards waren het snelst. [Nick van der Hoorn](rider:nick-van-der-hoorn) won drie races, [Johan van der Lippe](rider:johan-vd-lippe) en [Sebastiaan Kentrop](rider:sebastiaan-kentrop) wonnen er allebei twee. Van der Hoorn won de dag.",
+    "Er deden achttien BIC Techno's mee, en lang niet alleen van jeugdsurfers: zeven deelnemers voeren in de klasse 17+. [Carlijn Vermeulen](rider:carlijn-vermeulen) was de snelste van allemaal. In de klasse onder 17 bleef zij [Marc van Santen](rider:marc-v-santen) één punt voor. [Kiran Badloe](rider:kiran-badloe) won bij de surfers onder 15 vijf van de zeven races en werd vijfde van alle Techno's."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ],
+    [
+     "NVW: Nick van den Hoorn wint Holland Windsurfing in Delft (10 april 2007)",
+     "https://web.archive.org/web/20071109102253/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0429": {
+   "kop": "Ter Aar tegen Leidschendam",
+   "tekst": [
+    "Onder een strakblauwe lucht stonden 33 deelnemers aan de start. De wind was een knoop of 12, met uitschieters naar 14 of meer. Vooraan ging het tussen drie surfers van Ter Aar en twee van de thuisclub.",
+    "Ter Aar won dat. [Nick van der Hoorn](rider:nick-van-der-hoorn) was drie keer de snelste en [Johan van der Lippe](rider:johan-vd-lippe) twee keer. [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) volgde als derde en was de beste vrouw. Daarna kwamen [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) en [Erik Stuit](rider:erik-stuit) van Leidschendam.",
+    "Bij de Techno's onder 15 won [Tomas van Zelst](rider:tomas-van-zelst) alle vijf de races. [Carlijn Vermeulen](rider:carlijn-vermeulen) won de klasse onder 17 en [Mark Jansen](rider:mark-jansen) de klasse 17+."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0506": {
+   "kop": "\"Wat doe jij hier?\"",
+   "tekst": [
+    "In Reeuwijk woei het 6 tot 12 knopen en draaide de wind steeds. Nu eens was de ene bovenboei gunstiger, dan weer de andere. Dat gaf verrassende ontmoetingen. Een grote plank met een zeil van 9,5 m² en een BIC Techno met een klein zeil gingen bijna tegelijk om de boei, en er klonk verbaasd: \"Wat doe jij hier?\"",
+    "[Nick van der Hoorn](rider:nick-van-der-hoorn) had er geen last van. Hij won alle zeven races. [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) werd vijf keer tweede. In de klasse tot 9,5 m² won [Robbert-Jan van Velzen](rider:robert-jan-van-velzen), voor veteraan [Jan Ernst](rider:jan-ernst).",
+    "Van de 28 deelnemers voeren er twintig op een Techno. Bij de oudere jeugd waren de meiden de baas: [Carlijn Vermeulen](rider:carlijn-vermeulen) won de klasse onder 17 en [Evelien Rietdijk](rider:evelien-rietdijk) de klasse 17+. [Tomas van Zelst](rider:tomas-van-zelst) won bij de surfers onder 15, voor [Kiran Badloe](rider:kiran-badloe)."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0528": {
+   "kop": "Eerst geen wind, dan onweer",
+   "tekst": [
+    "Soms was er in Almere nauwelijks een zuchtje wind te voelen. De eerste race werd toch gestart, en bijna iedereen kwam pompend rond. Toen de wind eindelijk kwam, volgden er snel nog twee races. Daarna was het voorbij, want aan de horizon werd bliksem gezien.",
+    "[Randy Zandbergen](rider:randy-zandbergen) won de race zonder wind. In de twee races daarna was [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) sneller, en hij won de klasse tot 9,5 m². Bij de Techno's onder 15 wonnen [Tomas van Zelst](rider:tomas-van-zelst), [Kiran Badloe](rider:kiran-badloe) en [Bert Peters](rider:bert-peters) ieder een race. Van Zelst werd ook nog twee keer tweede en nam de beker mee."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0617": {
+   "kop": "Deze keer is Kentrop de snelste",
+   "tekst": [
+    "Voorin ging het weer tussen [Sebastiaan Kentrop](rider:sebastiaan-kentrop) en [Nick van der Hoorn](rider:nick-van-der-hoorn), en deze keer was Kentrop duidelijk de beste. Hij won vier van de vijf races. De laatste was voor [Johan van der Lippe](rider:johan-vd-lippe).",
+    "Van de 32 deelnemers voeren er 21 op een BIC Techno. [Mark Jansen](rider:mark-jansen) was de snelste van hen. [Carlijn Vermeulen](rider:carlijn-vermeulen) bleef hem maar in één race voor, maar won wel de klasse onder 17. Bij de surfers onder 15 won [Kiran Badloe](rider:kiran-badloe) drie races en [Tomas van Zelst](rider:tomas-van-zelst) twee.",
+    "Er deed ook een gast uit Mexico mee, op een geleende plank. Zijn Nederlandse oma stond aan de kant, en het was niet duidelijk wie van de twee er meer plezier in had."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20070630141013/http://www.hollandwindsurfing.nl/results.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0916": {
+   "kop": "Groot water in Aalsmeer",
+   "tekst": [
+    "Na Almere was Aalsmeer de tweede club met groot water in de serie van 2007. Het was er ideaal surfweer, met zon en een matige wind die 's middags aantrok tot kracht 4 à 6.",
+    "[Robbert-Jan van Velzen](rider:robert-jan-van-velzen) won alle vijf de races in de klasse tot 9,5 m² en kwam ook in het hele veld als eerste binnen. [Nick van der Hoorn](rider:nick-van-der-hoorn) volgde op zijn Mistral. Hij won in de klasse tot 7,8 m² ook alles.",
+    "[Mark Jansen](rider:mark-jansen) was de snelste Techno-surfer, nog voor de Aalsmeerders [Ed de Koning](rider:ed-de-koning) en [Ronald van der Poel](rider:ronald-vd-poel) met hun zeilen van 10 m². [Kiran Badloe](rider:kiran-badloe) won de klasse onder 15 en [Marc van Santen](rider:marc-v-santen) die onder 17."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-0930": {
+   "kop": "Een gast gaat er met twee bekers vandoor",
+   "tekst": [
+    "Op de Zegerplas stonden 34 deelnemers aan de start. De wind was matig en af en toe kon er geplaneerd worden. [Nick van der Hoorn](rider:nick-van-der-hoorn) won alle zeven races.",
+    "Bij de masters ging het het hele seizoen al tussen [Jaap Nispeling](rider:jaap-nispeling), [Huug Peters](rider:huug-peters) en [Randy Zandbergen](rider:randy-zandbergen). Deze keer was [Ton Wessel](rider:ton-wessel) ze te snel af, een gast van surfclub De Berendonck uit Wijchen. Hij won ook de klasse tot 9,5 m² en ging met twee bekers naar huis.",
+    "Van de vijftien BIC Techno's was [Carlijn Vermeulen](rider:carlijn-vermeulen) de snelste. Bij de surfers onder 15 won [Kiran Badloe](rider:kiran-badloe) zes races en [Tomas van Zelst](rider:tomas-van-zelst) één. Clubsurfer [Mark Kientz](rider:mark-kientz) werd achtste in het hele veld, tussen de masters in."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "gpa-2007": {
+   "kop": "De afgeschreven planken winnen",
+   "cijfers": [
+    [
+     "44",
+     "deelnemers aan de start"
+    ],
+    [
+     "2 knopen",
+     "of minder wind voorspeld"
+    ]
+   ],
+   "tekst": [
+    "Er was 2 knopen wind voorspeld, of nog minder. Toch stonden er volgens het verslag 44 deelnemers aan de start van de Grote Prijs van Aalsmeer. Het werd een zware wedstrijd, en in de uitslag staan er dertig.",
+    "Met zo weinig wind waren de oude raceboards ineens de beste keuze. Veel surfers hadden de Mistral One Design allang afgeschreven, maar de Formula's en de nieuwe olympische RS:X maakten geen schijn van kans. [Johan van der Lippe](rider:johan-vd-lippe), [Nick van der Hoorn](rider:nick-van-der-hoorn), [Sebastiaan Kentrop](rider:sebastiaan-kentrop), [Elco Vlaar](rider:elco-vlaar) en [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) gingen er samen vandoor en werden niet meer ingehaald. Van der Lippe won.",
+    "[Dick Hoekstra](rider:dick-hoekstra) was de snelste op een Formula. Bij de BIC Techno's kwam [Robin Koeleman](rider:robin-koeleman) als eerste binnen, voor [Melvin Rademaker](rider:melvin-rademaker) en [Carlijn Vermeulen](rider:carlijn-vermeulen)."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "nk-jeugd-2007": {
+   "kop": "Een mooi weekend zonder kampioenswimpel",
+   "tekst": [
+    "Het NK Jeugd van 2007 was op 13 en 14 oktober in Leidschendam. Twee dagen lang scheen de herfstzon. De wind was zwak tot matig, maar er konden zeven races worden gevaren.",
+    "Er was één domper. In de verschillende groepen deden te weinig surfers mee voor een officieel kampioenschap. De wimpel van het Watersportverbond werd daarom niet uitgereikt.",
+    "[Kiran Badloe](rider:kiran-badloe) won bij de jongens onder 15 vijf van de zeven races, [Tomas van Zelst](rider:tomas-van-zelst) de andere twee. [Marc van Santen](rider:marc-v-santen) won op zijn thuiswater de klasse onder 17. Bij de meisjes onder 17 won [Carlijn Vermeulen](rider:carlijn-vermeulen) zes races; [Lilian de Geus](rider:lilian-de-geus) pakte de zevende en werd tweede, voor haar zus [Esther](rider:esther-de-geus). [Esmée Hartveld](rider:esmee-hartveld) won alles bij de meisjes onder 15.",
+    "Er was een extra klasse voor surfers van 17 en ouder. Daarin won [Nick van der Hoorn](rider:nick-van-der-hoorn), normaal te vinden op een raceboard, zes van de zeven races. [Casper Bouman](rider:casper-bouman), wereldkampioen RS:X van 2006, kwam op zondag kijken. [Dorian](rider:dorian-van-rijsselberge) en [Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge) maakten een show van de tombola."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2007-1028": {
+   "kop": "Windkracht 5 voor de finale",
+   "tekst": [
+    "Voor de laatste wedstrijd van 2007 was er op de Zegerplas nog een flinke portie wind over. Voor de pauze trok het aan tot windkracht 5. De een genoot ervan, de ander was vooral blij als hij heel rondkwam.",
+    "[Robbert-Jan van Velzen](rider:robert-jan-van-velzen), [Randy Zandbergen](rider:randy-zandbergen) en [Jaap Nispeling](rider:jaap-nispeling) gingen met hun zeilen van 9,5 m² soms heel hard. Toch voeren er twee Mistral One Designs voorop: [Nick van der Hoorn](rider:nick-van-der-hoorn) won de dag, voor zijn clubgenoot [Sebastiaan Kentrop](rider:sebastiaan-kentrop). Van Velzen werd derde, gevolgd door [Elco Vlaar](rider:elco-vlaar) en clubsurfer [Mark Kientz](rider:mark-kientz).",
+    "Er deden dertien BIC Techno's mee. [Marc van Santen](rider:marc-v-santen) kwam als eerste van hen binnen, voor [Mark Jansen](rider:mark-jansen), [Kiran Badloe](rider:kiran-badloe) en [Carlijn Vermeulen](rider:carlijn-vermeulen)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Finale Holland Windsurfing - Alphen (28 oktober 2007)",
+     "https://web.archive.org/web/20071109102553/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=490&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "nk-slalom-2007": {
+   "kop": "Eén koude dag in Almere-Haven",
+   "cijfers": [
+    [
+     "36",
+     "deelnemers volgens de NVW"
+    ],
+    [
+     "18",
+     "races op één dag"
+    ]
+   ],
+   "tekst": [
+    "Het NK Slalom van 2007 werd op één dag beslist: 28 oktober in Almere-Haven. Het was koud en de wind was vlagerig, met 12 knopen bij de skippersmeeting en later 13 tot 18. Niet iedereen vond dat er gestart moest worden, maar de wedstrijdleiding zette door.",
+    "Er lag een downwindbaan met vijf gijpboeien. Elke eliminatie begon met vier voorrondes van ongeveer tien riders, en de beste vijf gingen door. Wie afviel, kon in een extra heat nog plaatsen goedmaken.",
+    "[Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge) won de eerste eliminatie, werd tweede in de andere en was kampioen. De tweede eliminatie was voor [Ron Ruiter](rider:ron-ruiter). [Dirk Doppenberg](rider:dirk-doppenberg) en [Adri Keet](rider:adri-keet) hadden aan het eind evenveel punten; Doppenberg werd tweede. Bij de jeugd won [Teade de Jong](rider:teade-de-jong), voor [Dorian van Rijsselberghe](rider:dorian-van-rijsselberge) en [Kay van Berlo](rider:kay-van-berlo).",
+    "De NVW hoopte op meer wind in 2008, zodat het NK over meer dagen kon worden verdeeld. Dat viel tegen: in 2008 kwam er door windgebrek helemaal geen geldig NK Slalom."
+   ],
+   "bronnen": [
+    [
+     "NVW: Adriaan van Rijsselberghe Nederlands Kampioen Slalom! (28 oktober 2007)",
+     "https://web.archive.org/web/20071109102548/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=489&px=100&lx=31&tx=1&xx=1"
+    ],
+    [
+     "NVW: Tweede dag NK Formula/slalom op Monnickendam + UISTLAGEN! (19 oktober 2008)",
+     "https://web.archive.org/web/20081027234717/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=626&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008": {
+   "kop": "Eén punt verschil bij de Techno's onder 17",
+   "tekst": [
+    "Ook in 2008 ging de Holland Windsurfing Serie over negen wedstrijden, met de finale eind oktober in [Alphen aan den Rijn](wedstrijd:holland-windsurfing-serie-2008-1026). Het spannendst was het bij de Techno's onder 17: [Melvin Rademaker](rider:melvin-rademaker) bleef [Maurice van Grasstek](rider:maurice-van-grasstek) één punt voor.",
+    "[Kiran Badloe](rider:kiran-badloe) won bij de Techno's onder 15 met zeven overwinningen. [Carlijn Vermeulen](rider:carlijn-vermeulen) deed dat ook in de klasse 17+. [Marc van Santen](rider:marc-v-santen) won daar de laatste twee wedstrijden, maar haar voorsprong was toen al te groot. Bij de open klassen wonnen [Elco Vlaar](rider:elco-vlaar) (tot 7,8 m²) en [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) (tot 9,5 m²)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Holland Windsurfing Finale (27 oktober 2008)",
+     "https://web.archive.org/web/20081208041132/http://wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=628&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "nk-course-2008": {
+   "kop": "Littel wint de eerste drie en is niet meer in te halen",
+   "cijfers": [
+    [
+     "23 punten",
+     "voor Dennis Littel in de eindstand"
+    ],
+    [
+     "60 punten",
+     "voor nummer twee Dirk Doppenberg"
+    ]
+   ],
+   "tekst": [
+    "De stand op deze pagina is die na de eerste van vier wedstrijden. Ook aan het eind stond [Dennis Littel](rider:dennis-littel) bovenaan. Volgens de NVW had hij toen 23 punten, [Dirk Doppenberg](rider:dirk-doppenberg) 60 en [Marc de Jong](rider:marc-de-jong) 69.",
+    "In Scheveningen werd het met Pinksteren lang wachten. Zaterdag was er geen wind en zondag was hij te wisselend, maar op maandag kon er eindelijk worden gevaren. Eind juni op de Grevelingen was er juist heel veel wind. Littel was er in de acht formularaces oppermachtig.",
+    "In Makkum begon het in september weer met een windloze zaterdag. Zondag stak er pas rond half vier een briesje van 10 tot 13 knopen op, net op tijd voor drie races. In de eerste lag De Jong ruim voor, maar op het tweede kruisrak koos Littel de andere kant en haalde hij hem in. Hij won ze alle drie.",
+    "Bij de finale in Monnickendam, in oktober, was Doppenberg de beste. Daarmee ging hij in de eindstand De Jong nog voorbij. Er was ook een funslalom met veertig deelnemers, gewonnen door Littel. Een geldig NK Slalom kwam er dat jaar niet: de 15 knopen die daarvoor nodig waren, stonden er nooit lang genoeg."
+   ],
+   "bronnen": [
+    [
+     "NVW: Eerste twee dagen van NK Formula / Slalom helaas te variabele wind (11 mei 2008)",
+     "https://web.archive.org/web/20090206142132/http://wedstrijdsurfen.nl/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: NK Formula Scheveningen meer dan geslaagd! (12 mei 2008)",
+     "https://web.archive.org/web/20090206142132/http://wedstrijdsurfen.nl/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: Zeer veel wind op NK Formula op Grevelingen (1 juli 2008)",
+     "https://web.archive.org/web/20080720181901/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=25&tx=1&px=1&xx=1"
+    ],
+    [
+     "NVW: NK Course Makkum - Dag 1 (21 september 2008)",
+     "https://web.archive.org/web/20080923010654/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=614&px=100&lx=31&tx=1&xx=1"
+    ],
+    [
+     "NVW: NK Makkum - Dag 2 - NU MET VOLLEDIGE UITSLAGEN! (22 september 2008)",
+     "https://web.archive.org/web/20081002122302/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=616&px=100&lx=31&tx=1&xx=1"
+    ],
+    [
+     "NVW: Eerste dag NK Formula/Slalom op Monnickendam (18 oktober 2008)",
+     "https://web.archive.org/web/20081027234711/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=625&px=100&lx=31&tx=1&xx=1"
+    ],
+    [
+     "NVW: Tweede dag NK Formula/slalom op Monnickendam + UISTLAGEN! (19 oktober 2008)",
+     "https://web.archive.org/web/20081027234717/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=626&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-0330": {
+   "kop": "Zeven Belgen bij de start van het seizoen",
+   "tekst": [
+    "De Holland Windsurfing Serie werd internationaal. Bij de eerste wedstrijd van 2008 in Ter Aar deden zeven Belgen mee. Het regende af en toe, en de wind zakte in de loop van de dag van kracht 4 naar kracht 3. Er werden zes races gevaren.",
+    "In beide groepen draaide het halverwege om. Bij de open klassen won [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) de eerste drie races en [Nick van der Hoorn](rider:nick-van-der-hoorn) de laatste drie. Van der Hoorn won de dag. Bij de Techno's won de Belg [Kjell de Bruyn](rider:kjell-de-bruyn) de eerste drie en [Carlijn Vermeulen](rider:carlijn-vermeulen) de laatste drie. Daar bleef De Bruyn haar één punt voor.",
+    "De Techno's waren met achttien surfers veruit de grootste groep. Ze mochten daarom als eerste starten. Dat pakte goed uit, want de open klassen kwamen daardoor ongeveer tegelijk met ze binnen."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-0406": {
+   "kop": "Gelijk, op één aftrekwedstrijd na",
+   "tekst": [
+    "De voorspelling was kou, hagel en onweer. Dat hield veel surfers thuis. Wie wel naar de Delftse Hout kwam, zag regelmatig de zon en kon vijf races varen, met een vlagerige wind van 6 tot 10 knopen.",
+    "Bij de Techno's hadden [Kiran Badloe](rider:kiran-badloe) en [Carlijn Vermeulen](rider:carlijn-vermeulen) na vijf races allebei 8 punten. Ieders slechtste race mocht eraf, en toen had Badloe er één minder. [Robbert-Jan van Velzen](rider:robert-jan-van-velzen) was de snelste van de open klassen, voor [Jaap Nispeling](rider:jaap-nispeling)."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-0420": {
+   "kop": "Finish voor het clubgebouw",
+   "tekst": [
+    "Zon en 9 tot 13 knopen wind: het was ideaal surfweer in Reeuwijk. De oostenwind stond recht op de club. Start en finish lagen daarom vlak voor het clubgebouw, en het publiek zat er bovenop. Na vijf races was iedereen moe.",
+    "Er deden 23 BIC Techno's mee, met acht Belgen. [Carlijn Vermeulen](rider:carlijn-vermeulen) won drie van de vijf races en was de snelste van de groep, voor [Marc van Santen](rider:marc-v-santen) en [Esther de Geus](rider:esther-de-geus). De Belg [Kjell de Bruyn](rider:kjell-de-bruyn) won de klasse onder 17 en [Kiran Badloe](rider:kiran-badloe) die onder 15.",
+    "Bij de open klassen won [Jan Ernst](rider:jan-ernst) de eerste drie races en de dag. [Ton Wessel](rider:ton-wessel) werd tweede. [Elco Vlaar](rider:elco-vlaar) won de laatste race en kwam op één punt van Wessel."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-0518": {
+   "kop": "Vin kwijt en toch winnen",
+   "tekst": [
+    "De wedstrijd in Almere was ook de eerste dag van het [Open NK Techno 293](wedstrijd:nk-techno-293-2008). Op het lange kruisrak moest iedereen zoeken naar de plek met de meeste wind. In de tweede race trok het flink aan, en op het laatste rak naar de finish ging het hard.",
+    "[Jort Min](rider:jort-min) kwam als derde Techno binnen, tussen surfers van 17 en ouder. Hij won de klasse onder 15, één punt voor [Kiran Badloe](rider:kiran-badloe).",
+    "[Mark Kientz](rider:mark-kientz) verloor in de tweede race zijn vin en kwam glibberend naar de kant. Hij won drie andere races en versloeg [Elco Vlaar](rider:elco-vlaar) in de klasse tot 7,8 m² met één punt. [Ton Wessel](rider:ton-wessel) won vier van de vijf races in de klasse tot 9,5 m². De laatste was voor [Robbert-Jan van Velzen](rider:robert-jan-van-velzen)."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "nk-techno-293-2008": {
+   "kop": "Drie surfers met evenveel punten in Aalsmeer",
+   "tekst": [
+    "Het Open NK Techno 293 van 2008 ging over twee dagen: in mei in Almere en in september op de Westeinder bij Aalsmeer. In totaal werden er tien races gevaren.",
+    "Na Almere stond [Jort Min](rider:jort-min) bovenaan bij de jongens. In Aalsmeer waaide het windkracht 5 tot 6, en daar vochten [Kiran Badloe](rider:kiran-badloe), [Marc van Santen](rider:marc-v-santen) en de Belg [Kjell de Bruyn](rider:kjell-de-bruyn) om de dagzege. Na vijf races hadden ze alle drie evenveel punten. Badloe had de laatste race gewonnen en kreeg daarom de eerste plaats. Hij haalde die dag ook Min in en werd kampioen bij de jongens.",
+    "In de klasse 17+ wisselde de leiding ook nog. [Carlijn Vermeulen](rider:carlijn-vermeulen) stond na Almere eerste, maar Van Santen won in Aalsmeer alle vijf de races van die klasse. Bij de meisjes won [Lisette Schoots](rider:lisette-schoots). Zij was in Almere vier keer eerste. In Aalsmeer waren de Belgische meisjes sneller, maar die hadden de eerste dag niet meegedaan."
+   ],
+   "bronnen": [
+    [
+     "NVW: ONK Techno293 – Almere (19 mei 2008)",
+     "https://web.archive.org/web/20090206142132/http://wedstrijdsurfen.nl/index.php?ax=101&dx=310&ix=&px=100&lx=31&xx=1"
+    ],
+    [
+     "NVW: Zinderende finale van ONK Techno293 (8 september 2008)",
+     "https://web.archive.org/web/20080913160838/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=609&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-0601": {
+   "kop": "Wij varen altijd",
+   "tekst": [
+    "Voor de pauze was er nauwelijks wind, na de pauze een zuchtje, en het was ook nog mistig. Toch werden er in Leidschendam vijf races gevaren. De slogan van de serie is niet voor niets dat er altijd gevaren wordt, tenzij het echt onmogelijk is.",
+    "[Nick van der Hoorn](rider:nick-van-der-hoorn) won alle vijf de races in de klasse tot 7,8 m², steeds voor [Sebastiaan Kentrop](rider:sebastiaan-kentrop). [Ton Wessel](rider:ton-wessel) won de klasse tot 9,5 m².",
+    "Er deden negentien BIC Techno's mee, ook van clubsurfers die nog nooit aan de serie hadden meegedaan. [Kiran Badloe](rider:kiran-badloe) (onder 15) kwam als eerste van hen binnen, voor [Carlijn Vermeulen](rider:carlijn-vermeulen) (17+) en [Melvin Rademaker](rider:melvin-rademaker) (onder 17). Zo won elk van hen een eigen klasse."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-0608": {
+   "kop": "Huub wint er vijf, broer Nick vier",
+   "tekst": [
+    "De laatste wedstrijd voor de zomervakantie was een zomerse dag met een rustig windje. Er deden 32 surfers mee.",
+    "[Nick van der Hoorn](rider:nick-van-der-hoorn) won in de klasse tot 7,8 m² vier van de vijf races. Alleen [Sebastiaan Kentrop](rider:sebastiaan-kentrop) pakte er een van hem af. Toch was Nick niet de beste van de familie: zijn broer [Huub](rider:huub-van-der-hoorn), de jongste deelnemer van de dag, won bij de clubsurfers alle vijf de races.",
+    "[Merel van Lammeren](rider:merel-van-lammeren) werd derde achter Nick en Kentrop. Bij de Techno's kwam [Carlijn Vermeulen](rider:carlijn-vermeulen) als eerste binnen, voor [Maurice van Grasstek](rider:maurice-van-grasstek), die de klasse onder 17 won. [Kiran Badloe](rider:kiran-badloe) won bij de surfers onder 15, één punt voor [Jort Min](rider:jort-min)."
+   ],
+   "bronnen": [
+    [
+     "Holland Windsurfing: verslag van Dieter van der Schilden",
+     "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp"
+    ]
+   ]
+  },
+  "the-real-trip-2008": {
+   "kop": "Een weekend voor de lichtgewichten",
+   "tekst": [
+    "De NVW noemde The Real Trip van 2008 een spektakel voor de lichtgewichten en de raceboarders. Op zaterdagochtend was er wat wind en kon er goed worden gevaren. [Martijn Streuker](rider:martijn-streuker) won de uitputtende longdistance en werd mede daardoor eerste in het eindklassement.",
+    "Achter hem staan drie junioren: [Jort Min](rider:jort-min), [Kiran Badloe](rider:kiran-badloe) en [Lilian de Geus](rider:lilian-de-geus). In totaal deden er 104 riders mee."
+   ],
+   "bronnen": [
+    [
+     "NVW: Real Trip spectakel voor de lichtgewichten en raceboarders (14 oktober 2008)",
+     "https://web.archive.org/web/20081027234706/http://www.wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=624&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2008-1026": {
+   "kop": "Badloe stapt over en wint meteen",
+   "tekst": [
+    "De finale van 2008 was op de Zegerplas in Alphen aan den Rijn. Er werden zeven korte races gevaren op een baan waarop veel geplaneerd kon worden. De Techno-surfers kwamen net terug van een trainingsweek op het Slotermeer.",
+    "[Kiran Badloe](rider:kiran-badloe) was na die week alvast overgestapt naar de klasse onder 17, met een groter zeil van 7,8 m². Hij won er zes van de zeven races. In de klasse onder 15 won [Jort Min](rider:jort-min) ze alle zeven. Bij de 17+ had [Marc van Santen](rider:marc-v-santen) aan het eind één punt minder dan [Carlijn Vermeulen](rider:carlijn-vermeulen), en dus de dagzege. Vermeulen had genoeg voorsprong voor de winst in het [jaarklassement](wedstrijd:holland-windsurfing-serie-2008)."
+   ],
+   "bronnen": [
+    [
+     "NVW: Holland Windsurfing Finale (27 oktober 2008)",
+     "https://web.archive.org/web/20081208041132/http://wedstrijdsurfen.nl/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=310&ax=900&ix=628&px=100&lx=31&tx=1&xx=1"
+    ]
+   ]
+  },
+  "ronde-om-texel-2014": {
+   "kop": "De surfers zijn terug op Texel",
+   "tekst": [
+    "Na een aantal jaren zonder windsurfers hoorde het surfrondje in 2014 weer bij de Ronde om Texel. Het was de 37e editie, met veel zon, genoeg wind en bijna driehonderd boten.",
+    "Van de 33 windsurfers haalden er negentien de finish. [Dennis Littel](rider:dennis-littel) deed er 2 uur en 50 minuten over en was twintig minuten eerder binnen dan nummer twee, [Dirk Doppenberg](rider:dirk-doppenberg). Daarachter was het krapper: [Teade de Jong](rider:teade-de-jong) bleef [Marc de Jong](rider:marc-de-jong) vijftig seconden voor."
+   ],
+   "bronnen": [
+    [
+     "Ronde om Texel: resultaten 2014",
+     "https://web.archive.org/web/20160309154355/http://www.roundtexel.com/results-2014/"
+    ],
+    [
+     "Ronde om Texel: nieuws 2015",
+     "https://web.archive.org/web/20150610011400/http://www.roundtexel.com/resultaten-ronde-om-texel-2015"
+    ]
+   ]
+  },
+  "ronde-om-texel-2015": {
+   "kop": "Het eiland rond in 2 uur en 8 minuten",
+   "cijfers": [
+    [
+     "2:08:00",
+     "de tijd van Casper Bouman"
+    ],
+    [
+     "1:36",
+     "minuten voorsprong op Dorian van Rijsselberghe"
+    ]
+   ],
+   "tekst": [
+    "Met windkracht 5 en een strakblauwe lucht begonnen de surfers aan ongeveer honderd kilometer over de Waddenzee en de Noordzee. De Ronde om Texel gold dat jaar als het Open NK Marathon Windsurfen. Er waren ook surfers uit Bonaire, die er speciaal een omweg voor maakten.",
+    "[Casper Bouman](rider:casper-bouman) was na 2 uur en 8 minuten als eerste terug bij Paal 17, anderhalve minuut voor [Dorian van Rijsselberghe](rider:dorian-van-rijsselberge). [Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge) werd derde, ruim elf minuten later. Dat het zwaar was, zie je aan de uitslag: negentien van de dertig surfers haalden de finish. Het ging wel een stuk sneller dan het [jaar ervoor](wedstrijd:ronde-om-texel-2014), toen de winnaar er 2 uur en 50 minuten over deed."
+   ],
+   "bronnen": [
+    [
+     "Ronde om Texel: nieuws 2015",
+     "https://web.archive.org/web/20150610011400/http://www.roundtexel.com/resultaten-ronde-om-texel-2015"
+    ]
+   ]
+  },
+  "ijspegel-trofee-2015": {
+   "kop": "Een week later alsnog ideaal weer",
+   "tekst": [
+    "De wedstrijd om de IJspegel Trofee en de Techno Bokaal moest een week worden uitgesteld, omdat er dichte mist hing en er geen wind was. Op 8 november was het wachten beloond, met een prima temperatuur en een windje dat voor iedereen te doen was.",
+    "Om de Techno Bokaal vaart iedereen op hetzelfde materiaal, en dan blijft het dicht bij elkaar. [Joost Vink](rider:joost-vink) won met twee punten verschil van [Floris Franken](rider:floris-franken) en [Luc Schmitz](rider:luc-schmitz), allebei uit Almere. De bokaal voor de meisjes ging naar [Jara van Tol](rider:jara-van-tol), ook van Surfclub Ter Aar. [Gijs Jonker](rider:gijs-jonker) won bij de rookies alle vijf de races."
+   ],
+   "bronnen": [
+    [
+     "Surfclub Ter Aar: uitslagen Techno Bokaal en IJspegel Trofee",
+     "https://surfclubteraar.nl/2015/11/24/uitslagen-techno-bokaal-en-ijspegel-trofee-8-november-2015/"
+    ]
+   ]
+  },
+  "holland-windsurfing-serie-2016-0403": {
+   "kop": "De eerste warme lentedag",
+   "tekst": [
+    "De Holland Windsurfing Serie begon in 2016 zoals gewoonlijk bij Surfclub Ter Aar. Het was de eerste warme lentedag, met zon, zeventien graden en genoeg wind. Er kwamen 37 surfers, van Amsterdam tot Wolphaartsdijk en zelfs uit het Duitse Wesel.",
+    "Er werden zes races gevaren. In de open klasse tot 7,8 m² won [Maurice van Grasstek](rider:maurice-van-grasstek) met één punt verschil van [Jeroen Giesen](rider:jeroen-giesen). [Saskia van Smoorenburg](rider:saskia-van-smoorenburg) won de eerste twee races en werd derde, ook al voer ze de laatste twee niet mee. De grootste klasse was die tot 9,5 m², met vijftien surfers. Daar won [Fred Hastman](rider:fred-hastman).",
+    "[Joost Vink](rider:joost-vink) won vijf van de zes races bij de Techno's onder 17. Er voeren ook een paar bijzondere planken mee, zoals een rondbodem en een heel oude plank met een driehoekig zeil."
+   ],
+   "bronnen": [
+    [
+     "Surfclub Ter Aar: Holland Windsurfing gestart onder ideale omstandigheden",
+     "https://surfclubteraar.nl/2016/04/05/holland-windsurfing-gestart-ideale-omstandigheden/"
+    ]
+   ]
+  },
+  "2-uren-van-alphen-2016": {
+   "kop": "Roering wint voor de derde keer op rij",
+   "tekst": [
+    "De 37e editie van de 2 Uren van Alphen was ook een wedstrijd van de [Holland Windsurfing Serie](wedstrijd:holland-windsurfing-serie-2016). Dat zag je aan de startlijst: 43 surfers, van wie er achttien lid waren van de eigen vereniging, WSV Zegerplas.",
+    "[Rick Roering](rider:rick-roering) won, voor de derde keer achter elkaar. Hij voer acht ronden, net als de drie surfers achter hem: [Patric Roelandts](rider:patric-roelandts), [Fred Hastman](rider:fred-hastman) en [Pierre Wichers](rider:pierre-wichers)."
+   ],
+   "bronnen": [
+    [
+     "WSV Zegerplas: uitslag 2 uur van Alphen 2016",
+     "https://wsvzegerplas.nl/uitslag-eerste-clubwedstrijd-2016-2-uur-van-alphen/"
+    ]
+   ]
+  },
   "nk-slalom-2016": {
    "kop": "Jordy Vonk wint in Aalsmeer en in Stavoren",
    "cijfers": [
@@ -40,6 +883,158 @@
     [
      "Continentseven: interview met Amado Vrieswijk",
      "https://www.continentseven.com/interview-with-amado-vrieswijk/"
+    ]
+   ]
+  },
+  "ronde-om-texel-2017": {
+   "kop": "Tien minuten na de catamarans",
+   "tekst": [
+    "De veertigste Ronde om Texel had alles mee: windkracht 3 tot 4 uit het zuidwesten en een warme ochtendzon. Om 8.40 uur gaf een helikopter het startsein voor 330 catamarans. De 36 windsurfers vertrokken tien minuten later.",
+    "[Dennis Littel](rider:dennis-littel) won in 3 uur en 3 minuten, zes minuten voor [Amado Vrieswijk](rider:amado-vrieswijk). [Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge), een echte Texelaar, werd derde. Dertig van de 36 surfers haalden de finish. Littel won ook al in [2014](wedstrijd:ronde-om-texel-2014)."
+   ],
+   "bronnen": [
+    [
+     "Ronde om Texel: gunstige weersomstandigheden zorgen voor razendsnelle Ronde",
+     "https://web.archive.org/web/20191121205001/https://roundtexel.com/gunstige-weersomstandigheden-zorgen-voor-razendsnelle-ronde/"
+    ]
+   ]
+  },
+  "2-uren-van-alphen-2021": {
+   "kop": "De tandem wint",
+   "tekst": [
+    "Niet een raceboard, maar een tandem kwam in 2021 als eerste over de finish. Joost Pastoor en Marco van der Laan voeren in ruim twee uur zeven ronden over de Zegerplas. Kort achter hen volgde [Peter Dannenburg](rider:peter-dannenburg), die ook de beste master was.",
+    "[Dion van Laarhoven](rider:dion-van-laarhoven) werd derde en was de snelste op een Windsurfer LT. [Sonja Duijvesteijn](rider:sonja-duijvesteijn) was de beste vrouw, op plaats vijftien."
+   ],
+   "bronnen": [
+    [
+     "WSV Zegerplas: uitslag en foto's 2 uur van Alphen 2021",
+     "https://wsvzegerplas.nl/uitslag-en-fotos-2-uur-van-alphen-2021/"
+    ]
+   ]
+  },
+  "nk-windsurfer-lt-2021": {
+   "kop": "Van den Berg wint vijf van de zeven races",
+   "tekst": [
+    "Het Open NK Windsurfer van 2021 was in Medemblik, met 45 deelnemers. Op twee dagen lukte het om zeven courseraces en een [longdistance](wedstrijd:nk-windsurfer-lt-long-distance-2021) te varen. Volgens de klasse was dat het maximale.",
+    "[Stephan van den Berg](rider:stephan-van-den-berg), oud-olympisch kampioen en erelid van de klasse, won vijf van de zeven races en werd Nederlands kampioen. [Fred Hastman](rider:fred-hastman) werd tweede en [Thomas van der Sluijs](rider:thomas-van-der-sluijs) derde. [Marga Stalman](rider:marga-stalman) was de beste vrouw en de zestienjarige [Sam van Diepen](rider:sam-van-diepen) de beste van de jeugd."
+   ],
+   "bronnen": [
+    [
+     "Windsurfer klasse Nederland: einduitslag Windsurfer Dutch Open 2021",
+     "https://web.archive.org/web/20210927170359/https://www.windsurferclass.nl/2021/09/13/einduitslag-windsurfer-dutch-open-2021/"
+    ]
+   ]
+  },
+  "nk-windsurfer-lt-long-distance-2021": {
+   "kop": "Hastman de snelste op de lange afstand",
+   "tekst": [
+    "De longdistance hoorde bij het [Open NK Windsurfer](wedstrijd:nk-windsurfer-lt-2021) in Medemblik. [Fred Hastman](rider:fred-hastman) was de snelste en werd Nederlands kampioen. [Thomas van der Sluijs](rider:thomas-van-der-sluijs) werd tweede en [Stephan van den Berg](rider:stephan-van-den-berg), die de courseraces won, derde.",
+    "[Marga Stalman](rider:marga-stalman) was net als bij de courseraces de beste vrouw en [Sam van Diepen](rider:sam-van-diepen) de beste van de jeugd."
+   ],
+   "bronnen": [
+    [
+     "Windsurfer klasse Nederland: einduitslag Windsurfer Dutch Open 2021",
+     "https://web.archive.org/web/20210927170359/https://www.windsurferclass.nl/2021/09/13/einduitslag-windsurfer-dutch-open-2021/"
+    ]
+   ]
+  },
+  "2-uren-van-alphen-2022": {
+   "kop": "Om twaalf uur starten en rondjes varen",
+   "tekst": [
+    "Het idee van de 2 Uren van Alphen is simpel: om twaalf uur starten en dan zoveel mogelijk ronden varen. Bij de 42e editie zat het weer mee, met volop zon en een rustig windje. Het had iets harder mogen waaien, schreef WSV Zegerplas, maar het werd in elk geval geen twee uur pompen over een spiegelgladde plas.",
+    "Na iets meer dan twee uur kwam [Jurgen van Laarhoven](rider:jurgen-van-laarhoven) als winnaar over de streep, met acht ronden op zijn rondbodem. [Peter Dannenburg](rider:peter-dannenburg) werd tweede en was de beste op een Windsurfer LT."
+   ],
+   "bronnen": [
+    [
+     "WSV Zegerplas: 2 uur van Alphen 2022, uitslag en foto's",
+     "https://wsvzegerplas.nl/clubwedstrijd-2-2022-2-uur-van-alphen-uitslag-en-fotos/"
+    ]
+   ]
+  },
+  "2-uren-van-alphen-2024": {
+   "kop": "Klein veld, goed weer",
+   "tekst": [
+    "Bij de 44e editie was het nog wat fris, maar de zon scheen volop en er was genoeg wind. Het veld was klein, met zeven deelnemers. Volgens WSV Zegerplas werd er toch overal om plaatsen gevochten.",
+    "[Patric Roelandts](rider:patric-roelandts) won met tien ronden, één meer dan [Peter Dannenburg](rider:peter-dannenburg). Een tandem werd derde."
+   ],
+   "bronnen": [
+    [
+     "WSV Zegerplas: 2 uur van Alphen 2024, uitslag en foto's",
+     "https://wsvzegerplas.nl/2-uur-van-alphen-2024-uitslag-en-fotos/"
+    ]
+   ]
+  },
+  "nk-course-2024": {
+   "kop": "Beslist in de laatste races",
+   "cijfers": [
+    [
+     "10 van 23",
+     "races gewonnen door Freerk Blom"
+    ],
+    [
+     "3 punten",
+     "verschil met Max Baaijen"
+    ]
+   ],
+   "tekst": [
+    "Het Open NK op de foil ging in 2024 over twee weekenden: op het Markermeer bij Hoorn en op het Heegermeer bij Heeg. Er werden 23 races gevaren, en de titel werd pas in de laatste races van de laatste dag beslist.",
+    "Tot het eind ging het tussen [Freerk Blom](rider:freerk-blom) en [Max Baaijen](rider:max-baaijen). Blom won tien races en werd kampioen met drie punten verschil. Baaijen kreeg de prijs voor de beste iQFOiL-surfer. [Matt de Jong](rider:matt-de-jong) werd derde. De verenigingen van Hoorn en Heeg organiseerden de wedstrijden samen met de NVW."
+   ],
+   "bronnen": [
+    [
+     "NVW: Freerk Blom Nederlands Kampioen Formula Foiling 2024",
+     "https://web.archive.org/web/20241007150959/https://www.wedstrijdsurfen.nl/nieuws/freerk-blom-nederlands-kampioen-formula-foiling-2024/"
+    ]
+   ]
+  },
+  "nk-slalom-2024": {
+   "kop": "Zaterdag op de foil, zondag op de vin",
+   "tekst": [
+    "Op de Brouwersdam paste de wind precies bij het programma. Zaterdag was er een middelmatig windje en voeren de foilers drie eliminaties. Zondag trok de wind aan tot 25 knopen in de vlagen, en kwamen er drie eliminaties op de vin.",
+    "[Sem Stroosma](rider:sem-stroosma) won op de foil en [Ingmar Daldorf](rider:ingmar-daldorf) op de vin. Allebei begonnen ze met een mindere eliminatie en wonnen ze daarna de andere twee. Daldorf werd op de foil ook nog derde."
+   ],
+   "bronnen": [
+    [
+     "NVW: ONK-kampioenen vin en foil slalom 2024",
+     "https://web.archive.org/web/20241108142134/https://www.wedstrijdsurfen.nl/nieuws/onk-kampioenen-vin-en-foil-slalom-2024/"
+    ]
+   ]
+  },
+  "nvw-cup-2025-0913": {
+   "kop": "Slalom voor elk niveau",
+   "tekst": [
+    "De NVW Cup is een laagdrempelige slalom, en dat zag je aan het veld: er deden veertig riders mee, van alle niveaus. Op zaterdag was het pittig, met veel wind. Zondag was vooral voor de foilers nog een goede dag."
+   ],
+   "bronnen": [
+    [
+     "NVW: NVW Cup Slalom 13-14 september 2025",
+     "https://web.archive.org/web/20251016023125/https://www.wedstrijdsurfen.nl/nieuws/nvw-cup-slalom-13-14-september/"
+    ]
+   ]
+  },
+  "nk-course-2025": {
+   "kop": "Drie dagen, drie soorten weer",
+   "tekst": [
+    "Het Open NK op de foil was in 2025 op het IJsselmeer bij Medemblik. Vrijdag was een stabiele dag, zaterdag was wisselvallig en zondag waaide het hard. Na dertien races werden de officiële wimpels uitgereikt, voor de titel en voor de jeugdtitel.",
+    "[Finn Brüll](rider:finn-brull) won vier races en het kampioenschap. [Merlijn Boswijk](rider:merlijn-boswijk), dat jaar wereldkampioen iQFOiL bij de junioren, won er drie en werd tweede. [Skip Brüll](rider:skip-brull) won er ook drie en werd derde."
+   ],
+   "bronnen": [
+    [
+     "NVW: ONK Course Foil Medemblik 2025",
+     "https://web.archive.org/web/20251016023006/https://www.wedstrijdsurfen.nl/nieuws/onk-course-medemblik-19-21-september/"
+    ]
+   ]
+  },
+  "nk-slalom-2025": {
+   "kop": "Wachten op wind, en toch geldig",
+   "tekst": [
+    "De voorspelling voor het NK Slalom van 2025 was goed, maar op de dagen zelf veranderde de wind steeds. Er werd dus veel gewacht en aangepast. Met ruim veertig deelnemers en een crew van vijftien mensen lukte het toch om op de vin én op de foil een geldige uitslag te varen.",
+    "Op de foil kwamen er twee eliminaties in de uitslag, en [Amado Vrieswijk](rider:amado-vrieswijk) won ze allebei, voor [Sem Stroosma](rider:sem-stroosma). Op de vin bleef het bij één. Die won [Ingmar Daldorf](rider:ingmar-daldorf), voor [Peter Mulder](rider:peter-mulder) en [Max Baaijen](rider:max-baaijen)."
+   ],
+   "bronnen": [
+    [
+     "NVW: ONK-kampioenen slalom fin en foil 2025",
+     "https://web.archive.org/web/20251214125040/https://www.wedstrijdsurfen.nl/nieuws/onk-kampioenen-slalom-fin-en-foil-2025/"
     ]
    ]
   }

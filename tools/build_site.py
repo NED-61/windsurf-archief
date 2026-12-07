@@ -913,7 +913,7 @@ def stops_table(P, stops, label=False):
 
 def year_only_page(P, stops, events):
     """Year page of a bundled series without a final standing in the archive: only the stops."""
-    s0 = stops[0]; name = jaargang(s0)[1]
+    s0 = stops[0]; slug, name = jaargang(s0)
     riders = len({x["person"] for e in stops for r in e["results"] for x in r["entries"] if x.get("person")})
     body = f"""{crumbs([("wedstrijden.html", "Wedstrijden")] + reeks_crumb(s0) + [(None, name)], 1)}
 <header class="ph">
@@ -922,19 +922,20 @@ def year_only_page(P, stops, events):
   <dl class="feiten"><div><dt>Stops</dt><dd>{len(stops)}</dd></div><div><dt>Riders</dt><dd>{riders}</dd></div></dl>
 </header>
 <div class="twee">{stops_table(P, stops, len({class_label(r) for e in stops for r in e["results"]}) > 1)}
-<section class="block"><h2>Einduitslag</h2><p class="muted">De einduitslag van {s0['year']} is nog niet gevonden.</p></section></div>"""
+{verhaal_html(P, slug, events) or f'<section class="block"><h2>Einduitslag</h2><p class="muted">De einduitslag van {s0["year"]} is nog niet gevonden.</p></section>'}</div>"""
     return page(f"Uitslag {name}", body, 1, "wedstrijden", f"{name}: {n_stops(len(stops))} met de winnaar van elke klasse.")
 
 
-def verhaal_html(P, ev, events):
+def verhaal_html(P, slug, events):
     """Short story about the event with a few figures (data/verhalen.json, written by hand from the results and the sources listed with it)."""
-    v = VERHALEN.get(ev["slug"])
+    v = VERHALEN.get(slug)
     if not v: return ""
+    paginas = {"rider": P, "wedstrijd": set(events) | {jaargang(e)[0] for e in events.values() if is_stop(e)}}
 
     def link(m):
         text, to = m.groups(); kind, _, key = to.partition(":")
         if kind in ("rider", "wedstrijd"):
-            if key not in (P if kind == "rider" else events): raise SystemExit(f"data/verhalen.json, {ev['slug']}: {to} bestaat niet")
+            if key not in paginas[kind]: raise SystemExit(f"data/verhalen.json, {slug}: {to} bestaat niet")
             to = f"../{kind}/{key}.html"
         return f'<a href="{to}">{text}</a>'
     tekst = "".join("<p>" + re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, esc(p)) + "</p>" for p in v["tekst"])
@@ -982,7 +983,7 @@ def event_page(P, ev, events):
     oth = (f'<p class="sibs">{"Stop " + str(ev["stop"]) if ev.get("stop") else "Stop"} van <a href="{esc(jaargang(ev)[0])}.html">{esc(jaargang(ev)[1])}</a>, met de einduitslag en alle stops.</p>') if is_stop(ev) else ""
     srcs = "".join(f'<li><a href="{esc(m["url"])}" rel="noopener">{esc(m["name"])}</a></li>' for m in ev.get("meta_sources", []) if m.get("url"))
     up = [(f"wedstrijd/{jaargang(ev)[0]}.html", jaargang(ev)[1])] if is_stop(ev) else []
-    verhaal = verhaal_html(P, ev, events)
+    verhaal = verhaal_html(P, ev["slug"], events)
     grid = f'<div class="cls-grid">{"".join(cls)}</div>'
     kop = f"<h2>{'Tussenstand' if all(r.get('provisional') for r in ev['results']) else 'Einduitslag' if stops else 'Uitslag'}</h2>" if not single and not grouped else ""
     stab = stops_table(P, stops, not single) if stops else ""

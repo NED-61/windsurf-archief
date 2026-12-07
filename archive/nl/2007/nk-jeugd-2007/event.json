@@ -6,9 +6,9 @@
  "year": 2007,
  "stop_number": null,
  "stops_known": null,
- "date": "2007-10-14",
- "date_end": null,
- "location": null,
+ "date": "2007-10-13",
+ "date_end": "2007-10-14",
+ "location": "Leidschendam",
  "discipline": "course_race",
  "classes": [
   "nk-jeugd-2007-course-techno-293-b-u15",
@@ -18,7 +18,13 @@
   "nk-jeugd-2007-course-techno-293-o",
   "nk-jeugd-2007-course-rookie"
  ],
- "metadata_sources": [],
+ "metadata_sources": [
+  {
+   "name": "Holland Windsurfing: verslag van 14 oktober 2007",
+   "url": "https://web.archive.org/web/20080912080449/http://www.hollandwindsurfing.nl/archief.asp",
+   "used_for": "plaats en twee wedstrijddagen"
+  }
+ ],
  "notes": [
   "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md); gepubliceerd als 'Open Nederlands Kampioenschap Courseracing Jeugd 2007 - 14 oktober 2007'."
  ]
