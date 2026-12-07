@@ -1,0 +1,31 @@
+{
+ "event_slug": "regiocup-noord-2009",
+ "scope": "nl",
+ "name": "Regiocup Noord 2009 (eindklassement)",
+ "series": "Regiocup Noord",
+ "year": 2009,
+ "stop_number": null,
+ "stops_known": null,
+ "date": "2009-08-30",
+ "date_end": "2009-10-25",
+ "location": "Rohel, Tjeukemeer",
+ "discipline": null,
+ "classes": [
+  "regiocup-noord-2009-gold",
+  "regiocup-noord-2009-zilver",
+  "regiocup-noord-2009-dames",
+  "regiocup-noord-2009-jeugd"
+ ],
+ "metadata_sources": [
+  {
+   "name": "regiocup.nl: pagina Results (bewaard op 12 mei 2010)",
+   "url": "https://web.archive.org/web/20100512185251/http://www.regiocup.nl:80/results.asp",
+   "used_for": "titel, plaats en datum bij het uitslagbestand"
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "Op regiocup.nl genoemd: 'Jaar uitslag Volvo Regiocup Noord'. In de pdf: 'Regio Cup Tjeukemeer, Totaal klassement, zondag 25 oktober 2009', 14 races.",
+  "AFGELEID: race 1-7 (twee formula, vijf slalom) zijn van 30 augustus 2009, want regiocup.nl noemt voor die dag 'Formula en Slalom'; race 8-14 (zeven slalom) van 25 oktober 2009."
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "id": "nk-2002-0629-course-techno",
+ "event": {
+  "name": "NK Course 2002, Grevelingen",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-06-29",
+  "location": "Grevelingen",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno",
+  "class_label_published": "Techno Fleet",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 1,
+  "races_to_count": 6,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'Techno Fleet - Sailed: 7 Discards: 1 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 10.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20030329181240_www.funsporttour.nl_80_Uitslagen_20weekend_20klassement_20Grevelingen.htm",
+  "url": "https://web.archive.org/web/20030329181240/http://www.funsporttour.nl:80/Uitslagen%20weekend%20klassement%20Grevelingen.htm",
+  "file": "archive/nl/2002/nk-course-2002-0629/bronnen/20030329181240_www.funsporttour.nl_80_Uitslagen_20weekend_20klassement_20Grevelingen.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "9 riders; plaatsen 1 tot en met 9 zonder gaten; netto oplopend; netto herrekend (DNC = 10, een andere code = aantal riders van de vloot zonder DNC in die race + 1; 1 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-03-29), oorspronkelijk http://www.funsporttour.nl:80/Uitslagen%20weekend%20klassement%20Grevelingen.htm.",
+  "Gepubliceerd als 'Weekendklassement Grevelingen', 'Techno Fleet - Sailed: 7 Discards: 1 Ratings: None' (Sailwave).",
+  "De kolom Class (Male/Men, Female/Women, Espoir, Master, Youth, Junior) staat in division. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Ilse Hoogeveen staat in de bron als 'Male'; niet overgenomen in gender.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dorian-van-rijsselberge",
+   "sail": "820",
+   "name": "Dorian v Rijsselberghe",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "stevan-v-broekhoven",
+   "sail": "72",
+   "name": "Stevan v Broekhoven",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    4.0,
+    3.0,
+    null,
+    2.0,
+    2.0,
+    2.0,
+    null
+   ],
+   "race_remarks": {
+    "R3": "OCS",
+    "R7": "DSQ"
+   },
+   "total": null,
+   "net": 23.0
+  },
+  {
+   "rank": 3,
+   "person": "bram-bekaert",
+   "sail": "200",
+   "name": "Bram Bekaert",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    5.0,
+    2.0,
+    2.0,
+    null,
+    5.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DSQ",
+    "R6": "DNS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 34.0
+  },
+  {
+   "rank": 4,
+   "person": "julia-snoek",
+   "sail": "7",
+   "name": "Julia Snoek",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    2.0,
+    6.0,
+    null,
+    null,
+    4.0,
+    4.0,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNS",
+    "R4": "DNS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 36.0
+  },
+  {
+   "rank": 5,
+   "person": "teade-de-jong",
+   "sail": "777",
+   "name": "Teade de Jong",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    7.0,
+    null,
+    3.0,
+    3.0,
+    3.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R3": "OCS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 36.0
+  },
+  {
+   "rank": 6,
+   "person": "dirk-snoek",
+   "sail": "4",
+   "name": "Dirk Snoek",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    3.0,
+    4.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 47.0
+  },
+  {
+   "rank": 7,
+   "person": "robby-de-wit",
+   "sail": "1",
+   "name": "Robby de Wit",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    6.0,
+    5.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "OCS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 51.0
+  },
+  {
+   "rank": 8,
+   "person": "ilse-hoogeveen",
+   "sail": "3",
+   "name": "Ilse Hoogeveen",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    6.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R6": "DNS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 56.0
+  },
+  {
+   "rank": 9,
+   "person": null,
+   "sail": "11",
+   "name": "Martijn Kooiman",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS"
+   },
+   "total": null,
+   "net": 60.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-noord-2004-tjeukemeer-course-formula-experience",
+ "event": {
+  "name": "Regiocup Noord 2004, Tjeukemeer",
+  "scope": "nl",
+  "series": "Regiocup Noord",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Tjeukemeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula Experience",
+  "class_label_published": "FE Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'FE Fleet - Sailed: 5 Discards: 1 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 5.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20050403223953_www.regiocup.nl_80_results.asp.html",
+  "url": "https://web.archive.org/web/20050403223953/http://www.regiocup.nl:80/results.asp",
+  "file": "archive/nl/2004/regiocup-midden-2004/bronnen/20050403223953_www.regiocup.nl_80_results.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van de pagina, regel voor regel",
+  "metadata_sources": [],
+  "verified": "4 riders; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; netto herrekend (DNC = 5, een andere code = aantal riders van de vloot zonder DNC in die race + 1; 1 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2005-04-03), oorspronkelijk http://www.regiocup.nl:80/results.asp.",
+  "Gepubliceerd als 'Results Regiocup Noord', vloot FE. De kolom Groep (Male, Female, Master, Youth) staat in division.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "teade-de-jong",
+   "sail": "777",
+   "name": "Teade de Jong",
+   "division": "Male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "mark-studer",
+   "sail": "2531",
+   "name": "Mark Studer",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    2.0,
+    2.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": "10",
+   "name": "Levi Kluiters",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 20.0,
+   "counted": false
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": "1",
+   "name": "Mathys Kalsbeek",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 20.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

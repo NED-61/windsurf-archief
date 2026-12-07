@@ -1,0 +1,505 @@
+<!----------------------------------------------------------------------------------------------------------------------->
+<!-- This site is made by: INPACT BV, Nieuwekade 201, 3511 RW UTRECHT, (t) 030-2330920, (f) 030-2330929, www.inpact.nl -->
+<!----------------------------------------------------------------------------------------------------------------------->
+
+<html>
+<head>
+	<title>Nissan Funsporttour</title>
+	<link rel="stylesheet" type="text/css" href="images/style.css">
+	<script language="javascript" src="scripts/inpactlib.js"></script>
+	<script language="javascript" src="scripts/dynscrollbar.js"></script>
+	<script language="javascript" src="scripts/funsport.js"></script>
+	<script language="JavaScript">
+	<!--
+	//scrollbar
+
+	var bar = null;
+	var clipper;
+	document.attachEvent('onload', 'createBar()');
+
+	var contentSpacing = 80;
+	var clipSpacing = false;
+
+	function createBar() {
+		bar = new scrollbar(720,contentPosition,17,100);
+		bar.setLayer('contentDiv1')
+		clipper = attachObject('containerDivBig');
+		adjustScrollbar();
+		getPageHeight();
+
+		document.attachEvent('onresize', 'adjustScrollbar()');	
+	}
+
+	function adjustScrollbar() {
+		var space = doc.availHeight - 30 - 116 - 86 + contentSpacing;
+		var clipWidth = (clipSpacing)? doc.availWidth-220:500;
+		if(space < 75) space = 75;
+		space = 275;
+		clipper.setHeight(space);
+		if(clipSpacing) clipper.setWidth(clipWidth)
+		clipper.clipTo(0,clipWidth,space,0)
+		
+		//bar.setHeight(space)
+		bar.setHeight(gscrollerHeight)
+	}
+
+	function getPageHeight() {
+		pageHeight = doc.availHeight;
+	}
+
+	var scrollerBG = "images/spacer.gif";
+	var upSRC      = "images/up.gif";
+	var downSRC    = "images/down.gif";
+	var scrollSRC  = "images/spacer.gif";
+
+	var scrollerHeight = 25;
+	var leftOffset = 0;
+	var extraSpace = 0;
+	var scrollbarWidth = 17;
+	var scrollArrows = true;
+	//-->
+	</script>
+    <style>
+<!--
+BODY.main {
+	MARGIN: 20px; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: center
+}
+TABLE.title {
+	WIDTH: 100%; BORDER-COLLAPSE: collapse; TEXT-ALIGN: center
+}
+TD.burgee {
+	PADDING-RIGHT: 4px; PADDING-LEFT: 4px; PADDING-BOTTOM: 4px; PADDING-TOP: 4px; TEXT-ALIGN: center
+}
+IMG.burgee {
+	HEIGHT: 50px
+}
+TD.venue {
+	PADDING-RIGHT: 4px; PADDING-LEFT: 4px; PADDING-BOTTOM: 4px; FONT: 12pt "Arial",Arial,Sans-Serif; COLOR: rgb(0,0,0); PADDING-TOP: 4px; TEXT-ALIGN: center
+}
+TD.event {
+	PADDING-RIGHT: 4px; PADDING-LEFT: 4px; PADDING-BOTTOM: 4px; FONT: 16pt "Arial",Arial,Sans-Serif; COLOR: rgb(0,0,0); PADDING-TOP: 4px; TEXT-ALIGN: center
+}
+TABLE.main {
+	MARGIN: 20px 0px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: center
+}
+TH.mainthpos {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: bold 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #f7f7f7; TEXT-ALIGN: center
+}
+TH.mainthcomp {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: bold 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #f7f7f7; TEXT-ALIGN: left
+}
+TH.mainthrace {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: bold 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #f7f7f7; TEXT-ALIGN: center
+}
+TH.mainthpts {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: bold 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #f7f7f7; TEXT-ALIGN: right
+}
+TH.mainthfleet {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: bold 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #f7f7f7; TEXT-ALIGN: center
+}
+TD.maintdpos {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: center
+}
+TD.maintdcomp {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: left
+}
+TD.maintdrace {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: center
+}
+TD.maintdpts {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: right
+}
+TD.maintdpos2 {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: center
+}
+TD.maintdcomp2 {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: left
+}
+TD.maintdrace2 {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: center
+}
+TD.maintdpts2 {
+	BORDER-RIGHT: #d7d7d7 1pt solid; PADDING-RIGHT: 3px; BORDER-TOP: #d7d7d7 1pt solid; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 8pt "Arial",Arial,Sans-Serif; BORDER-LEFT: #d7d7d7 1pt solid; COLOR: rgb(0,0,0); PADDING-TOP: 3px; BORDER-BOTTOM: #d7d7d7 1pt solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: right
+}
+TABLE.foot {
+	MARGIN: 20px 0px; WIDTH: 100%; BORDER-COLLAPSE: collapse; TEXT-ALIGN: center
+}
+TD.tdfl {
+	PADDING-RIGHT: 3px; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 7pt "Arial",Arial,Sans-Serif; WIDTH: 33%; COLOR: rgb(0,0,0); PADDING-TOP: 3px; TEXT-ALIGN: left
+}
+TD.tdfc {
+	PADDING-RIGHT: 3px; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 7pt "Arial",Arial,Sans-Serif; WIDTH: 33%; COLOR: rgb(0,0,0); PADDING-TOP: 3px; TEXT-ALIGN: center
+}
+TD.tdfr {
+	PADDING-RIGHT: 3px; PADDING-LEFT: 3px; PADDING-BOTTOM: 3px; FONT: 7pt "Arial",Arial,Sans-Serif; WIDTH: 33%; COLOR: rgb(0,0,0); PADDING-TOP: 3px; TEXT-ALIGN: right
+}
+-->
+    </style>
+</head>
+
+<body marginheight="0" marginwidth="0" topmargin="0" leftmargin="0" background="images/bg.gif">
+
+<div id="logo">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tr><td align="left" valign="top">&nbsp;&nbsp;<a href="default.asp"><img src="images/logo.gif" width="105" height="102" border="0"></a></td><td align="right" valign="top"><img src="images/water.gif" width="614" height="75" border="0"></td></tr>
+</table>
+</div>
+
+<div id="menu">
+<table border="0" cellpadding="1" cellspacing="0">
+	<tr><td><a href="news.asp"><img src="images/menu_news.gif" width="82" height="22" border="0"></a></td></tr>
+	<tr><td><a href="sportmenu.asp"><img src="images/menu_sports.gif" width="82" height="22" border="0"></a></td></tr>
+	<tr><td><a href="data.asp"><img src="images/menu_data.gif" width="156" height="22" border="0"></a></td></tr>
+	<tr><td><a href="results_detail.asp?id=94">
+      <IMG SRC="images/menu_pictures.gif" WIDTH="156" HEIGHT="22" BORDER="0"></a></td></tr>
+	<tr><td><a href="sponsors.asp"><img src="images/menu_sponsors.gif" width="156" height="22" border="0"></a></td></tr>
+	<tr><td><a href="contact.asp"><img src="images/menu_contact.gif" width="156" height="22" border="0"></a></td></tr>
+</table>
+</div>
+
+<div id="fotoright">
+<table border="0" cellpadding="2" cellspacing="0">
+	<tr>
+	<td>
+		&nbsp;
+	</td>
+	</tr>
+</table>
+</div>
+
+<div id="foto" style="visibility:hidden;">
+<table border="0" cellpadding="2" cellspacing="0">
+	<tr>
+	<td>
+		&nbsp;&nbsp;
+	</td>
+	</tr>
+</table>
+</div>
+
+<div id="titel">
+	&nbsp;<img border="0" src="images/uitslagen_knop.gif"></div>
+
+<div id="containerDivBig" style="width: 447; height: 1183">
+	<div id="contentDiv1" style="width: 500; height: 337">
+		<br>
+		<table width="300">
+			</table>
+	    <p class="titlet"></p>
+        <table class="title" height="1" width="47%">
+          <tr>
+            <td class="burgee" rowSpan="2" height="1" width="1"></td>
+            <td class="venue" height="24" width="474">
+            <p style="text-align: left"><b>
+            <font color="#FFFFFF" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Uitslag </font></b>
+            <font size="2" color="#FFFFFF"><b>Gooimeer Funcup - 21 juni -</b></font></td>
+            <td class="burgee" rowSpan="2" height="1" width="3%">&nbsp;</td>
+          </tr>
+          <tr>
+            <td class="event" height="1" width="474"></td>
+          </tr>
+        </table>
+        <p class="titlet"></p>
+        <p></p>
+        <table name=sailwave1.46 class=main>
+<tr>
+<th class=mainthpos>Pos</th>
+<th class=mainthcomp>Class</th>
+<th class=mainthcomp>Sail No</th>
+<th class=mainthcomp>Competitor</th>
+<th class=mainthrace>R1</th>
+<th class=mainthrace>R2</th>
+<th class=mainthrace>R3</th>
+<th class=mainthrace>R4</th>
+<th class=mainthpts>Pts</th>
+</tr>
+<tr>
+<td class=maintdpos>
+1
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+NED34
+</td>
+<td class=maintdcomp>
+Adri Keet
+</td>
+<td class=maintdrace><strike>3</strike></td>
+<td class=maintdrace>1</td>
+<td class=maintdrace>1</td>
+<td class=maintdrace>2</td>
+<td class=maintdpts>
+4.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos2>
+2
+</td>
+<td class=maintdcomp2>
+FW
+</td>
+<td class=maintdcomp2>
+H540
+</td>
+<td class=maintdcomp2>
+Jeroen Coppens
+</td>
+<td class=maintdrace2>2</td>
+<td class=maintdrace2><strike>7</strike></td>
+<td class=maintdrace2>2</td>
+<td class=maintdrace2>1</td>
+<td class=maintdpts2>
+5.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos>
+3
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+NED123
+</td>
+<td class=maintdcomp>
+René Glasz
+</td>
+<td class=maintdrace>6</td>
+<td class=maintdrace>2</td>
+<td class=maintdrace><strike>7</strike></td>
+<td class=maintdrace>3</td>
+<td class=maintdpts>
+11.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos2>
+4
+</td>
+<td class=maintdcomp2>
+FW
+</td>
+<td class=maintdcomp2>
+NED333
+</td>
+<td class=maintdcomp2>
+Gerry Ruiter
+</td>
+<td class=maintdrace2>1</td>
+<td class=maintdrace2>6</td>
+<td class=maintdrace2><strike>DNF</strike></td>
+<td class=maintdrace2>5</td>
+<td class=maintdpts2>
+12.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos>
+5
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+NED103
+</td>
+<td class=maintdcomp>
+Marc de Jong
+</td>
+<td class=maintdrace><strike>9</strike></td>
+<td class=maintdrace>3</td>
+<td class=maintdrace>5</td>
+<td class=maintdrace>4</td>
+<td class=maintdpts>
+12.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos2>
+6
+</td>
+<td class=maintdcomp2>
+FW
+</td>
+<td class=maintdcomp2>
+240
+</td>
+<td class=maintdcomp2>
+Robbert-Jan van Velzen
+</td>
+<td class=maintdrace2>4</td>
+<td class=maintdrace2>5</td>
+<td class=maintdrace2>4</td>
+<td class=maintdrace2><strike>DNF</strike></td>
+<td class=maintdpts2>
+13.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos>
+7
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+NED389
+</td>
+<td class=maintdcomp>
+Sander van der Vlis
+</td>
+<td class=maintdrace>8</td>
+<td class=maintdrace>4</td>
+<td class=maintdrace>3</td>
+<td class=maintdrace><strike>DNF</strike></td>
+<td class=maintdpts>
+15.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos2>
+8
+</td>
+<td class=maintdcomp2>
+FW
+</td>
+<td class=maintdcomp2>
+H1119
+</td>
+<td class=maintdcomp2>
+Marco Boone
+</td>
+<td class=maintdrace2>5</td>
+<td class=maintdrace2><strike>8</strike></td>
+<td class=maintdrace2>6</td>
+<td class=maintdrace2>6</td>
+<td class=maintdpts2>
+17.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos>
+9
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+NED110
+</td>
+<td class=maintdcomp>
+Jan Willem Eckhardt
+</td>
+<td class=maintdrace><strike>10</strike></td>
+<td class=maintdrace>10</td>
+<td class=maintdrace>10</td>
+<td class=maintdrace>7</td>
+<td class=maintdpts>
+27.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos2>
+10
+</td>
+<td class=maintdcomp2>
+FW
+</td>
+<td class=maintdcomp2>
+238
+</td>
+<td class=maintdcomp2>
+Marcel Veenstra
+</td>
+<td class=maintdrace2><strike>11</strike></td>
+<td class=maintdrace2>11</td>
+<td class=maintdrace2>8</td>
+<td class=maintdrace2>9</td>
+<td class=maintdpts2>
+28.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos>
+11
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+H482
+</td>
+<td class=maintdcomp>
+Bas Lacroix
+</td>
+<td class=maintdrace>12</td>
+<td class=maintdrace><strike>13</strike></td>
+<td class=maintdrace>9</td>
+<td class=maintdrace>8</td>
+<td class=maintdpts>
+29.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos2>
+12
+</td>
+<td class=maintdcomp2>
+FW
+</td>
+<td class=maintdcomp2>
+NED538
+</td>
+<td class=maintdcomp2>
+Pieter Eliens
+</td>
+<td class=maintdrace2>7</td>
+<td class=maintdrace2>9</td>
+<td class=maintdrace2><strike>DNF</strike></td>
+<td class=maintdrace2>DNF</td>
+<td class=maintdpts2>
+30.0
+</td>
+</tr>
+<tr>
+<td class=maintdpos>
+13
+</td>
+<td class=maintdcomp>
+FW
+</td>
+<td class=maintdcomp>
+321
+</td>
+<td class=maintdcomp>
+Menno Barkmeijer
+</td>
+<td class=maintdrace><strike>13</strike></td>
+<td class=maintdrace>12</td>
+<td class=maintdrace>11</td>
+<td class=maintdrace>10</td>
+<td class=maintdpts>
+<p style="text-align: center">33.0
+</td>
+</tr>
+</table>
+	</div>
+<table border="0" cellpadding="0" cellspacing="0" height="14" width="447">
+	<tr><td valign="bottom" width="447" height="14">
+		</td></tr>
+</table>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+</body>
+</html>

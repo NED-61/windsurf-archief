@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-zuid-2004-0418-slalom-divisie-a",
+ "event": {
+  "name": "Regiocup Zuid, 18 april 2004",
+  "scope": "nl",
+  "series": "Regiocup Zuid",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-04-18",
+  "location": "Veerse Meer",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Divisie A",
+  "class_label_published": "Divisie A Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8"
+  ],
+  "discards": 2,
+  "races_to_count": 6,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'Divisie A Fleet - Sailed: 8 Discards: 2 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 7.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20040717111624_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_20_lx_31_px_100_tx_1_xx_1.html",
+  "url": "https://web.archive.org/web/20040717111624/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=20&lx=31&px=100&tx=1&xx=1",
+  "file": "archive/nl/2004/regiocup-zuid-2004-0418/bronnen/20040717111624_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_20_lx_31_px_100_tx_1_xx_1.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van het bericht, regel voor regel",
+  "metadata_sources": [],
+  "verified": "6 riders; plaatsen 1 tot en met 6 zonder gaten; netto oplopend; netto herrekend (elke code = 7; 2 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-07-17), oorspronkelijk http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=20&lx=31&px=100&tx=1&xx=1.",
+  "Gepubliceerd in het nieuwsbericht, divisie A.",
+  "In race 2 staat plaats 5 in de bron bij twee riders (Jurgen Piessens en Ko de Visser); zo overgenomen, de gepubliceerde totalen kloppen ermee.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "stefan-gideonse",
+   "sail": "NED 119",
+   "name": "Stefan Gideonse",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "gregory-maes",
+   "sail": "BEL 312",
+   "name": "Gregory Maes",
+   "nationality": "BEL",
+   "division": null,
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "alexander-verhage",
+   "sail": "NED 675",
+   "name": "Alexander Verhage",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 4,
+   "person": "jurgen-piessens",
+   "sail": "NED 594",
+   "name": "Jurgen Piessens",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    6.0,
+    5.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 24.0
+  },
+  {
+   "rank": 5,
+   "person": "gertjan-nieuwenkamp",
+   "sail": "NED 83",
+   "name": "Gert-Jan Nieuwenkamp",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNS",
+    "R6": "DNS",
+    "R7": "DNS",
+    "R8": "DNS"
+   },
+   "total": null,
+   "net": 31.0
+  },
+  {
+   "rank": 6,
+   "person": "ko-de-visser",
+   "sail": "NED 252",
+   "name": "Ko de Visser",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    5.0,
+    5.0,
+    6.0,
+    6.0,
+    5.0,
+    5.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R7": "DNS",
+    "R8": "DNS"
+   },
+   "total": null,
+   "net": 32.0
+  }
+ ],
+ "detail": {}
+}

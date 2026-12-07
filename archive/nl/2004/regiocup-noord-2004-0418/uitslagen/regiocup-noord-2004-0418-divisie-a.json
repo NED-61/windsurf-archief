@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-noord-2004-0418-divisie-a",
+ "event": {
+  "name": "Regiocup Noord, 18 april 2004",
+  "scope": "nl",
+  "series": "Regiocup Noord",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-04-18",
+  "location": "Tjeukemeer",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Divisie A",
+  "class_label_published": "Div A",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "H1",
+   "H2",
+   "H3",
+   "H4",
+   "H5",
+   "H6",
+   "H7",
+   "H8"
+  ],
+  "discards": 2,
+  "races_to_count": 6,
+  "discards_marked": false,
+  "no_result_points": 17.0,
+  "scoring_system": "punten = plaats in de gezamenlijke start van beide divisies (winnaar 0,7); geen resultaat = 17 punten (16 inschrijvingen + 1), zoals waargenomen"
+ },
+ "source": {
+  "name": "20040717012358_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_17_lx_31_px_100_tx_1_xx_1.html",
+  "url": "https://web.archive.org/web/20040717012358/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=17&lx=31&px=100&tx=1&xx=1",
+  "file": "archive/nl/2004/regiocup-noord-2004-0418/bronnen/20040717012358_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_17_lx_31_px_100_tx_1_xx_1.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van het bericht, regel voor regel",
+  "metadata_sources": [],
+  "verified": "9 riders; plaatsen 1 tot en met 9 zonder gaten; netto oplopend; totaal en netto herrekend (twee slechtste heats weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-07-17), oorspronkelijk http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=17&lx=31&px=100&tx=1&xx=1.",
+  "Gepubliceerd als 'REGIO CUP NOORD NEDERLAND - Formula en Slalom 18 April 2004', divisie A. De divisies A en B voeren samen; de punten zijn de plaats in het hele veld, de rangschikking is per divisie.",
+  "De bron geeft geen zeilnummers en geen statuscodes; 17 punten = geen resultaat in die heat. In heat 1 (formula) voer divisie B één ronde en divisie A twee; daar heeft elke divisie een eigen winnaar."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "pieter-eliens",
+   "sail": null,
+   "name": "Pieter Eliens",
+   "division": null,
+   "points": [
+    17.0,
+    0.7,
+    3.0,
+    5.0,
+    0.7,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "race_remarks": {},
+   "total": 28.5,
+   "net": 6.5
+  },
+  {
+   "rank": 2,
+   "person": "marc-de-jong",
+   "sail": null,
+   "name": "Marc de Jong",
+   "division": null,
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    5.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": 22.0,
+   "net": 13.0
+  },
+  {
+   "rank": 3,
+   "person": "adriaan-van-rijsselberge",
+   "sail": null,
+   "name": "Adriaan v. Rijsselberge",
+   "division": null,
+   "points": [
+    0.7,
+    17.0,
+    14.0,
+    0.7,
+    3.0,
+    2.0,
+    5.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": 44.4,
+   "net": 13.4
+  },
+  {
+   "rank": 4,
+   "person": "remco-bakker",
+   "sail": null,
+   "name": "Remco Bakker",
+   "division": null,
+   "points": [
+    17.0,
+    2.0,
+    4.0,
+    4.0,
+    17.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": 53.0,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "markus-bouman",
+   "sail": null,
+   "name": "Markus Bouman",
+   "division": null,
+   "points": [
+    17.0,
+    4.0,
+    0.7,
+    3.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": 41.7,
+   "net": 19.7
+  },
+  {
+   "rank": 6,
+   "person": "kor-marten-lok",
+   "sail": null,
+   "name": "Kor Marten Lok",
+   "division": null,
+   "points": [
+    17.0,
+    17.0,
+    6.0,
+    8.0,
+    8.0,
+    7.0,
+    9.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "total": 83.0,
+   "net": 49.0
+  },
+  {
+   "rank": 7,
+   "person": "tjitse-spitze",
+   "sail": null,
+   "name": "Tjitse Spitse",
+   "division": null,
+   "points": [
+    17.0,
+    5.0,
+    5.0,
+    6.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "total": 101.0,
+   "net": 67.0
+  },
+  {
+   "rank": 8,
+   "person": "jan-willem-eckhardt",
+   "sail": null,
+   "name": "Jan Willem Eckhardt",
+   "division": null,
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    17.0,
+    11.0,
+    13.0,
+    12.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": 114.0,
+   "net": 80.0
+  },
+  {
+   "rank": 9,
+   "person": "jan-witteveen",
+   "sail": null,
+   "name": "Jan Witteveen",
+   "division": null,
+   "points": [
+    17.0,
+    17.0,
+    9.0,
+    13.0,
+    17.0,
+    11.0,
+    17.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "total": 118.0,
+   "net": 84.0
+  }
+ ],
+ "detail": {}
+}

@@ -13,8 +13,9 @@
   "discipline": "course_race",
   "gender": null,
   "class": "Formula",
-  "class_label_published": "NKtotaal2006",
-  "equipment": "formula"
+  "class_label_published": "Einduitslag for Fleet = Gold",
+  "equipment": "formula",
+  "fleet": "gold"
  },
  "format": {
   "type": "fleet_racing",
@@ -44,38 +45,33 @@
   ],
   "discards": 5,
   "races_to_count": 16,
-  "scoring_system": "lage punten, punten = plaats (winnaar 1 punt). Codes zoals in de bron afgekort: 'D' met 38, 37 of 26 punten, 'DC' zonder punten, 'DS', 'OCS' en 'R'. De bron noemt geen systeem",
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Einduitslag for Fleet = Gold Sailed:21, Discards:5, To count:16, Ratings:None, Entries:49, Scoring system:ONK'; lage punten, punten = plaats",
   "code_points_published": false,
   "code_points": 50.0,
-  "code_points_basis": "afgeleid uit de gepubliceerde totalen: DC telt 50 punten. De bron toont bij DC geen punten, bij de andere codes wel. Alleen voor de controle gebruikt.",
-  "code_aliases": {
-   "DC": "DNC",
-   "D": "DNC"
-  },
-  "code_aliases_basis": "DC = DNC (niet aanwezig bij die wedstrijd). D = DNC: in R1-R9 staat 'D' precies waar de Lowlandcup-uitslag DNC geeft. Voor R10-R21 is dat aangenomen. Alleen gebruikt voor de telregel (alleen DNC, DNF of DNS telt niet mee)."
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen: DNC telt 50 punten (inschrijvingen + 1). Bij de andere codes staan de punten in de bron."
  },
  "source": {
-  "name": "NKtotaal2006.htm",
-  "url": null,
-  "file": "archive/nl/2006/nk-course-2006/bronnen/NKtotaal2006.htm",
-  "type": "web",
-  "retrieved": "2026-10-08",
-  "method": "BeautifulSoup: de tabel van de Excel-export cel voor cel",
+  "name": "20070615122201_0_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_316_lx_31_px_100_tx_1_xx_1.html",
+  "url": "https://web.archive.org/web/20070615122201/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=316&lx=31&px=100&tx=1&xx=1",
+  "file": "archive/nl/2006/nk-course-2006/bronnen/20070615122201_0_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_316_lx_31_px_100_tx_1_xx_1.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel in het bericht, cel voor cel",
   "metadata_sources": [],
-  "verified": "46 riders; plaats = volgorde in de bron (geen plaatskolom); rangschikking oplopend op netto; totaal en netto herrekend uit de racepunten: AFWIJKING: Richard Konstapel som 369 != totaal 377; Richard Konstapel som min weglatingen 227 != netto 235; geen dubbele namen; DC telt 50 punten (afgeleid uit Kevin Mevissen: 21 x 50 = 1050); bij de andere codes staan de punten in de bron"
+  "verified": "49 riders (bron: Entries 49); plaats = volgorde in de bron (geen plaatskolom); netto oplopend; totaal en netto herrekend (DNC = 50, 5 weglatingen): gelijk bij alle riders; weglatingen zoals gemarkeerd: netto klopt bij alle riders; geen dubbele namen; cel voor cel vergeleken met NKtotaal2006.htm (archief Adri Keet): gelijk, op Richard Konstapel R4 na",
+  "files": [
+   "archive/nl/2006/nk-course-2006/bronnen/20070615122201_0_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_316_lx_31_px_100_tx_1_xx_1.html",
+   "archive/nl/2006/nk-course-2006/bronnen/NKtotaal2006.htm"
+  ]
  },
- "coverage": "partial",
- "provisional": true,
- "provisional_note": "Stand over 21 races, bestand van 1 september 2006. Niet bekend of dit de eindstand van het NK 2006 is.",
+ "coverage": "complete",
  "notes": [
-  "Stand van het NK Formula 2006 over 21 races, uit Excel opgeslagen door Adri Keet op 1 september 2006 ('NKtotaal2006'). De tabel heeft geen titel en geen plaatskolom: de plaats is de volgorde in de bron (oplopend op Nett).",
-  "TUSSENSTAND: het bestand is van 1 september 2006; niet bekend of dit de eindstand van het NK 2006 is.",
-  "Weggelaten scores staan in de bron tussen haakjes of met een minteken ('-10'); vijf per rider. Het minteken is niet overgenomen in de punten.",
-  "Codes zoals gepubliceerd (afgekort): D (148x), DC (344x), DS (1x), OCS (1x), R (1x). 'D' staat in R1-R9 waar de Lowlandcup-uitslag DNC geeft; 'DC' is DNC bij een wedstrijd waar de rider niet was; 'DS' is vermoedelijk DNS en 'R' (11R bij Jan Willem Eckhardt, R14) vermoedelijk toegekende punten. De laatste twee zijn niet geïnterpreteerd.",
-  "R1 t/m R9 zijn de races van de Lowlandcup 2006 (25-28 mei, Grevelingen; zie lowlandcup-2006). De punten wijken daar soms één plaats af van de Lowlandcup-uitslag, doordat Erwin Manges hier wel meetelt en in de gold-fleet-uitslag van de Lowlandcup ontbreekt.",
-  "Richard Konstapel: de som van de getoonde racepunten is 8 lager dan het gepubliceerde totaal (369 tegen 377) en netto (227 tegen 235). In de Lowlandcup-uitslag heeft hij in R4 18 punten, hier staat 10; met 18 kloppen totaal en netto. De cel is overgenomen zoals gepubliceerd (flag, detail.deviations).",
-  "De kolom Division (senior, master, youth) staat in division, de kolom Nat in nationality; het zeilnummer is samengesteld uit Nat en Sailno.",
-  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+  "Bron: bewaard in de Wayback Machine (2007-06-15), oorspronkelijk http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=316&lx=31&px=100&tx=1&xx=1.",
+  "Gepubliceerd in 'Einduitslag NK Formula 2006' op wedstrijdsurfen.nl (NVW): 'Einduitslag for Fleet = Gold Sailed:21, Discards:5, To count:16, Ratings:None, Entries:49, Scoring system:ONK'. De tabel heeft geen plaatskolom: de plaats is de volgorde in de bron; riders met alleen DNC staan op een gedeelde laatste plaats.",
+  "Weggelaten scores staan in de bron tussen haakjes. Bij DNC toont de bron geen punten: in points staat dan null.",
+  "Vergeleken met het bestand 'NKtotaal2006' van Adri Keet (1 september 2006), dat hier eerst als tussenstand stond: dezelfde riders, plaatsen, punten, weglatingen en totalen. Alleen Richard Konstapel R4 was daar 10 in plaats van 18, en drie riders met alleen DNC ontbraken.",
+  "R1 t/m R9 zijn de races van de Lowlandcup 2006 (25-28 mei, Grevelingen; zie lowlandcup-2006).",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
  ],
  "entries": [
   {
@@ -109,8 +105,8 @@
     2.0
    ],
    "race_remarks": {
-    "R9": "D",
-    "R13": "D"
+    "R9": "DNF",
+    "R13": "DNF"
    },
    "discarded": [
     9,
@@ -194,10 +190,10 @@
     4.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R7": "D",
-    "R14": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R7": "DNF",
+    "R14": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     5,
@@ -240,8 +236,8 @@
     5.0
    ],
    "race_remarks": {
-    "R7": "D",
-    "R13": "D"
+    "R7": "DNF",
+    "R13": "DNF"
    },
    "discarded": [
     2,
@@ -284,7 +280,7 @@
     1.0
    ],
    "race_remarks": {
-    "R5": "D"
+    "R5": "DNF"
    },
    "discarded": [
     5,
@@ -327,8 +323,8 @@
     6.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R14": "D"
+    "R5": "DNF",
+    "R14": "DNF"
    },
    "discarded": [
     3,
@@ -371,7 +367,7 @@
     10.0
    ],
    "race_remarks": {
-    "R5": "D"
+    "R5": "DNF"
    },
    "discarded": [
     1,
@@ -414,11 +410,11 @@
     14.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R11": "D",
-    "R12": "D",
-    "R13": "D",
-    "R14": "D"
+    "R5": "DNF",
+    "R11": "DNF",
+    "R12": "DNF",
+    "R13": "DNF",
+    "R14": "DNF"
    },
    "discarded": [
     5,
@@ -461,13 +457,13 @@
     11.0
    ],
    "race_remarks": {
-    "R11": "D",
-    "R13": "D",
-    "R14": "D",
-    "R15": "D",
-    "R17": "D",
-    "R18": "D",
-    "R20": "DC"
+    "R11": "DNF",
+    "R13": "DNF",
+    "R14": "DNF",
+    "R15": "DNF",
+    "R17": "DNF",
+    "R18": "DNF",
+    "R20": "DNC"
    },
    "discarded": [
     11,
@@ -510,9 +506,9 @@
     15.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R17": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R17": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     1,
@@ -555,10 +551,10 @@
     13.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R14": "DS",
-    "R15": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R14": "DNS",
+    "R15": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     5,
@@ -601,15 +597,15 @@
     16.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R6": "D",
-    "R7": "D",
-    "R8": "D",
-    "R9": "D",
-    "R14": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF",
+    "R8": "DNF",
+    "R9": "DNF",
+    "R14": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     5,
@@ -632,7 +628,7 @@
     7.0,
     9.0,
     13.0,
-    10.0,
+    18.0,
     38.0,
     14.0,
     11.0,
@@ -652,13 +648,13 @@
     20.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R11": "D",
-    "R14": "D",
-    "R15": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R11": "DNF",
+    "R14": "DNF",
+    "R15": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     5,
@@ -668,8 +664,7 @@
     16
    ],
    "total": 377.0,
-   "net": 235.0,
-   "flag": "netto in de bron wijkt af van de herrekening; zo overgenomen"
+   "net": 235.0
   },
   {
    "rank": 14,
@@ -702,10 +697,10 @@
     8.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R13": "D",
-    "R15": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R13": "DNF",
+    "R15": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     4,
@@ -748,12 +743,12 @@
     null
    ],
    "race_remarks": {
-    "R1": "D",
-    "R5": "D",
-    "R15": "D",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNF",
+    "R5": "DNF",
+    "R15": "DNF",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     1,
@@ -796,9 +791,9 @@
     17.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R14": "D",
-    "R18": "D"
+    "R5": "DNF",
+    "R14": "DNF",
+    "R18": "DNF"
    },
    "discarded": [
     1,
@@ -841,16 +836,16 @@
     null
    ],
    "race_remarks": {
-    "R10": "D",
-    "R12": "D",
-    "R13": "D",
-    "R14": "D",
-    "R15": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D",
-    "R20": "DC",
-    "R21": "DC"
+    "R10": "DNF",
+    "R12": "DNF",
+    "R13": "DNF",
+    "R14": "DNF",
+    "R15": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -893,17 +888,17 @@
     9.0
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
     "R11": "OCS",
-    "R14": "D"
+    "R14": "DNF"
    },
    "discarded": [
     1,
@@ -946,18 +941,18 @@
     7.0
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R14": "D",
-    "R15": "D",
-    "R17": "D"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R14": "DNF",
+    "R15": "DNF",
+    "R17": "DNF"
    },
    "discarded": [
     1,
@@ -1000,17 +995,17 @@
     21.0
    ],
    "race_remarks": {
-    "R8": "D",
-    "R9": "D",
-    "R11": "D",
-    "R12": "D",
-    "R13": "D",
-    "R14": "R",
-    "R15": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D",
-    "R19": "DC"
+    "R8": "DNF",
+    "R9": "DNF",
+    "R11": "DNF",
+    "R12": "DNF",
+    "R13": "DNF",
+    "R14": "RDG",
+    "R15": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF",
+    "R19": "DNC"
    },
    "discarded": [
     1,
@@ -1053,16 +1048,16 @@
     12.0
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R18": "D"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R18": "DNF"
    },
    "discarded": [
     1,
@@ -1105,16 +1100,16 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R6": "D",
-    "R14": "D",
-    "R15": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R6": "DNF",
+    "R14": "DNF",
+    "R15": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     5,
@@ -1157,18 +1152,18 @@
     null
    ],
    "race_remarks": {
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1211,20 +1206,20 @@
     null
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R14": "D",
-    "R18": "D",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R14": "DNF",
+    "R18": "DNF",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     1,
@@ -1267,16 +1262,16 @@
     18.0
    ],
    "race_remarks": {
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC"
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC"
    },
    "discarded": [
     10,
@@ -1319,21 +1314,21 @@
     null
    ],
    "race_remarks": {
-    "R2": "D",
-    "R3": "D",
-    "R5": "D",
-    "R6": "D",
-    "R8": "D",
-    "R11": "D",
-    "R13": "D",
-    "R14": "D",
-    "R15": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R2": "DNF",
+    "R3": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R8": "DNF",
+    "R11": "DNF",
+    "R13": "DNF",
+    "R14": "DNF",
+    "R15": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     2,
@@ -1376,20 +1371,20 @@
     null
    ],
    "race_remarks": {
-    "R3": "D",
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R3": "DNF",
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1432,19 +1427,19 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1487,20 +1482,20 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R9": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R9": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1543,18 +1538,18 @@
     null
    ],
    "race_remarks": {
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1597,23 +1592,23 @@
     null
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R13": "D",
-    "R15": "D",
-    "R16": "D",
-    "R17": "D",
-    "R18": "D",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R13": "DNF",
+    "R15": "DNF",
+    "R16": "DNF",
+    "R17": "DNF",
+    "R18": "DNF",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     1,
@@ -1656,19 +1651,19 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1711,22 +1706,22 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R6": "D",
-    "R7": "D",
-    "R8": "D",
-    "R9": "DC",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF",
+    "R8": "DNF",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     9,
@@ -1769,19 +1764,19 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1824,19 +1819,19 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1879,23 +1874,23 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R6": "D",
-    "R7": "D",
-    "R8": "D",
-    "R9": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF",
+    "R8": "DNF",
+    "R9": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1938,23 +1933,23 @@
     null
    ],
    "race_remarks": {
-    "R1": "D",
-    "R2": "D",
-    "R3": "D",
-    "R4": "D",
-    "R5": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -1997,20 +1992,20 @@
     null
    ],
    "race_remarks": {
-    "R5": "D",
-    "R6": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R5": "DNF",
+    "R6": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -2053,22 +2048,22 @@
     null
    ],
    "race_remarks": {
-    "R1": "D",
-    "R5": "D",
-    "R6": "D",
-    "R9": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R9": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -2111,21 +2106,21 @@
     null
    ],
    "race_remarks": {
-    "R1": "D",
-    "R5": "D",
-    "R6": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -2168,24 +2163,24 @@
     null
    ],
    "race_remarks": {
-    "R4": "D",
-    "R5": "D",
-    "R6": "D",
-    "R7": "D",
-    "R8": "D",
-    "R9": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF",
+    "R8": "DNF",
+    "R9": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -2228,25 +2223,25 @@
     null
    ],
    "race_remarks": {
-    "R1": "D",
-    "R2": "D",
-    "R3": "D",
-    "R4": "D",
-    "R5": "D",
-    "R6": "D",
-    "R9": "D",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R9": "DNF",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     10,
@@ -2289,25 +2284,25 @@
     19.0
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC"
    },
    "discarded": [
     1,
@@ -2326,6 +2321,7 @@
    "name": "Nikki van Riel",
    "nationality": "NED",
    "division": "senior",
+   "gender": "female",
    "points": [
     null,
     null,
@@ -2350,25 +2346,25 @@
     22.0
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R20": "DC"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R20": "DNC"
    },
    "discarded": [
     1,
@@ -2411,26 +2407,26 @@
     null
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     1,
@@ -2473,27 +2469,219 @@
     null
    ],
    "race_remarks": {
-    "R1": "DC",
-    "R2": "DC",
-    "R3": "DC",
-    "R4": "DC",
-    "R5": "DC",
-    "R6": "DC",
-    "R7": "DC",
-    "R8": "DC",
-    "R9": "DC",
-    "R10": "DC",
-    "R11": "DC",
-    "R12": "DC",
-    "R13": "DC",
-    "R14": "DC",
-    "R15": "DC",
-    "R16": "DC",
-    "R17": "DC",
-    "R18": "DC",
-    "R19": "DC",
-    "R20": "DC",
-    "R21": "DC"
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "total": 1050.0,
+   "net": 800.0,
+   "counted": false
+  },
+  {
+   "rank": 46,
+   "person": null,
+   "sail": "NED 689",
+   "name": "Jakob Snip",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "total": 1050.0,
+   "net": 800.0,
+   "counted": false
+  },
+  {
+   "rank": 46,
+   "person": null,
+   "sail": "NED 179",
+   "name": "Sebastiaan van Grasstek",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "total": 1050.0,
+   "net": 800.0,
+   "counted": false
+  },
+  {
+   "rank": 46,
+   "person": null,
+   "sail": "NED 57",
+   "name": "Ben vd Steen",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R10": "DNC",
+    "R11": "DNC",
+    "R12": "DNC",
+    "R13": "DNC",
+    "R14": "DNC",
+    "R15": "DNC",
+    "R16": "DNC",
+    "R17": "DNC",
+    "R18": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
    },
    "discarded": [
     1,
@@ -2507,14 +2695,5 @@
    "counted": false
   }
  ],
- "detail": {
-  "deviations": [
-   {
-    "rider": "Richard Konstapel",
-    "field": "net",
-    "published": 235.0,
-    "recomputed": 227.0
-   }
-  ]
- }
+ "detail": {}
 }

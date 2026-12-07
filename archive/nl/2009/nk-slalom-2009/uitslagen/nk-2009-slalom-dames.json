@@ -1,0 +1,292 @@
+{
+ "schema_version": 1,
+ "id": "nk-2009-slalom-dames",
+ "event": {
+  "name": "NK Slalom 2009",
+  "scope": "nl",
+  "series": "NK Slalom",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "slalom",
+  "gender": "women",
+  "class": "Dames",
+  "class_label_published": "Overall Results NK Slalom 2009 - WOMEN",
+  "equipment": null
+ },
+ "format": {
+  "type": "elimination",
+  "eliminations": 5,
+  "discards": [
+   1
+  ],
+  "heats_published": false,
+  "no_result_points": 11.0,
+  "eliminations_without_points": [],
+  "scoring_observed": "punten per eliminatie = plaats, winnaar = 1; 11 = geen resultaat in die eliminatie (aantal riders + 1)"
+ },
+ "source": {
+  "name": "20091021213039_n.nl_80_wedstrijdsurfen07_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_318_tx_1_px_1_xx_1.html",
+  "url": "https://web.archive.org/web/20091021213039/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=318&tx=1&px=1&xx=1",
+  "file": "archive/nl/2009/nk-slalom-2009/bronnen/20091021213039_n.nl_80_wedstrijdsurfen07_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_318_tx_1_px_1_xx_1.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de uitslagtabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "10 riders; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal = som van de vijf eliminaties, eindtotaal = totaal - aftrek, aftrek = de hoogste score: gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2009-10-21), oorspronkelijk http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=318&tx=1&px=1&xx=1.",
+  "Gepubliceerd als 'Overall Results NK Slalom 2009 - WOMEN, na 5 eleminaties' [sic] op wedstrijdsurfen.nl (NVW, oktober 2009). De kolommen heten D0 tot en met D4; de heren hebben vier eliminaties.",
+  "Alleen de totaaluitslag; geen heats en finales. De bron geeft de aftrek als getal; discarded wijst de laatste eliminatie met die score aan.",
+  "Telt niet mee: 2 ingeschreven rider(s) met in elke eliminatie de hoogste score (geen resultaat; de bron geeft geen statuscodes, dus DNC/DNF is afgeleid) hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "esther-de-geus",
+   "sail": "NED 172",
+   "name": "Esther de Geus",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    2.0,
+    1.0,
+    4.0,
+    11.0,
+    2.0
+   ],
+   "discarded": [
+    4
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 20.0,
+   "net": 9.0
+  },
+  {
+   "rank": 2,
+   "person": "lilian-de-geus",
+   "sail": "NED 171",
+   "name": "Lilian de Geus",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    1.0,
+    2.0,
+    3.0,
+    11.0,
+    3.0
+   ],
+   "discarded": [
+    4
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 20.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "rolien-caers",
+   "sail": "BEL 74",
+   "name": "Rolien Caers",
+   "nationality": "bel",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    3.0,
+    2.0,
+    1.0,
+    4.0
+   ],
+   "discarded": [
+    1
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 21.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "femke-van-der-valk",
+   "sail": "NED 19",
+   "name": "Femke van der Valk",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    11.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "discarded": [
+    2
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 26.0,
+   "net": 15.0
+  },
+  {
+   "rank": 5,
+   "person": "cindy-koopman",
+   "sail": "NED 166",
+   "name": "Cindy Koopman",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    4.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "discarded": [
+    5
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 48.0,
+   "net": 37.0
+  },
+  {
+   "rank": 6,
+   "person": "nikki-van-riel",
+   "sail": "NED 4",
+   "name": "Nikkie van Riel",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    5.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "discarded": [
+    5
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 49.0,
+   "net": 38.0
+  },
+  {
+   "rank": 6,
+   "person": "ilse-boonstra",
+   "sail": "NED 303",
+   "name": "Ilse Boonstra",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    11.0,
+    5.0,
+    11.0,
+    11.0
+   ],
+   "discarded": [
+    5
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 49.0,
+   "net": 38.0
+  },
+  {
+   "rank": 8,
+   "person": "merel-van-zelst",
+   "sail": "NED 822",
+   "name": "Merel van Zelst",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    6.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "discarded": [
+    5
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 50.0,
+   "net": 39.0
+  },
+  {
+   "rank": 9,
+   "person": null,
+   "sail": "NED 33",
+   "name": "Carlijn Vermeulen",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "discarded": [
+    5
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 55.0,
+   "net": 44.0,
+   "counted": false
+  },
+  {
+   "rank": 9,
+   "person": null,
+   "sail": "NED 733",
+   "name": "Saskia van Smoorenburg",
+   "nationality": "ned",
+   "division": "women",
+   "gender": "female",
+   "points": [
+    11.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "discarded": [
+    5
+   ],
+   "discard_points": [
+    11.0
+   ],
+   "total": 55.0,
+   "net": 44.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-midden-2004-course-overall",
+ "event": {
+  "name": "Regiocup Midden 2004 (eindklassement)",
+  "scope": "nl",
+  "series": "Regiocup Midden",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Einduitslag Regiocup Midden 2004",
+  "equipment": null
+ },
+ "format": {
+  "type": "series_standings",
+  "season_standings": true,
+  "points_published": "alleen eindpunten (Pts) per rider",
+  "stops": [],
+  "scoring_observed": "lage punten"
+ },
+ "source": {
+  "name": "20050403223953_www.regiocup.nl_80_results.asp.html",
+  "url": "https://web.archive.org/web/20050403223953/http://www.regiocup.nl:80/results.asp",
+  "file": "archive/nl/2004/regiocup-midden-2004/bronnen/20050403223953_www.regiocup.nl_80_results.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van de pagina, regel voor regel",
+  "metadata_sources": [],
+  "verified": "27 riders in de eindstand; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; geen dubbele namen; alleen de eindpunten zijn gepubliceerd: niet te herrekenen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2005-04-03), oorspronkelijk http://www.regiocup.nl:80/results.asp.",
+  "Gepubliceerd als 'Einduitslag Regiocup Midden 2004' (Pos, divisie, Zeilnr, Deelnemer, Pts). Het aantal races, de weglatingen en de punten per race staan niet in de bron."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-jong",
+   "sail": "NED 103",
+   "name": "Marc de Jong",
+   "division": "heren",
+   "total": null,
+   "net": 31.0
+  },
+  {
+   "rank": 2,
+   "person": "pieter-eliens",
+   "sail": "NED 538",
+   "name": "Pieter Eliens",
+   "division": "heren",
+   "total": null,
+   "net": 34.0
+  },
+  {
+   "rank": 3,
+   "person": "renee-glasz",
+   "sail": "NED 123",
+   "name": "Rene Glasz",
+   "division": "heren",
+   "total": null,
+   "net": 42.0
+  },
+  {
+   "rank": 4,
+   "person": "robert-jan-van-velzen",
+   "sail": "NED 240",
+   "name": "Robbert-jan van Velzen",
+   "division": "heren",
+   "total": null,
+   "net": 45.0
+  },
+  {
+   "rank": 5,
+   "person": "gerrij-ruiter",
+   "sail": "NED 333",
+   "name": "Gerry Ruiter",
+   "division": "heren",
+   "total": null,
+   "net": 73.0
+  },
+  {
+   "rank": 6,
+   "person": "adri-keet",
+   "sail": "NED 34",
+   "name": "Adri keet",
+   "division": "heren",
+   "total": null,
+   "net": 93.0
+  },
+  {
+   "rank": 7,
+   "person": "ronald-vd-poel",
+   "sail": "NED 218",
+   "name": "Ronald vd Poel",
+   "division": "heren",
+   "total": null,
+   "net": 103.0
+  },
+  {
+   "rank": 8,
+   "person": "jan-willem-eckhardt",
+   "sail": "NED 110",
+   "name": "Jan Willem Eckhardt",
+   "division": "heren",
+   "total": null,
+   "net": 155.0
+  },
+  {
+   "rank": 9,
+   "person": "lloyd-vd-velden",
+   "sail": "NED 558",
+   "name": "Llolyd vd Velden",
+   "division": "heren",
+   "total": null,
+   "net": 184.0
+  },
+  {
+   "rank": 10,
+   "person": "thijs-westbroek",
+   "sail": "ARU 6",
+   "name": "Thijs Westbroek",
+   "division": "jeugd",
+   "total": null,
+   "net": 189.0
+  },
+  {
+   "rank": 11,
+   "person": "menno-barkmeijer",
+   "sail": "NED 321",
+   "name": "Menno Barkmeijer",
+   "division": "heren",
+   "total": null,
+   "net": 211.0
+  },
+  {
+   "rank": 12,
+   "person": "edwin-de-koning",
+   "sail": "NED 53",
+   "name": "Edwin de Koning",
+   "division": "heren",
+   "total": null,
+   "net": 217.0
+  },
+  {
+   "rank": 13,
+   "person": "ron-ruiter",
+   "sail": "NED 1111",
+   "name": "Ron Ruiter",
+   "division": "heren",
+   "total": null,
+   "net": 219.0
+  },
+  {
+   "rank": 14,
+   "person": "cindy-koopman",
+   "sail": "NED 166",
+   "name": "Cindy Koopman",
+   "division": "dames",
+   "gender": "female",
+   "total": null,
+   "net": 231.0
+  },
+  {
+   "rank": 15,
+   "person": "sebastiaan-grasstek",
+   "sail": "NED 179",
+   "name": "Sebastian Grasstek",
+   "division": "jeugd",
+   "total": null,
+   "net": 235.0
+  },
+  {
+   "rank": 16,
+   "person": "dorian-van-rijsselberge",
+   "sail": "NED 82",
+   "name": "Diorian Van Rijsselberghe",
+   "division": "jeugd",
+   "total": null,
+   "net": 237.0
+  },
+  {
+   "rank": 17,
+   "person": "markus-bouman",
+   "sail": "NED 666",
+   "name": "Markus Bouman",
+   "division": "jeugd",
+   "total": null,
+   "net": 239.0
+  },
+  {
+   "rank": 18,
+   "person": "leendert-van-gaalen",
+   "sail": "NED 338",
+   "name": "Leendert van Gaalen",
+   "division": "heren",
+   "total": null,
+   "net": 241.0
+  },
+  {
+   "rank": 19,
+   "person": "remco-bakker",
+   "sail": "NED 857",
+   "name": "Remco Bakker",
+   "division": "heren",
+   "total": null,
+   "net": 243.0
+  },
+  {
+   "rank": 20,
+   "person": "sander-vd-vlis",
+   "sail": "NED 389",
+   "name": "Sander vd Vlis",
+   "division": "heren",
+   "total": null,
+   "net": 247.0
+  },
+  {
+   "rank": 21,
+   "person": "wilko-dijkstra",
+   "sail": "NED 315",
+   "name": "Wilko Dijkstra",
+   "division": "heren",
+   "total": null,
+   "net": 249.0
+  },
+  {
+   "rank": 22,
+   "person": "rick-roering",
+   "sail": "NED 419",
+   "name": "Rick Roering",
+   "division": "heren",
+   "total": null,
+   "net": 249.0
+  },
+  {
+   "rank": 23,
+   "person": "mark-studer",
+   "sail": "NED 246",
+   "name": "Mark Studer",
+   "division": "jeugd",
+   "total": null,
+   "net": 250.0
+  },
+  {
+   "rank": 24,
+   "person": "jelle-vermeulen",
+   "sail": "NED 253",
+   "name": "Jelle Vermeulen",
+   "division": "jeugd",
+   "total": null,
+   "net": 255.0
+  },
+  {
+   "rank": 25,
+   "person": "frank-heinen",
+   "sail": "NED 363",
+   "name": "Frank Heinen",
+   "division": "heren",
+   "total": null,
+   "net": 264.0
+  },
+  {
+   "rank": 25,
+   "person": "marco-boone",
+   "sail": "NED 1119",
+   "name": "Marco Boone",
+   "division": "heren",
+   "total": null,
+   "net": 264.0
+  },
+  {
+   "rank": 27,
+   "person": "erwin-marges",
+   "sail": "NED 127",
+   "name": "Erwin Manges",
+   "division": "jeugd",
+   "total": null,
+   "net": 272.0
+  }
+ ],
+ "detail": {}
+}

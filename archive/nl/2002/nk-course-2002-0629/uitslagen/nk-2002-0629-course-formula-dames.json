@@ -1,0 +1,131 @@
+{
+ "schema_version": 1,
+ "id": "nk-2002-0629-course-formula-dames",
+ "event": {
+  "name": "NK Course 2002, Grevelingen",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-06-29",
+  "location": "Grevelingen",
+  "discipline": "course_race",
+  "gender": "women",
+  "class": "Formula dames",
+  "class_label_published": "Formula (F) Fleet",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R7",
+   "R8"
+  ],
+  "discards": 1,
+  "races_to_count": 6,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'Formula (F) Fleet - Sailed: 7 Discards: 1 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 4.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20030329181240_www.funsporttour.nl_80_Uitslagen_20weekend_20klassement_20Grevelingen.htm",
+  "url": "https://web.archive.org/web/20030329181240/http://www.funsporttour.nl:80/Uitslagen%20weekend%20klassement%20Grevelingen.htm",
+  "file": "archive/nl/2002/nk-course-2002-0629/bronnen/20030329181240_www.funsporttour.nl_80_Uitslagen_20weekend_20klassement_20Grevelingen.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; netto oplopend; netto herrekend (DNC = 4, een andere code = aantal riders van de vloot zonder DNC in die race + 1; 1 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-03-29), oorspronkelijk http://www.funsporttour.nl:80/Uitslagen%20weekend%20klassement%20Grevelingen.htm.",
+  "Gepubliceerd als 'Weekendklassement Grevelingen', 'Formula (F) Fleet - Sailed: 7 Discards: 1 Ratings: None' (Sailwave).",
+  "De kolom Class (Male/Men, Female/Women, Espoir, Master, Youth, Junior) staat in division. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "cindy-koopman",
+   "sail": "166",
+   "name": "Cindy Koopman",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "wendy-littel",
+   "sail": "335",
+   "name": "Wendy Littel",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R7": "DNS",
+    "R8": "DNS"
+   },
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": "381",
+   "name": "Marieke vd Vlis",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS",
+    "R7": "DNS",
+    "R8": "DNS"
+   },
+   "total": null,
+   "net": 24.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

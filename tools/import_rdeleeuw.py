@@ -1111,7 +1111,7 @@ def build_zw(slug, name, rid_stem, cls_pub_fmt, scope_note):
         apply_discards(entries, races, disc, rule)
         checks = fleet_check(entries, races, disc, rule=rule, discards_marked=False)
         if len(races) != sailed: checks.insert(1, f"kop meldt 'Sailed: {sailed}', de tabel heeft {len(races)} races")
-        fmt = {"type": "fleet_racing", "races": races, "discards": disc, "races_to_count": len(races) - disc,
+        fmt = {"type": "fleet_racing", **({"season_standings": True} if "Eindklassement" in cls_pub_fmt else {}), "races": races, "discards": disc, "races_to_count": len(races) - disc,
                "scoring_system": "Appendix A (Sailwave, ZW7); bij een code staan in de bron geen punten",
                "code_points_basis": rule["text"] + " (afgeleid: verklaart alle gepubliceerde netto-scores)", "discards_marked": False}
         notes = [f"Gepubliceerd als '{title}' ({head.split(' - ')[0]}, '{head}'). Namen en zeilnummers zoals gepubliceerd.",

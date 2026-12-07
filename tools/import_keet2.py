@@ -7,7 +7,8 @@ Zet om (scope nl):
 - NK Formula 1999 ('Surfclub Gooimeer, ONK FW', 10 oktober 1999; scan). Overgetikt (tabel T) en nagerekend.
 - NK Course 2004: Grevelingen (22/23 mei) en Muiderzand (12/13 juni), uitslag op de homepage van Adri Keet (Sailwave).
 - NK Course 2005: stand Formula gold fleet 'na Medemblik' (Sailwave 1.58), 23 races. Tussenstand.
-- NK Course 2006: 'NKtotaal2006' (Excel-export, 1 september 2006), 21 races. Tussenstand. R1-R9 = Lowlandcup 2006.
+- NK Course 2006: 'NKtotaal2006' (Excel-export, 1 september 2006) wordt alleen nog bewaard als bron. De uitslag en event.json komen sinds december 2026 uit de
+  gepubliceerde einduitslag (tools/import_wayback_ronde3.py), die cel voor cel gelijk is op één tikfout na.
 - NK Course 2007: 'NK07 overall' (Excel + html-export daarvan), 25 races.
 - NK Slalom 2007: totaaluitslag over twee eliminaties (Excel-export).
 - NK Course 2009 stop 1 (Grevelingendam, 2/3 mei) en stop 2 (Scheveningen, North Sea Regatta), Sailwave.
@@ -102,12 +103,7 @@ EVENTS = {
          "TUSSENSTAND: niet bekend of Medemblik de laatste wedstrijd van 2005 was. Data en locaties van de wedstrijden staan niet in de bron.",
          "Uit de codes volgt de indeling in vijf wedstrijden: R1-R2, R3-R11, R12-R16, R17-R20 en R21-R23 (per blok hetzelfde aantal riders aan de start). R3-R11 is de Lowland Funsporttour (Grevelingen, 5-8 mei 2005; eigen wedstrijd in het archief); van de andere blokken is alleen bij het laatste de locatie bekend (Medemblik, uit de bestandsnaam). AFGELEID."],
         organizer="Nederlandse Vereniging van Wedstrijdsurfers (NVW)", name_published="stand 2005 na Medemblik"),
-    "nk-course-2006": ev(2006, "NK Course 2006", None, None, None,
-        [HERKOMST,
-         "Stand van het NK Formula 2006 over 21 races (bestand 'NKtotaal2006', door Adri Keet op 1 september 2006 uit Excel opgeslagen). De tabel heeft geen titel en geen plaatskolom.",
-         "TUSSENSTAND: het bestand is van 1 september 2006; niet bekend of er daarna nog voor het NK is gevaren.",
-         "R1 t/m R9 zijn de negen races van de Lowlandcup 2006 (Grevelingen, 25-28 mei; zie lowlandcup-2006): dezelfde uitslagen per race, op twee punten na: in R1-R4 staat hier bij 41 cellen een plaats één lager, omdat deze stand ook Erwin Manges meetelt, die niet in de gold-fleet-uitslag van de Lowlandcup staat; en Richard Konstapel heeft hier in R4 een 10e plaats, in de Lowlandcup-uitslag een 18e (verschil tussen de bronnen, niet opgelost). Nagerekend met tools/seizoen.py; de koppeling staat in data/seizoen_dagen.json. De Lowlandcup was dus de eerste wedstrijd van dit NK. Waar en wanneer R10-R18 en R19-R21 zijn gevaren staat niet in de bron."],
-        organizer="Nederlandse Vereniging van Wedstrijdsurfers (NVW)", name_published="NKtotaal2006"),
+    "nk-course-2006": ev(2006, "NK Course 2006", None, None, None, [HERKOMST]),      # only for the place of the source file; event.json: import_wayback_ronde3.py
     "nk-course-2007": ev(2007, "NK Course 2007", None, None, None,
         [HERKOMST,
          "Eindstand van het NK Formula 2007 over 25 races (bestanden '2007 nk formula.xls' en 'NK07 formula overal.htm', door Adri Keet op 26 mei 2008 opgeslagen; in de zip heten ze '2007.xls' en 'NK07overall.htm'). De tabel heeft geen titel.",
@@ -737,49 +733,7 @@ def build_2005():
                 provisional_note="Stand na 23 races ('na Medemblik'). Niet bekend of dit de eindstand van 2005 is.", detail={"deviations": dev} if dev else {})]
 
 
-# ---------------------------------------------------------------- NK Course 2006 en 2007, NK Slalom 2007 (Excel-exports van Adri Keet)
-def build_2006():
-    slug = "nk-course-2006"; src = bron("NKtotaal2006.htm")
-    rows = leaf_tables(soup_of(src))[0]
-    head = rows[0]; races = head[4:-2]
-    assert head[:4] == ["Competitor", "Sailno", "Nat", "Division"] and races == [f"R{i}" for i in range(1, 22)] and head[-2:] == ["Total", "Nett"], head
-    entries = []
-    for i, r in enumerate(rows[1:], 1):
-        assert len(r) == len(head), r
-        sail, sail_pub = sail_nat(r[1], r[2])
-        e = {"rank": i, "person": None, "sail": sail, "name": r[0], "nationality": r[2], "division": r[3]}
-        if sail_pub: e["sail_published"] = sail_pub
-        e["discarded"] = cells_to(e, races, r[4:-2])
-        e.update(total=num(r[-2]), net=num(r[-1]))
-        entries.append(e)
-    n = len(entries)
-    alldc = [e for e in entries if all(e["race_remarks"].get(c) == "DC" for c in races)]
-    dc = alldc[0]["total"] / len(races)
-    assert alldc and dc == int(dc), alldc
-    assert all(p is not None or e["race_remarks"][c] == "DC" for e in entries for c, p in zip(races, e["points"]))
-    vals = values(entries, races, n, "flat", dnc=("DC",), flat=dc)
-    dev = []
-    checks, bad = check(entries, races, 5, vals, by_row=True, dev=dev)
-    codes = Counter(v for e in entries for v in e["race_remarks"].values())
-    checks.append(f"DC telt {dc:g} punten (afgeleid uit {alldc[0]['name']}: {len(races)} x {dc:g} = {alldc[0]['total']:g}); bij de andere codes staan de punten in de bron")
-    fmt = {"type": "fleet_racing", "season_standings": True, "races": races, "discards": 5, "races_to_count": len(races) - 5,
-           "scoring_system": "lage punten, punten = plaats (winnaar 1 punt). Codes zoals in de bron afgekort: 'D' met 38, 37 of 26 punten, 'DC' zonder punten, 'DS', 'OCS' en 'R'. De bron noemt geen systeem",
-           "code_points_published": False, "code_points": dc,
-           "code_points_basis": f"afgeleid uit de gepubliceerde totalen: DC telt {dc:g} punten. De bron toont bij DC geen punten, bij de andere codes wel. Alleen voor de controle gebruikt.",
-           "code_aliases": {"DC": "DNC", "D": "DNC"},
-           "code_aliases_basis": "DC = DNC (niet aanwezig bij die wedstrijd). D = DNC: in R1-R9 staat 'D' precies waar de Lowlandcup-uitslag DNC geeft. Voor R10-R21 is dat aangenomen. Alleen gebruikt voor de telregel (alleen DNC, DNF of DNS telt niet mee)."}
-    notes = ["Stand van het NK Formula 2006 over 21 races, uit Excel opgeslagen door Adri Keet op 1 september 2006 ('NKtotaal2006'). De tabel heeft geen titel en geen plaatskolom: de plaats is de volgorde in de bron (oplopend op Nett).",
-             "TUSSENSTAND: het bestand is van 1 september 2006; niet bekend of dit de eindstand van het NK 2006 is.",
-             "Weggelaten scores staan in de bron tussen haakjes of met een minteken ('-10'); vijf per rider. Het minteken is niet overgenomen in de punten.",
-             "Codes zoals gepubliceerd (afgekort): " + ", ".join(f"{c} ({k}x)" for c, k in sorted(codes.items())) + ". 'D' staat in R1-R9 waar de Lowlandcup-uitslag DNC geeft; 'DC' is DNC bij een wedstrijd waar de rider niet was; 'DS' is vermoedelijk DNS en 'R' (11R bij Jan Willem Eckhardt, R14) vermoedelijk toegekende punten. De laatste twee zijn niet geïnterpreteerd.",
-             "R1 t/m R9 zijn de races van de Lowlandcup 2006 (25-28 mei, Grevelingen; zie lowlandcup-2006). De punten wijken daar soms één plaats af van de Lowlandcup-uitslag, doordat Erwin Manges hier wel meetelt en in de gold-fleet-uitslag van de Lowlandcup ontbreekt.",
-             "Richard Konstapel: de som van de getoonde racepunten is 8 lager dan het gepubliceerde totaal (369 tegen 377) en netto (227 tegen 235). In de Lowlandcup-uitslag heeft hij in R4 18 punten, hier staat 10; met 18 kloppen totaal en netto. De cel is overgenomen zoals gepubliceerd (flag, detail.deviations).",
-             "De kolom Division (senior, master, youth) staat in division, de kolom Nat in nationality; het zeilnummer is samengesteld uit Nat en Sailno."]
-    return [doc(slug, "nk-2006-course-formula", "Formula", "NKtotaal2006", [src], entries, fmt, "web", "BeautifulSoup: de tabel van de Excel-export cel voor cel", checks, notes,
-                equipment="formula", coverage="partial", provisional=True,
-                provisional_note="Stand over 21 races, bestand van 1 september 2006. Niet bekend of dit de eindstand van het NK 2006 is.", detail={"deviations": dev} if dev else {})]
-
-
+# ---------------------------------------------------------------- NK Course 2007, NK Slalom 2007 (Excel-exports van Adri Keet)
 def build_2007():
     slug = "nk-course-2007"; src = bron("2007 nk formula.xls"); src2 = bron("NK07 formula overal.htm")
     book = xlrd.open_workbook(str(src))
@@ -1015,7 +969,7 @@ def build_wsh_2025():
 
 
 BUILDERS = [("nk-course-1999", build_race_1999), ("nk-course-1999-1010", build_fw_1999), ("nk-course-2004-0522", build_2004_grevelingen),
-            ("nk-course-2004-0612", build_2004_muiderzand), ("nk-course-2005", build_2005), ("nk-course-2006", build_2006), ("nk-course-2007", build_2007),
+            ("nk-course-2004-0612", build_2004_muiderzand), ("nk-course-2005", build_2005), ("nk-course-2007", build_2007),
             ("nk-slalom-2007", build_slalom_2007), ("nk-course-2009-stop1", build_2009_grevelingendam), ("nk-course-2009-stop2", build_2009_scheveningen),
             ("wsh-windsurf-weekend-2025", build_wsh_2025)]
 

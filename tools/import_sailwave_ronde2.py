@@ -201,11 +201,12 @@ def build(c, arch, report):
             notes.append(f"Wedstrijddag van de Holland Windsurfing Serie {c['year']}" + (f" (stop {c['stop']})" if c.get("stop") else "") + ", georganiseerd door " + (c.get("organizer") or "een van de clubs") + ". "
                          "Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.")
             if not c["date"]: notes.append("De datum staat niet op de pagina." + (f" Stop {c['stop']} volgt uit de volgorde van de kolommen in de stand van het seizoen." if c.get("stop") else ""))
-        if c.get("season"): notes.append("Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.")
+        if c.get("season"): notes.append(c.get("season_note") or "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.")
         if c["tables"] == "overall" and t["heading"].lower() in ("overall", ""): notes.append("Eén klassement over alle klassen (Overall); de klasse per rider staat in category.")
         if c.get("extra_note"): notes.append(c["extra_note"])
         if d["notes"]: notes.append("Tekst op de pagina: " + " | ".join(d["notes"])[:300])
         out.append(doc(c, rid, cls, t["heading"], entries, t, src, chk, notes, wb))
+        if c.get("provisional_note"): out[-1].update(provisional=True, provisional_note=c["provisional_note"])
     return out
 
 

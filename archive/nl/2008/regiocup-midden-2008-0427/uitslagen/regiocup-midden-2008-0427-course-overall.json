@@ -1,0 +1,812 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-midden-2008-0427-course-overall",
+ "event": {
+  "name": "Regiocup Midden, 27 april 2008",
+  "scope": "nl",
+  "series": "Regiocup Midden",
+  "year": 2008,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2008-04-27",
+  "location": "Almere-Haven",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "RegioCup Midden - Overall",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "code_points": 31.0,
+  "code_points_published": false,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen (30 inschrijvingen + 1)",
+  "scoring_system": "RRS 2004 - 2008 incl. B8.8 (Sailwave), zoals gepubliceerd: 'Sailed:5, Discards:1, To count:4, Entries:30'"
+ },
+ "source": {
+  "name": "regiocup.nl_uploads_results_html_7B584B2F87-7799-4488-BE1D-4548B578E41F_7D.htm",
+  "url": "http://www.regiocup.nl/uploads/results/html/%7B584B2F87-7799-4488-BE1D-4548B578E41F%7D.htm",
+  "file": "archive/nl/2008/regiocup-midden-2008-0427/bronnen/regiocup.nl_uploads_results_html_7B584B2F87-7799-4488-BE1D-4548B578E41F_7D.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [
+   {
+    "name": "regiocup.nl: pagina Results (bewaard op 12 mei 2010)",
+    "url": "https://web.archive.org/web/20100512185251/http://www.regiocup.nl:80/results.asp",
+    "used_for": "titel, plaats en datum bij het uitslagbestand"
+   }
+  ],
+  "verified": "30 riders (bron: Entries 30); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend (elke code = 31 punten, één weglating): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: http://www.regiocup.nl/uploads/results/html/%7B584B2F87-7799-4488-BE1D-4548B578E41F%7D.htm, opgehaald uit Common Crawl (CC-MAIN-2009-2010).",
+  "Gepubliceerd als 'Sailwave results for RegioCup Midden - Overall'. De namen staan in de kolom Boat. De races heten in de bron R2 tot en met R6.",
+  "Eén klassement over alle klassen; de klasse (Formula, Formula Youth, Techno293) staat in category.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "adri-keet",
+   "sail": "NED 34",
+   "name": "Adri Keet",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    null,
+    1.0,
+    1.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {
+    "R2": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 37.0,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "marc-de-jong",
+   "sail": "NED 103",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    3.0,
+    null,
+    2.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {
+    "R3": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 39.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "pieter-bartlema",
+   "sail": "NED 113",
+   "name": "Pieter Bartlema",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WV Leidschendam e.o.",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 13.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "mark-jansen",
+   "sail": "NED 38",
+   "name": "Mark Jansen",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    1.0,
+    2.0,
+    11.0,
+    7.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 30.0,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "steven-bodher",
+   "sail": "USA 4",
+   "name": "Steve Bodner",
+   "nationality": "USA",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    7.0,
+    5.0,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 27.0,
+   "net": 20.0
+  },
+  {
+   "rank": 6,
+   "person": "jan-duiker",
+   "sail": "NED 979",
+   "name": "Jan Duiker",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "points": [
+    4.0,
+    7.0,
+    4.0,
+    12.0,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 58.0,
+   "net": 27.0
+  },
+  {
+   "rank": 7,
+   "person": "johan-tas",
+   "sail": "NED 168",
+   "name": "Johan Tas",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WV Leidschendam e.o.",
+   "points": [
+    6.0,
+    14.0,
+    7.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 42.0,
+   "net": 28.0
+  },
+  {
+   "rank": 8,
+   "person": "robert-jan-van-velzen",
+   "sail": "NED 240",
+   "name": "Robbert-Jan van Velzen",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WV Leidschendam e.o.",
+   "points": [
+    null,
+    16.0,
+    6.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 63.0,
+   "net": 32.0
+  },
+  {
+   "rank": 9,
+   "person": "marc-v-santen",
+   "sail": "NED 211",
+   "name": "Marc van Santen",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "club": "WV Leidschendam e.o.",
+   "points": [
+    11.0,
+    4.0,
+    18.0,
+    11.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 52.0,
+   "net": 34.0
+  },
+  {
+   "rank": 10,
+   "person": "tomas-van-zelst",
+   "sail": "NED 228",
+   "name": "Tomas v. Zelst",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    8.0,
+    6.0,
+    13.0,
+    9.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 48.0,
+   "net": 35.0
+  },
+  {
+   "rank": 11,
+   "person": "ynze-wildeboer",
+   "sail": "NED 300",
+   "name": "Ynze Wildeboer",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Aalsmeer",
+   "points": [
+    5.0,
+    11.0,
+    8.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 56.0,
+   "net": 40.0
+  },
+  {
+   "rank": 12,
+   "person": "joep-clasquin",
+   "sail": "NED 509",
+   "name": "Joep Clasquin",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "club": "WS Delft Plane",
+   "points": [
+    null,
+    8.0,
+    10.0,
+    10.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R2": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 72.0,
+   "net": 41.0
+  },
+  {
+   "rank": 13,
+   "person": "nick-van-der-hoorn",
+   "sail": "NED 828",
+   "name": "Nick v.d. Hoorn",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    13.0,
+    10.0,
+    14.0,
+    13.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 60.0,
+   "net": 46.0
+  },
+  {
+   "rank": 14,
+   "person": "nick-de-ruyter",
+   "sail": "NED 183",
+   "name": "Nick de Ruyter",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "points": [
+    9.5,
+    null,
+    12.0,
+    14.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R3": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 77.5,
+   "net": 46.5
+  },
+  {
+   "rank": 15,
+   "person": "renee-glasz",
+   "sail": "NED 123",
+   "name": "Rene Glasz",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    null,
+    null,
+    9.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 81.0,
+   "net": 50.0
+  },
+  {
+   "rank": 16,
+   "person": "carlijn-vermeulen",
+   "sail": "NED 33",
+   "name": "Carlijn Vermeulen",
+   "nationality": "NED",
+   "category": "Techno293",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    16.0,
+    12.0,
+    23.0,
+    19.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 85.0,
+   "net": 62.0
+  },
+  {
+   "rank": 17,
+   "person": "gerard-rotteveel",
+   "sail": "NED 441",
+   "name": "Gerard Rotteveel",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Aalsmeer",
+   "points": [
+    14.0,
+    21.0,
+    22.0,
+    18.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 89.0,
+   "net": 67.0
+  },
+  {
+   "rank": 18,
+   "person": "lilian-de-geus",
+   "sail": "NED 171",
+   "name": "Lilian d. Geus",
+   "nationality": "NED",
+   "category": "Techno293",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    17.0,
+    13.0,
+    null,
+    21.0,
+    18.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 100.0,
+   "net": 69.0
+  },
+  {
+   "rank": 19,
+   "person": "ronald-vd-poel",
+   "sail": "NED 21",
+   "name": "Ronald v.d. Poel",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Aalsmeer",
+   "points": [
+    15.0,
+    18.0,
+    20.0,
+    17.0,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 101.0,
+   "net": 70.0
+  },
+  {
+   "rank": 20,
+   "person": "esther-de-geus",
+   "sail": "NED 172",
+   "name": "Esther d. Geus",
+   "nationality": "NED",
+   "category": "Techno293",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    18.0,
+    15.0,
+    null,
+    23.0,
+    19.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 106.0,
+   "net": 75.0
+  },
+  {
+   "rank": 21,
+   "person": "marco-van-der-leer",
+   "sail": "NED 107",
+   "name": "Marco van de Leer",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "club": "SC Drechstreek",
+   "points": [
+    null,
+    9.0,
+    19.0,
+    null,
+    17.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 107.0,
+   "net": 76.0
+  },
+  {
+   "rank": 22,
+   "person": "cobus-van-der-stel",
+   "sail": "NED 818",
+   "name": "Cobus v.d. Stel",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    12.0,
+    17.0,
+    16.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 107.0,
+   "net": 76.0
+  },
+  {
+   "rank": 23,
+   "person": "melvin-rademaker",
+   "sail": "NED 500",
+   "name": "Melvin Rademaker",
+   "nationality": "NED",
+   "category": "Formula Youth",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    20.0,
+    21.0,
+    20.0,
+    20.0
+   ],
+   "race_remarks": {
+    "R2": "DSQ"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 112.0,
+   "net": 81.0
+  },
+  {
+   "rank": 24,
+   "person": "marco-baaijen",
+   "sail": "NED 1128",
+   "name": "Marco Baayen",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    21.0,
+    19.0,
+    17.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 119.0,
+   "net": 88.0
+  },
+  {
+   "rank": 25,
+   "person": "john-munten",
+   "sail": "NED 180",
+   "name": "John Munten",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "ZW 7",
+   "points": [
+    null,
+    null,
+    15.0,
+    15.0,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DSQ",
+    "R3": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 123.0,
+   "net": 92.0
+  },
+  {
+   "rank": 26,
+   "person": "jan-de-jonge",
+   "sail": "NED 787",
+   "name": "Jan de Jonge",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WS Hargen",
+   "points": [
+    9.5,
+    null,
+    null,
+    22.0,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R4": "DSQ",
+    "R6": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 124.5,
+   "net": 93.5
+  },
+  {
+   "rank": 27,
+   "person": "fresia-contino",
+   "sail": "NED 173",
+   "name": "Fresia Cousino",
+   "nationality": "NED",
+   "category": "Techno293",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    20.0,
+    null,
+    24.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 137.0,
+   "net": 106.0
+  },
+  {
+   "rank": 28,
+   "person": "merel-van-zelst",
+   "sail": "NED 558",
+   "name": "Merel v. Zelst",
+   "nationality": "NED",
+   "category": "Techno293",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    19.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 143.0,
+   "net": 112.0
+  },
+  {
+   "rank": 29,
+   "person": null,
+   "sail": "NED 313",
+   "name": "A.J. Geesink",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "WSC Almere Centraal",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 155.0,
+   "net": 124.0,
+   "counted": false
+  },
+  {
+   "rank": 29,
+   "person": null,
+   "sail": "NED 763",
+   "name": "Richard v. Dijk",
+   "nationality": "NED",
+   "category": "Formula",
+   "division": null,
+   "club": "Oostvoorne",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 155.0,
+   "net": 124.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

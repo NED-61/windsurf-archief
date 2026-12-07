@@ -56,6 +56,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Gooimeer Funcup 2002 | Overall | fleet_racing | 39 | Adri Keet | complete | gecontroleerd | archive/nl/2002/gooimeer-funcup-2002/uitslagen/gooimeer-funcup-2002-course-overall.json |
+| Gooimeer Funcup, 15 juni 2002 | Overall | fleet_racing | 19 | Ron Ruiter | complete | gecontroleerd | archive/nl/2002/gooimeer-funcup-2002-0615/uitslagen/gooimeer-funcup-2002-0615-course-overall.json |
+| Gooimeer Funcup, 22 juni 2002 | Overall | fleet_racing | 17 | Adri Keet | complete | gecontroleerd | archive/nl/2002/gooimeer-funcup-2002-0622/uitslagen/gooimeer-funcup-2002-0622-course-overall.json |
 | Grote Prijs van Aalsmeer 2002 | Aloha heren | long_distance | 6 | Daniel Mooijman | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-aloha-heren.json |
 | Grote Prijs van Aalsmeer 2002 | Bic Techno dames | long_distance | 1 | Marlies Schepers | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-bic-techno-dames.json |
 | Grote Prijs van Aalsmeer 2002 | Bic Techno heren | long_distance | 2 | Dorian v Rijsselbergh | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-bic-techno-heren.json |
@@ -64,19 +67,36 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Grote Prijs van Aalsmeer 2002 | Masters heren | long_distance | 2 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-masters-heren.json |
 | Grote Prijs van Aalsmeer 2002 | Raceboard dames | long_distance | 5 | Priscilla Houtkamp | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-raceboard-dames.json |
 | Grote Prijs van Aalsmeer 2002 | Raceboard heren | long_distance | 9 | Joeri van Dijk | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-raceboard-heren.json |
+| Kampioenschap Zuid-Holland Windsurfing 2002 | Overall | fleet_racing | 42 | Johan v.d. Lippe | complete | gecontroleerd | archive/nl/2002/zuid-holland-windsurfing-2002/uitslagen/zuid-holland-windsurfing-2002-course-overall.json |
 | NK Course 2002 | Aloha | series_standings | 1 | Sebastiaan Grasstek | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-aloha.json |
 | NK Course 2002 | Formula dames | series_standings | 5 | Cindy Koopman | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-formula-dames.json |
 | NK Course 2002 | Formula heren | series_standings | 63 | Ron Ruiter | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-formula-heren.json |
 | NK Course 2002 | Longboard | series_standings | 14 | Marga Stalman | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-longboard.json |
 | NK Course 2002 | Techno | series_standings | 15 | Dorian v Rijsselberghe | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-techno.json |
+| NK Course 2002, Almere | Aloha | fleet_racing | 1 | Sebastiaan Grasstek | complete | gecontroleerd | archive/nl/2002/nk-course-2002-1012/uitslagen/nk-2002-1012-course-aloha.json |
+| NK Course 2002, Almere | Formula dames | fleet_racing | 3 | Wendy Littel | complete | gecontroleerd | archive/nl/2002/nk-course-2002-1012/uitslagen/nk-2002-1012-course-formula-dames.json |
+| NK Course 2002, Almere | Formula heren | fleet_racing | 36 | Dennis Littel | complete | gecontroleerd | archive/nl/2002/nk-course-2002-1012/uitslagen/nk-2002-1012-course-formula-heren.json |
+| NK Course 2002, Almere | Longboard | fleet_racing | 8 | Joeri van Dijk | complete | gecontroleerd | archive/nl/2002/nk-course-2002-1012/uitslagen/nk-2002-1012-course-longboard.json |
+| NK Course 2002, Almere | Techno | fleet_racing | 9 | Dorian v Rijsselberghe | complete | gecontroleerd | archive/nl/2002/nk-course-2002-1012/uitslagen/nk-2002-1012-course-techno.json |
+| NK Course 2002, Grevelingen | Formula dames | fleet_racing | 3 | Cindy Koopman | complete | gecontroleerd | archive/nl/2002/nk-course-2002-0629/uitslagen/nk-2002-0629-course-formula-dames.json |
+| NK Course 2002, Grevelingen | Formula heren | fleet_racing | 37 | Ben vd Steen | complete | gecontroleerd | archive/nl/2002/nk-course-2002-0629/uitslagen/nk-2002-0629-course-formula-heren.json |
+| NK Course 2002, Grevelingen | Techno | fleet_racing | 9 | Dorian v Rijsselberghe | complete | gecontroleerd | archive/nl/2002/nk-course-2002-0629/uitslagen/nk-2002-0629-course-techno.json |
+| The Real Trip 2002 | Overall | fleet_racing | 104 | Wilko Dijkstra | complete | gecontroleerd | archive/nl/2002/the-real-trip-2002/uitslagen/the-real-trip-2002-overall.json |
 
 ## nl / 2003
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Almere Marathon 2003 | Formula | fleet_racing | 28 | Dennis Littel | complete | gecontroleerd | archive/nl/2003/almere-marathon-2003/uitslagen/almere-marathon-2003-formula.json |
+| Gooimeer Funcup, 21 juni 2003 | Formula | fleet_racing | 13 | Adri Keet | complete | gecontroleerd | archive/nl/2003/gooimeer-funcup-2003-0621/uitslagen/gooimeer-funcup-2003-0621-course-formula.json |
+| Gooimeer Funcup, 21 juni 2003 | Jeugd | fleet_racing | 4 | Mark Jansen | complete | gecontroleerd | archive/nl/2003/gooimeer-funcup-2003-0621/uitslagen/gooimeer-funcup-2003-0621-course-jeugd.json |
 | NK Course 2003, Almere | Formula | fleet_racing | 43 | Ben vd Steen | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula.json |
 | NK Course 2003, Almere | Formula jeugd | fleet_racing | 13 | Vincent Langer | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-formula-jeugd.json |
 | NK Course 2003, Almere | Longboard | fleet_racing | 3 | Johan vd Lippe | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0421/uitslagen/nk-2003-0421-course-longboard.json |
+| NK Course 2003, Almere (juni) | Formula | fleet_racing | 37 | Ramses Landman | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0607/uitslagen/nk-2003-0607-course-formula.json |
+| NK Course 2003, Almere (juni) | Formula jeugd | fleet_racing | 8 | Dorian v Rijsselberghe | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0607/uitslagen/nk-2003-0607-course-formula-jeugd.json |
+| NK Course 2003, Almere (juni) | Longboard | fleet_racing | 2 | Priscilla Houtkamp | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0607/uitslagen/nk-2003-0607-course-longboard.json |
+| NK Course 2003, Hargen aan Zee | Formula | fleet_racing | 29 | Dennis Littel | complete | gecontroleerd | archive/nl/2003/nk-course-2003-0705/uitslagen/nk-2003-0705-course-formula.json |
 
 ## nl / 2004
 
@@ -85,6 +105,23 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | 2 Uren van Alphen 2004 | Overall | long_distance | 23 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2004/2-uren-van-alphen-2004/uitslagen/2-uren-van-alphen-2004-overall.json |
 | NK Course 2004, Grevelingen | Formula Windsurfing | fleet_racing | 65 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula.json |
 | NK Course 2004, Muiderzand | Formula Windsurfing | fleet_racing | 44 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0612/uitslagen/nk-2004-0612-course-formula.json |
+| Regiocup Midden 2004 (eindklassement) | Overall | series_standings | 27 | Marc de Jong | complete | gecontroleerd | archive/nl/2004/regiocup-midden-2004/uitslagen/regiocup-midden-2004-course-overall.json |
+| Regiocup Midden, 3 april 2004 | Divisie A | fleet_racing | 16 | Adri Keet | complete | gecontroleerd | archive/nl/2004/regiocup-midden-2004-0403/uitslagen/regiocup-midden-2004-0403-course-divisie-a.json |
+| Regiocup Noord 2004, Tjeukemeer | Formula | fleet_racing | 25 | Gonzalo Costa Hoevel | complete | gecontroleerd | archive/nl/2004/regiocup-noord-2004-tjeukemeer/uitslagen/regiocup-noord-2004-tjeukemeer-course-formula.json |
+| Regiocup Noord 2004, Tjeukemeer | Formula Experience | fleet_racing | 4 | Teade de Jong | complete | gecontroleerd | archive/nl/2004/regiocup-noord-2004-tjeukemeer/uitslagen/regiocup-noord-2004-tjeukemeer-course-formula-experience.json |
+| Regiocup Noord, 18 april 2004 | Divisie A | fleet_racing | 9 | Pieter Eliens | complete | gecontroleerd | archive/nl/2004/regiocup-noord-2004-0418/uitslagen/regiocup-noord-2004-0418-divisie-a.json |
+| Regiocup Noord, 18 april 2004 | Divisie B | fleet_racing | 7 | Dorian van Rijsselberge | complete | gecontroleerd | archive/nl/2004/regiocup-noord-2004-0418/uitslagen/regiocup-noord-2004-0418-divisie-b.json |
+| Regiocup Zuid 2004 (eindklassement) | Divisie A | fleet_racing | 7 | Stefan Gideonse | complete | gecontroleerd | archive/nl/2004/regiocup-zuid-2004/uitslagen/regiocup-zuid-2004-slalom-divisie-a.json |
+| Regiocup Zuid 2004 (eindklassement) | Divisie B | fleet_racing | 10 | Rene Beekman | complete | gecontroleerd | archive/nl/2004/regiocup-zuid-2004/uitslagen/regiocup-zuid-2004-slalom-divisie-b.json |
+| Regiocup Zuid, 18 april 2004 | Divisie A | fleet_racing | 6 | Stefan Gideonse | complete | gecontroleerd | archive/nl/2004/regiocup-zuid-2004-0418/uitslagen/regiocup-zuid-2004-0418-slalom-divisie-a.json |
+| Regiocup Zuid, 18 april 2004 | Divisie B | fleet_racing | 6 | Peter van Alten | complete | gecontroleerd | archive/nl/2004/regiocup-zuid-2004-0418/uitslagen/regiocup-zuid-2004-0418-slalom-divisie-b.json |
+| The Mission 2004 | Boys | fleet_racing | 20 | Robby de Wit | complete | gecontroleerd | archive/nl/2004/the-mission-2004/uitslagen/the-mission-2004-slalom-boys.json |
+| The Mission 2004 | Chicks | fleet_racing | 7 | Priscilla Houtkamp | complete | gecontroleerd | archive/nl/2004/the-mission-2004/uitslagen/the-mission-2004-slalom-chicks.json |
+| The Mission 2004 | Girls | fleet_racing | 2 | Carlijn Vermeulen | complete | gecontroleerd | archive/nl/2004/the-mission-2004/uitslagen/the-mission-2004-slalom-girls.json |
+| The Mission 2004 | Guys | fleet_racing | 20 | Markus Bouman | complete | gecontroleerd | archive/nl/2004/the-mission-2004/uitslagen/the-mission-2004-slalom-guys.json |
+| The Mission 2004 | Ladies | fleet_racing | 9 | Saskia v Smoorenburg | complete | gecontroleerd | archive/nl/2004/the-mission-2004/uitslagen/the-mission-2004-slalom-ladies.json |
+| The Mission 2004 | Men | fleet_racing | 28 | Cedric Willems | complete | gecontroleerd | archive/nl/2004/the-mission-2004/uitslagen/the-mission-2004-slalom-men.json |
+| The Real Trip 2004 | Overall | fleet_racing | 89 | Jelte Krujier | complete | gecontroleerd | archive/nl/2004/the-real-trip-2004/uitslagen/the-real-trip-2004-overall.json |
 
 ## nl / 2005
 
@@ -98,9 +135,16 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2006 | Overall | long_distance | 22 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2006/2-uren-van-alphen-2006/uitslagen/2-uren-van-alphen-2006-overall.json |
 | Cool Shoe Crossing 2006 | Overall | fleet_racing | 48 | Adriaan van Rijsselberge | complete | gecontroleerd | archive/nl/2006/cool-shoe-crossing-2006/uitslagen/cool-shoe-crossing-2006-overall.json |
 | F2 Speedchallenge 2006 | Speed | speed | 11 | Dennis Littel | complete | gecontroleerd | archive/nl/2006/f2-speedchallenge-2006/uitslagen/f2-speedchallenge-2006-speed.json |
 | Holland Windsurfing Serie 2006 | Overall | fleet_racing | 71 | Nick van der Hoorn | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006/uitslagen/holland-windsurfing-serie-2006-course-overall.json |
+| Holland Windsurfing Serie 2006, Delft | Overall | fleet_racing | 25 | Nick vd Hoorn | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006-0409/uitslagen/holland-windsurfing-serie-2006-0409-course-overall.json |
+| Holland Windsurfing Serie 2006, Dordrecht | Overall | fleet_racing | 18 | Nick vd Hoorn | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006-0521/uitslagen/holland-windsurfing-serie-2006-0521-course-overall.json |
+| Holland Windsurfing Serie 2006, Leidschendam | Overall | fleet_racing | 28 | Johan v.d. Lippe | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006-0507/uitslagen/holland-windsurfing-serie-2006-0507-course-overall.json |
+| Holland Windsurfing Serie 2006, Reeuwijk | Overall | fleet_racing | 20 | Nick vd Hoorn | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006-0423/uitslagen/holland-windsurfing-serie-2006-0423-course-overall.json |
+| Holland Windsurfing Serie 2006, Ter Aar | Overall | fleet_racing | 18 | Sebastiaan Kentrop | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006-0611/uitslagen/holland-windsurfing-serie-2006-0611-course-overall.json |
+| Holland Windsurfing Serie 2006, Ter Aar | Overall | fleet_racing | 31 | Johan v.d. Lippe | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006-0326/uitslagen/holland-windsurfing-serie-2006-0326-course-overall.json |
 | Lowlandcup 2006 | Formula, gold fleet | fleet_racing | 36 | Dennis Littel | complete | gecontroleerd | archive/nl/2006/lowlandcup-2006/uitslagen/lowlandcup-2006-course-formula-gold.json |
 | Lowlandcup 2006 | Slalom | fleet_racing | 54 | Ron Ruiter | complete | gecontroleerd | archive/nl/2006/lowlandcup-2006/uitslagen/lowlandcup-2006-slalom-overall.json |
 | Mastergames 2006 | Dames | fleet_racing | 7 | Marlies Schepers | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-dames.json |
@@ -108,7 +152,8 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Mastergames 2006 | Masters | fleet_racing | 23 | Peter Bonne | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-masters.json |
 | Mastergames 2006 | Seniors | fleet_racing | 28 | Jan-Willem Baan | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-seniors.json |
 | Mastergames 2006 | Wedstrijdsurfers | fleet_racing | 14 | Peter Claes | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-wedstrijdsurfers.json |
-| NK Course 2006 | Formula | fleet_racing | 46 | Dennis Littel | partial | gecontroleerd | archive/nl/2006/nk-course-2006/uitslagen/nk-2006-course-formula.json |
+| NK Course 2006 | Formula | fleet_racing | 49 | Dennis Littel | complete | gecontroleerd | archive/nl/2006/nk-course-2006/uitslagen/nk-2006-course-formula.json |
+| NK Course 2006 | Formula, silver fleet | fleet_racing | 30 | Jan Witteveen | complete | gecontroleerd | archive/nl/2006/nk-course-2006/uitslagen/nk-2006-course-formula-silver.json |
 | Open NK Windsurfen Jeugd 2006 | Jongens | fleet_racing | 15 | Mark Jansen | complete | gecontroleerd | archive/nl/2006/nk-jeugd-2006/uitslagen/nk-jeugd-2006-course-jongens.json |
 | Open NK Windsurfen Jeugd 2006 | Meisjes | fleet_racing | 4 | Carlijn Vermeulen | complete | gecontroleerd | archive/nl/2006/nk-jeugd-2006/uitslagen/nk-jeugd-2006-course-meisjes.json |
 
@@ -182,12 +227,14 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Lowlandcup 2007 | Formula, gold fleet | fleet_racing | 44 | Adriaan van Rijselberghe | complete | gecontroleerd | archive/nl/2007/lowlandcup-2007/uitslagen/lowlandcup-2007-course-formula-gold.json |
 | NK Course 2007 | Formula | fleet_racing | 53 | Dennis Littel | complete | gecontroleerd | archive/nl/2007/nk-course-2007/uitslagen/nk-2007-course-formula.json |
 | NK Slalom 2007 | Overall | elimination | 36 | Adriaan van Rijselberghe | complete | gecontroleerd | archive/nl/2007/nk-slalom-2007/uitslagen/nk-2007-slalom-overall.json |
-| Open NK Courseracing Jeugd 2007 | Rookie | fleet_racing | 7 |  | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-rookie.json |
-| Open NK Courseracing Jeugd 2007 | Techno 293 B U15 | fleet_racing | 6 |  | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-b-u15.json |
-| Open NK Courseracing Jeugd 2007 | Techno 293 B U17 | fleet_racing | 4 |  | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-b-u17.json |
-| Open NK Courseracing Jeugd 2007 | Techno 293 G U15 | fleet_racing | 2 |  | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-g-u15.json |
-| Open NK Courseracing Jeugd 2007 | Techno 293 G U17 | fleet_racing | 4 |  | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-g-u17.json |
-| Open NK Courseracing Jeugd 2007 | Techno 293 O | fleet_racing | 6 |  | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-o.json |
+| Open NK Courseracing Jeugd 2007 | Rookie | fleet_racing | 7 | Nienke Nederlof | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-rookie.json |
+| Open NK Courseracing Jeugd 2007 | Techno 293 B U15 | fleet_racing | 6 | Kiran Badloe | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-b-u15.json |
+| Open NK Courseracing Jeugd 2007 | Techno 293 B U17 | fleet_racing | 4 | Marc van Santen | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-b-u17.json |
+| Open NK Courseracing Jeugd 2007 | Techno 293 G U15 | fleet_racing | 2 | Esmée Hartveld | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-g-u15.json |
+| Open NK Courseracing Jeugd 2007 | Techno 293 G U17 | fleet_racing | 4 | Carlijn Vermeulen | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-g-u17.json |
+| Open NK Courseracing Jeugd 2007 | Techno 293 O | fleet_racing | 6 | Nick van der Hoorn | complete | gecontroleerd | archive/nl/2007/nk-jeugd-2007/uitslagen/nk-jeugd-2007-course-techno-293-o.json |
+| Regiocup Zuid 2007, Kamperland | Gold fleet | fleet_racing | 10 | Alexander Verhage | complete | gecontroleerd | archive/nl/2007/regiocup-zuid-2007/uitslagen/regiocup-zuid-2007-gold.json |
+| Regiocup Zuid 2007, Kamperland | Silver fleet | fleet_racing | 6 | Ko de Visser | complete | gecontroleerd | archive/nl/2007/regiocup-zuid-2007/uitslagen/regiocup-zuid-2007-zilver.json |
 
 ## nl / 2008
 
@@ -252,7 +299,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Open NK Techno 293 2008 | BIC Techno 17+ | fleet_racing | 5 | Marc van Santen | complete | gecontroleerd | archive/nl/2008/nk-techno-293-2008/uitslagen/nk-techno-293-2008-course-bic-techno-17.json |
 | Open NK Techno 293 2008 | Jongens U17 | fleet_racing | 16 | Kiran Badloe | complete | gecontroleerd | archive/nl/2008/nk-techno-293-2008/uitslagen/nk-techno-293-2008-course-jongens-u17.json |
 | Open NK Techno 293 2008 | Meisjes U17 | fleet_racing | 8 | Lisette Schoots | complete | gecontroleerd | archive/nl/2008/nk-techno-293-2008/uitslagen/nk-techno-293-2008-course-meisjes-u17.json |
-| Regiocup Midden 2008 | Overall | fleet_racing | 41 |  | complete | gecontroleerd | archive/nl/2008/regiocup-midden-2008/uitslagen/regiocup-midden-2008-course-overall.json |
+| Regiocup Midden 2008 | Overall | fleet_racing | 41 | Marc de Jong | complete | gecontroleerd | archive/nl/2008/regiocup-midden-2008/uitslagen/regiocup-midden-2008-course-overall.json |
+| Regiocup Midden, 27 april 2008 | Overall | fleet_racing | 30 | Adri Keet | complete | gecontroleerd | archive/nl/2008/regiocup-midden-2008-0427/uitslagen/regiocup-midden-2008-0427-course-overall.json |
+| The Real Trip 2008 | Overall | fleet_racing | 104 | Martijn Streuker | complete | gecontroleerd | archive/nl/2008/the-real-trip-2008/uitslagen/the-real-trip-2008-overall.json |
 | XstreamGames IV 2008 | Overall | fleet_racing | 27 | Christophe Waerzeggers | complete | gecontroleerd | archive/nl/2008/xstream-games-2008/uitslagen/xstream-games-2008-slalom-overall.json |
 
 ## nl / 2009
@@ -311,6 +360,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Course 2009 | Formula, gold fleet | fleet_racing | 43 | Dennis Littel | complete | gecontroleerd | archive/nl/2009/nk-course-2009/uitslagen/nk-2009-course-formula-gold.json |
 | NK Course 2009, stop 1 (Grevelingendam) | Formula | fleet_racing | 53 | Dennis Littel | complete | gecontroleerd | archive/nl/2009/nk-course-2009-stop1/uitslagen/nk-2009-stop1-course-formula.json |
 | NK Course 2009, stop 2 (Scheveningen) | Formula, gold fleet | fleet_racing | 34 | Dennis Littel | complete | gecontroleerd | archive/nl/2009/nk-course-2009-stop2/uitslagen/nk-2009-stop2-course-formula-gold.json |
+| NK Slalom 2009 | Dames | elimination | 10 | Esther de Geus | complete | gecontroleerd | archive/nl/2009/nk-slalom-2009/uitslagen/nk-2009-slalom-dames.json |
 | NK Slalom 2009 | Overall | elimination | 56 | Dennis Littel | complete | gecontroleerd | archive/nl/2009/nk-slalom-2009/uitslagen/nk-2009-slalom-overall.json |
 | North Sea Cup 2009 | Bic Techno OD | fleet_racing | 14 | Kiran Badloe | complete | gecontroleerd | archive/nl/2009/north-sea-cup-2009/uitslagen/north-sea-cup-2009-course-bic-techno-od.json |
 | North Sea Cup 2009 | Bic Techno U15 | fleet_racing | 6 | Joris van Essen | complete | gecontroleerd | archive/nl/2009/north-sea-cup-2009/uitslagen/north-sea-cup-2009-course-bic-techno-u15.json |
@@ -319,6 +369,10 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Open NK Techno 293 2009 | Techno OD 17+ Open | fleet_racing | 4 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2009/nk-techno-293-2009/uitslagen/nk-techno-293-2009-course-techno-od-17-open.json |
 | Open NK Techno 293 2009 | Techno OD U17 Jongens | fleet_racing | 17 | Kiran Badloe | complete | gecontroleerd | archive/nl/2009/nk-techno-293-2009/uitslagen/nk-techno-293-2009-course-techno-od-u17-jongens.json |
 | Open NK Techno 293 2009 | Techno OD U17 Meisjes | fleet_racing | 9 | Lisette Schoots | complete | gecontroleerd | archive/nl/2009/nk-techno-293-2009/uitslagen/nk-techno-293-2009-course-techno-od-u17-meisjes.json |
+| Regiocup Noord 2009 (eindklassement) | Dames | fleet_racing | 3 | Ilse Boonstra | complete | gecontroleerd | archive/nl/2009/regiocup-noord-2009/uitslagen/regiocup-noord-2009-dames.json |
+| Regiocup Noord 2009 (eindklassement) | Gold fleet | fleet_racing | 19 | Dirk Doppenberg | complete | gecontroleerd | archive/nl/2009/regiocup-noord-2009/uitslagen/regiocup-noord-2009-gold.json |
+| Regiocup Noord 2009 (eindklassement) | Jeugd | fleet_racing | 4 | Danny Kater | complete | gecontroleerd | archive/nl/2009/regiocup-noord-2009/uitslagen/regiocup-noord-2009-jeugd.json |
+| Regiocup Noord 2009 (eindklassement) | Silver fleet | fleet_racing | 12 | Ferdy Houtstra | complete | gecontroleerd | archive/nl/2009/regiocup-noord-2009/uitslagen/regiocup-noord-2009-zilver.json |
 | Regiocup Zuid 2009 (eindklassement) | Gold fleet | fleet_racing | 19 | Dennis Klaaysen | complete | gecontroleerd | archive/nl/2009/regiocup-zuid-2009/uitslagen/regiocup-zuid-2009-slalom-gold.json |
 | Regiocup Zuid 2009 (eindklassement) | Silver fleet | fleet_racing | 24 | Marco van Boven | complete | gecontroleerd | archive/nl/2009/regiocup-zuid-2009/uitslagen/regiocup-zuid-2009-slalom-zilver.json |
 | Slalom XL Almere, 3 oktober 2009 | Overall | fleet_racing | 35 | Peter Heida | complete | gecontroleerd | archive/nl/2009/slalom-xl-2009-1003/uitslagen/slalom-xl-2009-1003-slalom-overall.json |
@@ -1338,4 +1392,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1092 bron(nen), 464 verwerkt._
+_Registry: 1123 bron(nen), 495 verwerkt._

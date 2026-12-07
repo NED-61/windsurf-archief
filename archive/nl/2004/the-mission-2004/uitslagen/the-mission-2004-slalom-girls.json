@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "id": "the-mission-2004-slalom-girls",
+ "event": {
+  "name": "The Mission 2004",
+  "scope": "nl",
+  "series": "The Mission",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-08-21",
+  "location": "Brouwersdam",
+  "discipline": "slalom",
+  "gender": "women",
+  "class": "Girls",
+  "class_label_published": "Girls",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [],
+  "discards": null,
+  "races_to_count": null,
+  "scoring_system": "niet gepubliceerd",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "url": "https://web.archive.org/web/20040910132905/http://windsurfers.nl:80/Mission%20uitslag.htm",
+  "file": "archive/nl/2004/the-mission-2004/bronnen/20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per groep",
+  "metadata_sources": [
+   {
+    "name": "wedstrijdsurfen.nl: kalender 2004 (bewaard op 30 april 2004)",
+    "used_for": "datum en plaats (planning)"
+   }
+  ],
+  "verified": "2 riders; plaatsen 1 tot en met 2 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-09-10), oorspronkelijk http://windsurfers.nl:80/Mission%20uitslag.htm.",
+  "Uitslag op windsurfers.nl, groep 'Girls': alleen plaats, startnummer en naam. Geen heats of punten gepubliceerd.",
+  "De groepen zijn leeftijdsgroepen (Boys, Guys, Men en Girls, Chicks, Ladies); de grenzen staan niet in de bron."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "carlijn-vermeulen",
+   "sail": null,
+   "bib": "49",
+   "name": "Carlijn Vermeulen",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "rolien-caers",
+   "sail": null,
+   "bib": "86",
+   "name": "Rolien Caers",
+   "gender": "female",
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

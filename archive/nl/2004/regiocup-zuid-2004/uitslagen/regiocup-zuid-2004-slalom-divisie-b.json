@@ -1,0 +1,128 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-zuid-2004-slalom-divisie-b",
+ "event": {
+  "name": "Regiocup Zuid 2004 (eindklassement)",
+  "scope": "nl",
+  "series": "Regiocup Zuid",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Veerse Meer",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Divisie B",
+  "class_label_published": "Divisie B Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [],
+  "discards": 6,
+  "races_to_count": 18,
+  "scoring_system": "niet gepubliceerd (24 races, 6 weglatingen)",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20050403223953_www.regiocup.nl_80_results.asp.html",
+  "url": "https://web.archive.org/web/20050403223953/http://www.regiocup.nl:80/results.asp",
+  "file": "archive/nl/2004/regiocup-midden-2004/bronnen/20050403223953_www.regiocup.nl_80_results.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van de pagina",
+  "metadata_sources": [],
+  "verified": "10 riders; plaatsen 1 tot en met 10 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2005-04-03), oorspronkelijk http://www.regiocup.nl:80/results.asp.",
+  "Gepubliceerd als 'Regiocup Zuid 2004 - Eind stand 2004', 'Divisie B Fleet - Sailed: 24 Discards: 6': alleen plaats, zeilnummer en naam.",
+  "Zeilnummers met 'zw' zijn kennelijk nummers van de vereniging (ZuidWestZeven)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "rene-beekman",
+   "sail": "zw 1",
+   "name": "Rene Beekman",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "harry-van-der-wart",
+   "sail": "zw 181",
+   "name": "Harry van der Wart",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "jan-beekman",
+   "sail": "zw 3",
+   "name": "Jan Beekman",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "peter-van-alten",
+   "sail": "zw 8",
+   "name": "Peter van Alten",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "jean-piere-de-waard",
+   "sail": "zw 17",
+   "name": "Jean-piere de Waard",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "stijn-pontfoort",
+   "sail": "zw 9",
+   "name": "Stijn Pontfoort",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "hans-crans",
+   "sail": "zw 2",
+   "name": "Hans Crans",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 8,
+   "person": "pepijn-luke",
+   "sail": "zw 6",
+   "name": "Pepijn Luke",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 9,
+   "person": "tom-de-jong",
+   "sail": "BEL zw 000",
+   "name": "Tom de Jong",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 10,
+   "person": "misja-acke",
+   "sail": "NED 371",
+   "name": "Misja Acke",
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

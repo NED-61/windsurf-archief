@@ -11,15 +11,16 @@
  "location": null,
  "discipline": "course_race",
  "classes": [
-  "nk-2006-course-formula"
+  "nk-2006-course-formula",
+  "nk-2006-course-formula-silver"
  ],
  "metadata_sources": [],
  "notes": [
   "Uit het archief van Adri Keet (NED-34); aangeleverd door de repo-eigenaar op 8 oktober 2026.",
-  "Stand van het NK Formula 2006 over 21 races (bestand 'NKtotaal2006', door Adri Keet op 1 september 2006 uit Excel opgeslagen). De tabel heeft geen titel en geen plaatskolom.",
-  "TUSSENSTAND: het bestand is van 1 september 2006; niet bekend of er daarna nog voor het NK is gevaren.",
-  "R1 t/m R9 zijn de negen races van de Lowlandcup 2006 (Grevelingen, 25-28 mei; zie lowlandcup-2006): dezelfde uitslagen per race, op twee punten na: in R1-R4 staat hier bij 41 cellen een plaats één lager, omdat deze stand ook Erwin Manges meetelt, die niet in de gold-fleet-uitslag van de Lowlandcup staat; en Richard Konstapel heeft hier in R4 een 10e plaats, in de Lowlandcup-uitslag een 18e (verschil tussen de bronnen, niet opgelost). Nagerekend met tools/seizoen.py; de koppeling staat in data/seizoen_dagen.json. De Lowlandcup was dus de eerste wedstrijd van dit NK. Waar en wanneer R10-R18 en R19-R21 zijn gevaren staat niet in de bron."
+  "Einduitslag: gepubliceerd als 'Einduitslag NK Formula 2006' op wedstrijdsurfen.nl (NVW), met een gold fleet (49 inschrijvingen, 21 races) en een silver fleet (30 inschrijvingen, 7 races). Gevonden in het bronnenonderzoek van december 2026.",
+  "Tot december 2026 stond hier als tussenstand het bestand 'NKtotaal2006' uit het archief van Adri Keet (1 september 2006). Dat is cel voor cel dezelfde stand, op één tikfout na (Richard Konstapel R4: 10, moet 18 zijn). Het bestand staat nog in bronnen/.",
+  "R1 t/m R9 zijn de negen races van de Lowlandcup 2006 (Grevelingen, 25-28 mei; zie lowlandcup-2006). In R1-R4 staat hier soms een plaats één lager, omdat deze stand ook Erwin Manges meetelt, die niet in de gold-fleet-uitslag van de Lowlandcup staat. Waar en wanneer R10-R18 en R19-R21 zijn gevaren staat niet in de bron."
  ],
  "organizer": "Nederlandse Vereniging van Wedstrijdsurfers (NVW)",
- "name_published": "NKtotaal2006"
+ "name_published": "Einduitslag NK Formula 2006"
 }

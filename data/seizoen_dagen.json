@@ -3,6 +3,38 @@
  "uitleg": "Welke races van een seizoensklassement (format.season_standings) een losse wedstrijddag zijn die ook als eigen wedstrijd in het archief staat. Per koppeling: stop = id van de daguitslag, season = id van het seizoensklassement, races = {race van de dag: race van het seizoen}. Afgeleid uit de punten per race door tools/import_dagen.py (tools/seizoen.py) en nagerekend door tools/archive.py verify: voor elke rider die in allebei staat moet elke race hetzelfde zijn; elk verschil staat met toelichting in known_differences.",
  "links": [
   {
+   "stop": "gooimeer-funcup-2002-0615-course-overall",
+   "season": "gooimeer-funcup-2002-course-overall",
+   "races": {
+    "R1": "R10",
+    "R2": "R11",
+    "R3": "R12",
+    "R4": "R13",
+    "R5": "R14"
+   },
+   "riders": 19,
+   "cells_equal": 95,
+   "cells": 95
+  },
+  {
+   "stop": "gooimeer-funcup-2002-0622-course-overall",
+   "season": "gooimeer-funcup-2002-course-overall",
+   "races": {
+    "R1": "R15",
+    "R2": "R16",
+    "R3": "R17",
+    "R4": "R18",
+    "R5": "R19"
+   },
+   "riders": 16,
+   "cells_equal": 79,
+   "cells": 80,
+   "known_differences": [
+    "Michel Bouwman race R5/R19: 18.0 tegen 9.0"
+   ],
+   "toelichting": "Michel Bouwman heeft in de daguitslag in race 5 geen resultaat (18 punten) en in de totaalstand plaats 9; kennelijk is hij later toegevoegd."
+  },
+  {
    "stop": "lowland-funsporttour-2005-course-formula",
    "season": "nk-2005-course-formula-gold",
    "races": {
@@ -58,11 +90,10 @@
     "R9": "R9"
    },
    "riders": 36,
-   "cells_equal": 282,
+   "cells_equal": 283,
    "cells": 324,
    "known_differences": [
     "Pieter Eliens race R1/R1: 17.0 tegen 18.0",
-    "Richard Konstapel race R4/R4: 18.0 tegen 10.0",
     "Klaas Sybrand Jissink race R1/R1: 19.0 tegen 20.0",
     "Alexander Verhage race R1/R1: 16.0 tegen 17.0",
     "Alexander Verhage race R3/R3: 18.0 tegen 19.0",
@@ -104,7 +135,7 @@
     "Jan Bruggeman race R3/R3: 32.0 tegen 33.0",
     "Jan Bruggeman race R4/R4: 33.0 tegen 34.0"
    ],
-   "toelichting": "In R1-R4 staat in NK Course 2006 bij 41 cellen een plaats één lager dan in de Lowlandcup-uitslag: het NK-klassement telt in die races ook Erwin Manges mee, die niet in de gold-fleet-uitslag van de Lowlandcup staat. Bij Richard Konstapel R4 staat in de Lowlandcup-uitslag (pdf-beeld) 18, in het NK-bestand (Excel van Adri Keet) 10: verschil tussen de bronnen, niet opgelost."
+   "toelichting": "In R1-R4 staat in NK Course 2006 bij een aantal riders een plaats één lager dan in de Lowlandcup-uitslag: het NK-klassement telt in die races ook Erwin Manges mee, die niet in de gold-fleet-uitslag van de Lowlandcup staat."
   },
   {
    "stop": "lowlandcup-2007-course-formula-gold",
@@ -237,6 +268,18 @@
    "riders": 16,
    "cells_equal": 64,
    "cells": 64
+  },
+  {
+   "stop": "regiocup-midden-2008-0427-course-overall",
+   "season": "regiocup-midden-2008-course-overall",
+   "races": {
+    "R4": "R2",
+    "R5": "R3",
+    "R6": "R4"
+   },
+   "riders": 29,
+   "cells_equal": 87,
+   "cells": 87
   },
   {
    "stop": "windsurfer-lt-jaarprijs-2024-0414-course-overall",

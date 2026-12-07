@@ -13,10 +13,12 @@
   "discipline": "course_race",
   "gender": "men",
   "class": "Formula heren",
-  "class_label_published": "Formula (M) Fleet"
+  "class_label_published": "Formula (M) Fleet",
+  "equipment": "formula"
  },
  "format": {
   "type": "series_standings",
+  "season_standings": true,
   "races_sailed": 18,
   "discards": 4,
   "races_to_count": 14,

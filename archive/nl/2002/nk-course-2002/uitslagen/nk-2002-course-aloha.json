@@ -13,10 +13,12 @@
   "discipline": "course_race",
   "gender": null,
   "class": "Aloha",
-  "class_label_published": "Aloha Fleet"
+  "class_label_published": "Aloha Fleet",
+  "equipment": "aloha"
  },
  "format": {
   "type": "series_standings",
+  "season_standings": true,
   "races_sailed": 4,
   "discards": 0,
   "races_to_count": 4,

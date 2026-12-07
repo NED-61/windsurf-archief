@@ -41,7 +41,7 @@ EVENTS = {
         "discipline": "course_race", "name_published": "Eindstand ONK 2002",
         "meta_sources": [],
         "notes": ["Gepubliceerd als 'Eindstand ONK 2002' in het NVW Infoblad van maart 2003 (Nederlandse Vereniging van Wedstrijdsurfers), pagina 36-37. ONK = Open Nederlands Kampioenschap.",
-                  "Eindstand over het hele seizoen (per fleet het aantal gevaren races en weglatingen); de losse wedstrijddagen, data en locaties van 2002 staan niet in de bron.",
+                  "Eindstand over het hele seizoen (per fleet het aantal gevaren races en weglatingen); de losse wedstrijddagen, data en locaties van 2002 staan niet in de bron. Twee weekenden zijn later gevonden en staan als eigen wedstrijd in het archief: Grevelingen (29-30 juni) en Almere (12-13 oktober).",
                   "In het archief onder de reeks 'NK Course' gezet (courseracen: Formula, Aloha, Techno, Longboard), net als de NK's shortboard/raceboard van latere jaren."]},
     "gpa-2009": {"year": 2009, "name": "Grote Prijs van Aalsmeer 2009", "short_name": "GPA 2009", "series": "Grote Prijs van Aalsmeer", "date": "2009-10-04", "date_end": None,
         "location": "Westeinderplassen, Aalsmeer", "discipline": "long_distance", "organizer": "Wind Surf Club Aalsmeer (WSCA)",
@@ -304,12 +304,13 @@ def build_2002():
                  "De kolom Class (Male, Female, Espoir, Master) staat in division. Een letter achter het zeilnummer (B, D, L) is zo gepubliceerd."]
         if fleet == "Techno":
             notes.append("In de Techno-fleet staan ook riders met Class 'Female'; 'Ilse Hoogeveen' staat in de bron als 'Male'. Niet aangepast.")
-        fmt = {"type": "series_standings", "races_sailed": d["sailed"], "discards": d["discards"], "races_to_count": counting_races,
+        fmt = {"type": "series_standings", "season_standings": True, "races_sailed": d["sailed"], "discards": d["discards"], "races_to_count": counting_races,
                "points_published": "alleen eindpunten (Pts) per rider", "stops": [], "scoring_observed": "lage punten; netto na weglatingen"}
         if at_max: fmt["no_result_net"] = maxnet
         out.append({"schema_version": 1, "id": f"nk-2002-course-{cslug}",
                     "event": {"name": EVENTS[slug]["name"], "scope": "nl", "series": "NK Course", "year": 2002, "stop_number": None, "stops_known": None,
-                              "date": None, "location": None, "discipline": "course_race", "gender": gender, "class": label, "class_label_published": f"{fleet} Fleet"},
+                              "date": None, "location": None, "discipline": "course_race", "gender": gender, "class": label, "class_label_published": f"{fleet} Fleet",
+                              "equipment": cslug.split("-")[0]},
                     "format": fmt,
                     "source": {"name": "NVW Infoblad maart 2003: Eindstand ONK 2002", "url": None, "file": rel(srcs[d["rows"][0]["page"]]),
                                "files": [rel(srcs[n]) for n in sorted({r["page"] for r in d["rows"]})], "type": "pdf", "retrieved": RETRIEVED,
@@ -1108,7 +1109,7 @@ def link_people(results, dry):
     for pid in created:
         p = by_id[pid]
         pub = [a["name"] for a in p["appearances"]]
-        best = min(dict.fromkeys(pub), key=lambda n: (bool(re.search(r"(^|\s)([vV]|[vV][dD]|[vV]\.[dD]\.|[vV]\.)(\s|$|(?=[A-Z]))", n)), n.isupper() or n.islower(), -pub.count(n), pub.index(n)))
+        best = min(dict.fromkeys(pub), key=lambda n: (is_partial(n), bool(re.search(r"(^|\s)([vV]|[vV][dD]|[vV]\.[dD]\.|[vV]\.)(\s|$|(?=[A-Z]))", n)), n.isupper() or n.islower(), -pub.count(n), pub.index(n)))
         p["name"] = display_name(best)
         p["aliases"] = [n for n in dict.fromkeys(pub) if n != p["name"]]
     for name, rid, cand, q in proposals:

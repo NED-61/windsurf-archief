@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-noord-2009-dames",
+ "event": {
+  "name": "Regiocup Noord 2009 (eindklassement)",
+  "scope": "nl",
+  "series": "Regiocup Noord",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2009-08-30",
+  "location": "Rohel, Tjeukemeer",
+  "discipline": null,
+  "gender": "women",
+  "class": "Dames",
+  "class_label_published": "dame",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14"
+  ],
+  "discards": 3,
+  "races_to_count": 11,
+  "discards_marked": false,
+  "no_result_points": [
+   [
+    11.0,
+    20.0
+   ],
+   [
+    11.0,
+    20.0
+   ],
+   [
+    11.0,
+    20.0
+   ],
+   [
+    11.0,
+    20.0
+   ],
+   [
+    11.0,
+    20.0
+   ],
+   [
+    11.0,
+    20.0
+   ],
+   [
+    11.0,
+    20.0
+   ],
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0,
+   20.0
+  ],
+  "scoring_system": "lage punten, punten = plaats"
+ },
+ "source": {
+  "name": "20100601230759_www.regiocup.nl_80_uploads_results_html_7BE00192E7-FFCC-4678-B579-F3BB5BAFCFEA_7D.pdf",
+  "url": "https://web.archive.org/web/20100601230759/http://www.regiocup.nl:80/uploads/results/html/%7BE00192E7-FFCC-4678-B579-F3BB5BAFCFEA%7D.pdf",
+  "file": "archive/nl/2009/regiocup-noord-2009/bronnen/20100601230759_www.regiocup.nl_80_uploads_results_html_7BE00192E7-FFCC-4678-B579-F3BB5BAFCFEA_7D.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: tekstregels van de pdf",
+  "metadata_sources": [
+   {
+    "name": "regiocup.nl: pagina Results (bewaard op 12 mei 2010)",
+    "url": "https://web.archive.org/web/20100512185251/http://www.regiocup.nl:80/results.asp",
+    "used_for": "titel, plaats en datum bij het uitslagbestand"
+   }
+  ],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; netto oplopend; totaal en netto herrekend (drie slechtste races weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2010-06-01), oorspronkelijk http://www.regiocup.nl:80/uploads/results/html/%7BE00192E7-FFCC-4678-B579-F3BB5BAFCFEA%7D.pdf.",
+  "Gepubliceerd als 'Regio Cup Tjeukemeer, Totaal klassement', fleet 'dame' (plaats, fleet, zeilnummer, naam, totaal, aftrek, punten, race 1-14). In net staat de kolom 'totaal', in total de kolom 'punten' (voor de aftrek). Race 1 en 2 waren formula, race 3 tot en met 14 slalom.",
+  "De bron geeft geen statuscodes. 11 = geen resultaat op de eerste dag, 20 = niet aanwezig of geen resultaat op de tweede dag (afgeleid).",
+  "De silver fleet, de dames en de jeugd startten samen; de punten zijn de plaats in dat gezamenlijke veld, de rangschikking is per groep."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ilse-boonstra",
+   "sail": "NED 303",
+   "name": "Ilse Boonstra",
+   "division": null,
+   "gender": "female",
+   "points": [
+    11.0,
+    9.0,
+    9.0,
+    8.0,
+    7.0,
+    9.0,
+    6.0,
+    13.0,
+    9.0,
+    13.0,
+    9.0,
+    7.0,
+    9.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": 125.0,
+   "net": 88.0
+  },
+  {
+   "rank": 2,
+   "person": "merel-van-zelst",
+   "sail": "NED 822",
+   "name": "Merel van Zelst",
+   "division": null,
+   "gender": "female",
+   "points": [
+    11.0,
+    11.0,
+    10.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0
+   ],
+   "race_remarks": {},
+   "total": 216.0,
+   "net": 156.0
+  },
+  {
+   "rank": 3,
+   "person": "jolanda-kinderman",
+   "sail": "NED 8",
+   "name": "Jolanda Kinderman",
+   "division": null,
+   "gender": "female",
+   "points": [
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    11.0,
+    11.0,
+    10.0,
+    11.0,
+    12.0,
+    12.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "total": 218.0,
+   "net": 158.0
+  }
+ ],
+ "detail": {}
+}

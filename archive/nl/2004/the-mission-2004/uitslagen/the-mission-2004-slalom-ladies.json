@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "id": "the-mission-2004-slalom-ladies",
+ "event": {
+  "name": "The Mission 2004",
+  "scope": "nl",
+  "series": "The Mission",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-08-21",
+  "location": "Brouwersdam",
+  "discipline": "slalom",
+  "gender": "women",
+  "class": "Ladies",
+  "class_label_published": "Ladies",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [],
+  "discards": null,
+  "races_to_count": null,
+  "scoring_system": "niet gepubliceerd",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "url": "https://web.archive.org/web/20040910132905/http://windsurfers.nl:80/Mission%20uitslag.htm",
+  "file": "archive/nl/2004/the-mission-2004/bronnen/20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per groep",
+  "metadata_sources": [
+   {
+    "name": "wedstrijdsurfen.nl: kalender 2004 (bewaard op 30 april 2004)",
+    "used_for": "datum en plaats (planning)"
+   }
+  ],
+  "verified": "9 riders; plaatsen 1 tot en met 9 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-09-10), oorspronkelijk http://windsurfers.nl:80/Mission%20uitslag.htm.",
+  "Uitslag op windsurfers.nl, groep 'Ladies': alleen plaats, startnummer en naam. Geen heats of punten gepubliceerd.",
+  "De groepen zijn leeftijdsgroepen (Boys, Guys, Men en Girls, Chicks, Ladies); de grenzen staan niet in de bron."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "saskia-van-smoorenburg",
+   "sail": null,
+   "bib": "64",
+   "name": "Saskia v Smoorenburg",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "renske-molenwijk",
+   "sail": null,
+   "bib": "75",
+   "name": "Renske Molenwijk",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "marlies-schepers",
+   "sail": null,
+   "bib": "27",
+   "name": "Marlies Schepers",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "anne-leferink",
+   "sail": null,
+   "bib": "99",
+   "name": "Anne Leferink",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "patricia-de-wit",
+   "sail": null,
+   "bib": "58",
+   "name": "Patricia de Wit",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "marion-reijerkerk",
+   "sail": null,
+   "bib": "121",
+   "name": "Marion Reijerkerk",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "sabine-assmuth",
+   "sail": null,
+   "bib": "84",
+   "name": "Sabine Assmuth",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 8,
+   "person": "ingrid-hempenius",
+   "sail": null,
+   "bib": "44",
+   "name": "Ingrid Hempenius",
+   "gender": "female",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 9,
+   "person": "corinne-bijlsma",
+   "sail": null,
+   "bib": "70",
+   "name": "Corinne Bijlsma",
+   "gender": "female",
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

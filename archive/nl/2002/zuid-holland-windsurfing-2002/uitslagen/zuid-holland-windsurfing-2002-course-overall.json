@@ -1,0 +1,1072 @@
+{
+ "schema_version": 1,
+ "id": "zuid-holland-windsurfing-2002-course-overall",
+ "event": {
+  "name": "Kampioenschap Zuid-Holland Windsurfing 2002",
+  "scope": "nl",
+  "series": "Kampioenschap Zuid-Holland Windsurfing",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Einduitslag Jaarklassement na 7 wedstrijden (8 sept 2002)",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "WSD Plané",
+   "WSV L'dam",
+   "Zegerplas 1",
+   "Reeuwijk",
+   "SC Ter Aar",
+   "Drechtstreek",
+   "Zegerplas 2"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "discards_marked": false,
+  "code_points": 43.0,
+  "code_points_published": true,
+  "scoring_system": "per wedstrijddag één score: punten = plaats in de daguitslag, winnaar 0,7, DNC = 43 (42 riders + 1)"
+ },
+ "source": {
+  "name": "20021016043104_knwv.nl_80_surfen_windsurfen_wedstrijdsurfen_uitslagen_uitgebreid.asp.html",
+  "url": "https://web.archive.org/web/20021016043104/http://knwv.nl:80/surfen/windsurfen/wedstrijdsurfen/uitslagen_uitgebreid.asp",
+  "file": "archive/nl/2002/zuid-holland-windsurfing-2002/bronnen/20021016043104_knwv.nl_80_surfen_windsurfen_wedstrijdsurfen_uitslagen_uitgebreid.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "42 riders; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend (DNC = 43, twee slechtste dagen weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2002-10-16), oorspronkelijk http://knwv.nl:80/surfen/windsurfen/wedstrijdsurfen/uitslagen_uitgebreid.asp.",
+  "Gepubliceerd als 'Kampioenschap Z-H Windsurfing 2002 - Einduitslag Jaarklassement na 7 wedstrijden (8 sept 2002)'. Per wedstrijddag staan de plaats en de punten; de kolommen zijn de organiserende verenigingen. Zegerplas staat er twee keer (hier 1 en 2).",
+  "De kolom Groep (senior, Master, dame, jeugd, junior/Aloha, club) staat in division. 'v/d' in een naam staat in name als 'v.d.'.",
+  "Bij WSV L'dam staat bij tien riders plaats 13; kennelijk kwamen er twaalf aan. De bron geeft geen code, dus overgenomen als plaats 13."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "johan-vd-lippe",
+   "sail": "H-828",
+   "name": "Johan v.d. Lippe",
+   "name_published": "Johan v/d Lippe",
+   "division": "Senior",
+   "points": [
+    null,
+    3.0,
+    0.7,
+    null,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Reeuwijk": "DNC"
+   },
+   "total": 91.8,
+   "net": 5.8
+  },
+  {
+   "rank": 2,
+   "person": "frank-wendel",
+   "sail": "H-905",
+   "name": "Frank Wendel",
+   "division": "Senior",
+   "points": [
+    3.0,
+    8.0,
+    2.0,
+    3.0,
+    null,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {
+    "SC Ter Aar": "DNC"
+   },
+   "total": 63.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "maikel-houtkamp",
+   "sail": "H-895",
+   "name": "Maikel Houtkamp",
+   "division": "Jeugd",
+   "points": [
+    5.0,
+    13.0,
+    4.0,
+    0.7,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": 32.7,
+   "net": 14.7
+  },
+  {
+   "rank": 4,
+   "person": "daniel-mooijman",
+   "sail": "H-235",
+   "name": "Daniel Mooijman",
+   "division": "Jeugd",
+   "points": [
+    11.0,
+    13.0,
+    6.0,
+    4.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": 43.0,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "sebastiaan-grasstek",
+   "sail": "H-179",
+   "name": "Sebastiaan van Grastek",
+   "division": "Junior/Aloha",
+   "points": [
+    9.0,
+    6.0,
+    7.0,
+    6.0,
+    6.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": 47.0,
+   "net": 31.0
+  },
+  {
+   "rank": 6,
+   "person": "robert-jan-van-velzen",
+   "sail": "H-240",
+   "name": "Robert-Jan van Velzen",
+   "division": "Senior",
+   "points": [
+    8.0,
+    2.0,
+    null,
+    2.0,
+    null,
+    10.0,
+    11.0
+   ],
+   "race_remarks": {
+    "Zegerplas 1": "DNC",
+    "SC Ter Aar": "DNC"
+   },
+   "total": 119.0,
+   "net": 33.0
+  },
+  {
+   "rank": 7,
+   "person": "saskia-van-smoorenburg",
+   "sail": "H-733",
+   "name": "Saskia van Smoorenburg",
+   "division": "Dame",
+   "gender": "female",
+   "points": [
+    6.0,
+    13.0,
+    null,
+    5.0,
+    10.0,
+    5.0,
+    8.0
+   ],
+   "race_remarks": {
+    "Zegerplas 1": "DNC"
+   },
+   "total": 90.0,
+   "net": 34.0
+  },
+  {
+   "rank": 8,
+   "person": "nick-van-der-hoorn",
+   "sail": "H-147",
+   "name": "Nick vd Hoorn",
+   "division": "Junior/Aloha",
+   "points": [
+    null,
+    7.0,
+    10.0,
+    7.0,
+    9.0,
+    8.0,
+    6.0
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC"
+   },
+   "total": 90.0,
+   "net": 37.0
+  },
+  {
+   "rank": 9,
+   "person": "sebastiaan-kentrop",
+   "sail": "H-429",
+   "name": "Sebastiaan Kentrop",
+   "division": "Junior/Aloha",
+   "points": [
+    14.0,
+    11.0,
+    9.0,
+    8.0,
+    7.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "total": 67.0,
+   "net": 42.0
+  },
+  {
+   "rank": 10,
+   "person": "richard-kentrop",
+   "sail": "H-428",
+   "name": "Richard Kentrop",
+   "division": "Jeugd",
+   "points": [
+    15.0,
+    13.0,
+    12.0,
+    13.0,
+    5.0,
+    7.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": 75.0,
+   "net": 47.0
+  },
+  {
+   "rank": 11,
+   "person": "rene-jansen",
+   "sail": "H-231",
+   "name": "Rene Jansen",
+   "division": "Jeugd",
+   "points": [
+    18.0,
+    13.0,
+    13.0,
+    12.0,
+    12.0,
+    12.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "total": 94.0,
+   "net": 62.0
+  },
+  {
+   "rank": 12,
+   "person": "jelle-vermeulen",
+   "sail": "H-253",
+   "name": "Jelle Vermeulen",
+   "division": "Jeugd",
+   "points": [
+    2.0,
+    5.0,
+    3.0,
+    null,
+    11.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 150.0,
+   "net": 64.0
+  },
+  {
+   "rank": 13,
+   "person": "michael-vd-plas",
+   "sail": "H-259",
+   "name": "Michael v.d. Plas",
+   "division": "Jeugd",
+   "points": [
+    17.0,
+    13.0,
+    19.0,
+    9.0,
+    8.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 152.0,
+   "net": 66.0
+  },
+  {
+   "rank": 14,
+   "person": "mark-studer",
+   "sail": "H-246",
+   "name": "Mark Studer",
+   "division": "Junior/Aloha",
+   "points": [
+    19.0,
+    null,
+    11.0,
+    null,
+    13.0,
+    11.0,
+    13.0
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC"
+   },
+   "total": 153.0,
+   "net": 67.0
+  },
+  {
+   "rank": 15,
+   "person": "randy-zandbergen",
+   "sail": "H-347",
+   "name": "Randy Zandbergen",
+   "division": "Master",
+   "points": [
+    null,
+    13.0,
+    8.0,
+    10.0,
+    null,
+    null,
+    12.0
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC"
+   },
+   "total": 172.0,
+   "net": 86.0
+  },
+  {
+   "rank": 16,
+   "person": "marc-lamey",
+   "sail": "H-366",
+   "name": "Marc Lamey",
+   "division": "Senior",
+   "points": [
+    0.7,
+    4.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 219.7,
+   "net": 133.7
+  },
+  {
+   "rank": 17,
+   "person": "priscilla-houtkamp",
+   "sail": "H-204",
+   "name": "Priscilla Houtkamp",
+   "division": "Dame",
+   "gender": "female",
+   "points": [
+    7.0,
+    null,
+    5.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 227.0,
+   "net": 141.0
+  },
+  {
+   "rank": 18,
+   "person": "aad-fransen",
+   "sail": "H-3774",
+   "name": "Aad Fransen",
+   "division": "Master",
+   "points": [
+    16.0,
+    null,
+    null,
+    11.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 242.0,
+   "net": 156.0
+  },
+  {
+   "rank": 19,
+   "person": "hein-van-smoorenburg",
+   "sail": "H-409",
+   "name": "Hein van Smoorenburg",
+   "division": "Junior/Aloha",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    13.0,
+    15.0
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC"
+   },
+   "total": 243.0,
+   "net": 157.0
+  },
+  {
+   "rank": 20,
+   "person": "marco-kraaijenzank",
+   "sail": "H-105",
+   "name": "Marco Kraaijenzank",
+   "division": "Jeugd",
+   "points": [
+    null,
+    0.7,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 258.7,
+   "net": 172.7
+  },
+  {
+   "rank": 21,
+   "person": "renske-molenwijk",
+   "sail": "H-874",
+   "name": "Renske Molenwijk",
+   "division": "Dame",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    4.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 262.0,
+   "net": 176.0
+  },
+  {
+   "rank": 22,
+   "person": "anton-de-jong",
+   "sail": "H-700",
+   "name": "Anton de Jong",
+   "division": "Senior",
+   "points": [
+    4.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 262.0,
+   "net": 176.0
+  },
+  {
+   "rank": 23,
+   "person": "frank-vermeer",
+   "sail": "H-438",
+   "name": "Frank Vermeer",
+   "division": "Master",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    5.0
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC"
+   },
+   "total": 263.0,
+   "net": 177.0
+  },
+  {
+   "rank": 24,
+   "person": "erwin-marges",
+   "sail": "L-3",
+   "name": "Erwin Marges",
+   "division": "Jeugd",
+   "points": [
+    null,
+    9.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 267.0,
+   "net": 181.0
+  },
+  {
+   "rank": 25,
+   "person": "ilse-hoogeveen",
+   "sail": "H-163",
+   "name": "Ilse Hoogeveen",
+   "division": "Junior/Aloha",
+   "points": [
+    null,
+    10.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 268.0,
+   "net": 182.0
+  },
+  {
+   "rank": 26,
+   "person": "patrick-rijkelijkhuizen",
+   "sail": "H-447",
+   "name": "Patrick Rijkelijkhuizen",
+   "division": "Senior",
+   "points": [
+    10.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 268.0,
+   "net": 182.0
+  },
+  {
+   "rank": 27,
+   "person": "dick-vd-zwan",
+   "sail": "L-2",
+   "name": "Dick vd Zwan",
+   "division": "Jeugd",
+   "points": [
+    null,
+    12.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 270.0,
+   "net": 184.0
+  },
+  {
+   "rank": 28,
+   "person": "lambert-v-duuren",
+   "sail": "H-44",
+   "name": "Lambert v Duuren",
+   "division": "Senior",
+   "points": [
+    12.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 270.0,
+   "net": 184.0
+  },
+  {
+   "rank": 29,
+   "person": "arjan-van-der-hout",
+   "sail": "L-1",
+   "name": "Arjan vd Hout",
+   "division": "Senior",
+   "points": [
+    null,
+    13.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 271.0,
+   "net": 185.0
+  },
+  {
+   "rank": 29,
+   "person": "michiel-bart",
+   "sail": "L-4",
+   "name": "Michiel Bart",
+   "division": "Senior",
+   "points": [
+    null,
+    13.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 271.0,
+   "net": 185.0
+  },
+  {
+   "rank": 29,
+   "person": "ruud-van-velzen",
+   "sail": "H-146",
+   "name": "Ruud van Velzen",
+   "division": "Master",
+   "points": [
+    null,
+    13.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 271.0,
+   "net": 185.0
+  },
+  {
+   "rank": 32,
+   "person": "jack-touw",
+   "sail": "H-867",
+   "name": "Jack Touw",
+   "division": "Master",
+   "points": [
+    13.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 271.0,
+   "net": 185.0
+  },
+  {
+   "rank": 33,
+   "person": "carlijn-vermeulen",
+   "sail": "H-1",
+   "name": "Carlijn Vermeulen",
+   "division": "Junior/Aloha",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    14.0,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 272.0,
+   "net": 186.0
+  },
+  {
+   "rank": 34,
+   "person": "sanne-wouters",
+   "sail": "H-139",
+   "name": "Sanne Wouters",
+   "division": "Dame",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    14.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 272.0,
+   "net": 186.0
+  },
+  {
+   "rank": 35,
+   "person": "kevin-ruiter",
+   "sail": "Z-1",
+   "name": "Kevin Ruiter",
+   "division": "Club",
+   "points": [
+    null,
+    null,
+    14.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 272.0,
+   "net": 186.0
+  },
+  {
+   "rank": 36,
+   "person": "fred-hoogervorst",
+   "sail": "H-2",
+   "name": "Fred Hoogervorst",
+   "division": "Junior/Aloha",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    15.0,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 273.0,
+   "net": 187.0
+  },
+  {
+   "rank": 37,
+   "person": "peter-van-smoorenburg",
+   "sail": "H-1733",
+   "name": "Peter van Smoorenburg",
+   "division": "Master",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    15.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 273.0,
+   "net": 187.0
+  },
+  {
+   "rank": 38,
+   "person": "mathijs-vlaar",
+   "sail": "Z-4",
+   "name": "Mathijs Vlaar",
+   "division": "Club",
+   "points": [
+    null,
+    null,
+    15.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 273.0,
+   "net": 187.0
+  },
+  {
+   "rank": 39,
+   "person": "mark-kientz",
+   "sail": "Z-2",
+   "name": "Mark Kientz",
+   "division": "Club",
+   "points": [
+    null,
+    null,
+    16.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 274.0,
+   "net": 188.0
+  },
+  {
+   "rank": 40,
+   "person": "bob-verweij",
+   "sail": "Z-5",
+   "name": "Bob Verweij",
+   "division": "Club",
+   "points": [
+    null,
+    null,
+    17.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 275.0,
+   "net": 189.0
+  },
+  {
+   "rank": 41,
+   "person": "henk-van-wijk",
+   "sail": "Z-3",
+   "name": "Henk van Wijk",
+   "division": "Club",
+   "points": [
+    null,
+    null,
+    18.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSD Plané": "DNC",
+    "WSV L'dam": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 276.0,
+   "net": 190.0
+  },
+  {
+   "rank": 42,
+   "person": "daan-sybrandi",
+   "sail": "H-129",
+   "name": "Daan Sybrandi",
+   "division": "Junior/Aloha",
+   "points": [
+    20.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "WSV L'dam": "DNC",
+    "Zegerplas 1": "DNC",
+    "Reeuwijk": "DNC",
+    "SC Ter Aar": "DNC",
+    "Drechtstreek": "DNC",
+    "Zegerplas 2": "DNC"
+   },
+   "total": 278.0,
+   "net": 192.0
+  }
+ ],
+ "detail": {}
+}

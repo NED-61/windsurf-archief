@@ -1,0 +1,627 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2006-0409-course-overall",
+ "event": {
+  "name": "Holland Windsurfing Serie 2006, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2006,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2006-04-09",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Holland Windsurfing 2006 - Tussenuitslag Dagklassement na 7 manches (9 april)",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "discards_marked": false,
+  "scoring_system": "lage punten, punten = plaats, winnaar 0,7",
+  "code_points": 26.0,
+  "code_points_published": false,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen"
+ },
+ "source": {
+  "name": "20070710140426_hollandwindsurfing.nl_uploads_results_html_00F443A3-47C2-4743-89D8-CD0C3A7C45B0_.pdf",
+  "url": "https://web.archive.org/web/20070710140426/http://www.hollandwindsurfing.nl/uploads/results/html/{00F443A3-47C2-4743-89D8-CD0C3A7C45B0}.pdf",
+  "file": "archive/nl/2006/holland-windsurfing-serie-2006-0409/bronnen/20070710140426_hollandwindsurfing.nl_uploads_results_html_00F443A3-47C2-4743-89D8-CD0C3A7C45B0_.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-05",
+  "method": "pdfplumber: tekstregels van de pdf; naam, vereniging en categorie gesplitst op de bekende verenigingen",
+  "metadata_sources": [],
+  "verified": "25 riders; plaatsen 1 tot en met 25 zonder gaten; netto oplopend; totaal en netto herrekend (winnaar 0,7; code = 26 punten; 2 slechtste weggelaten): gelijk bij alle riders; plaats vergeleken met de kolom 'WS D P 11-4-06' van de eindstand 2006: 24 gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2007-07-10), oorspronkelijk http://www.hollandwindsurfing.nl/uploads/results/html/{00F443A3-47C2-4743-89D8-CD0C3A7C45B0}.pdf.",
+  "Gepubliceerd als 'Holland Windsurfing 2006 - Tussenuitslag Dagklassement na 7 manches (9 april)'. Eén lijst over alle klassen; de kolom Groep (7,8 m2, 9,5 m2, junior BIC, junior Aloha, Master, club, Rookie) staat in category.",
+  "Van de kolom met de leeftijdscategorie is alleen dame, junior of master overgenomen (in division), geen leeftijdsgrenzen. De namen van de verenigingen zijn voluit geschreven.",
+  "Bij een code staat in points null en de code in race_remarks. De bron markeert niet welke races zijn weggelaten.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "nick-van-der-hoorn",
+   "sail": "H-147",
+   "name": "Nick vd Hoorn",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    0.7,
+    3.0,
+    0.7,
+    0.7,
+    0.7,
+    0.7,
+    0.7
+   ],
+   "race_remarks": {},
+   "total": 7.2,
+   "net": 3.5
+  },
+  {
+   "rank": 2,
+   "person": "remco-van-hoek",
+   "sail": "H-4",
+   "name": "Remco van Hoek",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    4.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": 19.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "saskia-van-smoorenburg",
+   "sail": "H-733",
+   "name": "Saskia van Smoorenburg",
+   "category": "7,8 m2",
+   "division": "Dame",
+   "gender": "female",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    0.7,
+    2.0,
+    5.0,
+    2.0,
+    9.0,
+    null
+   ],
+   "race_remarks": {
+    "R7": "DNF"
+   },
+   "total": 47.7,
+   "net": 12.7
+  },
+  {
+   "rank": 4,
+   "person": "sebastiaan-kentrop",
+   "sail": "H-429",
+   "name": "Sebastiaan Kentrop",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    2.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": 22.0,
+   "net": 14.0
+  },
+  {
+   "rank": 5,
+   "person": "elco-vlaar",
+   "sail": "H-108",
+   "name": "Elco Vlaar",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WSV Zegerplas",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 22.0
+  },
+  {
+   "rank": 6,
+   "person": "stefan-roest",
+   "sail": "H-514",
+   "name": "Stefan Roest",
+   "category": "9,5 m2",
+   "division": null,
+   "points": [
+    11.0,
+    10.0,
+    8.0,
+    13.0,
+    7.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": 59.0,
+   "net": 35.0
+  },
+  {
+   "rank": 7,
+   "person": "daan-sybrandy",
+   "sail": "H-510",
+   "name": "Daan Sybrandy",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    14.0,
+    7.0,
+    10.0,
+    11.0,
+    6.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": 62.0,
+   "net": 37.0
+  },
+  {
+   "rank": 8,
+   "person": "henk-van-wijk",
+   "sail": "H-109",
+   "name": "Henk v Wijk",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WSV Zegerplas",
+   "points": [
+    9.0,
+    9.0,
+    7.0,
+    6.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "total": 55.0,
+   "net": 37.0
+  },
+  {
+   "rank": 9,
+   "person": "robert-jan-van-velzen",
+   "sail": "H-240",
+   "name": "Robbert-Jan van Velzen",
+   "category": "9,5 m2",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    10.0,
+    13.0,
+    6.0,
+    10.0,
+    11.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": 62.0,
+   "net": 38.0
+  },
+  {
+   "rank": 10,
+   "person": "jaap-nispeling",
+   "sail": "H-4416",
+   "name": "Jaap Nispeling",
+   "category": "Master",
+   "division": null,
+   "club": "WS Drechtstreek",
+   "points": [
+    8.0,
+    6.0,
+    9.0,
+    8.0,
+    10.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "total": 93.0,
+   "net": 41.0
+  },
+  {
+   "rank": 11,
+   "person": "marco-van-der-leer",
+   "sail": "D-4",
+   "name": "Marco vd Leer",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Drechtstreek",
+   "points": [
+    12.0,
+    8.0,
+    11.0,
+    9.0,
+    9.0,
+    11.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": 70.0,
+   "net": 47.0
+  },
+  {
+   "rank": 12,
+   "person": "vincent-langendam",
+   "sail": "D-5",
+   "name": "Vincent Langendam",
+   "category": "junior Aloha",
+   "division": "Junior",
+   "club": "WS Drechtstreek",
+   "points": [
+    13.0,
+    11.0,
+    14.0,
+    12.0,
+    12.0,
+    10.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "total": 81.0,
+   "net": 54.0
+  },
+  {
+   "rank": 13,
+   "person": "carlijn-vermeulen",
+   "sail": "H-293",
+   "name": "Carlijn Vermeulen",
+   "category": "junior BIC",
+   "division": "Dame, Junior",
+   "gender": "female",
+   "club": "SC Ter Aar",
+   "points": [
+    18.0,
+    12.0,
+    13.0,
+    14.0,
+    13.0,
+    15.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "total": 96.0,
+   "net": 63.0
+  },
+  {
+   "rank": 14,
+   "person": "joep-clasquin",
+   "sail": "H-509",
+   "name": "Joep Clasquin",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    15.0,
+    14.0,
+    12.0,
+    15.0,
+    14.0,
+    14.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "total": 97.0,
+   "net": 67.0
+  },
+  {
+   "rank": 15,
+   "person": "marieke-schalken",
+   "sail": "H-285",
+   "name": "Marieke Schalken",
+   "category": "7,8 m2",
+   "division": "Dame",
+   "gender": "female",
+   "club": "WS Delft Plané",
+   "points": [
+    16.0,
+    16.0,
+    15.0,
+    17.0,
+    18.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "total": 106.0,
+   "net": 71.0
+  },
+  {
+   "rank": 16,
+   "person": "evelien-rietdijk",
+   "sail": "T-3",
+   "name": "Evelien Rietdijk",
+   "category": "junior BIC",
+   "division": "Dame, Junior",
+   "gender": "female",
+   "club": "SC Ter Aar",
+   "points": [
+    17.0,
+    17.0,
+    17.0,
+    16.0,
+    17.0,
+    13.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "total": 111.0,
+   "net": 77.0
+  },
+  {
+   "rank": 17,
+   "person": "jurgen-hoitzing",
+   "sail": "H-747",
+   "name": "Jurgen Hoitzing",
+   "category": "junior BIC",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    20.0,
+    15.0,
+    16.0,
+    18.0,
+    16.0,
+    17.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 118.0,
+   "net": 80.0
+  },
+  {
+   "rank": 18,
+   "person": "armand-de-vries",
+   "sail": "H-512",
+   "name": "Armand de Vries",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    6.0,
+    19.0,
+    19.0,
+    23.0,
+    20.0,
+    20.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "total": 124.0,
+   "net": 81.0
+  },
+  {
+   "rank": 19,
+   "person": "marc-v-santen",
+   "sail": "H-211",
+   "name": "Mark van Santen",
+   "category": "junior BIC",
+   "division": "Junior",
+   "club": "WV Leidschendam",
+   "points": [
+    21.0,
+    18.0,
+    18.0,
+    20.0,
+    22.0,
+    19.0,
+    null
+   ],
+   "race_remarks": {
+    "R7": "DNF"
+   },
+   "total": 144.0,
+   "net": 96.0
+  },
+  {
+   "rank": 20,
+   "person": "laura-van-der-blij",
+   "sail": "H-118",
+   "name": "Laura vd Blij",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    7.0,
+    null,
+    null,
+    21.0,
+    21.0,
+    22.0,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R7": "DNF"
+   },
+   "total": 149.0,
+   "net": 97.0
+  },
+  {
+   "rank": 21,
+   "person": "alex-thewissen",
+   "sail": "H-515",
+   "name": "Alex Thewissen",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    15.0,
+    16.0,
+    15.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "total": 150.0,
+   "net": 98.0
+  },
+  {
+   "rank": 22,
+   "person": "iris-rimmelzwaan",
+   "sail": "H-120",
+   "name": "Iris Rimmelzwaan",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    null,
+    null,
+    null,
+    19.0,
+    19.0,
+    18.0,
+    18.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF"
+   },
+   "total": 152.0,
+   "net": 100.0
+  },
+  {
+   "rank": 23,
+   "person": "mariette-roest",
+   "sail": "H-305",
+   "name": "Mariette Roest",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Delft Plané",
+   "points": [
+    19.0,
+    null,
+    null,
+    7.0,
+    23.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "total": 153.0,
+   "net": 101.0
+  },
+  {
+   "rank": 24,
+   "person": "jeroen-van-elten",
+   "sail": "H-666",
+   "name": "Jeroen van Elten",
+   "category": "junior BIC",
+   "division": "Junior",
+   "club": "WS Delft Plané",
+   "points": [
+    null,
+    null,
+    null,
+    22.0,
+    null,
+    21.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R5": "DNF",
+    "R7": "DNF"
+   },
+   "total": 173.0,
+   "net": 121.0
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "H-279",
+   "name": "Maurice van Grasstek",
+   "category": "junior Aloha",
+   "division": "Junior",
+   "club": "SC Ter Aar",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "total": 182.0,
+   "net": 130.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "id": "nk-2003-0607-course-longboard",
+ "event": {
+  "name": "NK Course 2003, Almere (juni)",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2003,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2003-06-07",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Longboard",
+  "class_label_published": "Longboard Fleet",
+  "equipment": "longboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'Longboard Fleet - Sailed: 1 Discards: 0 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 3.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20030828082436_www.funsporttour.nl_80_uitslag7juni.asp.html",
+  "url": "https://web.archive.org/web/20030828082436/http://www.funsporttour.nl:80/uitslag7juni.asp",
+  "file": "archive/nl/2003/nk-course-2003-0607/bronnen/20030828082436_www.funsporttour.nl_80_uitslag7juni.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "2 riders; plaatsen 1 tot en met 2 zonder gaten; netto oplopend; netto herrekend (DNC = 3, een andere code = aantal riders van de vloot zonder DNC in die race + 1): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-08-28), oorspronkelijk http://www.funsporttour.nl:80/uitslag7juni.asp.",
+  "Gepubliceerd als 'Uitslag ONK 7 juni 2003', 'Longboard Fleet - Sailed: 1 Discards: 0 Ratings: None' (Sailwave).",
+  "De kolom Class (Male/Men, Female/Women, Espoir, Master, Youth, Junior) staat in division. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts).",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "priscilla-houtkamp",
+   "sail": "204",
+   "name": "Priscilla Houtkamp",
+   "nationality": "NED",
+   "division": "Women",
+   "gender": "female",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": null,
+   "sail": "25",
+   "name": "Jelle Vermeulen",
+   "nationality": "NED",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF"
+   },
+   "total": null,
+   "net": 3.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

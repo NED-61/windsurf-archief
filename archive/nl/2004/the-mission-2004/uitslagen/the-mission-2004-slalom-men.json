@@ -1,0 +1,332 @@
+{
+ "schema_version": 1,
+ "id": "the-mission-2004-slalom-men",
+ "event": {
+  "name": "The Mission 2004",
+  "scope": "nl",
+  "series": "The Mission",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-08-21",
+  "location": "Brouwersdam",
+  "discipline": "slalom",
+  "gender": "men",
+  "class": "Men",
+  "class_label_published": "Men",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [],
+  "discards": null,
+  "races_to_count": null,
+  "scoring_system": "niet gepubliceerd",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "url": "https://web.archive.org/web/20040910132905/http://windsurfers.nl:80/Mission%20uitslag.htm",
+  "file": "archive/nl/2004/the-mission-2004/bronnen/20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per groep",
+  "metadata_sources": [
+   {
+    "name": "wedstrijdsurfen.nl: kalender 2004 (bewaard op 30 april 2004)",
+    "used_for": "datum en plaats (planning)"
+   }
+  ],
+  "verified": "28 riders; plaatsen 1 tot en met 28 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-09-10), oorspronkelijk http://windsurfers.nl:80/Mission%20uitslag.htm.",
+  "Uitslag op windsurfers.nl, groep 'Men': alleen plaats, startnummer en naam. Geen heats of punten gepubliceerd.",
+  "De groepen zijn leeftijdsgroepen (Boys, Guys, Men en Girls, Chicks, Ladies); de grenzen staan niet in de bron."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "cedric-willems",
+   "sail": null,
+   "bib": "19",
+   "name": "Cedric Willems",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "adriaan-van-rijsselberge",
+   "sail": null,
+   "bib": "2",
+   "name": "Adriaan van Rijsselberghe",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "jan-willem-baan",
+   "sail": null,
+   "bib": "4",
+   "name": "Jan Willem Baan",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "johan-vd-lippe",
+   "sail": null,
+   "bib": "125",
+   "name": "Johan vd Lippe",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "patrick-mol",
+   "sail": null,
+   "bib": "37",
+   "name": "Patrick Mol",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "robby-hermans",
+   "sail": null,
+   "bib": "65",
+   "name": "Robby Hermans",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "robert-jan-van-velzen",
+   "sail": null,
+   "bib": "34",
+   "name": "Robbert-Jan van Velzen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 8,
+   "person": "frank-heinen",
+   "sail": null,
+   "bib": "29",
+   "name": "Frank Heinen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 9,
+   "person": "sven-scholtis",
+   "sail": null,
+   "bib": "36",
+   "name": "Sven Scholtis",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 10,
+   "person": "peter-bonne",
+   "sail": null,
+   "bib": "68",
+   "name": "Peter Bonne",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 11,
+   "person": "erik-stuit",
+   "sail": null,
+   "bib": "115",
+   "name": "Erik Stuit",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 12,
+   "person": "reinhard-beck",
+   "sail": null,
+   "bib": "51",
+   "name": "Reinhard Beck",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "steven-van-der-lelie",
+   "sail": null,
+   "bib": "5",
+   "name": "Steven van der Lelie",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 14,
+   "person": "pepijn-luke",
+   "sail": null,
+   "bib": "69",
+   "name": "Pepijn Luke",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 15,
+   "person": "maikel-kaufmann",
+   "sail": null,
+   "bib": "83",
+   "name": "Maikel Kaufmann",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 16,
+   "person": "theo-bakker",
+   "sail": null,
+   "bib": "124",
+   "name": "Theo Bakker",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 17,
+   "person": "wim-claessens",
+   "sail": null,
+   "bib": "30",
+   "name": "Wim Claessens",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 18,
+   "person": "jan-willem-eckhardt",
+   "sail": null,
+   "bib": "117",
+   "name": "Jan Willem Eckhart",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 19,
+   "person": "theo-vd-schaaf",
+   "sail": null,
+   "bib": "22",
+   "name": "Theo vd Schaaf",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 20,
+   "person": "peter-de-wit",
+   "sail": null,
+   "bib": "59",
+   "name": "Peter de Wit",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 21,
+   "person": "mattias-vos",
+   "sail": null,
+   "bib": "111",
+   "name": "Mattias Vos",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 22,
+   "person": "gregory-maes",
+   "sail": null,
+   "bib": "31",
+   "name": "Gregory Maes",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 23,
+   "person": "pieter-eliens",
+   "sail": null,
+   "bib": "107",
+   "name": "Pieter Eliens",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 24,
+   "person": "stijn-pontfoort",
+   "sail": null,
+   "bib": "48",
+   "name": "Stijn Pontfoort",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 25,
+   "person": "jan-gowy",
+   "sail": null,
+   "bib": "50",
+   "name": "Jan Gowy",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 26,
+   "person": "frans-de-wit",
+   "sail": null,
+   "bib": "106",
+   "name": "Frans de Wit",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 27,
+   "person": "tim-hermans",
+   "sail": null,
+   "bib": "67",
+   "name": "Tim Hermans",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 28,
+   "person": "ronald-reind",
+   "sail": null,
+   "bib": "76",
+   "name": "Ronald Reind",
+   "gender": "male",
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

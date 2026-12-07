@@ -1,0 +1,551 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-noord-2004-tjeukemeer-course-formula",
+ "event": {
+  "name": "Regiocup Noord 2004, Tjeukemeer",
+  "scope": "nl",
+  "series": "Regiocup Noord",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Tjeukemeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula",
+  "class_label_published": "FW Fleet",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'FW Fleet - Sailed: 5 Discards: 1 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 26.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20050403223953_www.regiocup.nl_80_results.asp.html",
+  "url": "https://web.archive.org/web/20050403223953/http://www.regiocup.nl:80/results.asp",
+  "file": "archive/nl/2004/regiocup-midden-2004/bronnen/20050403223953_www.regiocup.nl_80_results.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van de pagina, regel voor regel",
+  "metadata_sources": [],
+  "verified": "25 riders; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; netto herrekend (DNC = 26, een andere code = aantal riders van de vloot zonder DNC in die race + 1; 1 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2005-04-03), oorspronkelijk http://www.regiocup.nl:80/results.asp.",
+  "Gepubliceerd als 'Results Regiocup Noord', vloot FW. De kolom Groep (Male, Female, Master, Youth) staat in division.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten.",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "gonzalo-costa-hoevel",
+   "sail": "ARG 3",
+   "name": "Gonzalo Costa Hoevel",
+   "name_published": "Gonzalo costa Hoevel",
+   "nationality": "ARG",
+   "division": "Male",
+   "points": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "ben-vd-steen",
+   "sail": "57",
+   "name": "Ben van der Steen",
+   "division": "Male",
+   "points": [
+    6.0,
+    5.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "ron-ruiter",
+   "sail": "1111",
+   "name": "Ron Ruiter",
+   "division": "Master",
+   "points": [
+    4.0,
+    6.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "adri-keet",
+   "sail": "34",
+   "name": "Adri Keet",
+   "division": "Male",
+   "points": [
+    1.0,
+    2.0,
+    6.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 5,
+   "person": "ramses-landman",
+   "sail": "72",
+   "name": "Ramses Landman",
+   "division": "Male",
+   "points": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 6,
+   "person": "dennis-littel",
+   "sail": "13",
+   "name": "Dennis Littel",
+   "division": "Male",
+   "points": [
+    5.0,
+    4.0,
+    5.0,
+    4.0,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 7,
+   "person": "adriaan-van-rijsselberge",
+   "sail": "2",
+   "name": "Adriaan van Rijsselberghe",
+   "division": "Male",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 28.0
+  },
+  {
+   "rank": 8,
+   "person": "jeroen-coppens",
+   "sail": "540",
+   "name": "Jeroen Koppens",
+   "division": "Male",
+   "points": [
+    10.0,
+    8.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 38.0
+  },
+  {
+   "rank": 9,
+   "person": "marc-de-jong",
+   "sail": "103",
+   "name": "Marc de Jong",
+   "division": "Male",
+   "points": [
+    11.0,
+    10.0,
+    15.0,
+    8.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 40.0
+  },
+  {
+   "rank": 10,
+   "person": "gerrij-ruiter",
+   "sail": "333",
+   "name": "Gerry Ruiter",
+   "division": "Male",
+   "points": [
+    8.0,
+    11.0,
+    12.0,
+    null,
+    12.0
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 43.0
+  },
+  {
+   "rank": 11,
+   "person": "dorian-van-rijsselberge",
+   "sail": "82",
+   "name": "Dorian Risselberghe",
+   "division": "Youth (FW)",
+   "points": [
+    9.0,
+    9.0,
+    13.0,
+    null,
+    13.0
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 44.0
+  },
+  {
+   "rank": 12,
+   "person": "jan-willem-eckhardt",
+   "sail": "110",
+   "name": "Jan Willem Eckhart",
+   "division": "Male",
+   "points": [
+    13.0,
+    14.0,
+    null,
+    12.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R3": "DNF"
+   },
+   "total": null,
+   "net": 48.0
+  },
+  {
+   "rank": 13,
+   "person": "wilko-dijkstra",
+   "sail": "315",
+   "name": "Wilko Dijkstra",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    8.0,
+    9.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF"
+   },
+   "total": null,
+   "net": 49.0
+  },
+  {
+   "rank": 14,
+   "person": "markus-bouman",
+   "sail": "666",
+   "name": "Markus Bouman",
+   "division": "Youth (FW)",
+   "points": [
+    null,
+    null,
+    9.0,
+    11.0,
+    8.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF"
+   },
+   "total": null,
+   "net": 54.0
+  },
+  {
+   "rank": 15,
+   "person": "jelle-vermeulen",
+   "sail": "253",
+   "name": "Jelle Vermeulen",
+   "division": "Youth (FW)",
+   "points": [
+    12.0,
+    13.0,
+    16.0,
+    null,
+    14.0
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 55.0
+  },
+  {
+   "rank": 16,
+   "person": "robert-jan-van-velzen",
+   "sail": "240",
+   "name": "Robert-jan van Velzen",
+   "division": "Male",
+   "points": [
+    null,
+    12.0,
+    14.0,
+    14.0,
+    15.0
+   ],
+   "race_remarks": {
+    "R1": "DNF"
+   },
+   "total": null,
+   "net": 55.0
+  },
+  {
+   "rank": 17,
+   "person": "leendert-van-gaalen",
+   "sail": "338",
+   "name": "Leendert van Gaalen",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    11.0,
+    13.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 76.0
+  },
+  {
+   "rank": 18,
+   "person": "marcel-veenstra",
+   "sail": "238",
+   "name": "Marcel Veenstra",
+   "division": "Youth (FE)",
+   "points": [
+    null,
+    null,
+    19.0,
+    15.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF"
+   },
+   "total": null,
+   "net": 76.0
+  },
+  {
+   "rank": 19,
+   "person": "sebastiaan-grasstek",
+   "sail": "179",
+   "name": "Sebastiaan van Grasstek",
+   "division": "Youth (FE)",
+   "points": [
+    null,
+    null,
+    17.0,
+    null,
+    17.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 86.0
+  },
+  {
+   "rank": 20,
+   "person": "wouter-van-dongeren",
+   "sail": "721",
+   "name": "Wouter van Dongeren",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    20.0,
+    16.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 88.0
+  },
+  {
+   "rank": 21,
+   "person": "cindy-koopman",
+   "sail": "166",
+   "name": "Cindy Koopman",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    18.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 96.0
+  },
+  {
+   "rank": 22,
+   "person": null,
+   "sail": "97",
+   "name": "Roy van Koolwijk",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 104.0,
+   "counted": false
+  },
+  {
+   "rank": 22,
+   "person": null,
+   "sail": "538",
+   "name": "Pieter Eliens",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 104.0,
+   "counted": false
+  },
+  {
+   "rank": 22,
+   "person": null,
+   "sail": "15",
+   "name": "Remco Bakker",
+   "division": "Male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 104.0,
+   "counted": false
+  },
+  {
+   "rank": 22,
+   "person": null,
+   "sail": "821",
+   "name": "Maike Maranczyk",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "total": null,
+   "net": 104.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

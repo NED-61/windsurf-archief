@@ -51,7 +51,7 @@
   "Gepubliceerd als 'RegioCup Midden 2008 - Overall' (Sailwave).",
   "Bron: bewaarde pagina in de Wayback Machine (2008-10-30), oorspronkelijk http://www.regiocup.nl:80/uploads/results/html/%7BEE3C2D8E-4B53-428B-9F31-024E0BAF5CA5%7D.htm.",
   "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
-  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd); de dagen zelf staan als eigen wedstrijden in het archief waar ze gevonden zijn.",
+  "Seizoensstand over 11 races. De wedstrijddag van 27 april staat als eigen wedstrijd in het archief: race 2-4 van deze stand zijn race 4-6 van die dag (de andere races van die dag waren funraces of tellen niet mee).",
   "Eén klassement over alle klassen (Overall); de klasse per rider staat in category.",
   "Telt niet mee: 3 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
  ],
@@ -1722,5 +1722,7 @@
    "counted": false
   }
  ],
- "detail": {}
+ "detail": {},
+ "provisional": true,
+ "provisional_note": "Tussenstand: op regiocup.nl staat bij dit bestand 'bijgewerkt tot en met 25 juni' 2008. De eindstand van 2008 is niet gevonden."
 }

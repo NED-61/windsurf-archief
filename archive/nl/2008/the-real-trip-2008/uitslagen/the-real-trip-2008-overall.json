@@ -1,0 +1,1742 @@
+{
+ "schema_version": 1,
+ "id": "the-real-trip-2008-overall",
+ "event": {
+  "name": "The Real Trip 2008",
+  "scope": "nl",
+  "series": "The Real Trip",
+  "year": 2008,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2008-10-11",
+  "location": "Makkum",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Uitslag Real Trip 2008",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Heat 1",
+   "Heat 2",
+   "Long distance"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "heat_assignment_published": false,
+  "scoring_system": "punten per heat = plaats binnen de eigen klasse in de groep (winnaar 0,7); long distance: 16 = niet bij de eerste 15, zoals waargenomen"
+ },
+ "source": {
+  "name": "20081017052805_north-windsurf.nl_page.php_9.html",
+  "url": "https://web.archive.org/web/20081017052805/http://www.north-windsurf.nl/page.php?9",
+  "file": "archive/nl/2008/the-real-trip-2008/bronnen/20081017052805_north-windsurf.nl_page.php_9.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel, cel voor cel; gesorteerd op de kolom Plaats",
+  "metadata_sources": [
+   {
+    "name": "north-windsurf.nl: nieuws en info over The Real Trip 2008",
+    "url": "https://web.archive.org/web/20090409225233/http://www.north-windsurf.nl:80/rt2008/news.php",
+    "used_for": "datum (11 en 12 oktober 2008), 104 deelnemers, plaats en de wedstrijdvorm"
+   }
+  ],
+  "verified": "104 riders (organisatie: 104 deelnemers); plaatsen 1 tot en met 104, elk één keer; totaal oplopend, behalve bij Nikki van Riel (26) (zo gepubliceerd); totaal en netto herrekend (som van de drie onderdelen): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2008-10-17), oorspronkelijk http://www.north-windsurf.nl/page.php?9.",
+  "Gepubliceerd als 'Uitslag Real Trip 2008' (Plaats, Deelnemer, Voornaam, Achternaam, Groep, heat 1, heat 2, Long Dis, totaal). Het deelnemersnummer staat in bib; groep H, D, J en M zijn heren, dames, junioren en masters.",
+  "Per heat varen de riders in groepen; de bron geeft per heat alleen de punten (winnaar 0,7) en geen statuscodes. Hoe de groepen waren ingedeeld staat niet in de bron.",
+  "De tabel in de bron staat op volgorde van totaal, maar de kolom Plaats loopt niet overal gelijk op. Overgenomen is de kolom Plaats. Nikki van Riel staat op plaats 39 met 26 punten, terwijl de plaatsen eromheen 31 punten hebben; de bron geeft geen uitleg.",
+  "Deelnemer 17 ('Niels', plaats 102) staat zonder achternaam in de bron en is niet aan een rider gekoppeld.",
+  "Drie namen zijn in de bron verschreven; in name staat de juiste naam, in name_published de tekst uit de bron (Dorian en Adriaan van Rijsselberghe, Steven Bodher)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "martijn-streuker",
+   "sail": null,
+   "bib": "188",
+   "name": "Martijn Streuker",
+   "division": "heren",
+   "points": [
+    5.0,
+    0.7,
+    0.7
+   ],
+   "race_remarks": {},
+   "total": 6.4,
+   "net": 6.4
+  },
+  {
+   "rank": 2,
+   "person": "jort-min",
+   "sail": null,
+   "bib": "154",
+   "name": "Jort Min",
+   "division": "junioren",
+   "points": [
+    0.7,
+    3.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": 8.7,
+   "net": 8.7
+  },
+  {
+   "rank": 3,
+   "person": "kiran-badloe",
+   "sail": null,
+   "bib": "104",
+   "name": "Kiran Badloe",
+   "division": "junioren",
+   "points": [
+    3.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": 9.0,
+   "net": 9.0
+  },
+  {
+   "rank": 4,
+   "person": "lilian-de-geus",
+   "sail": null,
+   "bib": "20",
+   "name": "Lilian de Geus",
+   "division": "junioren",
+   "points": [
+    2.0,
+    2.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": 10.0,
+   "net": 10.0
+  },
+  {
+   "rank": 5,
+   "person": "dorian-van-rijsselberge",
+   "sail": null,
+   "bib": "167",
+   "name": "Dorian van Rijsselberghe",
+   "name_published": "Dorian v. Rijsselbrgle",
+   "division": "heren",
+   "points": [
+    0.7,
+    0.7,
+    9.0
+   ],
+   "race_remarks": {},
+   "total": 10.4,
+   "net": 10.4
+  },
+  {
+   "rank": 6,
+   "person": "cindy-koopman",
+   "sail": null,
+   "bib": "40",
+   "name": "Cindy Koopman",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    4.0,
+    3.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": 14.0,
+   "net": 14.0
+  },
+  {
+   "rank": 7,
+   "person": "denise-leidelmeijer",
+   "sail": null,
+   "bib": "114",
+   "name": "Denise Leidelmeijer",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    5.0,
+    7.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": 15.0,
+   "net": 15.0
+  },
+  {
+   "rank": 8,
+   "person": "jordy-vonk",
+   "sail": null,
+   "bib": "66",
+   "name": "Jordy Vonk",
+   "division": "junioren",
+   "points": [
+    2.0,
+    2.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "total": 16.0,
+   "net": 16.0
+  },
+  {
+   "rank": 9,
+   "person": "jan-willem-baan",
+   "sail": null,
+   "bib": "112",
+   "name": "Jan Willem Baan",
+   "division": "heren",
+   "points": [
+    10.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": 16.0,
+   "net": 16.0
+  },
+  {
+   "rank": 10,
+   "person": "melvin-rademaker",
+   "sail": null,
+   "bib": "176",
+   "name": "Melvin Rademaker",
+   "division": "junioren",
+   "points": [
+    2.0,
+    4.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": 16.0,
+   "net": 16.0
+  },
+  {
+   "rank": 11,
+   "person": "peter-volwater",
+   "sail": null,
+   "bib": "53",
+   "name": "Peter Volwater",
+   "division": "masters",
+   "points": [
+    0.7,
+    0.7,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 17.4,
+   "net": 17.4
+  },
+  {
+   "rank": 12,
+   "person": "kay-van-berlo",
+   "sail": null,
+   "bib": "64",
+   "name": "Kay van Berlo",
+   "division": "junioren",
+   "points": [
+    0.7,
+    3.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 19.7,
+   "net": 19.7
+  },
+  {
+   "rank": 13,
+   "person": "alain-harkes",
+   "sail": null,
+   "bib": "115",
+   "name": "Alain Harkes",
+   "division": "heren",
+   "points": [
+    3.0,
+    2.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 21.0,
+   "net": 21.0
+  },
+  {
+   "rank": 14,
+   "person": "remco-bakker",
+   "sail": null,
+   "bib": "118",
+   "name": "Remco Bakker",
+   "division": "heren",
+   "points": [
+    2.0,
+    3.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 21.0,
+   "net": 21.0
+  },
+  {
+   "rank": 15,
+   "person": "esther-de-geus",
+   "sail": null,
+   "bib": "172",
+   "name": "Ester de Geus",
+   "division": "junioren",
+   "points": [
+    9.0,
+    5.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "total": 22.0,
+   "net": 22.0
+  },
+  {
+   "rank": 16,
+   "person": "fabian-blanke",
+   "sail": null,
+   "bib": "2",
+   "name": "Fabian Blanke",
+   "division": "junioren",
+   "points": [
+    6.0,
+    2.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "total": 23.0,
+   "net": 23.0
+  },
+  {
+   "rank": 17,
+   "person": "patrick-de-boer",
+   "sail": null,
+   "bib": "184",
+   "name": "Patrick de Boer",
+   "division": "junioren",
+   "points": [
+    3.0,
+    4.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 23.0,
+   "net": 23.0
+  },
+  {
+   "rank": 18,
+   "person": "jeroen-kuik",
+   "sail": null,
+   "bib": "157",
+   "name": "Jeroen Kuik",
+   "division": "masters",
+   "points": [
+    9.0,
+    0.7,
+    14.0
+   ],
+   "race_remarks": {},
+   "total": 23.7,
+   "net": 23.7
+  },
+  {
+   "rank": 19,
+   "person": "herman-legtenberg",
+   "sail": null,
+   "bib": "67",
+   "name": "Herman Legtenberg",
+   "division": "masters",
+   "points": [
+    4.0,
+    4.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 24.0,
+   "net": 24.0
+  },
+  {
+   "rank": 20,
+   "person": "kristina-scheffe",
+   "sail": null,
+   "bib": "37",
+   "name": "Kristina Scheffe",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    5.0,
+    4.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 25.0,
+   "net": 25.0
+  },
+  {
+   "rank": 21,
+   "person": "richard-konstapel",
+   "sail": null,
+   "bib": "199",
+   "name": "Richard Konstapel",
+   "division": "masters",
+   "points": [
+    2.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 25.0,
+   "net": 25.0
+  },
+  {
+   "rank": 22,
+   "person": "ingmar-daldorf",
+   "sail": null,
+   "bib": "171",
+   "name": "Ingmar Daldorf",
+   "division": "junioren",
+   "points": [
+    4.0,
+    6.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 26.0,
+   "net": 26.0
+  },
+  {
+   "rank": 23,
+   "person": "niels-tukker",
+   "sail": null,
+   "bib": "180",
+   "name": "Niels Tukker",
+   "division": "heren",
+   "points": [
+    10.0,
+    0.7,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 26.7,
+   "net": 26.7
+  },
+  {
+   "rank": 24,
+   "person": "sieger-boonstra",
+   "sail": null,
+   "bib": "93",
+   "name": "Sieger Boonstra",
+   "division": "masters",
+   "points": [
+    4.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 27.0,
+   "net": 27.0
+  },
+  {
+   "rank": 25,
+   "person": "leon-row",
+   "sail": null,
+   "bib": "159",
+   "name": "Leon Row",
+   "division": "junioren",
+   "points": [
+    8.0,
+    8.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "total": 27.0,
+   "net": 27.0
+  },
+  {
+   "rank": 26,
+   "person": "tjitse-spitze",
+   "sail": null,
+   "bib": "177",
+   "name": "Tjitse Spitse",
+   "division": "masters",
+   "points": [
+    3.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 27.0,
+   "net": 27.0
+  },
+  {
+   "rank": 27,
+   "person": "suzanne-legtenberg",
+   "sail": null,
+   "bib": "182",
+   "name": "Suzanne Legtenberg",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    6.0,
+    5.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 27.0,
+   "net": 27.0
+  },
+  {
+   "rank": 28,
+   "person": "antony-van-der-meer",
+   "sail": null,
+   "bib": "196",
+   "name": "Antony van der Meer",
+   "division": "heren",
+   "points": [
+    5.0,
+    6.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 27.0,
+   "net": 27.0
+  },
+  {
+   "rank": 29,
+   "person": "klaus-meissgeier",
+   "sail": null,
+   "bib": "18",
+   "name": "Klaus Meissgeier",
+   "division": "masters",
+   "points": [
+    7.0,
+    5.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 28.0,
+   "net": 28.0
+  },
+  {
+   "rank": 30,
+   "person": "marco-kraaijenzank",
+   "sail": null,
+   "bib": "130",
+   "name": "Marco Kraaijenzank",
+   "division": "heren",
+   "points": [
+    7.0,
+    5.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 28.0,
+   "net": 28.0
+  },
+  {
+   "rank": 31,
+   "person": "charlotte-legtenberg",
+   "sail": null,
+   "bib": "183",
+   "name": "Charlotte Legtenberg",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    7.0,
+    5.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 28.0,
+   "net": 28.0
+  },
+  {
+   "rank": 32,
+   "person": "frank-heinen",
+   "sail": null,
+   "bib": "187",
+   "name": "Frank Heinen",
+   "division": "masters",
+   "points": [
+    4.0,
+    9.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 29.0,
+   "net": 29.0
+  },
+  {
+   "rank": 33,
+   "person": "klaas-sybrand-jissink",
+   "sail": null,
+   "bib": "133",
+   "name": "Klaas Jissink",
+   "division": "heren",
+   "points": [
+    5.0,
+    9.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 30.0,
+   "net": 30.0
+  },
+  {
+   "rank": 34,
+   "person": "laura-kruger",
+   "sail": null,
+   "bib": "161",
+   "name": "Laura Kruger",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    10.0,
+    7.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "total": 30.0,
+   "net": 30.0
+  },
+  {
+   "rank": 35,
+   "person": "wolfgang-draschner",
+   "sail": null,
+   "bib": "169",
+   "name": "Wolfgang Draschner",
+   "division": "masters",
+   "points": [
+    7.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 30.0,
+   "net": 30.0
+  },
+  {
+   "rank": 36,
+   "person": "marco-boersma",
+   "sail": null,
+   "bib": "193",
+   "name": "Marco Boersma",
+   "division": "masters",
+   "points": [
+    6.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 30.0,
+   "net": 30.0
+  },
+  {
+   "rank": 37,
+   "person": "jurjen-van-der-noord",
+   "sail": null,
+   "bib": "62",
+   "name": "Jurjen van der Noord",
+   "division": "heren",
+   "points": [
+    8.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 31.0,
+   "net": 31.0
+  },
+  {
+   "rank": 38,
+   "person": "ferdinand-rikkers",
+   "sail": null,
+   "bib": "108",
+   "name": "Ferdinand Rikkers",
+   "division": "masters",
+   "points": [
+    8.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 31.0,
+   "net": 31.0
+  },
+  {
+   "rank": 39,
+   "person": "nikki-van-riel",
+   "sail": null,
+   "bib": "155",
+   "name": "Nikki van Riel",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    8.0,
+    2.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 26.0,
+   "net": 26.0
+  },
+  {
+   "rank": 40,
+   "person": "otto-de-jong",
+   "sail": null,
+   "bib": "156",
+   "name": "Otto de Jong",
+   "division": "masters",
+   "points": [
+    8.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 31.0,
+   "net": 31.0
+  },
+  {
+   "rank": 41,
+   "person": "peter-weitenberg",
+   "sail": null,
+   "bib": "168",
+   "name": "Peter Weitenberg",
+   "division": "heren",
+   "points": [
+    8.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 31.0,
+   "net": 31.0
+  },
+  {
+   "rank": 42,
+   "person": "peter-heida",
+   "sail": null,
+   "bib": "3",
+   "name": "Peter Heida",
+   "division": "heren",
+   "points": [
+    8.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 43,
+   "person": "ian-van-den-hoek",
+   "sail": null,
+   "bib": "5",
+   "name": "Ian van den Hoek",
+   "division": "heren",
+   "points": [
+    8.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 44,
+   "person": "arnold-agena",
+   "sail": null,
+   "bib": "46",
+   "name": "Arnold Agena",
+   "division": "masters",
+   "points": [
+    9.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 45,
+   "person": "dick-knol",
+   "sail": null,
+   "bib": "47",
+   "name": "Dick Knol",
+   "division": "masters",
+   "points": [
+    9.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 46,
+   "person": "jeroen-steginga",
+   "sail": null,
+   "bib": "48",
+   "name": "Jeroen Steginga",
+   "division": "masters",
+   "points": [
+    10.0,
+    6.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 47,
+   "person": "ingmar-van-den-hoven",
+   "sail": null,
+   "bib": "70",
+   "name": "Ingmar van den Hoven",
+   "division": "junioren",
+   "points": [
+    8.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 48,
+   "person": "louise-legtenberg",
+   "sail": null,
+   "bib": "74",
+   "name": "Louise Legtenberg",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    10.0,
+    6.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 49,
+   "person": "markus-bouman",
+   "sail": null,
+   "bib": "75",
+   "name": "Markus Bouman",
+   "division": "heren",
+   "points": [
+    9.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 50,
+   "person": "jerre-weerdt",
+   "sail": null,
+   "bib": "103",
+   "name": "Jerre Weerdt",
+   "division": "junioren",
+   "points": [
+    8.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 51,
+   "person": "henk-koster",
+   "sail": null,
+   "bib": "158",
+   "name": "Henk Koster",
+   "division": "heren",
+   "points": [
+    8.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 52,
+   "person": "dominique-huizinga",
+   "sail": null,
+   "bib": "162",
+   "name": "Dominique Huizinga",
+   "division": "junioren",
+   "points": [
+    9.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 53,
+   "person": "bert-huizinga",
+   "sail": null,
+   "bib": "163",
+   "name": "Bert Huizinga",
+   "division": "masters",
+   "points": [
+    9.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 54,
+   "person": "andreas-mater",
+   "sail": null,
+   "bib": "189",
+   "name": "Andreas Mater",
+   "division": "masters",
+   "points": [
+    10.0,
+    6.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 55,
+   "person": "robin-koeleman",
+   "sail": null,
+   "bib": "197",
+   "name": "Robin Koeleman",
+   "division": "junioren",
+   "points": [
+    6.0,
+    10.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 56,
+   "person": "ton-kamper",
+   "sail": null,
+   "bib": "198",
+   "name": "Ton Kamper",
+   "division": "masters",
+   "points": [
+    9.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 32.0
+  },
+  {
+   "rank": 57,
+   "person": "jan-willem-eckhardt",
+   "sail": null,
+   "bib": "4",
+   "name": "Jan Willem Eckhardt",
+   "division": "masters",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 58,
+   "person": "jolt-bekema",
+   "sail": null,
+   "bib": "14",
+   "name": "Jolt Bekema",
+   "division": "heren",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 59,
+   "person": "ilse-boonstra",
+   "sail": null,
+   "bib": "38",
+   "name": "Ilse Boonstra",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    14.0,
+    3.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 60,
+   "person": "niels-broeksma",
+   "sail": null,
+   "bib": "41",
+   "name": "Niels Broeksma",
+   "division": "heren",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 61,
+   "person": "jeroen-teunis-slijkhuis",
+   "sail": null,
+   "bib": "52",
+   "name": "Jeroen Teunis Slijkhuis",
+   "division": "heren",
+   "points": [
+    9.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 62,
+   "person": "manfred-malcorps",
+   "sail": null,
+   "bib": "55",
+   "name": "Manfred Malcorps",
+   "division": "heren",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 63,
+   "person": "robbert-van-t-hoff",
+   "sail": null,
+   "bib": "68",
+   "name": "Robbert van 't Hoff",
+   "division": "masters",
+   "points": [
+    6.0,
+    11.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 64,
+   "person": "ibo-vd-veen",
+   "sail": null,
+   "bib": "71",
+   "name": "Ibo van der Veen",
+   "division": "heren",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 65,
+   "person": "sean-obrien",
+   "sail": null,
+   "bib": "96",
+   "name": "Sean Obrien",
+   "division": "heren",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 66,
+   "person": "pieter-eliens",
+   "sail": null,
+   "bib": "146",
+   "name": "Pieter Eliens",
+   "division": "heren",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 67,
+   "person": "jan-hendrik-de-bruin",
+   "sail": null,
+   "bib": "151",
+   "name": "Jan Hendrik de Bruin",
+   "division": "masters",
+   "points": [
+    10.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 68,
+   "person": "jessica-barriere",
+   "sail": null,
+   "bib": "178",
+   "name": "Jessica Barriere",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    9.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 69,
+   "person": "joris-zoutendijk",
+   "sail": null,
+   "bib": "179",
+   "name": "Joris Zoutendijk",
+   "division": "heren",
+   "points": [
+    9.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 33.0,
+   "net": 33.0
+  },
+  {
+   "rank": 70,
+   "person": "jan-de-jonge",
+   "sail": null,
+   "bib": "65",
+   "name": "Jan de Jonge",
+   "division": "masters",
+   "points": [
+    10.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 34.0,
+   "net": 34.0
+  },
+  {
+   "rank": 71,
+   "person": "daan-spackler",
+   "sail": null,
+   "bib": "89",
+   "name": "Daan Spackler",
+   "division": "heren",
+   "points": [
+    10.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 34.0,
+   "net": 34.0
+  },
+  {
+   "rank": 72,
+   "person": "sebastiaan-mulder",
+   "sail": null,
+   "bib": "90",
+   "name": "Sebastiaan Mulder",
+   "division": "heren",
+   "points": [
+    10.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 34.0,
+   "net": 34.0
+  },
+  {
+   "rank": 73,
+   "person": "nikaj-droop",
+   "sail": null,
+   "bib": "105",
+   "name": "Nikaj Droop",
+   "division": "masters",
+   "points": [
+    10.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 34.0,
+   "net": 34.0
+  },
+  {
+   "rank": 74,
+   "person": "stijn-feiertag",
+   "sail": null,
+   "bib": "195",
+   "name": "Stijn Feiertag",
+   "division": "junioren",
+   "points": [
+    3.0,
+    15.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 34.0,
+   "net": 34.0
+  },
+  {
+   "rank": 75,
+   "person": "steven-bodher",
+   "sail": null,
+   "bib": "39",
+   "name": "Steven Bodher",
+   "name_published": "Steve Bodher",
+   "division": "heren",
+   "points": [
+    0.7,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 34.7,
+   "net": 34.7
+  },
+  {
+   "rank": 76,
+   "person": "heleen-muijsers",
+   "sail": null,
+   "bib": "72",
+   "name": "Heleen Muijsers",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    8.0,
+    11.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 35.0,
+   "net": 35.0
+  },
+  {
+   "rank": 77,
+   "person": "jille-de-boer",
+   "sail": null,
+   "bib": "60",
+   "name": "Jille de Boer",
+   "division": "masters",
+   "points": [
+    8.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 36.0
+  },
+  {
+   "rank": 78,
+   "person": "krista-van-beek",
+   "sail": null,
+   "bib": "85",
+   "name": "Krista van Beek",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    13.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 36.0
+  },
+  {
+   "rank": 79,
+   "person": "mark-jansen",
+   "sail": null,
+   "bib": "109",
+   "name": "Mark Jansen",
+   "division": "junioren",
+   "points": [
+    8.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 36.0
+  },
+  {
+   "rank": 80,
+   "person": "wouter-verhulst",
+   "sail": null,
+   "bib": "122",
+   "name": "Wouter Verhulst",
+   "division": "heren",
+   "points": [
+    8.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 36.0
+  },
+  {
+   "rank": 81,
+   "person": "cobus-van-der-stel",
+   "sail": null,
+   "bib": "149",
+   "name": "Cobus van der Stel",
+   "division": "heren",
+   "points": [
+    8.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 36.0
+  },
+  {
+   "rank": 82,
+   "person": "jakob-snip",
+   "sail": null,
+   "bib": "98",
+   "name": "Jakob Snip",
+   "division": "heren",
+   "points": [
+    7.0,
+    14.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 37.0,
+   "net": 37.0
+  },
+  {
+   "rank": 83,
+   "person": "erwin-mulder",
+   "sail": null,
+   "bib": "1",
+   "name": "Erwin Mulder",
+   "division": "heren",
+   "points": [
+    10.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 38.0,
+   "net": 38.0
+  },
+  {
+   "rank": 84,
+   "person": "steven-de-geus",
+   "sail": null,
+   "bib": "69",
+   "name": "Steven de Geus",
+   "division": "heren",
+   "points": [
+    15.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 38.0,
+   "net": 38.0
+  },
+  {
+   "rank": 85,
+   "person": "kees-prijs",
+   "sail": null,
+   "bib": "94",
+   "name": "Kees Prijs",
+   "division": "masters",
+   "points": [
+    10.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 38.0,
+   "net": 38.0
+  },
+  {
+   "rank": 86,
+   "person": "maarten-de-jong",
+   "sail": null,
+   "bib": "166",
+   "name": "Maarten de Jong",
+   "division": "heren",
+   "points": [
+    10.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 38.0,
+   "net": 38.0
+  },
+  {
+   "rank": 87,
+   "person": "nina-stokhof",
+   "sail": null,
+   "bib": "175",
+   "name": "Nina Stokhof",
+   "division": "junioren",
+   "points": [
+    10.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 38.0,
+   "net": 38.0
+  },
+  {
+   "rank": 88,
+   "person": "matthijs-van-t-hoff",
+   "sail": null,
+   "bib": "181",
+   "name": "Matthijs van 't Hoff",
+   "division": "junioren",
+   "points": [
+    12.0,
+    10.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 38.0,
+   "net": 38.0
+  },
+  {
+   "rank": 89,
+   "person": "arno-quirijns",
+   "sail": null,
+   "bib": "173",
+   "name": "Arno Quirijns",
+   "division": "heren",
+   "points": [
+    11.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 39.0,
+   "net": 39.0
+  },
+  {
+   "rank": 90,
+   "person": "nicole-wrabel",
+   "sail": null,
+   "bib": "110",
+   "name": "Nicole Wrabel",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    18.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 41.0,
+   "net": 41.0
+  },
+  {
+   "rank": 91,
+   "person": "adriaan-van-rijsselberge",
+   "sail": null,
+   "bib": "170",
+   "name": "Adriaan van Rijsselberghe",
+   "name_published": "Adriaan v. Rijssebrgle",
+   "division": "heren",
+   "points": [
+    18.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 41.0,
+   "net": 41.0
+  },
+  {
+   "rank": 92,
+   "person": "quintes-skilsdonk",
+   "sail": null,
+   "bib": "190",
+   "name": "Quintes Skilsdonk",
+   "division": "junioren",
+   "points": [
+    18.0,
+    7.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 41.0,
+   "net": 41.0
+  },
+  {
+   "rank": 93,
+   "person": "denis-standhardt",
+   "sail": null,
+   "bib": "160",
+   "name": "Denis Standhardt",
+   "division": "heren",
+   "points": [
+    8.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 42.0,
+   "net": 42.0
+  },
+  {
+   "rank": 94,
+   "person": "jasper-sluijter",
+   "sail": null,
+   "bib": "185",
+   "name": "Jasper Sluijter",
+   "division": "junioren",
+   "points": [
+    18.0,
+    8.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 42.0,
+   "net": 42.0
+  },
+  {
+   "rank": 95,
+   "person": "elco-vlaar",
+   "sail": null,
+   "bib": "33",
+   "name": "Elco Vlaar",
+   "division": "heren",
+   "points": [
+    9.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 43.0,
+   "net": 43.0
+  },
+  {
+   "rank": 96,
+   "person": "mark-kientz",
+   "sail": null,
+   "bib": "124",
+   "name": "Mark Kientz",
+   "division": "heren",
+   "points": [
+    9.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 43.0,
+   "net": 43.0
+  },
+  {
+   "rank": 97,
+   "person": "michael-vauman",
+   "sail": null,
+   "bib": "194",
+   "name": "Michael Vauman",
+   "division": "heren",
+   "points": [
+    9.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 43.0,
+   "net": 43.0
+  },
+  {
+   "rank": 98,
+   "person": "niels-van-der-beek",
+   "sail": null,
+   "bib": "73",
+   "name": "Niels van der Beek",
+   "division": "heren",
+   "points": [
+    10.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 44.0,
+   "net": 44.0
+  },
+  {
+   "rank": 99,
+   "person": "joep-clasquin",
+   "sail": null,
+   "bib": "79",
+   "name": "Joep Clasquin",
+   "division": "heren",
+   "points": [
+    10.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 44.0,
+   "net": 44.0
+  },
+  {
+   "rank": 100,
+   "person": "jos-voormolen",
+   "sail": null,
+   "bib": "102",
+   "name": "Jos Voormolen",
+   "division": "masters",
+   "points": [
+    17.0,
+    13.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 46.0,
+   "net": 46.0
+  },
+  {
+   "rank": 101,
+   "person": "nicolien-legtenberg",
+   "sail": null,
+   "bib": "186",
+   "name": "Nicolien Legtenberg",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    18.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 46.0,
+   "net": 46.0
+  },
+  {
+   "rank": 102,
+   "person": null,
+   "sail": null,
+   "bib": "17",
+   "name": "Niels",
+   "division": "junioren",
+   "points": [
+    18.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 50.0,
+   "net": 50.0,
+   "unlinked": "alleen een voornaam in de bron"
+  },
+  {
+   "rank": 103,
+   "person": "ulrich-doeker",
+   "sail": null,
+   "bib": "126",
+   "name": "Ulrich Doeker",
+   "division": "masters",
+   "points": [
+    16.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 50.0,
+   "net": 50.0
+  },
+  {
+   "rank": 104,
+   "person": "maartje-schuurman",
+   "sail": null,
+   "bib": "164",
+   "name": "Maartje Schuurman",
+   "division": "dames",
+   "gender": "female",
+   "points": [
+    18.0,
+    17.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "total": 51.0,
+   "net": 51.0
+  }
+ ],
+ "detail": {}
+}

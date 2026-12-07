@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "id": "the-mission-2004-slalom-boys",
+ "event": {
+  "name": "The Mission 2004",
+  "scope": "nl",
+  "series": "The Mission",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-08-21",
+  "location": "Brouwersdam",
+  "discipline": "slalom",
+  "gender": "men",
+  "class": "Boys",
+  "class_label_published": "Boys",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [],
+  "discards": null,
+  "races_to_count": null,
+  "scoring_system": "niet gepubliceerd",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "url": "https://web.archive.org/web/20040910132905/http://windsurfers.nl:80/Mission%20uitslag.htm",
+  "file": "archive/nl/2004/the-mission-2004/bronnen/20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per groep",
+  "metadata_sources": [
+   {
+    "name": "wedstrijdsurfen.nl: kalender 2004 (bewaard op 30 april 2004)",
+    "used_for": "datum en plaats (planning)"
+   }
+  ],
+  "verified": "20 riders; plaatsen 1 tot en met 20 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-09-10), oorspronkelijk http://windsurfers.nl:80/Mission%20uitslag.htm.",
+  "Uitslag op windsurfers.nl, groep 'Boys': alleen plaats, startnummer en naam. Geen heats of punten gepubliceerd.",
+  "De groepen zijn leeftijdsgroepen (Boys, Guys, Men en Girls, Chicks, Ladies); de grenzen staan niet in de bron.",
+  "'Thijs Ben' in de bron is overgenomen als Ben Thijs: zo staat hij in de uitslag van The Real Trip 2004, een maand later."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "robby-de-wit",
+   "sail": null,
+   "bib": "24",
+   "name": "Robby de Wit",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "teade-de-jong",
+   "sail": null,
+   "bib": "11",
+   "name": "Teade de Jong",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "kay-van-berlo",
+   "sail": null,
+   "bib": "73",
+   "name": "Kay van Berlo",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "ben-thijs",
+   "sail": null,
+   "bib": "57",
+   "name": "Ben Thijs",
+   "name_published": "Thijs Ben",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "dieter-van-der-eyken",
+   "sail": null,
+   "bib": "80",
+   "name": "Dieter van der Eyken",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "kenny-jansen",
+   "sail": null,
+   "bib": "79",
+   "name": "Kenny Jansen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "martijn-van-citteren",
+   "sail": null,
+   "bib": "35",
+   "name": "Martijn van Citteren",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 8,
+   "person": "maurice-van-grasstek",
+   "sail": null,
+   "bib": "43",
+   "name": "Maurice Grasstek",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 9,
+   "person": "ole-beck",
+   "sail": null,
+   "bib": "52",
+   "name": "Ole Beck",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 10,
+   "person": "remco-de-feiter",
+   "sail": null,
+   "bib": "72",
+   "name": "Remco de Feiter",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 11,
+   "person": "wessel-bouwman",
+   "sail": null,
+   "bib": "93",
+   "name": "Wessel Bouwman",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 12,
+   "person": "xander-vd-eelaart",
+   "sail": null,
+   "bib": "95",
+   "name": "Xander vd Eelaart",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "jesper-van-der-meer",
+   "sail": null,
+   "bib": "90",
+   "name": "Jesper vd Meer",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 14,
+   "person": "davy-scheffers",
+   "sail": null,
+   "bib": "74",
+   "name": "Davy Scheffers",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 15,
+   "person": "rick-jendrusch",
+   "sail": null,
+   "bib": "1",
+   "name": "Rick Jendrusch",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 16,
+   "person": "jasper-van-heijst",
+   "sail": null,
+   "bib": "25",
+   "name": "Jasper van Heijst",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 17,
+   "person": "jasper-van-sinderen",
+   "sail": null,
+   "bib": "101",
+   "name": "Jasper van Sinderen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 18,
+   "person": "gilles-van-leeuwen",
+   "sail": null,
+   "bib": "41",
+   "name": "Gilles van Leeuwen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 19,
+   "person": "henri-de-rudder",
+   "sail": null,
+   "bib": "14",
+   "name": "Henri de Rudder",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 20,
+   "person": "jan-mets",
+   "sail": null,
+   "bib": "12",
+   "name": "Jan Mets",
+   "gender": "male",
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

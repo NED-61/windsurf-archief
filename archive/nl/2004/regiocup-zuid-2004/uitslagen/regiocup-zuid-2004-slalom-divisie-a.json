@@ -1,0 +1,104 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-zuid-2004-slalom-divisie-a",
+ "event": {
+  "name": "Regiocup Zuid 2004 (eindklassement)",
+  "scope": "nl",
+  "series": "Regiocup Zuid",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Veerse Meer",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Divisie A",
+  "class_label_published": "Divisie A Fleet",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [],
+  "discards": 6,
+  "races_to_count": 18,
+  "scoring_system": "niet gepubliceerd (24 races, 6 weglatingen)",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20050403223953_www.regiocup.nl_80_results.asp.html",
+  "url": "https://web.archive.org/web/20050403223953/http://www.regiocup.nl:80/results.asp",
+  "file": "archive/nl/2004/regiocup-midden-2004/bronnen/20050403223953_www.regiocup.nl_80_results.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van de pagina",
+  "metadata_sources": [],
+  "verified": "7 riders; plaatsen 1 tot en met 7 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2005-04-03), oorspronkelijk http://www.regiocup.nl:80/results.asp.",
+  "Gepubliceerd als 'Regiocup Zuid 2004 - Eind stand 2004', 'Divisie A Fleet - Sailed: 24 Discards: 6': alleen plaats, zeilnummer en naam.",
+  "Zeilnummers met 'zw' zijn kennelijk nummers van de vereniging (ZuidWestZeven)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "stefan-gideonse",
+   "sail": "NED 119",
+   "name": "Stefan Gideonse",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "gregory-maes",
+   "sail": "BEL 312",
+   "name": "Gregory Maes",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "alexander-verhage",
+   "sail": "NED 675",
+   "name": "Alexander Verhage",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "jurgen-piessens",
+   "sail": "NED 594",
+   "name": "Jurgen Piessens",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "ko-de-visser",
+   "sail": "NED 252",
+   "name": "Ko de Visser",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "gertjan-nieuwenkamp",
+   "sail": "NED 83",
+   "name": "Gert-Jan Nieuwenkamp",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "wolfgang-draschner",
+   "sail": "GER 3333",
+   "name": "Wolfgang Draschner",
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

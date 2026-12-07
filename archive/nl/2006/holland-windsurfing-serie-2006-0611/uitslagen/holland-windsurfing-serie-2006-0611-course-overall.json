@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2006-0611-course-overall",
+ "event": {
+  "name": "Holland Windsurfing Serie 2006, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2006,
+  "stop_number": 6,
+  "stops_known": null,
+  "date": "2006-06-11",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "Holland Windsurfing Serie 2006 - Daguitslag 11-6-06 Wedstrijd Langeraarse plassen",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "discards_marked": false,
+  "scoring_system": "lage punten, punten = plaats, winnaar 0,7",
+  "code_points": 19.0,
+  "code_points_published": false,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen"
+ },
+ "source": {
+  "name": "20070710140856_hollandwindsurfing.nl_uploads_results_html_1C2AB185-CA96-493D-8F81-7DB9EFF7FD14_.xls",
+  "url": "https://web.archive.org/web/20070710140856/http://www.hollandwindsurfing.nl/uploads/results/html/{1C2AB185-CA96-493D-8F81-7DB9EFF7FD14}.xls",
+  "file": "archive/nl/2006/holland-windsurfing-serie-2006-0611/bronnen/20070710140856_hollandwindsurfing.nl_uploads_results_html_1C2AB185-CA96-493D-8F81-7DB9EFF7FD14_.xls",
+  "type": "xls",
+  "retrieved": "2026-12-05",
+  "method": "xlrd: het werkblad, cel voor cel",
+  "metadata_sources": [],
+  "verified": "18 riders; plaatsen 1 tot en met 18 zonder gaten; netto oplopend; totaal en netto herrekend (winnaar 0,7; code = 19 punten; 2 slechtste weggelaten): gelijk bij alle riders; plaats vergeleken met de kolom 'SC TA 11-06-06' van de eindstand 2006: 18 gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2007-07-10), oorspronkelijk http://www.hollandwindsurfing.nl/uploads/results/html/{1C2AB185-CA96-493D-8F81-7DB9EFF7FD14}.xls.",
+  "Gepubliceerd als 'Holland Windsurfing Serie 2006 - Daguitslag 11-6-06 Wedstrijd Langeraarse plassen'. Eén lijst over alle klassen; de kolom Groep (7,8 m2, 9,5 m2, junior BIC, junior Aloha, Master, club, Rookie) staat in category.",
+  "Van de kolom met de leeftijdscategorie is alleen dame, junior of master overgenomen (in division), geen leeftijdsgrenzen. De namen van de verenigingen zijn voluit geschreven.",
+  "Bij een code staat in points null en de code in race_remarks. De bron markeert niet welke races zijn weggelaten."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sebastiaan-kentrop",
+   "sail": "H-429",
+   "name": "Sebastiaan Kentrop",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    0.7,
+    2.0,
+    0.7,
+    2.0,
+    0.7,
+    0.7,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": 8.8,
+   "net": 4.8
+  },
+  {
+   "rank": 2,
+   "person": "nick-van-der-hoorn",
+   "sail": "H-147",
+   "name": "Nick vd Hoorn",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    0.7,
+    2.0,
+    0.7,
+    2.0,
+    2.0,
+    0.7
+   ],
+   "race_remarks": {},
+   "total": 10.1,
+   "net": 6.1
+  },
+  {
+   "rank": 3,
+   "person": "elco-vlaar",
+   "sail": "H-108",
+   "name": "Elco Vlaar",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WSV Zegerplas",
+   "points": [
+    5.0,
+    4.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": 24.0,
+   "net": 15.0
+  },
+  {
+   "rank": 4,
+   "person": "merel-van-lammeren",
+   "sail": "H-101",
+   "name": "Merel van Lammeren",
+   "category": "7,8 m2",
+   "division": "Dame",
+   "gender": "female",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    3.0,
+    7.0,
+    4.0,
+    4.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "total": 59.0,
+   "net": 21.0
+  },
+  {
+   "rank": 5,
+   "person": "jaap-nispeling",
+   "sail": "H-4416",
+   "name": "Jaap Nispeling",
+   "category": "9,5 m2",
+   "division": "Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    4.0,
+    6.0,
+    4.0,
+    5.0,
+    5.0,
+    5.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 23.0
+  },
+  {
+   "rank": 6,
+   "person": "marco-van-der-leer",
+   "sail": "H-107",
+   "name": "Marco vd Leer",
+   "category": "7,8 m2",
+   "division": null,
+   "club": "WS Drechtstreek",
+   "points": [
+    6.0,
+    7.0,
+    6.0,
+    7.0,
+    6.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": 40.0,
+   "net": 26.0
+  },
+  {
+   "rank": 7,
+   "person": "robert-jan-van-velzen",
+   "sail": "H-240",
+   "name": "Robbert-Jan van Velzen",
+   "category": "9,5 m2",
+   "division": null,
+   "club": "WV Leidschendam",
+   "points": [
+    7.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": 41.0,
+   "net": 27.0
+  },
+  {
+   "rank": 8,
+   "person": "carlijn-vermeulen",
+   "sail": "H-293",
+   "name": "Carlijn Vermeulen",
+   "category": "junior BIC",
+   "division": "Dame, Junior",
+   "gender": "female",
+   "club": "SC Ter Aar",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    9.0,
+    8.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "total": 58.0,
+   "net": 40.0
+  },
+  {
+   "rank": 9,
+   "person": "peter-van-smoorenburg",
+   "sail": "X-733",
+   "name": "Peter van Smoorenburg",
+   "category": "7,8 m2",
+   "division": "Master",
+   "club": "SC Ter Aar",
+   "points": [
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    10.0,
+    11.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "total": 71.0,
+   "net": 48.0
+  },
+  {
+   "rank": 10,
+   "person": "vincent-langendam",
+   "sail": "H-106",
+   "name": "Vincent Langendam",
+   "category": "junior Aloha",
+   "division": "Junior",
+   "club": "WS Drechtstreek",
+   "points": [
+    9.0,
+    null,
+    null,
+    null,
+    8.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "total": 87.0,
+   "net": 49.0
+  },
+  {
+   "rank": 11,
+   "person": "evelien-rietdijk",
+   "sail": "T-3",
+   "name": "Evelien Rietdijk",
+   "category": "junior BIC",
+   "division": "Dame, Junior",
+   "gender": "female",
+   "club": "SC Ter Aar",
+   "points": [
+    11.0,
+    9.0,
+    11.0,
+    10.0,
+    11.0,
+    9.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": 71.0,
+   "net": 49.0
+  },
+  {
+   "rank": 12,
+   "person": "marc-v-santen",
+   "sail": "H-211",
+   "name": "Mark van Santen",
+   "category": "junior BIC",
+   "division": "Junior",
+   "club": "WV Leidschendam",
+   "points": [
+    10.0,
+    10.0,
+    9.0,
+    11.0,
+    12.0,
+    10.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "total": 73.0,
+   "net": 50.0
+  },
+  {
+   "rank": 13,
+   "person": "simone-van-dongen",
+   "sail": "H-82",
+   "name": "Simone van Dongen",
+   "category": "Rookie",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    14.0,
+    13.0,
+    13.0,
+    13.0,
+    13.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "total": 90.0,
+   "net": 63.0
+  },
+  {
+   "rank": 14,
+   "person": "maurice-van-grasstek",
+   "sail": "H-279",
+   "name": "Maurice van Grasstek",
+   "category": "junior BIC",
+   "division": "Junior",
+   "club": "SC Ter Aar",
+   "points": [
+    13.0,
+    12.0,
+    12.0,
+    12.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "total": 106.0,
+   "net": 68.0
+  },
+  {
+   "rank": 15,
+   "person": "jeroen-van-dongen",
+   "sail": "T-6",
+   "name": "Jeroen van Dongen",
+   "category": "Rookie",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    15.0,
+    14.0,
+    14.0,
+    15.0,
+    14.0,
+    14.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "total": 99.0,
+   "net": 69.0
+  },
+  {
+   "rank": 16,
+   "person": "kevin-cats",
+   "sail": "SS-4",
+   "name": "Kevin Cats",
+   "category": "Rookie",
+   "division": "Junior",
+   "club": "SC Ter Aar",
+   "points": [
+    17.0,
+    16.0,
+    15.0,
+    17.0,
+    16.0,
+    13.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "total": 109.0,
+   "net": 75.0
+  },
+  {
+   "rank": 17,
+   "person": "menno-rietdijk",
+   "sail": "T-7",
+   "name": "Menno Rietdijk",
+   "category": "Rookie",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    18.0,
+    17.0,
+    null,
+    16.0,
+    15.0,
+    15.0,
+    14.0
+   ],
+   "race_remarks": {
+    "R3": "DNF"
+   },
+   "total": 114.0,
+   "net": 77.0
+  },
+  {
+   "rank": 18,
+   "person": "niek-jong",
+   "sail": "T-4",
+   "name": "Niek Jong",
+   "category": "Rookie",
+   "division": null,
+   "club": "SC Ter Aar",
+   "points": [
+    16.0,
+    15.0,
+    16.0,
+    14.0,
+    17.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "total": 116.0,
+   "net": 78.0
+  }
+ ],
+ "detail": {}
+}

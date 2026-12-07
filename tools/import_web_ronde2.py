@@ -34,7 +34,7 @@ EVENTS = {
     "nk-course-2003-0421": dict(year=2003, name="NK Course 2003, Almere", series="NK Course", discipline="course_race", stop_number=1,
         date="2003-04-21", date_end=None, location="Almere", organizer="Nederlandse Vereniging van Wedstrijdsurfers (NVW)",
         files=[("2003-ONK-Courserace-ronde1-Almere.pdf", "https://www.formulawindsurfing.org/wp-content/uploads/sites/5/old-files/news/030423_1/results.pdf")], meta=[],
-        notes=["Eerste ronde van het Open Nederlands Kampioenschap Courserace 2003 (tweede paasdag). De bron heet 'Tussenstand ONK 21 april 2003' met onderaan 'Uitslag Almere 21-04-2003': de stand na deze ene wedstrijddag. De eindstand van het ONK 2003 en de andere rondes zijn niet gevonden.",
+        notes=["Eerste ronde van het Open Nederlands Kampioenschap Courserace 2003 (tweede paasdag). De bron heet 'Tussenstand ONK 21 april 2003' met onderaan 'Uitslag Almere 21-04-2003': de stand na deze ene wedstrijddag. Ook gevonden: de wedstrijden van 7 juni (Almere) en 5-6 juli (Hargen aan Zee). De eindstand van het ONK 2003 is niet gevonden.",
                "De pdf stond bij een nieuwsbericht van 23 april 2003 op de site van de Formula Windsurfing Class (map old-files/news/030423_1)."]),
     "gpa-2026": dict(year=2026, name="Grote Prijs van Aalsmeer 2026", short_name="GPA 2026", series="Grote Prijs van Aalsmeer", discipline="long_distance",
         date="2026-10-04", date_end=None, location="Westeinderplassen, Aalsmeer", organizer="Wind Surf Club Aalsmeer (WSCA)",

@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "id": "gooimeer-funcup-2002-0622-course-overall",
+ "event": {
+  "name": "Gooimeer Funcup, 22 juni 2002",
+  "scope": "nl",
+  "series": "Gooimeer Funcup",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-06-22",
+  "location": "Gooimeer, Almere-Haven",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "GOOIMEER FUNCUP 22 juni 2002",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "discards_marked": false,
+  "scoring_system": "punten = plaats; geen statuscodes in de bron. Geen resultaat op een dag = aantal riders van die dag + 1",
+  "no_result_points": 18.0
+ },
+ "source": {
+  "name": "20030504023034_funsporttour.nl_80_Uitslagen_20GFC_20220602.htm",
+  "url": "https://web.archive.org/web/20030504023034/http://funsporttour.nl:80/Uitslagen%20GFC%20220602.htm",
+  "file": "archive/nl/2002/gooimeer-funcup-2002-0622/bronnen/20030504023034_funsporttour.nl_80_Uitslagen_20GFC_20220602.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Excel-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "17 riders; plaatsen 1 tot en met 17 zonder gaten; netto oplopend; totaal en netto herrekend (slechtste score weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-05-04), oorspronkelijk http://funsporttour.nl:80/Uitslagen%20GFC%20220602.htm.",
+  "Gepubliceerd als 'GOOIMEER FUNCUP 22 juni 2002' (naam, plaats, zeilnummer, race 1-5, Totaal, Na aftrek).",
+  "18 punten = geen resultaat in die race (17 riders + 1); de bron geeft geen statuscodes."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "adri-keet",
+   "sail": "H-34",
+   "name": "Adri Keet",
+   "division": null,
+   "points": [
+    18.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": 23.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "dennis-littel",
+   "sail": "NED 334",
+   "name": "Dennis Littel",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "renee-glasz",
+   "sail": "H-123",
+   "name": "Rene Glasz",
+   "division": null,
+   "points": [
+    2.0,
+    18.0,
+    5.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": 29.0,
+   "net": 11.0
+  },
+  {
+   "rank": 4,
+   "person": "jeroen-coppens",
+   "sail": "H-540",
+   "name": "Jeroen Coppens",
+   "division": null,
+   "points": [
+    18.0,
+    7.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": 36.0,
+   "net": 18.0
+  },
+  {
+   "rank": 5,
+   "person": "maarten-hak",
+   "sail": "H-351",
+   "name": "Maarten Hak",
+   "division": null,
+   "points": [
+    5.0,
+    5.0,
+    6.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": 26.0,
+   "net": 20.0
+  },
+  {
+   "rank": 6,
+   "person": "alex-noordegraaf",
+   "sail": "H-76",
+   "name": "Alex Noordegraaf",
+   "division": null,
+   "points": [
+    4.0,
+    8.0,
+    7.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": 32.0,
+   "net": 24.0
+  },
+  {
+   "rank": 7,
+   "person": "robert-jan-van-velzen",
+   "sail": "H-240",
+   "name": "Robert Jan van Velzen",
+   "division": null,
+   "points": [
+    18.0,
+    6.0,
+    8.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": 45.0,
+   "net": 27.0
+  },
+  {
+   "rank": 8,
+   "person": "gerrij-ruiter",
+   "sail": "H-333",
+   "name": "Gerrie Ruiter",
+   "division": null,
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    18.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 47.0,
+   "net": 29.0
+  },
+  {
+   "rank": 9,
+   "person": "dylan-de-jong",
+   "sail": "H-178",
+   "name": "Dylan de Jong",
+   "division": null,
+   "points": [
+    8.0,
+    9.0,
+    11.0,
+    10.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 56.0,
+   "net": 38.0
+  },
+  {
+   "rank": 10,
+   "person": "michel-bouwman",
+   "sail": "H-7",
+   "name": "Michel Bouwman",
+   "division": null,
+   "points": [
+    10.0,
+    12.0,
+    10.0,
+    8.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 58.0,
+   "net": 40.0
+  },
+  {
+   "rank": 11,
+   "person": "wendy-littel",
+   "sail": "H-335",
+   "name": "Wendy Littel",
+   "division": null,
+   "points": [
+    7.0,
+    11.0,
+    14.0,
+    11.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 61.0,
+   "net": 43.0
+  },
+  {
+   "rank": 12,
+   "person": "sander-vd-vlis",
+   "sail": "H-389",
+   "name": "Sander van de Vlis",
+   "division": null,
+   "points": [
+    6.0,
+    10.0,
+    13.0,
+    18.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 65.0,
+   "net": 47.0
+  },
+  {
+   "rank": 13,
+   "person": "anne-cnossen",
+   "sail": "H-665",
+   "name": "Anne Cnossen",
+   "division": null,
+   "points": [
+    18.0,
+    3.0,
+    9.0,
+    18.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 66.0,
+   "net": 48.0
+  },
+  {
+   "rank": 14,
+   "person": "menno-barkmeijer",
+   "sail": "H-321",
+   "name": "Menno Barkmeijer",
+   "division": null,
+   "points": [
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "total": 68.0,
+   "net": 50.0
+  },
+  {
+   "rank": 15,
+   "person": "lloyd-vd-velden",
+   "sail": "H-558",
+   "name": "Lloyd van de Velde",
+   "division": null,
+   "points": [
+    18.0,
+    13.0,
+    12.0,
+    9.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 70.0,
+   "net": 52.0
+  },
+  {
+   "rank": 16,
+   "person": "bas-lacaroix",
+   "sail": "H-482",
+   "name": "Bas la Croix",
+   "division": null,
+   "points": [
+    9.0,
+    15.0,
+    18.0,
+    18.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 78.0,
+   "net": 60.0
+  },
+  {
+   "rank": 17,
+   "person": "bob-rietbergen",
+   "sail": "NED 727",
+   "name": "Bob Rietbergen",
+   "division": null,
+   "points": [
+    11.0,
+    18.0,
+    15.0,
+    18.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "total": 80.0,
+   "net": 62.0
+  }
+ ],
+ "detail": {}
+}

@@ -13,10 +13,12 @@
   "discipline": "course_race",
   "gender": "women",
   "class": "Formula dames",
-  "class_label_published": "Formula (F) Fleet"
+  "class_label_published": "Formula (F) Fleet",
+  "equipment": "formula"
  },
  "format": {
   "type": "series_standings",
+  "season_standings": true,
   "races_sailed": 13,
   "discards": 3,
   "races_to_count": 10,

@@ -177,7 +177,7 @@ STAT_MIN = 6
 # Max's rule (7 December 2026): a series with several stops in a year is one event per year: the final standing, with the stops below it (Holland
 # Windsurfing Serie, and "voor nk's moet dat ook ja met jaren met meerdere stops", "ook lt"). For wins and podiums only the final standing counts; every
 # stop still counts as a start. The stops keep their own pages.
-BUNDEL = {"Holland Windsurfing Serie", "NK Course", "NK Slalom", "Windsurfer LT Jaarprijs"}
+BUNDEL = {"Holland Windsurfing Serie", "NK Course", "NK Slalom", "Windsurfer LT Jaarprijs", "Gooimeer Funcup", "Regiocup Midden", "Regiocup Noord", "Regiocup Zuid"}
 ALLEEN_EINDSTAND = {"Holland Windsurfing Serie"}      # many small days: a stop never counts for wins, also when the final standing of that year is missing
 GEEN_STOPS = {("NK Course", 1999)}                     # NK Race and NK Formula: two championships in one year, not two stops
 EINDSTAND = {"nk-slalom-2026"}                         # last stop and final standing in one (foil: 27 rounds over both stops)

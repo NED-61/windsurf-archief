@@ -1,0 +1,933 @@
+{
+ "schema_version": 1,
+ "id": "nk-2006-course-formula-silver",
+ "event": {
+  "name": "NK Course 2006",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2006,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula, silver fleet",
+  "class_label_published": "Einduitslag for Fleet = Silver",
+  "equipment": "formula",
+  "fleet": "silver"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "R19",
+   "R20",
+   "R21"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Einduitslag for Fleet = Silver Sailed:7, Discards:2, To count:5, Ratings:None, Entries:30, Scoring system:ONK'; lage punten, punten = plaats",
+  "code_points_published": false,
+  "code_points": 31.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen: DNC telt 31 punten (inschrijvingen + 1). Bij de andere codes staan de punten in de bron."
+ },
+ "source": {
+  "name": "20070615122201_0_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_316_lx_31_px_100_tx_1_xx_1.html",
+  "url": "https://web.archive.org/web/20070615122201/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=316&lx=31&px=100&tx=1&xx=1",
+  "file": "archive/nl/2006/nk-course-2006/bronnen/20070615122201_0_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_ax_900_dx_310_ix_316_lx_31_px_100_tx_1_xx_1.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel in het bericht, cel voor cel",
+  "metadata_sources": [],
+  "verified": "30 riders (bron: Entries 30); plaats = volgorde in de bron (geen plaatskolom); netto oplopend; totaal en netto herrekend (DNC = 31, 2 weglatingen): gelijk bij alle riders; weglatingen zoals gemarkeerd: netto klopt bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2007-06-15), oorspronkelijk http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?ax=900&dx=310&ix=316&lx=31&px=100&tx=1&xx=1.",
+  "Gepubliceerd in 'Einduitslag NK Formula 2006' op wedstrijdsurfen.nl (NVW): 'Einduitslag for Fleet = Silver Sailed:7, Discards:2, To count:5, Ratings:None, Entries:30, Scoring system:ONK'. De tabel heeft geen plaatskolom: de plaats is de volgorde in de bron; riders met alleen DNC staan op een gedeelde laatste plaats.",
+  "Weggelaten scores staan in de bron tussen haakjes. Bij DNC toont de bron geen punten: in points staat dan null.",
+  "De silver fleet voer R6-R9 en R19-R21; de andere kolommen zijn in de bron leeg. 'Van Hoof' staat zonder voornaam in de bron en is niet aan een rider gekoppeld.",
+  "Telt niet mee: 6 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jan-witteveen",
+   "sail": "NED 22",
+   "name": "Jan Witteveen",
+   "nationality": "NED",
+   "division": "master",
+   "points": [
+    1.0,
+    null,
+    4.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {
+    "R7": "DNC"
+   },
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 41.0,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "nico-wierstra",
+   "sail": "NED 133",
+   "name": "Nico Wiersma",
+   "nationality": "NED",
+   "division": "master",
+   "points": [
+    4.0,
+    7.0,
+    8.0,
+    5.0,
+    9.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    5
+   ],
+   "total": 38.0,
+   "net": 21.0
+  },
+  {
+   "rank": 3,
+   "person": "johan-tas",
+   "sail": "NED 168",
+   "name": "Johan Tas",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    6.0,
+    8.0,
+    5.0,
+    7.0,
+    2.0,
+    4.0,
+    null
+   ],
+   "race_remarks": {
+    "R21": "DNC"
+   },
+   "discarded": [
+    2,
+    7
+   ],
+   "total": 63.0,
+   "net": 24.0
+  },
+  {
+   "rank": 4,
+   "person": null,
+   "sail": "BEL 52",
+   "name": "Van Hoof",
+   "nationality": "BEL",
+   "division": "master",
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    3.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 103.0,
+   "net": 41.0,
+   "unlinked": "alleen een achternaam in de bron"
+  },
+  {
+   "rank": 5,
+   "person": "ronald-vd-poel",
+   "sail": "NED 218",
+   "name": "Ronald vd Poel",
+   "nationality": "NED",
+   "division": "master",
+   "points": [
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    7.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    6,
+    7
+   ],
+   "total": 107.0,
+   "net": 45.0
+  },
+  {
+   "rank": 6,
+   "person": "joep-clasquin",
+   "sail": "NED 509",
+   "name": "Joep Clasquin",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    12.0,
+    14.0,
+    17.0,
+    14.0,
+    4.0,
+    5.0,
+    null
+   ],
+   "race_remarks": {
+    "R21": "DNC"
+   },
+   "discarded": [
+    3,
+    7
+   ],
+   "total": 97.0,
+   "net": 49.0
+  },
+  {
+   "rank": 7,
+   "person": "robby-hermans",
+   "sail": "BEL 126",
+   "name": "Robby Hermans",
+   "nationality": "BEL",
+   "division": "senior",
+   "points": [
+    5.0,
+    1.0,
+    6.0,
+    6.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 111.0,
+   "net": 49.0
+  },
+  {
+   "rank": 8,
+   "person": "jurgen-hoitzing",
+   "sail": "NED 747",
+   "name": "Jurgen Hoitzing",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    15.0,
+    15.0,
+    21.0,
+    13.0,
+    6.0,
+    2.0,
+    null
+   ],
+   "race_remarks": {
+    "R21": "DNC"
+   },
+   "discarded": [
+    3,
+    7
+   ],
+   "total": 103.0,
+   "net": 51.0
+  },
+  {
+   "rank": 9,
+   "person": "patrick-de-cauwer",
+   "sail": "BEL 144",
+   "name": "Patrick de Cauter",
+   "nationality": "BEL",
+   "division": "master",
+   "points": [
+    3.0,
+    2.0,
+    7.0,
+    8.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 113.0,
+   "net": 51.0
+  },
+  {
+   "rank": 10,
+   "person": "marc-v-santen",
+   "sail": "NED 211",
+   "name": "Marc v Santen",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    13.0,
+    17.0,
+    20.0,
+    16.0,
+    5.0,
+    6.0,
+    null
+   ],
+   "race_remarks": {
+    "R21": "DNC"
+   },
+   "discarded": [
+    3,
+    7
+   ],
+   "total": 108.0,
+   "net": 57.0
+  },
+  {
+   "rank": 11,
+   "person": "jan-duiker",
+   "sail": "NED 979",
+   "name": "Jan Duiker",
+   "nationality": "NED",
+   "division": "master",
+   "points": [
+    null,
+    null,
+    1.0,
+    4.0,
+    3.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 132.0,
+   "net": 70.0
+  },
+  {
+   "rank": 12,
+   "person": "christoph-waerzeggers",
+   "sail": "BEL 29",
+   "name": "Christophe Waerzeggers",
+   "nationality": "BEL",
+   "division": "senior",
+   "points": [
+    null,
+    4.0,
+    3.0,
+    1.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    5
+   ],
+   "total": 132.0,
+   "net": 70.0
+  },
+  {
+   "rank": 13,
+   "person": "nick-de-ruyter",
+   "sail": "NED 183",
+   "name": "Nick de Ruyter",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    null,
+    5.0,
+    12.0,
+    20.0,
+    null,
+    null,
+    3.0
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R19": "DNC",
+    "R20": "DNC"
+   },
+   "discarded": [
+    1,
+    5
+   ],
+   "total": 133.0,
+   "net": 71.0
+  },
+  {
+   "rank": 14,
+   "person": "vincent-benoitoytic",
+   "sail": "BEL 53",
+   "name": "Vincent Benoitoytic",
+   "nationality": "BEL",
+   "division": "master",
+   "points": [
+    7.0,
+    10.0,
+    13.0,
+    10.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 133.0,
+   "net": 71.0
+  },
+  {
+   "rank": 15,
+   "person": "cobus-van-der-stel",
+   "sail": "NED 818",
+   "name": "Cobus vd Stel",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    10.0,
+    12.0,
+    11.0,
+    18.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 144.0,
+   "net": 82.0
+  },
+  {
+   "rank": 16,
+   "person": "clae-peter",
+   "sail": "BEL 777",
+   "name": "Clae Peter",
+   "nationality": "BEL",
+   "division": "master",
+   "points": [
+    9.0,
+    11.0,
+    15.0,
+    19.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 147.0,
+   "net": 85.0
+  },
+  {
+   "rank": 17,
+   "person": "rudy-van-boxelaere",
+   "sail": "BEL 41",
+   "name": "Rudy van Boxelaere",
+   "nationality": "BEL",
+   "division": "master",
+   "points": [
+    null,
+    6.0,
+    9.0,
+    9.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    5
+   ],
+   "total": 148.0,
+   "net": 86.0
+  },
+  {
+   "rank": 18,
+   "person": "evelien-rietdijk",
+   "sail": "NED 3",
+   "name": "Evelien Rietdijk",
+   "nationality": "NED",
+   "division": null,
+   "gender": "female",
+   "points": [
+    14.0,
+    18.0,
+    18.0,
+    12.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 155.0,
+   "net": 93.0
+  },
+  {
+   "rank": 19,
+   "person": "marco-van-der-leer",
+   "sail": "NED 107",
+   "name": "Marco vd Leer",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    11.0,
+    13.0,
+    22.0,
+    17.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    5,
+    6
+   ],
+   "total": 156.0,
+   "net": 94.0
+  },
+  {
+   "rank": 20,
+   "person": "ludwich-detro",
+   "sail": "BEL 59",
+   "name": "Ludwich Detro",
+   "nationality": "BEL",
+   "division": "master",
+   "points": [
+    null,
+    16.0,
+    16.0,
+    21.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    5
+   ],
+   "total": 177.0,
+   "net": 115.0
+  },
+  {
+   "rank": 21,
+   "person": "carlijn-vermeulen",
+   "sail": "NED 293",
+   "name": "Carlijn Vermeulen",
+   "nationality": "NED",
+   "division": null,
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    19.0,
+    15.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 189.0,
+   "net": 127.0
+  },
+  {
+   "rank": 22,
+   "person": "tomas-van-zelst",
+   "sail": "NED 1101",
+   "name": "Tomas van Zelst",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    4.0
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 190.0,
+   "net": 128.0
+  },
+  {
+   "rank": 23,
+   "person": "jakob-snip",
+   "sail": "NED 689",
+   "name": "Jakob Snip",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    14.0,
+    22.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 191.0,
+   "net": 129.0
+  },
+  {
+   "rank": 24,
+   "person": "edwin-de-koning",
+   "sail": "NED 53",
+   "name": "Edwin de Koning",
+   "nationality": "NED",
+   "division": "master",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    8.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 194.0,
+   "net": 132.0
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "NED 4289",
+   "name": "Mark Schra",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 217.0,
+   "net": 155.0,
+   "counted": false
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "NED 38",
+   "name": "Erik Bruining",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 217.0,
+   "net": 155.0,
+   "counted": false
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "NED 48",
+   "name": "Rogier v Tongeren",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 217.0,
+   "net": 155.0,
+   "counted": false
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "NED 11",
+   "name": "J vd Schaar",
+   "nationality": "NED",
+   "division": "senior",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 217.0,
+   "net": 155.0,
+   "counted": false
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "NED 106",
+   "name": "Vincent Langendam",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 217.0,
+   "net": 155.0,
+   "counted": false
+  },
+  {
+   "rank": 25,
+   "person": null,
+   "sail": "BEL 98",
+   "name": "Kenny de Jager",
+   "name_published": "Kenny de jager",
+   "nationality": "BEL",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC",
+    "R19": "DNC",
+    "R20": "DNC",
+    "R21": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 217.0,
+   "net": 155.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

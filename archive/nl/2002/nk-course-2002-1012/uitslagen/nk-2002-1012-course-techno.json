@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "id": "nk-2002-1012-course-techno",
+ "event": {
+  "name": "NK Course 2002, Almere",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-10-12",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno",
+  "class_label_published": "Techno Fleet",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R4"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'Techno Fleet - Sailed: 3 Discards: 0 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 10.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20030504021646_funsporttour.nl_80_Uitslag_20weekend_2012-13.htm",
+  "url": "https://web.archive.org/web/20030504021646/http://funsporttour.nl:80/Uitslag%20weekend%2012-13.htm",
+  "file": "archive/nl/2002/nk-course-2002-1012/bronnen/20030504021646_funsporttour.nl_80_Uitslag_20weekend_2012-13.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "9 riders; plaatsen 1 tot en met 9 zonder gaten; netto oplopend; netto herrekend (DNC = 10, een andere code = aantal riders van de vloot zonder DNC in die race + 1): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-05-04), oorspronkelijk http://funsporttour.nl:80/Uitslag%20weekend%2012-13.htm.",
+  "Gepubliceerd als 'Weekenduitslag 12-13 oktober 2002', 'Techno Fleet - Sailed: 3 Discards: 0 Ratings: None' (Sailwave).",
+  "De kolom Class (Male/Men, Female/Women, Espoir, Master, Youth, Junior) staat in division. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts).",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dorian-van-rijsselberge",
+   "sail": "820",
+   "name": "Dorian v Rijsselberghe",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "stevan-v-broekhoven",
+   "sail": "72",
+   "name": "Stevan v Broekhoven",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    3.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "julia-snoek",
+   "sail": "172",
+   "name": "Julia Snoek",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    4.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "teade-de-jong",
+   "sail": "777",
+   "name": "Teade de Jong",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    2.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 5,
+   "person": "dirk-snoek",
+   "sail": "4",
+   "name": "Dirk Snoek",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R1": "RAF"
+   },
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 6,
+   "person": "eva-van-zoomeren",
+   "sail": "2",
+   "name": "Eva van Zoomeren",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    5.0,
+    null,
+    7.0
+   ],
+   "race_remarks": {
+    "R2": "DNS"
+   },
+   "total": null,
+   "net": 21.0
+  },
+  {
+   "rank": 7,
+   "person": "bjorn-vd-meet",
+   "sail": "17",
+   "name": "Bjorn vd Meet",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    6.0
+   ],
+   "race_remarks": {
+    "R1": "RAF",
+    "R2": "DNS"
+   },
+   "total": null,
+   "net": 24.0
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "7",
+   "name": "Joost Zweistra",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R4": "DNC"
+   },
+   "total": null,
+   "net": 28.0,
+   "counted": false
+  },
+  {
+   "rank": 9,
+   "person": null,
+   "sail": "6",
+   "name": "Thijs Westbroek",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R4": "DNC"
+   },
+   "total": null,
+   "net": 30.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

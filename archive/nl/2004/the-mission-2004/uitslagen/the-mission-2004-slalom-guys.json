@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "id": "the-mission-2004-slalom-guys",
+ "event": {
+  "name": "The Mission 2004",
+  "scope": "nl",
+  "series": "The Mission",
+  "year": 2004,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2004-08-21",
+  "location": "Brouwersdam",
+  "discipline": "slalom",
+  "gender": "men",
+  "class": "Guys",
+  "class_label_published": "Guys",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [],
+  "discards": null,
+  "races_to_count": null,
+  "scoring_system": "niet gepubliceerd",
+  "points_per_race_published": false,
+  "ranking_only": true
+ },
+ "source": {
+  "name": "20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "url": "https://web.archive.org/web/20040910132905/http://windsurfers.nl:80/Mission%20uitslag.htm",
+  "file": "archive/nl/2004/the-mission-2004/bronnen/20040910132905_windsurfers.nl_80_Mission_20uitslag.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per groep",
+  "metadata_sources": [
+   {
+    "name": "wedstrijdsurfen.nl: kalender 2004 (bewaard op 30 april 2004)",
+    "used_for": "datum en plaats (planning)"
+   }
+  ],
+  "verified": "20 riders; plaatsen 1 tot en met 19 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2004-09-10), oorspronkelijk http://windsurfers.nl:80/Mission%20uitslag.htm.",
+  "Uitslag op windsurfers.nl, groep 'Guys': alleen plaats, startnummer en naam. Geen heats of punten gepubliceerd.",
+  "De groepen zijn leeftijdsgroepen (Boys, Guys, Men en Girls, Chicks, Ladies); de grenzen staan niet in de bron.",
+  "Dorian van Rijsselberghe staat onderaan met DSQ in plaats van een plaats. Wie DSQ heeft telt mee als deelnemer."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "markus-bouman",
+   "sail": null,
+   "bib": "23",
+   "name": "Markus Bouman",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "sven-akerboom",
+   "sail": null,
+   "bib": "116",
+   "name": "Sven Akerboom",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "pascal-sommers",
+   "sail": null,
+   "bib": "28",
+   "name": "Pascal Somers",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "robin-schrama",
+   "sail": null,
+   "bib": "46",
+   "name": "Robin Schrama",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "sebastiaan-grasstek",
+   "sail": null,
+   "bib": "42",
+   "name": "Sebastiaan van Grasstek",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "jelle-vermeulen",
+   "sail": null,
+   "bib": "47",
+   "name": "Jelle Vermeulen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "kenny-de-jager",
+   "sail": null,
+   "bib": "53",
+   "name": "Kenny de Jager",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 8,
+   "person": "sebastiaan-kentrop",
+   "sail": null,
+   "bib": "45",
+   "name": "Sebastiaan Kentrop",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 9,
+   "person": "matthijs-kalsbeek",
+   "sail": null,
+   "bib": "60",
+   "name": "Matthijs Kalsbeek",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 10,
+   "person": "marcel-veenstra",
+   "sail": null,
+   "bib": "114",
+   "name": "Marcel Veenstra",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 11,
+   "person": "maarten-gielen",
+   "sail": null,
+   "bib": "17",
+   "name": "Maarten Gielen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 12,
+   "person": "yves-grossen",
+   "sail": null,
+   "bib": "18",
+   "name": "Yves Grossen",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "jelle-caers",
+   "sail": null,
+   "bib": "85",
+   "name": "Jelle Caers",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 14,
+   "person": "johannes-biesdorf",
+   "sail": null,
+   "bib": "71",
+   "name": "Johannes Biesdorf",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 15,
+   "person": "thijs-westbroek",
+   "sail": null,
+   "bib": "113",
+   "name": "Thijs Westbroek",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 16,
+   "person": "bert-van-kerschauer",
+   "sail": null,
+   "bib": "20",
+   "name": "Bert van Kerschauer",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 17,
+   "person": "bjorn-vd-meer",
+   "sail": null,
+   "bib": "89",
+   "name": "Bjorn vd Meer",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 18,
+   "person": "reinoud-ziekenoppasser",
+   "sail": null,
+   "bib": "78",
+   "name": "Reinoud Ziekenoppasser",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 19,
+   "person": "marijn-hoek",
+   "sail": null,
+   "bib": "119",
+   "name": "Marijn Hoek",
+   "gender": "male",
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": null,
+   "person": "dorian-van-rijsselberge",
+   "sail": null,
+   "bib": "3",
+   "name": "Dorian van Rijsselberghe",
+   "gender": "male",
+   "total": null,
+   "net": null,
+   "remark": "DSQ"
+  }
+ ],
+ "detail": {}
+}

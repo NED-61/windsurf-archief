@@ -13,10 +13,12 @@
   "discipline": "course_race",
   "gender": null,
   "class": "Techno",
-  "class_label_published": "Techno Fleet"
+  "class_label_published": "Techno Fleet",
+  "equipment": "techno"
  },
  "format": {
   "type": "series_standings",
+  "season_standings": true,
   "races_sailed": 18,
   "discards": 4,
   "races_to_count": 14,

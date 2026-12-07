@@ -13,10 +13,12 @@
   "discipline": "course_race",
   "gender": null,
   "class": "Longboard",
-  "class_label_published": "Longboard Fleet"
+  "class_label_published": "Longboard Fleet",
+  "equipment": "longboard"
  },
  "format": {
   "type": "series_standings",
+  "season_standings": true,
   "races_sailed": 5,
   "discards": 1,
   "races_to_count": 4,

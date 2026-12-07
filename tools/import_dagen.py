@@ -329,9 +329,8 @@ UITLEG = ("Welke races van een seizoensklassement (format.season_standings) een 
           "Per koppeling: stop = id van de daguitslag, season = id van het seizoensklassement, races = {race van de dag: race van het seizoen}. "
           "Afgeleid uit de punten per race door tools/import_dagen.py (tools/seizoen.py) en nagerekend door tools/archive.py verify: voor elke rider die in "
           "allebei staat moet elke race hetzelfde zijn; elk verschil staat met toelichting in known_differences.")
-KNOWN_2006 = ("In R1-R4 staat in NK Course 2006 bij 41 cellen een plaats één lager dan in de Lowlandcup-uitslag: het NK-klassement telt in die races ook "
-              "Erwin Manges mee, die niet in de gold-fleet-uitslag van de Lowlandcup staat. Bij Richard Konstapel R4 staat in de Lowlandcup-uitslag (pdf-beeld) "
-              "18, in het NK-bestand (Excel van Adri Keet) 10: verschil tussen de bronnen, niet opgelost.")
+KNOWN_2006 = ("In R1-R4 staat in NK Course 2006 bij een aantal riders een plaats één lager dan in de Lowlandcup-uitslag: het NK-klassement telt in die races ook "
+              "Erwin Manges mee, die niet in de gold-fleet-uitslag van de Lowlandcup staat.")
 
 
 TOELICHTING = {

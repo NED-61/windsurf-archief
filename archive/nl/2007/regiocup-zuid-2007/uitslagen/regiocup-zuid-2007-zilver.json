@@ -1,0 +1,153 @@
+{
+ "schema_version": 1,
+ "id": "regiocup-zuid-2007-zilver",
+ "event": {
+  "name": "Regiocup Zuid 2007, Kamperland",
+  "scope": "nl",
+  "series": "Regiocup Zuid",
+  "year": 2007,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Kamperland",
+  "discipline": null,
+  "gender": null,
+  "class": "Silver fleet",
+  "class_label_published": "silver Fleet",
+  "equipment": null,
+  "fleet": "silver"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'silver Fleet - Sailed: 4 Discards: 1 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 7.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20100512185251_www.regiocup.nl_80_results.asp.html",
+  "url": "https://web.archive.org/web/20100512185251/http://www.regiocup.nl:80/results.asp",
+  "file": "archive/nl/2007/regiocup-zuid-2007/bronnen/20100512185251_www.regiocup.nl_80_results.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tekst van de pagina, regel voor regel",
+  "metadata_sources": [],
+  "verified": "6 riders; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; netto herrekend (DNC = 7, een andere code = aantal riders van de vloot zonder DNC in die race + 1; 1 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2010-05-12), oorspronkelijk http://www.regiocup.nl:80/results.asp.",
+  "Gepubliceerd als 'Regiocup 2007 Dagklassement 3 April', 'silver Fleet'. De discipline staat niet in de bron.",
+  "Zeilnummers met 'zw' zijn kennelijk nummers van de vereniging (ZuidWestZeven).",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ko-de-visser",
+   "sail": "NED H252",
+   "name": "Ko de Visser",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "hans-crans",
+   "sail": "zw 002",
+   "name": "Hans Crans",
+   "division": null,
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "jan-jaap-meijer",
+   "sail": "zw 004",
+   "name": "Jan-Jaap Meijer",
+   "division": null,
+   "points": [
+    3.0,
+    4.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "jeroen-schuitema",
+   "sail": "zw 7",
+   "name": "Jeroen Schuitema",
+   "division": null,
+   "points": [
+    4.0,
+    2.0,
+    6.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 9.0
+  },
+  {
+   "rank": 5,
+   "person": "jan-beekman",
+   "sail": "zw 003",
+   "name": "Jan Beekman",
+   "division": null,
+   "points": [
+    5.0,
+    5.0,
+    3.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 6,
+   "person": "meindert-schuitema",
+   "sail": "zw 8",
+   "name": "Meindert Schuitema",
+   "division": null,
+   "points": [
+    6.0,
+    6.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 16.0
+  }
+ ],
+ "detail": {}
+}

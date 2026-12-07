@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "id": "nk-2002-1012-course-longboard",
+ "event": {
+  "name": "NK Course 2002, Almere",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-10-12",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Longboard",
+  "class_label_published": "Longboard Fleet",
+  "equipment": "longboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R4",
+   "R5"
+  ],
+  "discards": 0,
+  "races_to_count": 4,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats; zoals gepubliceerd: 'Longboard Fleet - Sailed: 4 Discards: 0 Ratings: None'",
+  "code_points_published": false,
+  "code_points": 9.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20030504021646_funsporttour.nl_80_Uitslag_20weekend_2012-13.htm",
+  "url": "https://web.archive.org/web/20030504021646/http://funsporttour.nl:80/Uitslag%20weekend%2012-13.htm",
+  "file": "archive/nl/2002/nk-course-2002-1012/bronnen/20030504021646_funsporttour.nl_80_Uitslag_20weekend_2012-13.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "8 riders; plaatsen 1 tot en met 8 zonder gaten; netto oplopend; netto herrekend (DNC = 9, een andere code = aantal riders van de vloot zonder DNC in die race + 1): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-05-04), oorspronkelijk http://funsporttour.nl:80/Uitslag%20weekend%2012-13.htm.",
+  "Gepubliceerd als 'Weekenduitslag 12-13 oktober 2002', 'Longboard Fleet - Sailed: 4 Discards: 0 Ratings: None' (Sailwave).",
+  "De kolom Class (Male/Men, Female/Women, Espoir, Master, Youth, Junior) staat in division. Zeilnummers zonder landcode, zoals gepubliceerd.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joeri-van-dijk",
+   "sail": "77",
+   "name": "Joeri van Dijk",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "marga-stalman",
+   "sail": "27",
+   "name": "Marga Stalman",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    3.0,
+    7.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 14.0
+  },
+  {
+   "rank": 3,
+   "person": "iris-van-riel",
+   "sail": "446",
+   "name": "Iris van Riel",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    4.0,
+    4.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 4,
+   "person": "johan-vd-lippe",
+   "sail": "828",
+   "name": "Johan vd Lippe",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    5.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "stefan-van-paasen",
+   "sail": "56",
+   "name": "Stefan van Paasen",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC"
+   },
+   "total": null,
+   "net": 22.0
+  },
+  {
+   "rank": 6,
+   "person": "casper-bouman",
+   "sail": "52",
+   "name": "Casper Bouman",
+   "division": "Male",
+   "gender": "male",
+   "points": [
+    2.0,
+    2.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 22.0
+  },
+  {
+   "rank": 7,
+   "person": "nikki-van-riel",
+   "sail": "43",
+   "name": "Nikki van Riel",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    6.0,
+    6.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 23.0
+  },
+  {
+   "rank": 8,
+   "person": "priscilla-houtkamp",
+   "sail": "204",
+   "name": "Priscilla Houtkamp",
+   "division": "Female",
+   "gender": "female",
+   "points": [
+    7.0,
+    5.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 25.0
+  }
+ ],
+ "detail": {}
+}

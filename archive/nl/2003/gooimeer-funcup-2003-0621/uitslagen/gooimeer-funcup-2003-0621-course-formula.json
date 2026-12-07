@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "id": "gooimeer-funcup-2003-0621-course-formula",
+ "event": {
+  "name": "Gooimeer Funcup, 21 juni 2003",
+  "scope": "nl",
+  "series": "Gooimeer Funcup",
+  "year": 2003,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2003-06-21",
+  "location": "Gooimeer, Almere-Haven",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula",
+  "class_label_published": "FW",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "discards_marked": false,
+  "scoring_system": "Sailwave, lage punten, punten = plaats",
+  "code_points_published": false,
+  "code_points": 14.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20030828082443_www.funsporttour.nl_80_uitslagfuncup210603.asp.html",
+  "url": "https://web.archive.org/web/20030828082443/http://www.funsporttour.nl:80/uitslagfuncup210603.asp",
+  "file": "archive/nl/2003/gooimeer-funcup-2003-0621/bronnen/20030828082443_www.funsporttour.nl_80_uitslagfuncup210603.asp.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel",
+  "metadata_sources": [],
+  "verified": "13 riders; plaatsen 1 tot en met 13 zonder gaten; netto oplopend; netto herrekend (DNC = 14, een andere code = aantal riders van de vloot zonder DNC in die race + 1; 1 slechtste score(s) weggelaten): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2003-08-28), oorspronkelijk http://www.funsporttour.nl:80/uitslagfuncup210603.asp.",
+  "Gepubliceerd als 'Uitslag Gooimeer Funcup - 21 juni -', klasse FW.",
+  "Eén weglating (afgeleid uit de gepubliceerde punten).",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. De bron geeft alleen het netto (Pts) en markeert niet welke races zijn weggelaten."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "adri-keet",
+   "sail": "NED34",
+   "name": "Adri Keet",
+   "division": null,
+   "points": [
+    3.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "jeroen-coppens",
+   "sail": "H540",
+   "name": "Jeroen Coppens",
+   "division": null,
+   "points": [
+    2.0,
+    7.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 5.0
+  },
+  {
+   "rank": 3,
+   "person": "renee-glasz",
+   "sail": "NED123",
+   "name": "René Glasz",
+   "division": null,
+   "points": [
+    6.0,
+    2.0,
+    7.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 4,
+   "person": "gerrij-ruiter",
+   "sail": "NED333",
+   "name": "Gerry Ruiter",
+   "division": null,
+   "points": [
+    1.0,
+    6.0,
+    null,
+    5.0
+   ],
+   "race_remarks": {
+    "R3": "DNF"
+   },
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 5,
+   "person": "marc-de-jong",
+   "sail": "NED103",
+   "name": "Marc de Jong",
+   "division": null,
+   "points": [
+    9.0,
+    3.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 6,
+   "person": "robert-jan-van-velzen",
+   "sail": "240",
+   "name": "Robbert-Jan van Velzen",
+   "division": null,
+   "points": [
+    4.0,
+    5.0,
+    4.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 7,
+   "person": "sander-vd-vlis",
+   "sail": "NED389",
+   "name": "Sander van der Vlis",
+   "division": null,
+   "points": [
+    8.0,
+    4.0,
+    3.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 15.0
+  },
+  {
+   "rank": 8,
+   "person": "marco-boone",
+   "sail": "H1119",
+   "name": "Marco Boone",
+   "division": null,
+   "points": [
+    5.0,
+    8.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 9,
+   "person": "jan-willem-eckhardt",
+   "sail": "NED110",
+   "name": "Jan Willem Eckhardt",
+   "division": null,
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 27.0
+  },
+  {
+   "rank": 10,
+   "person": "marcel-veenstra",
+   "sail": "238",
+   "name": "Marcel Veenstra",
+   "division": null,
+   "points": [
+    11.0,
+    11.0,
+    8.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 28.0
+  },
+  {
+   "rank": 11,
+   "person": "bas-lacaroix",
+   "sail": "H482",
+   "name": "Bas Lacroix",
+   "division": null,
+   "points": [
+    12.0,
+    13.0,
+    9.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 29.0
+  },
+  {
+   "rank": 12,
+   "person": "pieter-eliens",
+   "sail": "NED538",
+   "name": "Pieter Eliens",
+   "division": null,
+   "points": [
+    7.0,
+    9.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "total": null,
+   "net": 30.0
+  },
+  {
+   "rank": 13,
+   "person": "menno-barkmeijer",
+   "sail": "321",
+   "name": "Menno Barkmeijer",
+   "division": null,
+   "points": [
+    13.0,
+    12.0,
+    11.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 33.0
+  }
+ ],
+ "detail": {}
+}
