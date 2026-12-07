@@ -21,7 +21,7 @@ tools/                                   importers en controlescripts
 
 ## Media (foto's en video's)
 Horen bij een evenement: `archive/<scope>/<jaar>/<evenement>/media/foto|video/`, met manifest `media/media.json` (bijschrift, maker, rechten, bron-URL, bijbehorende uitslagen). Regels:
-- Zonder bekende rechten of toestemming, of groter dan 95 MB, gaat een bestand **niet in git**: het blijft lokaal in `local-only/` (staat in `.gitignore`) en alleen de manifestregel gaat mee. Let op: `local-only/` wordt dus niet door GitHub geback-upt; maak daar zelf een kopie van.
+- Zonder bekende rechten of toestemming, of groter dan 95 MB, gaat een bestand **niet in git**: het blijft lokaal in `local-only/` (staat in `.gitignore`) en alleen de manifestregel gaat mee. Let op: `local-only/` wordt dus niet door GitHub geback-upt. Daarvoor is `backup-bronnen.bat` (dubbelklik; `tools/backup_bronnen.py`): dat kopieert alle bronbestanden naar een map op de NAS, voegt alleen toe, wist of overschrijft niets en controleert elke kopie. Start het op elke pc waar bronnen staan.
 - Geen namen bij foto's van minderjarigen zonder expliciete toestemming (`people` blijft leeg tenzij zeker en toegestaan).
 - Grote video's: Git LFS of extern hosten (keuze nog te maken bij de eerste grote video).
 

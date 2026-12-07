@@ -176,7 +176,8 @@ def in_archive(entries, year, arch, day=None):
     """The result in the archive with the same riders, or None. Two known, different dates: then the scores must be the same as well (the same youth riders sail every day of a series)."""
     mine = {" ".join(norm(e["name"]).split()[:3]) for e in entries if e.get("name") and len(norm(e["name"]).split()) >= 2}
     if len(mine) < 4: return None
-    for y, rid, ids, d, nets in arch:
+    for y, rid, ids, *more in arch:
+        d, nets = more or (None, {})                                   # import_nvw_ronde2 has an index without dates and scores
         if y == year and ids and len(mine & ids) / min(len(mine), len(ids)) >= 0.8 and abs(len(mine) - len(ids)) <= max(3, 0.3 * len(mine)):
             both = [e for e in entries if norm(e["name"]) in nets]
             if day and d and day != d and sum(nets[norm(e["name"])] == e["net"] for e in both) < 0.6 * len(both): continue
