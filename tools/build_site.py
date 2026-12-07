@@ -169,6 +169,11 @@ def n_counted(r):
     return sum(1 for x in r["entries"] if counted(x))
 
 
+# Regel van Max (6 december 2026): een uitslag met 5 of minder deelnemers telt niet mee in de resultaatstatistieken van statistieken.html (overwinningen,
+# podiumplaatsen, winnaars, de stand bij Onderling). Zo'n uitslag staat wel gewoon in het archief en telt wel als start.
+STAT_MIN = 6
+
+
 def entry_status(x):
     rem = (x.get("remark") or "").upper()
     return rem if rem else None
@@ -1192,20 +1197,22 @@ def stats_page(P, events, results, apps):
     for e in sorted(events.values(), key=lambda e: e["sortdate"], reverse=True):
         for r in e["results"]:
             if r.get("provisional"): continue          # een tussenstand heeft geen winnaar
+            if n_counted(r) < STAT_MIN: continue       # te weinig deelnemers voor de statistieken
             w = [x for x in r["entries"] if x.get("rank") == 1]
             names = " en ".join(rider_link(P, x.get("person"), x.get("name"), "") for x in w) or "–"
             win_rows.append(f'<tr><td class="num">{e["year"]}</td><td><a href="wedstrijd/{esc(e["slug"])}.html">{esc(e["name"])}</a></td>'
                             f'<td><a href="uitslag/{esc(r["id"])}.html">{esc(class_label(r))}</a></td><td class="nm">{names}</td></tr>')
 
     starts = top_list(P, apps, len, 10)
-    wins = top_list(P, apps, n_wins, 8)
-    pods = top_list(P, apps, n_pods, 8)
+    big = {pid: [x for x in a if x["n"] >= STAT_MIN] for pid, a in apps.items()}
+    wins = top_list(P, big, n_wins, 8)
+    pods = top_list(P, big, n_pods, 8)
     body = f"""<header class="ph"><h1>Statistieken</h1>
 <p class="lede">Telt alleen wat in het archief staat: {len(results)} uitslagen van {len(events)} wedstrijden, {len(apps)} riders. Oudere en ontbrekende uitslagen komen er nog bij.</p></header>
 
 <section class="block" id="duel">
   <h2>Onderling</h2>
-  <p>Kies twee riders en zie in welke uitslagen ze allebei stonden en wie er voor eindigde. Tussenstanden tellen mee en staan er als tussenstand bij.</p>
+  <p>Kies twee riders en zie in welke uitslagen ze allebei stonden en wie er voor eindigde. Tussenstanden tellen mee en staan er als tussenstand bij. Uitslagen met minder dan {STAT_MIN} deelnemers staan in de lijst, maar tellen niet mee in de stand.</p>
   <div class="duel-form">
     <div><label for="duel-a">Rider 1</label><input id="duel-a" list="duel-list" autocomplete="off" placeholder="Typ een naam"></div>
     <div><label for="duel-b">Rider 2</label><input id="duel-b" list="duel-list" autocomplete="off" placeholder="Typ een naam"></div>
@@ -1226,10 +1233,11 @@ def stats_page(P, events, results, apps):
   <div><h2>Meeste overwinningen</h2>{wins}</div>
   <div><h2>Meeste podiumplaatsen</h2>{pods}</div>
 </section>
+<p class="muted">Bij starts telt elke uitslag mee. Bij overwinningen en podiumplaatsen tellen alleen uitslagen met minstens {STAT_MIN} deelnemers.</p>
 
 <section class="block">
   <h2>Winnaars</h2>
-  <p class="muted">Winnaar van elke uitslag in het archief. Of dat ook de Nederlandse titel was, hangt af van de reglementen van dat jaar (bijvoorbeeld bij meerdere stops).</p>
+  <p class="muted">Winnaar van elke uitslag met minstens {STAT_MIN} deelnemers; kleinere uitslagen staan bij de wedstrijd zelf. Of dat ook de Nederlandse titel was, hangt af van de reglementen van dat jaar (bijvoorbeeld bij meerdere stops).</p>
   <div class="tbl-wrap"><table class="list"><thead><tr><th scope="col" class="num">Jaar</th><th scope="col">Wedstrijd</th><th scope="col">Klasse</th><th scope="col">Winnaar</th></tr></thead>
   <tbody>{''.join(win_rows)}</tbody></table></div>
 </section>"""
@@ -1391,6 +1399,7 @@ def write_js_data(out, P, events, results, apps):
             "u": {r["id"]: {"t": f'{events[r["_event"]]["name"]}, {class_label(r)}', "y": events[r["_event"]]["year"], "d": events[r["_event"]]["sortdate"],
                             "n": n_counted(r),
                             "e": {x["person"]: x.get("rank") for x in r["entries"] if x.get("person")},
+                            **({"k": 1} if n_counted(r) < STAT_MIN else {}),             # k = te weinig deelnemers: wel in de lijst, niet in de stand
                             **({"v": 1} if r.get("provisional") else {})} for r in results.values() if not extra_ranking(r)}}      # v = tussenstand: telt mee, met een aanduiding
     (out / "assets/duel-data.js").write_text("window.DUEL=" + json.dumps(duel, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
     # voor de fotodienst (windsurf-foto): de enige lijst van wedstrijden en riders, zodat people.json het enige ridersregister blijft
