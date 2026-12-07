@@ -15,7 +15,7 @@
 :root[data-theme="dark"] { --bg: #161616; --fg: #e8e8e8; --mut: #9a9a9a; --line: #2e2e2e; --link: #8fb0ff; --hover: #222222; color-scheme: dark; }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
        min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1 0 auto; width: 100%; }
@@ -168,6 +168,49 @@ abbr[title] { text-decoration: none; color: var(--mut); cursor: help; }
 .podium .who a { color: var(--fg); }
 .podium .val { color: var(--mut); font-size: .9rem; font-variant-numeric: tabular-nums; }
 .more { font-size: .95rem; }
+/* jaren en feiten onder de titel, uitslag naast verhaal */
+.feiten { margin: .35rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem 2.25rem; padding-block: .6rem; border-block: 1px solid var(--line); }
+.feiten div { display: grid; }
+.feiten dt { font-size: .8rem; color: var(--mut); }
+.feiten dd { margin: 0; font-weight: 500; }
+.twee { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 3.5rem; align-items: start; }
+.kol { display: grid; gap: 2rem; min-width: 0; }
+.een { max-width: 36rem; }
+.cls h2 small { font-weight: 400; font-size: .95rem; margin-left: .25rem; }
+.res.top th, .res.top td, .stoptab th, .stoptab td { padding-inline: .35rem; }
+.res.top .rk, .stoptab .rk { width: 2rem; }
+.res.top td.tot { font-weight: 600; }
+.res.top td.pl { color: var(--mut); }
+.stoptab small { display: block; color: var(--mut); font-weight: 400; }
+.stoptab .wn a { color: var(--fg); }
+.stoptab .wn div { padding-left: .9rem; text-indent: -.9rem; }
+.stoptab .smal { display: none; }
+.jaar-rij { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .35rem; font-variant-numeric: tabular-nums; }
+.jaar-rij a, .jaar-rij b { border: 1px solid var(--line); border-radius: 4px; padding: .1rem .45rem; font-size: .85rem; }
+.jaar-rij a.hier { border-color: var(--fg); color: var(--fg); }
+.jaar-rij b { background: var(--fg); color: var(--bg); border-color: var(--fg); font-weight: 500; }
+.jaar-rij a:hover { background: var(--hover); text-decoration: none; }
+@media (max-width: 52rem) { .twee { grid-template-columns: minmax(0, 1fr); } .feiten { gap: .5rem 1.5rem; } }
+.verhaal > p { max-width: 46rem; }
+.cijfers { list-style: none; margin: 0 0 .25rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 1.25rem; max-width: 46rem; }
+.cijfers li { border-top: 2px solid var(--line); padding-top: .5rem; display: grid; align-content: start; }
+.cijfers strong { font-size: 1.5rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.cijfers span { color: var(--mut); font-size: .88rem; }
+@media (max-width: 40rem) {
+  .verhaal > p { font-size: .95rem; line-height: 1.5; }
+  .cijfers { grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); }
+  .cijfers li { border-top: 0; border-bottom: 1px solid var(--line); padding-block: .35rem; grid-template-columns: 5rem 1fr; gap: .75rem; align-items: baseline; }
+  .cijfers strong { font-size: .95rem; font-weight: 600; }
+  .jaar-rij a, .jaar-rij b { padding: .2rem .5rem; }
+  .res.top th, .res.top td, .stoptab th, .stoptab td { padding-inline: .25rem; }
+  .res.top .rk, .stoptab .rk { width: 1.6rem; }
+  .stoptab .num { display: none; }        /* the number of riders moves to the line with the date */
+  .stoptab .smal { display: inline; }
+  .stoptab tbody th { width: 38%; }
+  .stoptab .wn div + div { margin-top: .2rem; }
+  .res.top .nm, .res.top thead th.num { white-space: normal; }
+  .res.top thead th { vertical-align: bottom; }
+}
 
 /* fleets op de evenementpagina */
 .fleet-h { grid-column: 1 / -1; font-size: 1rem; font-weight: 500; color: var(--mut); border-top: 1px solid var(--line); padding-top: .9rem; margin-top: .25rem; }

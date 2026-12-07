@@ -1,0 +1,47 @@
+{
+ "toelichting": "Korte verhalen bij wedstrijden, getoond op de wedstrijdpagina (tools/build_site.py, verhaal_html). Alles moet uit een uitslag in het archief of een genoemde bron komen; niets verzinnen. Algemeen over de hele wedstrijd (niet rond één rider of de schrijver van een verslag), luchtig maar duidelijk. Verslagen van anderen alleen samenvatten in eigen woorden. Links: [tekst](rider:id), [tekst](wedstrijd:slug) of [tekst](https://...).",
+ "verhalen": {
+  "nk-slalom-2016": {
+   "kop": "Jordy Vonk wint in Aalsmeer en in Stavoren",
+   "cijfers": [
+    [
+     "3 van 6",
+     "races gewonnen door Jordy Vonk"
+    ],
+    [
+     "4",
+     "verschillende racewinnaars"
+    ],
+    [
+     "0,7 punt",
+     "verschil tussen plaats 2 en 3"
+    ]
+   ],
+   "tekst": [
+    "Het NK Slalom van 2016 bestond uit twee wedstrijden, en [Jordy Vonk](rider:jordy-vonk) won ze allebei. Hij was in drie van de zes races de snelste en zat in de andere drie ook steeds bij de eerste drie. Om de tweede plaats werd het krap: [Ingmar Daldorf](rider:ingmar-daldorf) bleef [Adriaan van Rijsselberghe](rider:adriaan-van-rijsselberge), de winnaar van [2014](wedstrijd:nk-slalom-2014) en [2015](wedstrijd:nk-slalom-2015), maar net voor.",
+    "Dat het NK doorging, was mede te danken aan de vrijwilligers. Organisator Exventure wilde begin dat jaar niet verder met het NK zoals het toen was, dus regelde de NVW het zelf. Om kosten te besparen werd er onder meer gevaren op de Westeinder in Aalsmeer. De vrijwilligers stonden er volgens de NVW soms met mooi weer, maar vaak ook in de kou en de regen.",
+    "In mei was [Aalsmeer](wedstrijd:nk-slalom-2016-stop1) aan de beurt, met bezoek van Bonaire. [Taty Frans](rider:taty-frans) won meteen de eerste race, en [Amado Vrieswijk](rider:amado-vrieswijk) eindigde die dag als tweede, achter Vonk. In augustus volgden in [Stavoren](wedstrijd:nk-slalom-2016-stop2) nog vier races. Vonk won er twee, [Casper Bouman](rider:casper-bouman) en Van Rijsselberghe allebei één.",
+    "Volgens de NVW zat het slalomsurfen in de lift. In de eindstand staan 52 riders, onder wie zes vrouwen en dertien jeugdriders. [Esther de Geus](rider:esther-de-geus) was de beste vrouw. Bij de jeugd won [Jakob Kooij](rider:jakob-kooij), vlak voor [Coen Swijnenburg](rider:coen-swijnenburg) en [Maurits Franken](rider:maurits-franken).",
+    "Op de huldiging moesten de kampioenen nog even wachten. De laatste NK-wedstrijd, in Almere, ging niet door, en daarom wilde de NVW ze in december op de ledenvergadering in het zonnetje zetten. Voor Vonk was het niet de laatste keer dat hij het NK Slalom won: dat deed hij ook in [2017](wedstrijd:nk-slalom-2017), [2020](wedstrijd:nk-slalom-2020), [2021](wedstrijd:nk-slalom-2021) en [2022](wedstrijd:nk-slalom-2022)."
+   ],
+   "bronnen": [
+    [
+     "NVW: verslag wedstrijden 2016",
+     "https://github.com/NED-61/windsurf-archief/blob/main/archive/nl/2016/nk-slalom-2016/bronnen/2016-Verslag-wedstrijden-2016.pdf"
+    ],
+    [
+     "NVW: nieuwsbrief november 2016",
+     null
+    ],
+    [
+     "PWA: Taty Frans",
+     "https://www.pwaworldtour.com/athletes/frans-elton-taty-nb-9/"
+    ],
+    [
+     "Continentseven: interview met Amado Vrieswijk",
+     "https://www.continentseven.com/interview-with-amado-vrieswijk/"
+    ]
+   ]
+  }
+ }
+}

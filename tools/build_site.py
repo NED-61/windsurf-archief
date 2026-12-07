@@ -19,6 +19,7 @@ ASSETS = Path(__file__).resolve().parent / "site_assets"
 SITE_NAME = "Windsurf Wedstrijdarchief"
 SITE_SHORT = "Windsurfarchief"   # korte naam achter elke titel, in og:site_name en als naam van de site voor Google (eigen domein windsurfarchief.nl, keuze van Max, 15 november 2026)
 REPO_URL = "https://github.com/NED-61/windsurf-archief"
+VERHALEN = json.loads((ROOT / "data/verhalen.json").read_text(encoding="utf-8"))["verhalen"]        # slug -> story on the event page
 FOTO_URL = "https://homelab257.tailc2d973.ts.net:10000"   # de fotodienst (windsurf-foto op de NAS, via Tailscale Funnel op poort 10000; 443 is de Unraid-webinterface, 8443 fvjl); zonder slash aan het eind
 # Het eigen domein (bereikplan keuze 1). Op False tot https://windsurfarchief.nl/ echt de site toont; dan op True zetten en pushen
 # (stappen in docs/bereikplan.md, "Domeindag"). Daarmee verandert alles mee: canonical, sitemap, Open Graph, .htaccess (het oude adres
@@ -70,9 +71,9 @@ def fmt_date(d, end=None):
 
 
 def fmt_pts(v):
-    """Punten met één decimaal; twee als de bron die heeft (Cool Shoe Crossing 2005: winnaar 0,75)."""
+    """Punten zonder overbodige decimalen: 9, 10,7 of 0,75 (Cool Shoe Crossing 2005)."""
     if v is None: return "–"
-    return f"{v:.2f}" if abs(round(v, 1) - v) > 1e-9 else f"{v:.1f}"
+    return (f"{v:.2f}" if abs(round(v, 1) - v) > 1e-9 else f"{v:.1f}").removesuffix(".0").replace(".", ",")
 
 
 def sail_html(sail, cls="sail"):
@@ -823,9 +824,9 @@ def reeks_crumb(ev):
     return [(f"reeks/{ev['reeks']}.html", ev["series"])] if ev.get("reeks") else []
 
 
-def podium_html(P, r, pre):
+def podium_html(P, r, pre, n=3):
     rows = []
-    for x in r["entries"][:3]:
+    for x in [x for x in r["entries"] if counted(x)][:n]:
         if x.get("rank") is None: continue
         val = fmt_pts(x.get("net")) + " netto" if r["format"]["type"] in ("elimination", "fleet_racing") else (
             fmt_pts(x.get("net")) + " punten" if r["format"]["type"] == "series_standings" else
@@ -836,32 +837,114 @@ def podium_html(P, r, pre):
     return "<ol class='podium'>" + "".join(rows) + "</ol>"
 
 
-def stops_html(P, stops):
-    """The stops of a year of a bundled series, below the final standing: date, place and the winner of each class."""
-    cards = []
-    for e in stops:
-        lis = "".join(f'<li><a href="../uitslag/{esc(r["id"])}.html">{esc(class_label(r))}</a><span>{names_at(P, r, 1, "../")}{" (tussenstand)" if r.get("provisional") else ""}</span></li>' for r in e["results"])
-        nr = (f"Stop {e['stop']}: " if e.get("stop") else "") + ("" if e["name"].startswith(e["series"]) else e["name"] + ", ")        # 'Stop 1: Lowlandcup 2006, Grevelingen'
-        cards.append(f"""<article class="ev-card">
-  <h3><a href="{esc(e['slug'])}.html">{esc(nr + (e['location'] or e['name']))}</a></h3>
-  <p class="ev-meta">{esc(fmt_date(e['date'], e.get('date_end')) or 'Datum onbekend')}. {e['participants']} riders.</p>
-  <ul class="winners">{lis}</ul>
-</article>""")
-    return f'<section class="block" id="stops"><h2>{"De stop" if len(stops) == 1 else f"De {len(stops)} stops"}</h2><div class="ev-cards">{"".join(cards)}</div></section>'
+def facts_html(ev, stops):
+    """The facts of an event in one row under the title: when, where, how many."""
+    races = {len(r["format"].get("races") or []) for r in ev["results"]} if len(ev["results"]) == 1 else set()
+    season = event_meta_line(ev).startswith(("Einduitslag", "Tussenstand"))
+    f = [] if season else [("Datum", fmt_date(ev["date"], ev.get("date_end")) or "Onbekend"), ("Plaats", ev["location"] or "Onbekend")]
+    if stops: f.append(("Stops", len(stops)))
+    if len(ev["results"]) > 1: f.append(("Klassen", len(ev["results"])))
+    if races and max(races): f.append(("Races", max(races)))
+    f.append(("Riders", ev["participants"]))
+    if ev.get("organizer"):
+        kort = re.search("[(](NVW|WSCA|KNWV)[)]$", ev["organizer"])
+        f.append(("Organisatie", kort[1] if kort else ev["organizer"]))
+    return '<dl class="feiten">' + "".join(f"<div><dt>{esc(k)}</dt><dd>{'<a href="#stops">' + str(v) + '</a>' if k == 'Stops' else esc(str(v))}</dd></div>" for k, v in f) + "</dl>"
 
 
-def year_only_page(P, stops):
+def top_table(P, r, stops, n=10):
+    """The first n of a single class, with the place at each stop (like the season tables of other archives)."""
+    per = []
+    for s in stops if len(stops) <= 5 else []:
+        ids = {x["person"] for x in r["entries"] if x.get("person") and counted(x)}
+        q = max([q for q in s["results"] if not extra_ranking(q)] or s["results"], key=lambda q: sum(x.get("person") in ids for x in q["entries"]))
+        per.append((s, {x["person"]: x.get("rank") for x in reversed(q["entries"]) if x.get("person") and counted(x)}))
+    head = "".join(f'<th scope="col" class="num"><a href="{esc(s["slug"])}.html" title="{esc(s["location"] or s["name"])}">Stop {s["stop"] or i}</a></th>' for i, (s, _) in enumerate(per, 1))
+    sail = not per and any(x.get("sail") for x in r["entries"])
+    rows = []
+    for x in [x for x in r["entries"] if counted(x)][:n]:
+        cells = "".join(f'<td class="num pl">{d.get(x.get("person")) or "–"}</td>' for _, d in per)
+        rows.append(f'<tr>{rank_cell(x.get("rank"), x.get("remark"))}<th scope="row" class="nm">{rider_link(P, x.get("person"), x.get("name"), "../")}</th>'
+                    + (f'<td>{sail_html(x.get("sail"))}</td>' if sail else "") + cells + f'<td class="num tot">{esc(value_text(r, x))}</td></tr>')
+    kop = {"speed": "Snelheid", "long_distance": "Tijd", "placings": ""}.get(r["format"]["type"], "Punten")
+    return f"""<div class="tbl-wrap"><table class="res top"><thead><tr><th scope="col" class="rk">Pl.</th><th scope="col">Naam</th>{'<th scope="col">Zeilnr.</th>' if sail else ''}{head}<th scope="col" class="num">{kop}</th></tr></thead>
+<tbody>{''.join(rows)}</tbody></table></div>"""
+
+
+def value_text(r, x):
+    """Points, time, laps or speed of an entry, without words."""
+    ft = r["format"]["type"]
+    if ft in ("elimination", "fleet_racing", "series_standings"): return fmt_pts(x.get("net"))
+    if ft == "speed": return speed_text(r, x.get("speed"))
+    return f'{x.get("laps")} rondes' if x.get("laps") is not None else (x.get("time") or "")
+
+
+def editions_html(ev, events, year_page=False):
+    """All editions of the series as a row of years under the title. On the page of a stop the year itself stays a link."""
+    es = [(jaargang(st[0]) if st else (e["slug"], e["name"]), (st[0] if st else e)) for e, st in bundel(sorted([e for e in events.values() if ev["series"] and e["series"] == ev["series"]], key=lambda e: e["sortdate"]))]
+    here = jaargang(ev)[0] if is_stop(ev) or ev["_eind"] is ev else ev["slug"]
+    if len(es) < 2 or here not in [k[0] for k, _ in es]: return ""
+    n = Counter(e["year"] for _, e in es)
+
+    def lab(k, e):
+        if n[e["year"]] == 1: return str(e["year"])
+        short = k[1].replace(ev["series"], "").replace(str(e["year"]), "").strip(" ,")
+        if e["date"] and not e["_eind"] and k[1].startswith(ev["series"]): short = fmt_date(e["date"]).rsplit(" ", 1)[0]
+        return f'{e["year"]} ({short})' if short else str(e["year"])
+
+    def item(k, e):
+        if k[0] == here and (year_page or not is_stop(ev)): return f'<b aria-current="page">{esc(lab(k, e))}</b>'
+        return f'<a href="{esc(k[0])}.html" title="{esc(k[1])}"{' class="hier"' if k[0] == here else ""}>{esc(lab(k, e))}</a>'
+    return f'<nav class="jaar-rij" aria-label="{esc(ev["series"])} in andere jaren">{"".join(item(k, e) for k, e in es)}</nav>'
+
+
+def stops_table(P, stops, label=False):
+    """The stops of a year as one table: number, place, date, riders and the winner of each class."""
+    rows = []
+    for i, e in enumerate(stops, 1):
+        main = [r for r in e["results"] if not extra_ranking(r)] or e["results"]
+        win = "".join("<div>" + (f'<span class="muted">{esc(class_label(r))}:</span> ' if label or len(main) > 1 else "") + names_at(P, r, 1, "../") + (" (tussenstand)" if r.get("provisional") else "") + "</div>" for r in main)
+        d = fmt_date(e["date"], e.get("date_end"))
+        own = "" if not e["location"] or e["name"].startswith(e["series"]) else e["name"] + ", "
+        rows.append(f'<tr><td class="rk">{e["stop"] or i}</td><th scope="row"><a href="{esc(e["slug"])}.html">{esc(e["location"] or e["name"])}</a><small>{esc(own + (d.rsplit(" ", 1)[0] if d else "datum onbekend"))}<span class="smal">, {e["participants"]}&nbsp;riders</span></small></th><td class="num">{e["participants"]}</td><td class="wn">{win}</td></tr>')
+    return f"""<section class="block" id="stops"><h2>{"De stop" if len(stops) == 1 else "De stops"}</h2><div class="tbl-wrap"><table class="res stoptab">
+<thead><tr><th scope="col" class="rk">Nr.</th><th scope="col">Plaats</th><th scope="col" class="num">Riders</th><th scope="col">Winnaar</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></section>"""
+
+
+def year_only_page(P, stops, events):
     """Year page of a bundled series without a final standing in the archive: only the stops."""
     s0 = stops[0]; name = jaargang(s0)[1]
     riders = len({x["person"] for e in stops for r in e["results"] for x in r["entries"] if x.get("person")})
     body = f"""{crumbs([("wedstrijden.html", "Wedstrijden")] + reeks_crumb(s0) + [(None, name)], 1)}
 <header class="ph">
   <h1>{esc(name)}</h1>
-  <p class="lede">{n_stops(len(stops))} in het archief, {riders} riders.</p>
+  {editions_html(s0, events, True)}
+  <dl class="feiten"><div><dt>Stops</dt><dd>{len(stops)}</dd></div><div><dt>Riders</dt><dd>{riders}</dd></div></dl>
 </header>
-<section class="block"><h2>Einduitslag</h2><p class="muted">De einduitslag van {s0['year']} is nog niet gevonden.</p></section>
-{stops_html(P, stops)}"""
+<div class="twee">{stops_table(P, stops, len({class_label(r) for e in stops for r in e["results"]}) > 1)}
+<section class="block"><h2>Einduitslag</h2><p class="muted">De einduitslag van {s0['year']} is nog niet gevonden.</p></section></div>"""
     return page(f"Uitslag {name}", body, 1, "wedstrijden", f"{name}: {n_stops(len(stops))} met de winnaar van elke klasse.")
+
+
+def verhaal_html(P, ev, events):
+    """Short story about the event with a few figures (data/verhalen.json, written by hand from the results and the sources listed with it)."""
+    v = VERHALEN.get(ev["slug"])
+    if not v: return ""
+
+    def link(m):
+        text, to = m.groups(); kind, _, key = to.partition(":")
+        if kind in ("rider", "wedstrijd"):
+            if key not in (P if kind == "rider" else events): raise SystemExit(f"data/verhalen.json, {ev['slug']}: {to} bestaat niet")
+            to = f"../{kind}/{key}.html"
+        return f'<a href="{to}">{text}</a>'
+    tekst = "".join("<p>" + re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, esc(p)) + "</p>" for p in v["tekst"])
+    cijfers = "".join(f"<li><strong>{esc(a)}</strong> <span>{esc(b)}</span></li>" for a, b in v.get("cijfers", []))
+    src = "; ".join(f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' if u else esc(n) for n, u in v["bronnen"])
+    return f"""<section class="block verhaal" id="verhaal"><h2>{esc(v['kop'])}</h2>
+{f'<ul class="cijfers">{cijfers}</ul>' if cijfers else ''}
+{tekst}
+<p class="src small">Geschreven op basis van de uitslagen in dit archief en deze bronnen: {src}.</p>
+</section>"""
 
 
 def event_page(P, ev, events):
@@ -870,32 +953,49 @@ def event_page(P, ev, events):
     cls = []
     fleets = [r["event"].get("fleet") for r in ev["results"]]
     grouped = any(fleets) and len(set(fleets)) > 1
+    single = len(ev["results"]) == 1
+    n = 5 if len(ev["results"]) == 2 else 3
     cur = object()
-    for r in sorted(ev["results"], key=lambda r: (fleets.index(r["event"].get("fleet")), not r.get("aggregate"))) if grouped else ev["results"]:
-        if grouped and r["event"].get("fleet") != cur:
-            cur = r["event"].get("fleet")
-            cls.append(f'<h2 class="fleet-h">Fleet: {esc(cur or "overig")}</h2>')
-        cls.append(f"""<section class="cls">
-  <h2><a href="../uitslag/{esc(r['id'])}.html">{esc(class_label(r))}</a>{' <small class="muted">tussenstand</small>' if r.get('provisional') else ''}</h2>
-  {podium_html(P, r, pre)}
-  <p class="more"><a href="../uitslag/{esc(r['id'])}.html">{'Volledige tussenstand' if r.get('provisional') else 'Volledige uitslag'}, {n_counted(r)} deelnemers</a>{' (onvolledig)' if r.get('coverage') == 'partial' and not r.get('provisional') else ''}</p>
-</section>""")
-    other = sorted([e for e in events.values() if ev["series"] and e["series"] == ev["series"]], key=lambda e: e["sortdate"])
-    other = [dict(zip(("slug", "name"), jaargang(st[0]))) if st else e for e, st in bundel(other)]                                      # one link per year with stops
-    other = [e for e in other if e["slug"] not in (ev["slug"], jaargang(ev)[0] if is_stop(ev) else None)]
-    oth = ("Andere edities: " + ", ".join(f'<a href="{esc(e["slug"])}.html">{esc(e["name"])}</a>' for e in other) + ".") if other else ""
-    if ev.get("reeks"): oth = f'Alle edities en winnaars: <a href="../reeks/{esc(ev["reeks"])}.html">{esc(ev["series"])}</a>. ' + oth
-    if is_stop(ev): oth = f'{f"Stop {ev['stop']}" if ev.get("stop") else "Stop"} van <a href="{esc(jaargang(ev)[0])}.html">{esc(jaargang(ev)[1])}</a>, met de einduitslag en alle stops. ' + oth
-    oth = f"<p class='sibs'>{oth}</p>" if oth else ""
+
+    def card(r):
+        nr = n_counted(r); k = 10 if single else n
+        more = (f'Alle {nr} riders' if nr > k else 'Uitgebreide uitslag') + (', met de punten per race' if any(x.get("points") for x in r["entries"]) else '')
+        label = class_label(r) + (" (tussenstand)" if r.get("provisional") else "")
+        if single: h = f'<h2>{"Tussenstand" if r.get("provisional") else "Einduitslag" if stops else "Uitslag"} <small class="muted">{esc(class_label(r))}</small></h2>'
+        else: h = f'<h3><a href="../uitslag/{esc(r["id"])}.html">{esc(label)}</a></h3>'
+        return f"""<section class="cls">
+  {h}
+  {top_table(P, r, stops) if single else podium_html(P, r, pre, n)}
+  <p class="more"><a href="../uitslag/{esc(r['id'])}.html">{more}</a>{' (onvolledig)' if r.get('coverage') == 'partial' and not r.get('provisional') else ''}</p>
+</section>"""
+    if grouped:
+        for r in sorted(ev["results"], key=lambda r: (fleets.index(r["event"].get("fleet")), not r.get("aggregate"))):
+            if r["event"].get("fleet") != cur:
+                cur = r["event"].get("fleet")
+                cls.append(f'<h2 class="fleet-h">Fleet: {esc(cur or "overig")}</h2>')
+            cls.append(card(r))
+    else:
+        main = [r for r in ev["results"] if not extra_ranking(r)] or ev["results"]
+        cls = [card(r) for r in main]
+        rest = [r for r in ev["results"] if r not in main]
+        if rest: cls.append('<h2 class="fleet-h">Deelklassementen</h2>' + "".join(card(r) for r in rest))
+    oth = (f'<p class="sibs">{"Stop " + str(ev["stop"]) if ev.get("stop") else "Stop"} van <a href="{esc(jaargang(ev)[0])}.html">{esc(jaargang(ev)[1])}</a>, met de einduitslag en alle stops.</p>') if is_stop(ev) else ""
     srcs = "".join(f'<li><a href="{esc(m["url"])}" rel="noopener">{esc(m["name"])}</a></li>' for m in ev.get("meta_sources", []) if m.get("url"))
     up = [(f"wedstrijd/{jaargang(ev)[0]}.html", jaargang(ev)[1])] if is_stop(ev) else []
+    verhaal = verhaal_html(P, ev, events)
+    grid = f'<div class="cls-grid">{"".join(cls)}</div>'
+    kop = f"<h2>{'Tussenstand' if all(r.get('provisional') for r in ev['results']) else 'Einduitslag' if stops else 'Uitslag'}</h2>" if not single and not grouped else ""
+    stab = stops_table(P, stops, not single) if stops else ""
+    if single: lay = f'<div class="twee"><div class="kol">{"".join(cls)}{stab}</div>{verhaal}</div>' if verhaal else (f'<div class="twee">{"".join(cls)}{stab}</div>' if stab else f'<div class="een">{"".join(cls)}</div>')
+    else: lay = f'<section class="block">{kop}{grid}</section>' + (f'<div class="twee">{stab}{verhaal}</div>' if stab and verhaal else stab + verhaal)
     body = f"""{crumbs([("wedstrijden.html", "Wedstrijden")] + reeks_crumb(ev) + up + [(None, ev["name"])], 1)}
 <header class="ph">
   <h1>{esc(ev['name'])}</h1>
-  <p class="lede">{event_meta_line(ev)}. {len(ev['results'])} {'klasse' if len(ev['results']) == 1 else 'klassen'}, {ev['participants']} riders.{f' <a href="#stops">{n_stops(len(stops))}</a>.' if stops else ''}</p>
+  {oth}
+  {editions_html(ev, events)}
+  {facts_html(ev, stops)}
 </header>
-{('<h2>' + ('Tussenstand' if all(r.get('provisional') for r in ev['results']) else 'Einduitslag') + '</h2>') if stops else ''}<div class="cls-grid">{''.join(cls)}</div>
-{stops_html(P, stops) if stops else ''}
+{lay}
 {'' if stops else ''.join(seizoen_html(r, "../uitslag/", sum(1 for x in ev["results"] if not extra_ranking(x)) > 1) for r in ev["results"] if not extra_ranking(r))}
 {('<p class="awards">Prijzen: ' + '; '.join(f'{esc(x["award"])}: {esc(x["name"])}' for x in ev["awards"]) + '.</p>') if ev.get("awards") else ''}
 {('<p class="small">Fleet = groep die samen dezelfde races vaart (bijvoorbeeld long course of short course). Per categorie is er een eigen klassement; een overall-klassement telt de categorieën samen.</p>') if grouped else ''}
@@ -904,7 +1004,6 @@ def event_page(P, ev, events):
   <p class="fotos-leeg muted" hidden>Nog geen foto's van deze wedstrijd. Heb jij er? Voeg ze toe.</p>
   <div class="fotos-grid"></div>
 </section>
-{oth}
 {('<section class="block small"><h3>Bronnen voor datum en locatie</h3><ul class="notes">' + srcs + '</ul></section>') if srcs else ''}
 {event_ld(P, ev)}"""
     return page(f"Uitslag {ev['name']}", body, 1, "wedstrijden", event_desc(P, ev))
@@ -1820,7 +1919,7 @@ def main():
     for e, stops in bundel(sorted(events.values(), key=lambda e: e["sortdate"])):
         if e is None:
             assert jaargang(stops[0])[0] not in events
-            w(f"wedstrijd/{jaargang(stops[0])[0]}.html", year_only_page(P, stops))
+            w(f"wedstrijd/{jaargang(stops[0])[0]}.html", year_only_page(P, stops, events))
     for r in results.values(): w(f"uitslag/{r['id']}.html", result_page(P, r, events[r['_event']]))
     for pid, a in apps.items():
         if pid in P: w(f"rider/{pid}.html", rider_page(P, pid, a, results, agg_apps.get(pid, [])))
