@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "id": "dutch-youth-regatta-2015-course-rsx-youth",
+ "event": {
+  "name": "Dutch Youth Regatta 2015",
+  "scope": "nl",
+  "series": "Dutch Youth Regatta",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2015-05-14",
+  "location": "Workum",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "RS:X Youth",
+  "class_label_published": "RS:X Youth",
+  "equipment": "rsx"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "discards": 2,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20160420081939_www.dutchyouthregatta.org_80_Results_Results-2015_Results-2015-RSX-Youth.html",
+  "url": "https://web.archive.org/web/20160420081939/http://www.dutchyouthregatta.org:80/Results/Results-2015/Results-2015-RSX-Youth",
+  "file": "archive/nl/2015/dutch-youth-regatta-2015/bronnen/20160420081939_www.dutchyouthregatta.org_80_Results_Results-2015_Results-2015-RSX-Youth.html",
+  "type": "web",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [
+   {
+    "name": "wedstrijdsurfen.nl: kalender, 'NK BIC Techno' (bewaard op 3 juni 2016)",
+    "url": "https://web.archive.org/web/20160603194422/http://www.wedstrijdsurfen.nl/kalender/nk-bic-techno/",
+    "used_for": "datum en plaats (14-17 mei 2015, Workum, tijdens de Dutch Youth Regatta)"
+   }
+  ],
+  "verified": "10 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 12 races, elke rij compleet; rangschikking oplopend op netto; 2 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2016-04-20), oorspronkelijk http://www.dutchyouthregatta.org:80/Results/Results-2015/Results-2015-RSX-Youth.",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sil-hoekstra",
+   "sail": "NED 25",
+   "nationality": "NED",
+   "name": "Sil Hoekstra",
+   "gender": "male",
+   "division": null,
+   "points": [
+    4.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    1.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    9
+   ],
+   "total": null,
+   "net": 15.0
+  },
+  {
+   "rank": 2,
+   "person": "mack-van-der-eerenbeemt",
+   "sail": "ARU 11",
+   "nationality": "ARU",
+   "name": "Mack van der Eerenbeemt",
+   "gender": "male",
+   "name_published": "Mack van den Eerenbeemt",
+   "division": null,
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    2.0,
+    4.0,
+    4.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    5
+   ],
+   "total": null,
+   "net": 23.0
+  },
+  {
+   "rank": 3,
+   "person": "sam-wennekes",
+   "sail": "NED 823",
+   "nationality": "NED",
+   "name": "Sam Wennekes",
+   "gender": "male",
+   "division": null,
+   "points": [
+    1.0,
+    4.0,
+    4.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    1.0,
+    3.0,
+    4.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": null,
+   "net": 24.0
+  },
+  {
+   "rank": 4,
+   "person": "luuc-van-opzeeland",
+   "sail": "NED 1999",
+   "nationality": "NED",
+   "name": "Luuc van Opzeeland",
+   "gender": "male",
+   "name_published": "Luuc Van Opzeeland",
+   "division": null,
+   "points": [
+    3.0,
+    3.0,
+    2.0,
+    3.0,
+    3.0,
+    4.0,
+    1.0,
+    2.0,
+    2.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    11
+   ],
+   "total": null,
+   "net": 26.0
+  },
+  {
+   "rank": 5,
+   "person": "daniel-van-der-storm",
+   "sail": "NED 181",
+   "nationality": "NED",
+   "name": "Daniël van der Storm",
+   "gender": "male",
+   "division": null,
+   "points": [
+    7.0,
+    5.0,
+    6.0,
+    7.0,
+    6.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    4
+   ],
+   "total": null,
+   "net": 54.0
+  },
+  {
+   "rank": 6,
+   "person": "aimee-vant-hoff",
+   "sail": "NED 218",
+   "nationality": "NED",
+   "name": "Aimée van 't Hoff",
+   "gender": "female",
+   "division": null,
+   "points": [
+    6.0,
+    8.0,
+    9.0,
+    5.0,
+    4.0,
+    6.0,
+    7.0,
+    6.0,
+    6.0,
+    8.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": null,
+   "net": 63.0
+  },
+  {
+   "rank": 7,
+   "person": "ivo-bosscher",
+   "sail": "NED 383",
+   "nationality": "NED",
+   "name": "Ivo Bosscher",
+   "gender": "male",
+   "division": null,
+   "points": [
+    9.0,
+    9.0,
+    8.0,
+    6.0,
+    8.0,
+    7.0,
+    6.0,
+    7.0,
+    7.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 67.0
+  },
+  {
+   "rank": 8,
+   "person": "maximo-noorse",
+   "sail": "USA 102",
+   "nationality": "USA",
+   "name": "Maximo Noorse",
+   "gender": "male",
+   "division": null,
+   "points": [
+    5.0,
+    7.0,
+    5.0,
+    8.0,
+    7.0,
+    8.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "7": "DNS",
+    "8": "DNS",
+    "9": "DNS",
+    "10": "DNS",
+    "11": "DNS",
+    "12": "DNS"
+   },
+   "discarded": [
+    7,
+    8
+   ],
+   "total": null,
+   "net": 84.0
+  },
+  {
+   "rank": 9,
+   "person": "arne-debeuf",
+   "sail": "BEL 96",
+   "nationality": "BEL",
+   "name": "Arne Debeuf",
+   "gender": "male",
+   "division": null,
+   "points": [
+    8.0,
+    6.0,
+    7.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    7.0,
+    5.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNS",
+    "5": "DNS",
+    "6": "DNS",
+    "7": "DNS",
+    "8": "DNS",
+    "9": "DNS",
+    "12": "DNS"
+   },
+   "discarded": [
+    4,
+    5
+   ],
+   "total": null,
+   "net": 88.0
+  },
+  {
+   "rank": 10,
+   "person": null,
+   "sail": "NED 800",
+   "nationality": "NED",
+   "name": "Lars van Someren",
+   "gender": "male",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNS",
+    "2": "DNS",
+    "3": "DNS",
+    "4": "DNS",
+    "5": "DNS",
+    "6": "DNS",
+    "7": "DNS",
+    "8": "DNS",
+    "9": "DNS",
+    "10": "DNS",
+    "11": "DNS",
+    "12": "DNS"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 110.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

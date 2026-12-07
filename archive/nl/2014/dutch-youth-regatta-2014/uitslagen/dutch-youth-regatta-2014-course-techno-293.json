@@ -1,0 +1,698 @@
+{
+ "schema_version": 1,
+ "id": "dutch-youth-regatta-2014-course-techno-293",
+ "event": {
+  "name": "Dutch Youth Regatta 2014",
+  "scope": "nl",
+  "series": "Dutch Youth Regatta",
+  "year": 2014,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2014-05-29",
+  "location": "Workum",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "Techno 293",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "discards": 2,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20150109153608_dutchyouthregatta.org_80_index.php_page_115_lan_du_id_54.html",
+  "url": "https://web.archive.org/web/20150109153608/http://dutchyouthregatta.org:80/index.php?page=115&lan=du&id=54",
+  "file": "archive/nl/2014/dutch-youth-regatta-2014/bronnen/20150109153608_dutchyouthregatta.org_80_index.php_page_115_lan_du_id_54.html",
+  "type": "web",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [
+   {
+    "name": "Techno 293-klasse: 'Strong winds at Dutch Youth Regatta 2013' (17 mei 2013)",
+    "url": "https://techno293.org/2013/05/17/strong-winds-at-dutch-youth-regatta-2013/",
+    "used_for": "datum en plaats van de editie van 2014 (aankondiging)"
+   }
+  ],
+  "verified": "21 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 10 races, elke rij compleet; rangschikking oplopend op netto; 2 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2015-01-09), oorspronkelijk http://dutchyouthregatta.org:80/index.php?page=115&lan=du&id=54.",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lars-van-someren",
+   "sail": "NED 800",
+   "nationality": "NED",
+   "name": "Lars van Someren",
+   "gender": "male",
+   "division": null,
+   "points": [
+    1.0,
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    1.0,
+    3.0,
+    5.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    8
+   ],
+   "total": null,
+   "net": 16.0
+  },
+  {
+   "rank": 2,
+   "person": "wout-lingier",
+   "sail": "BEL 102",
+   "nationality": "BEL",
+   "name": "Wout Lingier",
+   "gender": "male",
+   "division": null,
+   "points": [
+    4.0,
+    8.0,
+    2.0,
+    1.0,
+    2.0,
+    7.0,
+    4.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    6
+   ],
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 3,
+   "person": "ian-versluis",
+   "sail": "NED 402",
+   "nationality": "NED",
+   "name": "Ian Versluis",
+   "gender": "male",
+   "division": null,
+   "points": [
+    3.0,
+    1.0,
+    1.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    2.0,
+    9.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6,
+    9
+   ],
+   "total": null,
+   "net": 23.0
+  },
+  {
+   "rank": 4,
+   "person": "aimee-vant-hoff",
+   "sail": "NED 218",
+   "nationality": "NED",
+   "name": "Aimée van 't Hoff",
+   "gender": "female",
+   "division": null,
+   "points": [
+    null,
+    6.0,
+    4.0,
+    2.0,
+    3.0,
+    6.0,
+    1.0,
+    4.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {
+    "1": "DNF"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 26.0
+  },
+  {
+   "rank": 5,
+   "person": "luuc-van-opzeeland",
+   "sail": "NED 1999",
+   "nationality": "NED",
+   "name": "Luuc van Opzeeland",
+   "gender": "male",
+   "name_published": "Luuc Van Opzeeland",
+   "division": null,
+   "points": [
+    null,
+    4.0,
+    8.0,
+    6.0,
+    6.0,
+    4.0,
+    2.0,
+    3.0,
+    6.0,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "10": "OCS"
+   },
+   "discarded": [
+    1,
+    10
+   ],
+   "total": null,
+   "net": 39.0
+  },
+  {
+   "rank": 6,
+   "person": "andrew-brown",
+   "sail": "GBR 360",
+   "nationality": "GBR",
+   "name": "Andrew Brown",
+   "gender": "male",
+   "division": null,
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    3.0,
+    8.0,
+    11.0,
+    13.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    8,
+    9
+   ],
+   "total": null,
+   "net": 43.0
+  },
+  {
+   "rank": 7,
+   "person": "mack-van-der-eerenbeemt",
+   "sail": "ARU 11",
+   "nationality": "ARU",
+   "name": "Mack van der Eerenbeemt",
+   "gender": "male",
+   "name_published": "Mack van den Eerenbeemt",
+   "division": null,
+   "points": [
+    2.0,
+    2.0,
+    7.0,
+    16.0,
+    10.0,
+    2.0,
+    15.0,
+    17.0,
+    7.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    8
+   ],
+   "total": null,
+   "net": 58.0
+  },
+  {
+   "rank": 8,
+   "person": "daniel-van-der-storm",
+   "sail": "NED 181",
+   "nationality": "NED",
+   "name": "Daniël van der Storm",
+   "gender": "male",
+   "division": null,
+   "points": [
+    null,
+    7.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    9.0,
+    9.0,
+    8.0,
+    9.0
+   ],
+   "race_remarks": {
+    "1": "DNF"
+   },
+   "discarded": [
+    1,
+    6
+   ],
+   "total": null,
+   "net": 63.0
+  },
+  {
+   "rank": 9,
+   "person": "kristian-wendelborg",
+   "sail": "NOR 141",
+   "nationality": "NOR",
+   "name": "Kristian Wendelborg",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    6.0,
+    12.0,
+    11.0,
+    12.0,
+    13.0,
+    11.0,
+    7.0,
+    8.0,
+    5.0,
+    null
+   ],
+   "race_remarks": {
+    "10": "OCS"
+   },
+   "discarded": [
+    5,
+    10
+   ],
+   "total": null,
+   "net": 72.0
+  },
+  {
+   "rank": 10,
+   "person": "maurits-franken",
+   "sail": "NED 358",
+   "nationality": "NED",
+   "name": "Maurits Franken",
+   "gender": "male",
+   "division": null,
+   "points": [
+    null,
+    11.0,
+    12.0,
+    10.0,
+    9.0,
+    8.0,
+    11.0,
+    6.0,
+    17.0,
+    5.0
+   ],
+   "race_remarks": {
+    "1": "DNF"
+   },
+   "discarded": [
+    1,
+    9
+   ],
+   "total": null,
+   "net": 72.0
+  },
+  {
+   "rank": 11,
+   "person": "jonas-brinkmann",
+   "sail": "GER 944",
+   "nationality": "GER",
+   "name": "Jonas Brinkmann",
+   "gender": "male",
+   "division": null,
+   "points": [
+    8.0,
+    10.0,
+    9.0,
+    14.0,
+    7.0,
+    10.0,
+    16.0,
+    16.0,
+    4.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7,
+    8
+   ],
+   "total": null,
+   "net": 74.0
+  },
+  {
+   "rank": 12,
+   "person": "ivo-bosscher",
+   "sail": "NED 383",
+   "nationality": "NED",
+   "name": "Ivo Bosscher",
+   "gender": "male",
+   "division": null,
+   "points": [
+    9.0,
+    9.0,
+    13.0,
+    18.0,
+    17.0,
+    13.0,
+    6.0,
+    7.0,
+    11.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    5
+   ],
+   "total": null,
+   "net": 74.0
+  },
+  {
+   "rank": 13,
+   "person": "jim-van-someren",
+   "sail": "NED 600",
+   "nationality": "NED",
+   "name": "Jim van Someren",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    7.0,
+    14.0,
+    10.0,
+    8.0,
+    11.0,
+    12.0,
+    17.0,
+    13.0,
+    16.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7,
+    9
+   ],
+   "total": null,
+   "net": 83.0
+  },
+  {
+   "rank": 14,
+   "person": "joost-vink",
+   "sail": "NED 148",
+   "nationality": "NED",
+   "name": "Joost Vink",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    null,
+    17.0,
+    14.0,
+    11.0,
+    12.0,
+    15.0,
+    12.0,
+    12.0,
+    12.0,
+    11.0
+   ],
+   "race_remarks": {
+    "1": "DNF"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 99.0
+  },
+  {
+   "rank": 15,
+   "person": "floris-franken",
+   "sail": "NED 9999",
+   "nationality": "NED",
+   "name": "Floris Franken",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    11.0,
+    16.0,
+    null,
+    15.0,
+    14.0,
+    16.0,
+    14.0,
+    10.0,
+    14.0,
+    10.0
+   ],
+   "race_remarks": {
+    "3": "DNS"
+   },
+   "discarded": [
+    2,
+    3
+   ],
+   "total": null,
+   "net": 104.0
+  },
+  {
+   "rank": 16,
+   "person": "marina-round",
+   "sail": "GBR 224",
+   "nationality": "GBR",
+   "name": "Marina Round",
+   "gender": "female",
+   "division": null,
+   "points": [
+    null,
+    15.0,
+    16.0,
+    13.0,
+    16.0,
+    14.0,
+    13.0,
+    14.0,
+    10.0,
+    15.0
+   ],
+   "race_remarks": {
+    "1": "DNF"
+   },
+   "discarded": [
+    1,
+    3
+   ],
+   "total": null,
+   "net": 110.0
+  },
+  {
+   "rank": 17,
+   "person": "thomas-broucke",
+   "sail": "BEL 39",
+   "nationality": "BEL",
+   "name": "Thomas Broucke",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    10.0,
+    13.0,
+    15.0,
+    9.0,
+    18.0,
+    17.0,
+    18.0,
+    15.0,
+    18.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5,
+    7
+   ],
+   "total": null,
+   "net": 111.0
+  },
+  {
+   "rank": 18,
+   "person": "matteo-fregosi-maaoe",
+   "sail": "NOR 30",
+   "nationality": "NOR",
+   "name": "Matteo Fregosi Maaoe",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    null,
+    null,
+    null,
+    17.0,
+    15.0,
+    18.0,
+    10.0,
+    18.0,
+    15.0,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNS",
+    "10": "OCS"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 137.0
+  },
+  {
+   "rank": 19,
+   "person": "luc-schmitz",
+   "sail": "NED 115",
+   "nationality": "NED",
+   "name": "Luc Schmitz",
+   "gender": "male",
+   "division": "Benjamin",
+   "points": [
+    null,
+    null,
+    null,
+    19.0,
+    19.0,
+    19.0,
+    19.0,
+    19.0,
+    19.0,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNS",
+    "10": "DNF"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 158.0
+  },
+  {
+   "rank": 20,
+   "person": "olaf-vermeulen",
+   "sail": "NED 911",
+   "nationality": "NED",
+   "name": "Olaf Vermeulen",
+   "gender": "male",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    20.0,
+    20.0,
+    20.0,
+    null,
+    20.0,
+    20.0,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNS",
+    "7": "DNS",
+    "10": "DNF"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 166.0
+  },
+  {
+   "rank": 21,
+   "person": null,
+   "sail": "NED 812",
+   "nationality": "NED",
+   "name": "Rianne Noorlander",
+   "gender": "female",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "3": "DNS",
+    "4": "DNS",
+    "5": "DNS",
+    "6": "DNS",
+    "7": "DNS",
+    "8": "DNS",
+    "9": "DNS",
+    "10": "DNS"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 176.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

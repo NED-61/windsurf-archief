@@ -1,0 +1,569 @@
+{
+ "schema_version": 1,
+ "id": "dutch-youth-regatta-2009-course-techno-293",
+ "event": {
+  "name": "Dutch Youth Regatta 2009",
+  "scope": "nl",
+  "series": "Dutch Youth Regatta",
+  "year": 2009,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2009-05-21",
+  "location": "Workum",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "Techno 293",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "discards": 1,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20090531021426_www.dutchyouthregatta.org_80_index.php_page_22_r_klasse_r_techno_lan_uk.html",
+  "url": "https://web.archive.org/web/20090531021426/http://www.dutchyouthregatta.org:80/index.php?page=22&r_klasse=r_techno&lan=uk",
+  "file": "archive/nl/2009/dutch-youth-regatta-2009/bronnen/20090531021426_www.dutchyouthregatta.org_80_index.php_page_22_r_klasse_r_techno_lan_uk.html",
+  "type": "web",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [
+   {
+    "name": "International Windsurfing Association: 'Dutch Youth Regatta 2009' (26 mei 2009)",
+    "url": "https://internationalwindsurfing.com/2009/05/26/dutch-youth-regatta-2009/",
+    "used_for": "plaats, vier wedstrijddagen en de eerste dag (21 mei)"
+   }
+  ],
+  "verified": "19 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 8 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaard in de Wayback Machine (2009-05-31), oorspronkelijk http://www.dutchyouthregatta.org:80/index.php?page=22&r_klasse=r_techno&lan=uk.",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "In de bron staat de achternaam voorop; in name staat de voornaam voorop."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kiran-badloe",
+   "sail": "NED 194",
+   "nationality": "NED",
+   "name": "Kiran Badloe",
+   "name_published": "Badloe Kiran",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    8
+   ],
+   "total": null,
+   "net": 9.0
+  },
+  {
+   "rank": 2,
+   "person": "jort-min",
+   "sail": "NED 707",
+   "nationality": "NED",
+   "name": "Jort Min",
+   "name_published": "Min Jort",
+   "division": null,
+   "points": [
+    4.0,
+    2.0,
+    3.0,
+    4.0,
+    1.0,
+    2.0,
+    5.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 17.0
+  },
+  {
+   "rank": 3,
+   "person": "marc-v-santen",
+   "sail": "NED 211",
+   "nationality": "NED",
+   "name": "Marc van Santen",
+   "name_published": "van Santen Marc",
+   "division": null,
+   "points": [
+    2.0,
+    4.0,
+    2.0,
+    2.0,
+    5.0,
+    6.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 18.0
+  },
+  {
+   "rank": 4,
+   "person": "jonas-devriese",
+   "sail": "BEL 112",
+   "nationality": "BEL",
+   "name": "Jonas Devriese",
+   "name_published": "Devriese Jonas",
+   "division": null,
+   "points": [
+    5.0,
+    5.0,
+    6.0,
+    null,
+    4.0,
+    3.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {
+    "4": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 33.0
+  },
+  {
+   "rank": 5,
+   "person": "kjell-de-bruyn",
+   "sail": "BEL 21",
+   "nationality": "BEL",
+   "name": "Kjell de Bruyn",
+   "name_published": "De Bruyn Kjell",
+   "division": null,
+   "points": [
+    3.0,
+    3.0,
+    5.0,
+    3.0,
+    3.0,
+    14.0,
+    12.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 34.0
+  },
+  {
+   "rank": 6,
+   "person": "clint-van-droogenbroeck",
+   "sail": "BEL 48",
+   "nationality": "BEL",
+   "name": "Clint van Droogenbroeck",
+   "name_published": "Van Droogenbroeck Clint",
+   "division": null,
+   "points": [
+    6.0,
+    6.0,
+    12.0,
+    5.0,
+    12.0,
+    4.0,
+    3.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    8
+   ],
+   "total": null,
+   "net": 48.0
+  },
+  {
+   "rank": 7,
+   "person": "morgan-van-cleven",
+   "sail": "BEL 23",
+   "nationality": "BEL",
+   "name": "Morgan van Cleven",
+   "name_published": "Van Cleven Morgan",
+   "division": null,
+   "points": [
+    7.0,
+    14.0,
+    9.0,
+    null,
+    6.0,
+    7.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "4": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 61.0
+  },
+  {
+   "rank": 8,
+   "person": "andrea-vanhoorne",
+   "sail": "BEL 26",
+   "nationality": "BEL",
+   "name": "Andrea Vanhoorne",
+   "name_published": "vanhoorne andrea",
+   "division": null,
+   "points": [
+    8.0,
+    10.0,
+    7.0,
+    7.0,
+    8.0,
+    12.0,
+    13.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": null,
+   "net": 62.0
+  },
+  {
+   "rank": 9,
+   "person": "lisette-schoots",
+   "sail": "NED 93",
+   "nationality": "NED",
+   "name": "Lisette Schoots",
+   "name_published": "Schoots Lisette",
+   "division": null,
+   "points": [
+    9.0,
+    7.0,
+    8.0,
+    null,
+    10.0,
+    10.0,
+    11.0,
+    8.0
+   ],
+   "race_remarks": {
+    "4": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 63.0
+  },
+  {
+   "rank": 10,
+   "person": "maurice-van-grasstek",
+   "sail": "NED 279",
+   "nationality": "NED",
+   "name": "Maurice van Grasstek",
+   "name_published": "van Grasstek Maurice",
+   "division": null,
+   "points": [
+    11.0,
+    null,
+    11.0,
+    null,
+    13.0,
+    5.0,
+    10.0,
+    7.0
+   ],
+   "race_remarks": {
+    "2": "DNS",
+    "4": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 77.0
+  },
+  {
+   "rank": 11,
+   "person": "sam-de-kreyger",
+   "sail": "BEL 17",
+   "nationality": "BEL",
+   "name": "Sam de Kreyger",
+   "name_published": "de kreyger sam",
+   "division": null,
+   "points": [
+    13.0,
+    15.0,
+    4.0,
+    null,
+    11.0,
+    8.0,
+    16.0,
+    11.0
+   ],
+   "race_remarks": {
+    "4": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 78.0
+  },
+  {
+   "rank": 12,
+   "person": "joris-van-essen",
+   "sail": "NED 1111",
+   "nationality": "NED",
+   "name": "Joris van Essen",
+   "name_published": "Van Essen Joris",
+   "division": null,
+   "points": [
+    12.0,
+    12.0,
+    13.0,
+    8.0,
+    7.0,
+    15.0,
+    15.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": null,
+   "net": 81.0
+  },
+  {
+   "rank": 13,
+   "person": "bjorn-coucke",
+   "sail": "BEL 135",
+   "nationality": "BEL",
+   "name": "Bjorn Coucke",
+   "name_published": "COUCKE Bjorn",
+   "division": null,
+   "points": [
+    16.0,
+    11.0,
+    16.0,
+    6.0,
+    17.0,
+    13.0,
+    4.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": null,
+   "net": 82.0
+  },
+  {
+   "rank": 14,
+   "person": "leon-row",
+   "sail": "NED 244",
+   "nationality": "NED",
+   "name": "Leon Row",
+   "name_published": "Row Leon",
+   "division": null,
+   "points": [
+    15.0,
+    9.0,
+    10.0,
+    null,
+    9.0,
+    17.0,
+    7.0,
+    15.0
+   ],
+   "race_remarks": {
+    "4": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 82.0
+  },
+  {
+   "rank": 15,
+   "person": "bert-peters",
+   "sail": "NED 124",
+   "nationality": "NED",
+   "name": "Bert Peters",
+   "name_published": "Peters Bert",
+   "division": null,
+   "points": [
+    10.0,
+    8.0,
+    14.0,
+    null,
+    15.0,
+    18.0,
+    14.0,
+    17.0
+   ],
+   "race_remarks": {
+    "4": "RAF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 96.0
+  },
+  {
+   "rank": 16,
+   "person": "matthijs-van-t-hoff",
+   "sail": "NED 216",
+   "nationality": "NED",
+   "name": "Matthijs van 't Hoff",
+   "name_published": "van 't Hoff Matthijs",
+   "division": null,
+   "points": [
+    14.0,
+    13.0,
+    15.0,
+    null,
+    16.0,
+    16.0,
+    8.0,
+    18.0
+   ],
+   "race_remarks": {
+    "4": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 100.0
+  },
+  {
+   "rank": 17,
+   "person": "imke-de-bruyn",
+   "sail": "BEL 22",
+   "nationality": "BEL",
+   "name": "Imke de Bruyn",
+   "name_published": "De Bruyn Imke",
+   "division": null,
+   "points": [
+    null,
+    null,
+    17.0,
+    null,
+    14.0,
+    9.0,
+    17.0,
+    6.0
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNF",
+    "4": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 103.0
+  },
+  {
+   "rank": 18,
+   "person": "max-wessel",
+   "sail": "NED 182",
+   "nationality": "NED",
+   "name": "Max Wessel",
+   "name_published": "Wessel Max",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    11.0,
+    null,
+    12.0
+   ],
+   "race_remarks": {
+    "1": "DNF",
+    "2": "DNS",
+    "3": "DNS",
+    "4": "DNS",
+    "5": "DNS",
+    "7": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 123.0
+  },
+  {
+   "rank": 19,
+   "person": "edward-filliers",
+   "sail": "BEL 104",
+   "nationality": "BEL",
+   "name": "Edward Filliers",
+   "name_published": "Filliers Edward",
+   "division": null,
+   "points": [
+    null,
+    null,
+    18.0,
+    null,
+    18.0,
+    19.0,
+    null,
+    19.0
+   ],
+   "race_remarks": {
+    "1": "DNS",
+    "2": "DNF",
+    "4": "DNF",
+    "7": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 134.0
+  }
+ ],
+ "detail": {}
+}

@@ -309,6 +309,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Dutch Youth Regatta 2009 | Techno 293 | fleet_racing | 19 | Kiran Badloe | complete | gecontroleerd | archive/nl/2009/dutch-youth-regatta-2009/uitslagen/dutch-youth-regatta-2009-course-techno-293.json |
 | Grote Prijs van Aalsmeer 2009 | BIC Techno | long_distance | 10 | Jort Min | complete | gecontroleerd | archive/nl/2009/gpa-2009/uitslagen/gpa-2009-long-distance-bic-techno.json |
 | Grote Prijs van Aalsmeer 2009 | Formula Windsurfing (FW) | long_distance | 34 | DOPPENBERG | complete | gecontroleerd | archive/nl/2009/gpa-2009/uitslagen/gpa-2009-long-distance-fw.json |
 | Grote Prijs van Aalsmeer 2009 | RS:X | long_distance | 5 | Van santen | complete | gecontroleerd | archive/nl/2009/gpa-2009/uitslagen/gpa-2009-long-distance-rsx.json |
@@ -383,6 +384,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | 2 Uren van Alphen 2010 | Overall | long_distance | 20 | Nick van der Hoorn | complete | gecontroleerd | archive/nl/2010/2-uren-van-alphen-2010/uitslagen/2-uren-van-alphen-2010-overall.json |
+| Dutch Youth Regatta 2010 | Techno 293 | fleet_racing | 19 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2010/dutch-youth-regatta-2010/uitslagen/dutch-youth-regatta-2010-course-techno-293.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno Open | fleet_racing | 3 | Lisette Schoots | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-open.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno U15 | fleet_racing | 8 | Sara Wennekes | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-u15.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno U17 | fleet_racing | 10 | Jort Min | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-u17.json |
@@ -466,6 +468,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Dutch Youth Regatta 2014 | Techno 293 | fleet_racing | 21 | Lars van Someren | complete | gecontroleerd | archive/nl/2014/dutch-youth-regatta-2014/uitslagen/dutch-youth-regatta-2014-course-techno-293.json |
 | NK Slalom 2014 | Overall | fleet_racing | 29 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2014/nk-slalom-2014/uitslagen/nk-2014-slalom-overall.json |
 | North Sea Cup 2014 | Bic Techno | fleet_racing | 21 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-bic-techno.json |
 | North Sea Cup 2014 | Formula | fleet_racing | 14 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-formula.json |
@@ -476,6 +479,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Dutch Youth Regatta 2015 | RS:X Youth | fleet_racing | 10 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2015/dutch-youth-regatta-2015/uitslagen/dutch-youth-regatta-2015-course-rsx-youth.json |
 | Grevelingencup 2015 | Overall | fleet_racing | 40 | Jordy Vonk | complete | gecontroleerd | archive/nl/2015/grevelingencup-2015/uitslagen/grevelingencup-2015-slalom-overall.json |
 | IJspegel Trofee en Techno Bokaal 2015 | Bic Techno Open | fleet_racing | 1 | Jari de Keijzer | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-bt-open.json |
 | IJspegel Trofee en Techno Bokaal 2015 | Open 7.8 | fleet_racing | 4 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-open-7-8.json |
@@ -1458,4 +1462,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1159 bron(nen), 531 verwerkt._
+_Registry: 1163 bron(nen), 535 verwerkt._

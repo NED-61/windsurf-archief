@@ -1,0 +1,29 @@
+{
+ "event_slug": "dutch-youth-regatta-2010",
+ "scope": "nl",
+ "name": "Dutch Youth Regatta 2010",
+ "series": "Dutch Youth Regatta",
+ "year": 2010,
+ "stop_number": null,
+ "stops_known": null,
+ "date": "2010-05-13",
+ "date_end": "2010-05-16",
+ "location": "Workum",
+ "discipline": "course_race",
+ "classes": [
+  "dutch-youth-regatta-2010-course-techno-293"
+ ],
+ "metadata_sources": [
+  {
+   "name": "wedstrijdsurfen.nl: kalender 2010 (bewaard op 6 februari 2010)",
+   "url": "https://web.archive.org/web/20100206211850/http://www.wedstrijdsurfen.nl:80/downloads/2010/kalender/index.htm",
+   "used_for": "datum en plaats (planning)"
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "Internationale jeugdzeilwedstrijd op het IJsselmeer bij Workum, met zeilboten en windsurfers. Alleen de windsurfklassen zijn opgenomen.",
+  "De woonplaatsen in de bron zijn niet overgenomen; het origineel staat daarom in local-only/ en niet in git."
+ ],
+ "organizer": "Stichting Dutch Youth Regatta"
+}

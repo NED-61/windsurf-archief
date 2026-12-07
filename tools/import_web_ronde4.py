@@ -5,6 +5,7 @@
   four stops (manage2sail).
 - Windsurfer LT Jaarprijs 2026: stop 4 (Oostvoorne) and the standing after four stops. NK Windsurfer LT Long Distance 2026 (manage2sail).
 - Surf Safari 2026, IJspegel Trofee 2025 (manage2sail), Sneekweek 2025 (one class) and 2026, Kleine Sneekweek 2023 and 2024.
+- Dutch Youth Regatta 2009, 2010 and 2014 (Techno 293) and 2015 (RS:X Youth), from the Wayback Machine.
 - North Sea Cup 2012 (RS:X, Raceboard, Techno 293) and 2014 (Bic Techno), NK Slalom 2017 Lelystad, all from Common Crawl.
 - NK Course 2004 Grevelingen: the list of the NVW (Formula and Formula Experience apart) replaces the mixed list of Adri Keet's homepage.
 
@@ -54,6 +55,11 @@ def hws25(n, d, place, org, code, classes, notes=()):
     return dict(year=2025, series=HW, discipline="course_race", name=f"{HW} 2025, {place}", stop_number=n, date=d, date_end=None, location=place, organizer=org,
                 files=[(f"{M2}{code}-{c}.json", True) for c in classes],
                 notes=[f"Gepubliceerd als '2025 HWS {n}' op manage2sail.com. Plaats volgens de organiserende vereniging.", *notes])
+
+
+def dyr(year, d, end, page, private, meta, notes):
+    return dict(year=year, series="Dutch Youth Regatta", discipline="course_race", name=f"Dutch Youth Regatta {year}", date=d, date_end=end, location="Workum", organizer="Stichting Dutch Youth Regatta",
+                files=[("wayback/" + page, private)], meta=meta, notes=["Internationale jeugdzeilwedstrijd op het IJsselmeer bij Workum, met zeilboten en windsurfers. Alleen de windsurfklassen zijn opgenomen.", *notes])
 
 
 # files: (path in the research folder, private, address if there is no .txt beside the file). private: the original goes to local-only/
@@ -116,6 +122,18 @@ EVENTS = {
         retire=("Alleen de Formula-uitslag is aangeleverd",),
         files=[(CC + "org_techno293/techno293.org_wp-content_uploads_sites_2_2022_02_2014_NOrth-Sea-Cup-NED.pdf", False)],
         notes=["De klasse Bic Techno komt van de site van de internationale Techno 293-klasse (tools/import_web_ronde4.py, december 2026)."]),
+    "dutch-youth-regatta-2009": dyr(2009, "2009-05-21", "2009-05-24", "20090531021426_www.dutchyouthregatta.org_80_index.php_page_22_r_klasse_r_techno_lan_uk", False,
+        [{"name": "International Windsurfing Association: 'Dutch Youth Regatta 2009' (26 mei 2009)", "url": "https://internationalwindsurfing.com/2009/05/26/dutch-youth-regatta-2009/", "used_for": "plaats, vier wedstrijddagen en de eerste dag (21 mei)"}],
+        ["De uitslag is bijgewerkt op zondag 24 mei 2009, 17:45. Race 8 staat niet in de tabel. Het was de eerste keer dat de Techno 293 meedeed."]),
+    "dutch-youth-regatta-2010": dyr(2010, "2010-05-13", "2010-05-16", "20100522010903_www.dutchyouthregatta.org_80_index.php_page_115_lan_du_id_14", True,
+        [{"name": "wedstrijdsurfen.nl: kalender 2010 (bewaard op 6 februari 2010)", "url": "https://web.archive.org/web/20100206211850/http://www.wedstrijdsurfen.nl:80/downloads/2010/kalender/index.htm", "used_for": "datum en plaats (planning)"}],
+        ["De woonplaatsen in de bron zijn niet overgenomen; het origineel staat daarom in local-only/ en niet in git."]),
+    "dutch-youth-regatta-2014": dyr(2014, "2014-05-29", "2014-06-01", "20150109153608_dutchyouthregatta.org_80_index.php_page_115_lan_du_id_54", False,
+        [{"name": "Techno 293-klasse: 'Strong winds at Dutch Youth Regatta 2013' (17 mei 2013)", "url": "https://techno293.org/2013/05/17/strong-winds-at-dutch-youth-regatta-2013/", "used_for": "datum en plaats van de editie van 2014 (aankondiging)"}],
+        ["Er voeren ook RS:X Youth-riders; de uitslag van die klasse is niet bewaard."]),
+    "dutch-youth-regatta-2015": dyr(2015, "2015-05-14", "2015-05-17", "20160420081939_www.dutchyouthregatta.org_80_Results_Results-2015_Results-2015-RSX-Youth", False,
+        [{"name": "wedstrijdsurfen.nl: kalender, 'NK BIC Techno' (bewaard op 3 juni 2016)", "url": "https://web.archive.org/web/20160603194422/http://www.wedstrijdsurfen.nl/kalender/nk-bic-techno/", "used_for": "datum en plaats (14-17 mei 2015, Workum, tijdens de Dutch Youth Regatta)"}],
+        ["De klasse Techno 293 was dit jaar het NK en staat bij nk-techno-293-2015."]),
     "nk-slalom-2017-0604": dict(year=2017, series="NK Slalom", discipline="slalom", name="NK Slalom 2017, Lelystad", date="2017-06-04", date_end=None, location="Lelystad", organizer=NVW,
         files=[(CC + "nl_wedstrijdsurfen/wedstrijdsurfen.nl_sacha_wp-content_uploads_2017_06_Result-Lelystad-2017.pdf", False)],
         notes=["Gepubliceerd als 'NK SLALOM - PROVESIONAL RESULTS JUNE 4TH 2017' [sic] op wedstrijdsurfen.nl; het bestand heet 'Result-Lelystad-2017'.",
@@ -180,7 +198,7 @@ def doc(slug, rid, cls, cls_pub, entries, fmt, method, checks, notes, equipment=
 NAMES = {"Kunkeler Michel": "Michel Kunkeler", "Leverne van Wansum": "Leverne van Wanum", "Tim Vermaesenlutgert": "Tim Vermaesen", "Mees vd Berg": "Mees van de Berg",          # known riders, misspelled in the source
          "Jan de Keijzer": "Jari de Keijzer", "Bas van der Velde": "Bas van der Velden", "Guus Donna": "Guus Dona", "Pascale van Corbach": "Pascal van Corbach",
          "Jan Versluis": "Ian Versluis", "Wout Ringier": "Wout Lingier", "Matthijs Van't Hoff": "Matthijs van 't Hoff", "Aimee van 't Hoff": "Aimée van 't Hoff", "Aimée van't Hoff": "Aimée van 't Hoff",
-         "Thibaut Joncheere": "Thibault Joncheere", "jan willem baan": "Jan Willem Baan"}
+         "Thibaut Joncheere": "Thibault Joncheere", "Mack van den Eerenbeemt": "Mack van der Eerenbeemt", "jan willem baan": "Jan Willem Baan"}
 NO_SAIL = re.compile(r"^(?:NED 0|NON NONE|NED No number|BB XXX|- -|8 \.1|\+|[A-Z]+[a-z][A-Za-z]*)$")            # 'Ymke', 'RvdL': initials or a name, not a sail number
 NO_CLUB = {"", "None", "helmond", "Oostvoorne", "Roermond", "Windsurfer"}                                       # a place of residence or a class instead of a club
 
@@ -551,6 +569,44 @@ def build_sneek(slug):
     return out
 
 
+# ---------------------------------------------------------------- Dutch Youth Regatta, Workum: the windsurf classes (ZW-Scoring web pages)
+def build_dyr(slug):
+    year = EVENTS[slug]["year"]
+    s = BeautifulSoup(bron(slug).read_bytes(), "html.parser")
+    t = [t for t in s.find_all("table") if not t.find("table") and clean(t.find("tr").get_text(" ")).startswith("No ")]
+    assert len(t) == 1, (slug, len(t))
+    rows = [[clean(c.get_text(" ", strip=True)) for c in tr.find_all(["td", "th"])] for tr in t[0].find_all("tr")]
+    races, data = rows[0][4:], rows[1:]
+    assert all(x.isdigit() for x in races) and len(data) == {2009: 19, 2010: 19, 2014: 21, 2015: 10}[year] and all(len(r) == 4 + len(races) for r in data), slug
+    entries, zw = [], {}
+    for k, r in enumerate(data, 1):
+        pub, *info = [clean(x) for x in r[2].split(",")]                # 2010: place of residence behind the name (not copied); 2014/2015: Male/Female and 'benjamin'
+        name = " ".join(pub.split()[-1:] + pub.split()[:-1]) if year <= 2010 else pub                            # 'van Santen Marc': surname first
+        name = " ".join(w[:1].upper() + w[1:] if w.islower() and w not in ("van", "de", "den", "der", "'t") else w for w in name.split())
+        e = rider(name, r[1], gender=next((x for x in info if x in ("Male", "Female")), None))
+        e.pop("name_published", None)
+        if e["name"] != pub: e["name_published"] = pub
+        pts, rem, disc, cells = [], {}, [], {}
+        for j, (rc, c) in enumerate(zip(races, r[4:]), 1):
+            m = W.SNEEK_CELL.match(c); v = m[2].strip()
+            assert bool(m[1]) == bool(m[3]) and re.fullmatch(r"\d+|[a-z]{3}", v), r
+            if m[1]: disc.append(j)
+            cells[rc] = v
+            if v.isdigit(): pts.append(float(v))
+            else: pts.append(None); rem[rc] = v.upper()
+        e.update(rank=int(r[0]), division="Benjamin" if any(x.lower() == "benjamin" for x in info) else None, points=pts, race_remarks=rem, discarded=disc, total=None, net=float(r[3].replace(",", ".")))
+        entries.append(e); zw[k] = {"cells": cells}
+    disc = {2009: 1, 2010: 1, 2014: 2, 2015: 2}[year]
+    chk, rule, dev = D.dag_checks(entries, {"races": races, "rows": zw}, disc)
+    assert not dev, (slug, dev)
+    cslug, cls, equip = ("rsx-youth", "RS:X Youth", "rsx") if year == 2015 else ("techno-293", "Techno 293", "techno")
+    fmt = {"type": "fleet_racing", "races": races, "discards": disc, "scoring_system": f"lage punten (ZW-Scoring); codes volgens regel {rule[0]}: {rule[1]}", "code_points_published": False,
+           "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."}
+    notes = ["Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes."]
+    if year <= 2010: notes.append("In de bron staat de achternaam voorop; in name staat de voornaam voorop.")
+    return [doc(slug, f"{slug}-course-{cslug}", cls, cls, entries, fmt, "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten", chk, notes, equipment=equip)]
+
+
 # ---------------------------------------------------------------- North Sea Cup 2012 and 2014
 NSC_ROW = re.compile(r"^(\d+)(?:st|nd|rd|th) (.+?) ([A-Z]{3}) (\S+) (RS-X|Raceboard|Techno 293 OD) (Youth \(U20\)|Men|Women|Open|Junior)(?: (U1[57](?: (?:Boys|Girls))?))? \d{4} ((?:\S+ ){7})(\d+) (\d+)$")
 NSC_CELL = re.compile(r"^(?:(-)?(\d+)|(\()?([A-Z]{3})\)?)$")
@@ -687,6 +743,7 @@ BUILDERS = [("holland-windsurfing-serie-2026", build_hws_2026), ("holland-windsu
     + [("ijspegel-trofee-2025", lambda: build_m2("ijspegel-trofee-2025", W.IJS_CLASSES.__getitem__, "ijspegel-trofee-2025")), ("windsurfer-lt-jaarprijs-2026-0628", build_lt_0628), ("windsurfer-lt-jaarprijs-2026", build_lt_2026),
        ("nk-windsurfer-lt-long-distance-2026", build_long_distance), ("surf-safari-2026", build_safari)] \
     + [(s, lambda s=s: build_sneek(s)) for s in EVENTS if "sneekweek" in s] \
+    + [(s, lambda s=s: build_dyr(s)) for s in EVENTS if s.startswith("dutch-youth-regatta")] \
     + [("north-sea-cup-2012", build_nsc_2012), ("north-sea-cup-2014", build_nsc_2014), ("nk-slalom-2017-0604", build_lelystad), ("nk-course-2004-0522", build_2004)]
 
 

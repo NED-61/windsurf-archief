@@ -259,7 +259,7 @@ Uitgezocht in lading 5b: de andere weekenden van de Funsporttour 2002 en 2003, e
 - The Real Trip 2002, 2004 en 2008, The Mission 2004.
 - Regiocups 2004, 2007, 2008 en 2009.
 
-**Lading 5b, tweede deel: losse bestanden en nieuwe uitslagen van 2025 en 2026** (`tools/import_web_ronde4.py`, 7 december 2026), 67 uitslagen van 20 wedstrijden:
+**Lading 5b, tweede deel: losse bestanden en nieuwe uitslagen van 2025 en 2026** (`tools/import_web_ronde4.py`, 7 december 2026), 71 uitslagen van 24 wedstrijden:
 
 - Holland Windsurfing Serie 2026: eindstand, Oostvoorne en Leidschendam. De pdf van de eindstand heet nog 'tussenstand na 5 races', maar de laatste wedstrijd ging niet door en de organisatie noemt deze stand definitief.
 - Holland Windsurfing Serie 2025: Delft, Oostvoorne, Dordrecht en Leidschendam. Een eindstand van 2025 is niet gevonden.
@@ -267,6 +267,7 @@ Uitgezocht in lading 5b: de andere weekenden van de Funsporttour 2002 en 2003, e
 - Surf Safari 2026, IJspegel Trofee 2025, Sneekweek 2026, de klasse vanaf 80 kg van de Sneekweek 2025, Kleine Sneekweek 2023 en 2024.
 - NK Slalom 2017, stop Lelystad (4 juni).
 - North Sea Cup 2012 (RS:X, Raceboard, Techno 293) en 2014 (Bic Techno).
+- Dutch Youth Regatta in Workum: Techno 293 van 2009, 2010 en 2014 en RS:X Youth van 2015.
 - NK Course 2004, Grevelingen (22-23 mei): de lijst van de NVW met Formula en Formula Experience apart. Die vervangt de lijst waarin beide klassen door elkaar stonden.
 
 Al in het archief, dus niet nog een keer ingevoerd:
@@ -274,12 +275,15 @@ Al in het archief, dus niet nog een keer ingevoerd:
 - ONK Slalom Windsurfer LT 2025 (manage2sail). Dat is dezelfde wedstrijd als 'Windsurfer LT Plané 2025' van winterwave: dezelfde 15 riders en dezelfde races. Die heeft nu de juiste naam, datum en plaats.
 - De Windsurfer-klasse van de Holland Windsurfing Serie in Oostvoorne 2026. Die voer samen met de Windsurfer LT en staat daar één keer.
 - Slalom XL 2010.
+- Dutch Youth Regatta 2015, Techno 293: dat is het NK Techno 293 2015. Dat heeft nu een datum en een plaats.
+- 'RB Dutch Open Championship 2014' op raceboard.org: dat is de Ronde om Texel 2014.
 
 Niet ingevoerd:
 
 - Round Texel 2016 (de pdf gaat over catamarans), SPA Regatta 2004 (alleen een top 10 van een tussenstand), King of the Dam 2004 (alleen een aankondiging) en ONK Course Foil 2025 (alleen de podiums).
 - Holland Windsurfing Serie 2026 in Reeuwijk en Aalsmeer, Oliebollenrace en NK Tandem 2026: op manage2sail staat geen uitslag.
 - Lijsten van de Holland Windsurfing Serie waarin alle klassen door elkaar staan: dezelfde riders staan al in hun eigen klasse.
+- Dutch Youth Regatta 2011, 2012 en 2013 en RS:X Youth 2014: de pagina's van de windsurfklassen zijn niet bewaard in de Wayback Machine.
 - Clubkampioenschappen van WSV Zegerplas 2010-2023: interne clubwedstrijden, ook met kinderen. Max beslist of die in het archief horen.
 
 **Manage2sail als bron.** De site vraagt programma's om niet te zoeken en geen documenten of rapporten te downloaden (robots.txt). Gebruik dus alleen de pagina van een wedstrijd en de uitslag die deze pagina zelf laadt, met 5 seconden tussen de verzoeken. In die gegevens staan woonplaatsen: de originelen gaan daarom naar `local-only/`.
