@@ -6,8 +6,8 @@
  "year": 2022,
  "stop_number": null,
  "stops_known": null,
- "date": null,
- "date_end": null,
+ "date": "2022-10-08",
+ "date_end": "2022-10-09",
  "location": "Brouwersdam",
  "discipline": "slalom",
  "classes": [
@@ -22,12 +22,18 @@
   "dam-x-2022-slalom-masters-groep-a",
   "dam-x-2022-slalom-masters-groep-b"
  ],
- "metadata_sources": [],
+ "metadata_sources": [
+  {
+   "name": "Ridersguide: DAM-X 2022, de aftermovie (19 oktober 2022)",
+   "url": "https://ridersguide.nl/dam-x-2022-de-aftermovie/",
+   "used_for": "datum en plaats (Brouwersdam)"
+  }
+ ],
  "notes": [
   "Uitslagen uit het Windtulip Results Archive (tien dashboards 'DAM-X 2022 - ...'). Windtulip publiceert de rondes als 'eliminaties', maar elke ronde is één race met één heat voor de hele klasse: daarom als fleet_racing opgenomen. Windtulip markeert de dashboards niet als definitief ('final: false').",
   "DAM-X telt mee in het archief: een funwedstrijd, maar serieus genoeg om mee te tellen, net als The Real Trip (opgave van de gebruiker, 12 oktober 2026).",
-  "Datum niet gevonden. Locatie AFGELEID: DAM-X wordt bij de Brouwersdam gehouden (edities 2023-2026 bij het Zeil- & Surfcentrum Brouwersdam); voor 2022 niet in een bron nagegaan.",
-  "Masters 35+: eerst twee groepen (groep 1 en 2, elk vier races; op Windtulip als 'oud E' en 'oud I'), daarna een rangschikking van alle masters op hun netto-score uit de eigen groep, verdeeld over groep A (22 riders) en groep B (21 riders) met die score als RDG. Groep 1 en 2 staan als gewone uitslag in het archief; groep A en B als klassement over de groepen heen (aggregate: telt niet als extra start)."
+  "Masters 35+: eerst twee groepen (groep 1 en 2, elk vier races; op Windtulip als 'oud E' en 'oud I'), daarna een rangschikking van alle masters op hun netto-score uit de eigen groep, verdeeld over groep A (22 riders) en groep B (21 riders) met die score als RDG. Groep 1 en 2 staan als gewone uitslag in het archief; groep A en B als klassement over de groepen heen (aggregate: telt niet als extra start).",
+  "December 2026: datum en plaats bevestigd. Ridersguide noemt het weekend van 8 en 9 oktober 2022 op de Brouwersdam, de zesde editie."
  ],
  "name_published": "DAM-X 2022"
 }
