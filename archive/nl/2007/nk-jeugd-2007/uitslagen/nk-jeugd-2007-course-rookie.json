@@ -39,7 +39,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -51,9 +51,9 @@
  "entries": [
   {
    "rank": 1,
-   "person": "",
+   "person": "nienke-nederlof",
    "sail": "671",
-   "name": "",
+   "name": "Nienke Nederlof",
    "division": "Open",
    "points": [
     1.0,
@@ -74,9 +74,9 @@
   },
   {
    "rank": 2,
-   "person": "-2",
+   "person": "robin-de-waart",
    "sail": "4649",
-   "name": "",
+   "name": "Robin de Waart",
    "division": "U15",
    "points": [
     3.0,
@@ -97,9 +97,9 @@
   },
   {
    "rank": 3,
-   "person": "-3",
+   "person": "sietske-overweg",
    "sail": "X2",
-   "name": "",
+   "name": "Sietske Overweg",
    "division": "U15",
    "points": [
     2.0,
@@ -120,9 +120,9 @@
   },
   {
    "rank": 4,
-   "person": "-4",
+   "person": "frank-burgersdijk",
    "sail": "X1",
-   "name": "",
+   "name": "Frank Burgersdijk",
    "division": "U15",
    "points": [
     4.0,
@@ -143,9 +143,9 @@
   },
   {
    "rank": 5,
-   "person": "-5",
+   "person": "maarten-dijkstra",
    "sail": "X4",
-   "name": "",
+   "name": "Maarten Dijkstra",
    "division": "Open",
    "points": [
     8.0,
@@ -166,9 +166,9 @@
   },
   {
    "rank": 6,
-   "person": "-6",
+   "person": "evalien-van-der-valk",
    "sail": "X7",
-   "name": "",
+   "name": "Evalien van der Valk",
    "division": "U15",
    "points": [
     8.0,
@@ -189,9 +189,9 @@
   },
   {
    "rank": 7,
-   "person": "-7",
+   "person": "michelle-alberts",
    "sail": "T1",
-   "name": "",
+   "name": "Michelle Alberts",
    "division": "U15",
    "points": [
     8.0,

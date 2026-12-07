@@ -175,6 +175,10 @@ def col(cells, names):
     return ""
 
 
+# naam met een onleesbaar teken in de tekstlaag van de pdf's van 2018 (zeilnummer NED 138, in andere uitslagen Jurgen van Laarhoven)
+LEESFOUT = {"Jurgen van (cid:129)Laarhoven": "Jurgen van Laarhoven", "Jurgen vana a(cid:129) rhoven": "Jurgen van Laarhoven"}
+
+
 def entries_sailwave(tab):
     hdr = [h.lower() for h in tab["header"]]
     style_2018 = "class" in hdr and "division" in hdr
@@ -183,6 +187,7 @@ def entries_sailwave(tab):
         c = r["cells"]
         nat, sailno = col(c, ("nat",)), col(c, ("sailno",))
         name = clean(col(c, P.NAME_HEADS))
+        name = LEESFOUT.get(name, name)
         e = {"rank": r["rank"], "person": None}
         if re.fullmatch(r"[A-Z]{3}", nat):
             e["sail"] = f"{nat} {sailno}" if sailno else None
@@ -352,7 +357,7 @@ def build_part(file, slug, rid, cls, heading, extra, arch, report, cache):
         chk = [x for x in chk]
     else:
         dup = SR.in_archive(entries, EVENTS[slug]["year"], arch)
-        if dup:
+        if dup and not (ev_dir(slug) / "uitslagen" / f"{rid}.json").exists():      # bij opnieuw draaien blijft een eerder overgenomen uitslag staan
             report.append(f"OVERGESLAGEN (al in archief als {dup}): {rid}"); return None
     if not ok: report.append(f"LET OP {rid}: " + "; ".join(x for x in chk if "AFWIJKING" in x or "DUBBEL" in x))
     return doc(slug, rid, cls, cls_pub, entries, fmt, src, method, chk, notes, extra)

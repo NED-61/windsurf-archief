@@ -29,7 +29,8 @@ RECEIVED = RETRIEVED = "2026-12-06"
 INBOX = ROOT / "inbox/los"
 CFG = json.loads((ROOT / "tools/import_sailwave_ronde2.json").read_text(encoding="utf-8"))
 rel, sha, clean, norm = L.rel, L.sha, L.clean, L.norm
-NAME_COLS = ("naam", "helmname", "name", "competitor", "naam stuurman", "crewname")
+NAME_COLS = ("naam", "helmname", "name", "competitor", "naam stuurman", "crewname", "deelnemer")
+NAME_FALLBACK = ("boat", "boot")          # Regiocup Midden 2008: de riders staan in de kolom Boat; alleen als er geen naamkolom is
 
 
 def slugify(s):
@@ -90,7 +91,8 @@ def entries_of(tab):
         c = r["cells"]
         nat = col(c, ("nat", "nationality", "land"))
         sail = col(c, ("zeilnummer", "zeilnr", "zeilnr.", "sailno", "sail no", "sail number"))
-        raw_name = clean(col(c, NAME_COLS))
+        raw_name = clean(col(c, NAME_COLS) or ("" if any(h.lower().strip() in NAME_COLS for h in c) else col(c, NAME_FALLBACK)))
+        if not norm(raw_name): raise SystemExit(f"rij zonder naam in '{tab['heading']}': {c}")      # een kolomkop die NAME_COLS niet kent
         e = {"rank": r["rank"], "person": None, "sail": (f"{nat} {sail}" if nat and sail and not sail.upper().startswith(nat.upper()) else sail) or None,
              "name": repair(raw_name)}
         if e["name"] != raw_name: e["name_published"] = raw_name

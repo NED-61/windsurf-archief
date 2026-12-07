@@ -39,7 +39,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -51,9 +51,9 @@
  "entries": [
   {
    "rank": 1,
-   "person": "-8",
+   "person": "kiran-badloe",
    "sail": "194",
-   "name": "",
+   "name": "Kiran Badloe",
    "division": "U15",
    "points": [
     1.0,
@@ -74,9 +74,9 @@
   },
   {
    "rank": 2,
-   "person": "-9",
+   "person": "tomas-van-zelst",
    "sail": "228",
-   "name": "",
+   "name": "Tomas van Zelst",
    "division": "U15",
    "points": [
     3.0,
@@ -97,9 +97,9 @@
   },
   {
    "rank": 3,
-   "person": "-10",
+   "person": "bert-peters",
    "sail": "124",
-   "name": "",
+   "name": "Bert Peters",
    "division": "U15",
    "points": [
     2.0,
@@ -120,9 +120,9 @@
   },
   {
    "rank": 4,
-   "person": "-11",
+   "person": "job-jongejan",
    "sail": "911",
-   "name": "",
+   "name": "Job Jongejan",
    "division": "U15",
    "points": [
     4.0,
@@ -143,9 +143,9 @@
   },
   {
    "rank": 5,
-   "person": "-12",
+   "person": "jeroen-van-dongen",
    "sail": "711",
-   "name": "",
+   "name": "Jeroen van Dongen",
    "division": "U15",
    "points": [
     5.0,
@@ -166,9 +166,9 @@
   },
   {
    "rank": 6,
-   "person": "-13",
+   "person": "kevin-cats",
    "sail": "710",
-   "name": "",
+   "name": "Kevin Cats",
    "division": "U15",
    "points": [
     7.0,

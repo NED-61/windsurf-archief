@@ -18,7 +18,7 @@ CELL = re.compile(r"^(\()?(?:(\d+(?:[.,]\d+)?)\s*)?(" + CODE + r")?(?:\s*(\d+(?:
 TOTAL = {"totaal", "total", "tot", "punten", "points"}
 NETT = {"na aftrek", "nett", "net", "netto", "nettpts"}
 INFO = {"plaats", "rank", "pos", "pos.", "place", "pl.", "zeilnr", "zeilnr.", "zeilnummer", "sailno", "sail no", "sail number", "naam", "name", "helmname",
-        "crewname", "competitor", "naam stuurman", "klasse", "class", "groep", "group", "da/ma", "dame/master", "vereniging", "club", "nat", "nationality", "land",
+        "crewname", "competitor", "naam stuurman", "deelnemer", "klasse", "class", "groep", "group", "da/ma", "dame/master", "vereniging", "club", "nat", "nationality", "land",
         "division", "divisie", "divison", "fleet", "sex", "m/v", "gender", "boat", "boot", "categorie", "category", "leeftijd", "age", "sponsor", "rating"}
 
 

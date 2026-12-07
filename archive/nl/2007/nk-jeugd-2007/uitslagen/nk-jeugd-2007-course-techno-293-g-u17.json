@@ -39,7 +39,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -51,9 +51,9 @@
  "entries": [
   {
    "rank": 1,
-   "person": "-20",
+   "person": "carlijn-vermeulen",
    "sail": "293",
-   "name": "",
+   "name": "Carlijn Vermeulen",
    "division": "U17",
    "points": [
     1.0,
@@ -74,9 +74,9 @@
   },
   {
    "rank": 2,
-   "person": "-21",
+   "person": "lilian-de-geus",
    "sail": "171",
-   "name": "",
+   "name": "Lilian de Geus",
    "division": "U17",
    "points": [
     2.0,
@@ -97,9 +97,9 @@
   },
   {
    "rank": 3,
-   "person": "-22",
+   "person": "esther-de-geus",
    "sail": "172",
-   "name": "",
+   "name": "Esther de Geus",
    "division": "U17",
    "points": [
     3.0,
@@ -120,9 +120,9 @@
   },
   {
    "rank": 4,
-   "person": "-23",
+   "person": "fresia-contino",
    "sail": "173",
-   "name": "",
+   "name": "Fresia Cousiño",
    "division": "U17",
    "points": [
     5.0,

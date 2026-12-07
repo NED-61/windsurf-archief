@@ -39,7 +39,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -51,9 +51,9 @@
  "entries": [
   {
    "rank": 1,
-   "person": "-14",
+   "person": "marc-v-santen",
    "sail": "211",
-   "name": "",
+   "name": "Marc van Santen",
    "division": "U17",
    "points": [
     4.0,
@@ -74,9 +74,9 @@
   },
   {
    "rank": 2,
-   "person": "-15",
+   "person": "melvin-rademaker",
    "sail": "500",
-   "name": "",
+   "name": "Melvin Rademaker",
    "division": "U17",
    "points": [
     2.0,
@@ -97,9 +97,9 @@
   },
   {
    "rank": 3,
-   "person": "-16",
+   "person": "jurgen-hoitzing",
    "sail": "747",
-   "name": "",
+   "name": "Jurgen Hoitzing",
    "division": "U17",
    "points": [
     1.0,
@@ -120,9 +120,9 @@
   },
   {
    "rank": 4,
-   "person": "-17",
+   "person": "maurice-van-grasstek",
    "sail": "279",
-   "name": "",
+   "name": "Maurice van Grasstek",
    "division": "U17",
    "points": [
     3.0,

@@ -39,7 +39,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -51,9 +51,9 @@
  "entries": [
   {
    "rank": 1,
-   "person": "-18",
+   "person": "esmee-hartveld",
    "sail": "T7",
-   "name": "",
+   "name": "Esmée Hartveld",
    "division": "U15",
    "points": [
     1.0,
@@ -74,9 +74,9 @@
   },
   {
    "rank": 2,
-   "person": "-19",
+   "person": "lisette-schoors",
    "sail": "Y1",
-   "name": "",
+   "name": "Lisette Schoors",
    "division": "U15",
    "points": [
     3.0,

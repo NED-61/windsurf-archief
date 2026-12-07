@@ -39,7 +39,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; DUBBELE NAMEN: ['']"
+  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -51,9 +51,9 @@
  "entries": [
   {
    "rank": 1,
-   "person": "-24",
+   "person": "nick-van-der-hoorn",
    "sail": "147",
-   "name": "",
+   "name": "Nick van der Hoorn",
    "division": "Open",
    "points": [
     1.0,
@@ -74,9 +74,9 @@
   },
   {
    "rank": 2,
-   "person": "-25",
+   "person": "mark-jansen",
    "sail": "38",
-   "name": "",
+   "name": "Mark Jansen",
    "division": "Open",
    "points": [
     3.0,
@@ -97,9 +97,9 @@
   },
   {
    "rank": 3,
-   "person": "-26",
+   "person": "sebastiaan-kentrop",
    "sail": "429",
-   "name": "",
+   "name": "Sebastiaan Kentrop",
    "division": "Open",
    "points": [
     2.0,
@@ -120,9 +120,9 @@
   },
   {
    "rank": 4,
-   "person": "-27",
+   "person": "joep-clasquin",
    "sail": "509",
-   "name": "",
+   "name": "Joep Clasquin",
    "division": "Open",
    "points": [
     4.0,
@@ -143,9 +143,9 @@
   },
   {
    "rank": 5,
-   "person": "-28",
+   "person": "robin-koeleman",
    "sail": "144",
-   "name": "",
+   "name": "Robin Koeleman",
    "division": "Open",
    "points": [
     6.0,
@@ -166,9 +166,9 @@
   },
   {
    "rank": 6,
-   "person": "-29",
+   "person": "johan-schalken",
    "sail": "517",
-   "name": "",
+   "name": "Johan Schalken",
    "division": "Open",
    "points": [
     5.0,

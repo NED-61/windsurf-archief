@@ -1001,7 +1001,8 @@ def link_people(results, dry):
     for r in order:
         index()
         for e in r["entries"]:
-            if e.get("counted") is False or e.get("unlinked"):   # telt niet mee (NK-regel), of geen één rider (tandem, geen naam in de bron): geen koppeling
+            # telt niet mee (NK-regel), of geen één rider (tandem), of geen naam: geen koppeling (nooit een rider zonder naam aanmaken)
+            if e.get("counted") is False or e.get("unlinked") or not norm(e.get("name") or ""):
                 e["person"] = None; continue
             key, sk = norm(e["name"]), sailkey(e.get("sail"))
             pid, why = None, None
