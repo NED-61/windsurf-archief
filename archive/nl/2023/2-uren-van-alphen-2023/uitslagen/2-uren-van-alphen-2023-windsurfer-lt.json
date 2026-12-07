@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "id": "2-uren-van-alphen-2023-windsurfer-lt",
+ "event": {
+  "name": "2 Uren van Alphen 2023",
+  "scope": "nl",
+  "series": "2 Uren van Alphen",
+  "year": 2023,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2023-04-30",
+  "location": "Zegerplas, Alphen aan den Rijn",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Windsurfer LT",
+  "class_label_published": "Uitslag windsurfer LT",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: één lijst per klasse, zonder rondes of tijden",
+  "rank_basis": "gepubliceerd",
+  "laps_published": false
+ },
+ "source": {
+  "name": "wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html",
+  "url": "https://wsvzegerplas.nl/2-uur-van-alphen-verslag-en-fotos/",
+  "file": "archive/nl/2023/2-uren-van-alphen-2023/bronnen/wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de namenlijst onder het kopje van de klasse, in de volgorde van de bron",
+  "metadata_sources": [],
+  "verified": "4 inschrijvingen; plaatsen 1 tot en met 4 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: pagina op https://wsvzegerplas.nl/2-uur-van-alphen-verslag-en-fotos/, opgehaald op 2026-12-07.",
+  "Gepubliceerd in het bericht '2 uur van Alphen - verslag en foto's' op wsvzegerplas.nl. Alleen namen op volgorde, zonder rondes, tijden of zeilnummers."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-den-ploeg",
+   "sail": null,
+   "name": "Marcel van den Ploeg",
+   "division": "Windsurfer LT",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "jurian-velthuis",
+   "sail": null,
+   "name": "Jurian Velthuis",
+   "division": "Windsurfer LT",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "lucien-vdelst",
+   "sail": null,
+   "name": "Lucien van Delst",
+   "division": "Windsurfer LT",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "hanno-suijten",
+   "sail": null,
+   "name": "Hanno Suijten",
+   "division": "Windsurfer LT",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  }
+ ],
+ "detail": {}
+}

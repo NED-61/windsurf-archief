@@ -17849,6 +17849,42 @@
    "outputs": [
     "archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-short-course-fin-kids-up-to-14-girls.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html",
+   "received": "2026-12-05",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "13986a5099ee59735107929c83e5325edbb3be47c39b63d9c404bf9f67a45231",
+   "archived": "archive/nl/2023/2-uren-van-alphen-2023/bronnen/wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html",
+   "url": "https://wsvzegerplas.nl/2-uur-van-alphen-verslag-en-fotos/",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_wayback_ronde2.py",
+   "outputs": [
+    "archive/nl/2023/2-uren-van-alphen-2023/uitslagen/2-uren-van-alphen-2023-open-7-8-m2.json",
+    "archive/nl/2023/2-uren-van-alphen-2023/uitslagen/2-uren-van-alphen-2023-open-9-5-m2.json",
+    "archive/nl/2023/2-uren-van-alphen-2023/uitslagen/2-uren-van-alphen-2023-windsurfer-lt.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/wsvzegerplas.nl_2-uur-van-alphen-2026_.html",
+   "received": "2026-12-05",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "976832e562a79d33717e35e17c62f81c580103ac1f32f3da32d228890db160f8",
+   "archived": "archive/nl/2026/2-uren-van-alphen-2026/bronnen/wsvzegerplas.nl_2-uur-van-alphen-2026_.html",
+   "url": "https://wsvzegerplas.nl/2-uur-van-alphen-2026/",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_wayback_ronde2.py",
+   "outputs": [
+    "archive/nl/2026/2-uren-van-alphen-2026/uitslagen/2-uren-van-alphen-2026-overall.json"
+   ]
   }
  ]
 }

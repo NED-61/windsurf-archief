@@ -3,7 +3,7 @@
 (Wayback Machine and Common Crawl):
 
 - Grote Prijs van Aalsmeer 2000, 2001 and 2002 (wsca.nl), one result per class.
-- 2 Uren van Alphen 2004, 2010, 2016, 2021, 2022 and 2024 (wedstrijdsurfen.nl, hollandwindsurfing.nl, watersportverbond.nl, wsvzegerplas.nl), one joint list per year.
+- 2 Uren van Alphen 2004, 2010, 2016, 2021, 2022, 2023, 2024 and 2026 (wedstrijdsurfen.nl, hollandwindsurfing.nl, watersportverbond.nl, wsvzegerplas.nl), one joint list per year (2023: one list per class).
 - NK Course 2010, Grevelingendam, 1-2 May 2010 (wedstrijdsurfen.nl): fills the existing event nk-course-2010-0501.
 - Lowland Funsporttour, 5-8 May 2005 (formulawindsurfing.org): races R3-R11 of nk-2005-course-formula-gold (data/seizoen_dagen.json).
 - Slalom of 28 May 2006 at Grevelingen (wedstrijdsurfen.nl): added to the existing event lowlandcup-2006.
@@ -61,6 +61,10 @@ EVENTS = {
         notes=[UVA_NOTE, "42e editie, zondag 15 mei 2022 (verslag op wsvzegerplas.nl). Telde ook als tweede clubwedstrijd 2022 van de vereniging."]),
     "2-uren-van-alphen-2024": dict(UVA, year=2024, name="2 Uren van Alphen 2024", date="2024-04-21", files=[ZP + "2-uur-van-alphen-2024-uitslag-en-fotos_.html"],
         notes=[UVA_NOTE, "44e editie. Datum: de aankondiging op wsvzegerplas.nl heet '2 uur van Alphen - 21 april 2024'; de uitslag is van 22 april 2024."]),
+    "2-uren-van-alphen-2023": dict(UVA, year=2023, name="2 Uren van Alphen 2023", date="2023-04-30", retrieved="2026-12-07", files=["wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html"],
+        notes=[UVA_NOTE, "43e editie, 30 april 2023 (verslag op wsvzegerplas.nl). De uitslag is in deze editie per klasse gepubliceerd, zonder gezamenlijke lijst."]),
+    "2-uren-van-alphen-2026": dict(UVA, year=2026, name="2 Uren van Alphen 2026", date="2026-05-17", retrieved="2026-12-07", files=["wsvzegerplas.nl_2-uur-van-alphen-2026_.html"],
+        notes=[UVA_NOTE, "46e editie. Datum: het verslag op wsvzegerplas.nl is van zondag 17 mei 2026 en gaat over 'vandaag'."]),
     "nk-course-2010-0501": dict(existing=True, year=2010, name="NK Course 2010, Grevelingen", series="NK Course", discipline="course_race", date="2010-05-01", location="Grevelingen",
         files=[WB + "20100512082955_n.nl_80_wedstrijdsurfen07_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_321_tx_1_px_1_xx_1"],
         notes=["Uitslag gevonden in het bronnenonderzoek van december 2026: 'Uitslagen NK Formula Grevelingendam 1-2 mei 2010, Overall na 6 races' op wedstrijdsurfen.nl (NVW), bewaard in de Wayback Machine. Daarmee is de datum bevestigd."]),
@@ -105,6 +109,7 @@ def origin(slug, i=0):
     first = Path(str(bron(slug, i)) + ".txt").read_text(encoding="utf-8").splitlines()[0]
     m = re.match(r"https://web\.archive\.org/web/(\d{4})(\d\d)(\d\d)\d+/(.+)$", first)
     if m: return f"Bron: bewaarde pagina in de Wayback Machine ({m[1]}-{m[2]}-{m[3]}), oorspronkelijk {m[4]}."
+    if first.startswith("http"): return f"Bron: pagina op {first}, opgehaald op {EVENTS[slug].get('retrieved', RETRIEVED)}."
     return f"Bron: pagina op {url_of(slug, i)}, opgehaald uit Common Crawl ({first.split()[1]})."
 
 
@@ -280,7 +285,7 @@ def build_gpa_2002():
 
 
 # ---------------------------------------------------------------- 2 Uren van Alphen
-def uva(slug, lines, cls_pub, laps, method, notes, n_expected):
+def uva(slug, lines, cls_pub, laps, method, notes, n_expected, cls=None):
     """lines: dicts with place (int or None), sail, pub, division, subdivision, club, laps, gender, remark."""
     entries, tandem = [], []
     for x in lines:
@@ -297,9 +302,9 @@ def uva(slug, lines, cls_pub, laps, method, notes, n_expected):
         ll = [e["laps"] for e in entries if e["rank"]]
         chk.append("rondes aflopend" if all(a >= b for a, b in zip(ll, ll[1:])) else "AFWIJKING: rondes niet aflopend")
     if tandem: notes = notes + [f"Een tandem ({', '.join(tandem)}) heeft een plaats in de lijst en telt mee in de volgorde. De twee personen delen één regel; die is niet aan een rider gekoppeld."]
-    fmt = {"type": "long_distance", "ranking": "rondes aflopend, daarna volgorde van finishen (één lijst over alle klassen)" if laps else "zoals gepubliceerd: één lijst over alle klassen, zonder rondes of tijden",
+    fmt = {"type": "long_distance", "ranking": "rondes aflopend, daarna volgorde van finishen (één lijst over alle klassen)" if laps else f"zoals gepubliceerd: één lijst {'per klasse' if cls else 'over alle klassen'}, zonder rondes of tijden",
            "rank_basis": "gepubliceerd", "laps_published": laps}
-    return [doc(slug, f"{slug}-overall", "Overall", cls_pub, None, entries, fmt, method, chk + [dup_check(entries)], notes)]
+    return [doc(slug, f"{slug}-{cls[0] if cls else 'overall'}", cls[1] if cls else "Overall", cls_pub, None, entries, fmt, method, chk + [dup_check(entries)], notes)]
 
 
 def build_uva_2004():
@@ -355,6 +360,24 @@ def build_uva_2022():
     return uva(slug, lines, "2 uur van Alphen 2022 (42e editie)", False, "BeautifulSoup: de genummerde tekstregels in het bericht: 'plaats. naam (klasse - vereniging)'",
                ["Gepubliceerd in het bericht 'Clubwedstrijd 2 2022 (2 uur van Alphen) - uitslag en foto's' op wsvzegerplas.nl. De klasse staat in division.",
                 "De bron geeft geen rondes of tijden, en bij de tandem geen namen. DNS = niet gestart: telt niet mee als deelnemer."], 27)
+
+
+def build_uva_2023():
+    slug, out = "2-uren-van-alphen-2023", []
+    lines = [clean(x) for x in soup(slug).get_text("\n", strip=True).splitlines()]
+    for pub, cid, cls, n in (("Uitslag open 9.5 m2", "open-9-5-m2", "Open 9.5 m2", 6), ("Uitslag open 7.8 m2", "open-7-8-m2", "Open 7.8 m2", 8), ("Uitslag windsurfer LT", "windsurfer-lt", "Windsurfer LT", 4)):
+        i = lines.index(pub) + 1
+        assert lines[i + n].startswith(("Uitslag ", "This article", "Deel", "#")), lines[i:i + n + 2]
+        out += uva(slug, [dict(place=k, pub=name, division=cls) for k, name in enumerate(lines[i:i + n], 1)], pub, False, "BeautifulSoup: de namenlijst onder het kopje van de klasse, in de volgorde van de bron",
+                   ["Gepubliceerd in het bericht '2 uur van Alphen - verslag en foto's' op wsvzegerplas.nl. Alleen namen op volgorde, zonder rondes, tijden of zeilnummers."], n, (cid, cls))
+    return out
+
+
+def build_uva_2026():
+    slug = "2-uren-van-alphen-2026"
+    lines = [dict(place=int(r[0]), pub=r[1], division=r[4], club=r[2] or None, laps=int(r[3])) for r in rows_of(soup(slug)) if len(r) == 5 and r[0].isdigit()]
+    return uva(slug, lines, "2 uur van Alphen 2026 (46e editie)", True, "BeautifulSoup: de tabel in het bericht (#, Naam, Vereniging, Rondes, Klasse)",
+               ["Gepubliceerd in het bericht '2 uur van Alphen 2026' op wsvzegerplas.nl. De klasse staat in division. De bron geeft geen zeilnummers."], 29)
 
 
 def build_uva_2024():
@@ -476,7 +499,8 @@ def build_slalom_2006():
 
 
 BUILDERS = [("gpa-2000", build_gpa_2000), ("gpa-2001", build_gpa_2001), ("gpa-2002", build_gpa_2002), ("2-uren-van-alphen-2004", build_uva_2004), ("2-uren-van-alphen-2010", build_uva_2010),
-            ("2-uren-van-alphen-2016", build_uva_2016), ("2-uren-van-alphen-2021", build_uva_2021), ("2-uren-van-alphen-2022", build_uva_2022), ("2-uren-van-alphen-2024", build_uva_2024), ("nk-course-2010-0501", build_nk_2010),
+            ("2-uren-van-alphen-2016", build_uva_2016), ("2-uren-van-alphen-2021", build_uva_2021), ("2-uren-van-alphen-2022", build_uva_2022), ("2-uren-van-alphen-2023", build_uva_2023),
+            ("2-uren-van-alphen-2024", build_uva_2024), ("2-uren-van-alphen-2026", build_uva_2026), ("nk-course-2010-0501", build_nk_2010),
             ("lowland-funsporttour-2005", build_lowland_2005), ("lowlandcup-2006", build_slalom_2006)]
 SEASON = {"lowland-funsporttour-2005-course-formula": ("nk-2005-course-formula-gold",
     "De uitslag van de Lowland Funsporttour (mei 2005) is later in de stand van het NK nog aangepast. Race 5: Marc de Jong heeft in de daguitslag RDG (13 punten), in de stand de 13e plaats, "

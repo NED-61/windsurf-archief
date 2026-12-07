@@ -1,0 +1,139 @@
+{
+ "schema_version": 1,
+ "id": "2-uren-van-alphen-2023-open-7-8-m2",
+ "event": {
+  "name": "2 Uren van Alphen 2023",
+  "scope": "nl",
+  "series": "2 Uren van Alphen",
+  "year": 2023,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2023-04-30",
+  "location": "Zegerplas, Alphen aan den Rijn",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Open 7.8 m2",
+  "class_label_published": "Uitslag open 7.8 m2",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: één lijst per klasse, zonder rondes of tijden",
+  "rank_basis": "gepubliceerd",
+  "laps_published": false
+ },
+ "source": {
+  "name": "wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html",
+  "url": "https://wsvzegerplas.nl/2-uur-van-alphen-verslag-en-fotos/",
+  "file": "archive/nl/2023/2-uren-van-alphen-2023/bronnen/wsvzegerplas.nl_2-uur-van-alphen-verslag-en-fotos_.html",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de namenlijst onder het kopje van de klasse, in de volgorde van de bron",
+  "metadata_sources": [],
+  "verified": "8 inschrijvingen; plaatsen 1 tot en met 8 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: pagina op https://wsvzegerplas.nl/2-uur-van-alphen-verslag-en-fotos/, opgehaald op 2026-12-07.",
+  "Gepubliceerd in het bericht '2 uur van Alphen - verslag en foto's' op wsvzegerplas.nl. Alleen namen op volgorde, zonder rondes, tijden of zeilnummers."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maurice-van-grasstek",
+   "sail": null,
+   "name": "Maurice van Grastek",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "jeroen-giesen",
+   "sail": null,
+   "name": "Jeroen Giesen",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "rene-griffioen",
+   "sail": null,
+   "name": "Rene Griffioen",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "bas-sierag",
+   "sail": null,
+   "name": "Bas Sierag",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "sonja-duijvensteijn",
+   "sail": null,
+   "name": "Sonja Duijvensteijn",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 6,
+   "person": "evelien-roubroeks",
+   "sail": null,
+   "name": "Evelien Roubroeks",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 7,
+   "person": "ida-milatz",
+   "sail": null,
+   "name": "Ida Milatz",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 8,
+   "person": "auke-laarmans",
+   "sail": null,
+   "name": "Auke Laarmans",
+   "division": "Open 7.8 m2",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null
+  }
+ ],
+ "detail": {}
+}
