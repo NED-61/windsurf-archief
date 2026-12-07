@@ -956,9 +956,9 @@ def event_page(P, ev, events):
     grouped = any(fleets) and len(set(fleets)) > 1
     single = len(ev["results"]) == 1
     n = 5 if len(ev["results"]) == 2 else 3
-    cur = object()
+    cur = object(); main = rest = []
 
-    def card(r):
+    def card(r, single=single):
         nr = n_counted(r); k = 10 if single else n
         more = (f'Alle {nr} riders' if nr > k else 'Uitgebreide uitslag') + (', met de punten per race' if any(x.get("points") for x in r["entries"]) else '')
         label = class_label(r) + (" (tussenstand)" if r.get("provisional") else "")
@@ -984,10 +984,15 @@ def event_page(P, ev, events):
     srcs = "".join(f'<li><a href="{esc(m["url"])}" rel="noopener">{esc(m["name"])}</a></li>' for m in ev.get("meta_sources", []) if m.get("url"))
     up = [(f"wedstrijd/{jaargang(ev)[0]}.html", jaargang(ev)[1])] if is_stop(ev) else []
     verhaal = verhaal_html(P, ev["slug"], events)
+    naast = verhaal and not single and not grouped and rest  # story beside (or right after) the main result, sub rankings below it
     grid = f'<div class="cls-grid">{"".join(cls)}</div>'
     kop = f"<h2>{'Tussenstand' if all(r.get('provisional') for r in ev['results']) else 'Einduitslag' if stops else 'Uitslag'}</h2>" if not single and not grouped else ""
     stab = stops_table(P, stops, not single) if stops else ""
     if single: lay = f'<div class="twee"><div class="kol">{"".join(cls)}{stab}</div>{verhaal}</div>' if verhaal else (f'<div class="twee">{"".join(cls)}{stab}</div>' if stab else f'<div class="een">{"".join(cls)}</div>')
+    elif naast:
+        sub = f'<section class="block"><h2>Deelklassementen</h2><div class="cls-grid">{"".join(card(r) for r in rest)}</div></section>'
+        if len(main) == 1: lay = f'<div class="twee"><div class="kol">{card(main[0], True)}{stab}</div>{verhaal}</div>{sub}'
+        else: lay = f'<section class="block">{kop}<div class="cls-grid">{"".join(card(r) for r in main)}</div></section>' + (f'<div class="twee">{stab}{verhaal}</div>' if stab else verhaal) + sub
     else: lay = f'<section class="block">{kop}{grid}</section>' + (f'<div class="twee">{stab}{verhaal}</div>' if stab and verhaal else stab + verhaal)
     body = f"""{crumbs([("wedstrijden.html", "Wedstrijden")] + reeks_crumb(ev) + up + [(None, ev["name"])], 1)}
 <header class="ph">
