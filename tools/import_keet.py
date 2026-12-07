@@ -103,7 +103,7 @@ EVENTS = {
     "nk-course-2010-0501": {"scope": "nl", "year": 2010, "name": "NK Course 2010, Grevelingen", "series": "NK Course", "date": "2010-05-01", "date_end": "2010-05-02",
         "location": "Grevelingen", "discipline": "course_race",
         "meta_sources": [],
-        "notes": [HERKOMST, "Geen uitslag in het archief. Alleen een verslag van Adri Keet (2010_NK_Grevelingen.doc, 4-7 mei 2010; bewaard in local-only/, niet gepubliceerd): zaterdag twee races, zondag vier races.",
+        "notes": [HERKOMST, "Van Adri Keet alleen een verslag (2010_NK_Grevelingen.doc, 4-7 mei 2010; bewaard in local-only/, niet gepubliceerd): zaterdag twee races, zondag vier races.",
                   "Datum afgeleid: het verslag noemt zaterdag en zondag en is op dinsdag 4 mei 2010 aangemaakt; dus 1 en 2 mei 2010. Het stopnummer staat er niet in (datum in de mapnaam)."]},
     # ---- internationaal: alleen bewaard en geregistreerd (fase 2)
     "wk-slalom-2009": {"scope": "internationaal", "year": 2009, "name": "WK Slalom 2009 (Texel)", "series": "WK Slalom", "date": "2009-06-08", "date_end": "2009-06-13",
@@ -718,6 +718,7 @@ def register_calendar(dry):
 
 
 RETIRED = ("\x00", "Geen uitslag in het archief. Alleen een verslag van Adri Keet (Scheveningen2009.doc",
+           "Geen uitslag in het archief. Alleen een verslag van Adri Keet (2010_NK_Grevelingen.doc",
            "Seizoensklassement funboard 1998 van het KNWV", "Alleen de stand na Zandvoort (26 races")       # begin van eerdere notes van deze importer die niet meer kloppen (bij een herhaalde run weggehaald)
 
 

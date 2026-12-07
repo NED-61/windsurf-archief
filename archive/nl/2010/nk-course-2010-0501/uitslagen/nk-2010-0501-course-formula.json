@@ -1,0 +1,964 @@
+{
+ "schema_version": 1,
+ "id": "nk-2010-0501-course-formula",
+ "event": {
+  "name": "NK Course 2010, Grevelingen",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2010,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2010-05-01",
+  "location": "Grevelingen",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula",
+  "class_label_published": "Uitslagen NK Formula Grevelingendam 1-2 mei 2010, Overall na 6 races",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 1,
+  "races_to_count": 5,
+  "scoring_system": "Sailwave; lage punten, punten = plaats. Codetabel in de bron: BFD 35, DNC 36, DNF 'Varies'",
+  "code_points_published": false,
+  "code_points_basis": "BFD = 35 en DNC = 36 staan in de codetabel van de bron; DNF is afgeleid uit de gepubliceerde totalen: aantal riders zonder DNC in die race + 1 (32 in R1 en R2, 35 in R3-R6). Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20100512082955_n.nl_80_wedstrijdsurfen07_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_321_tx_1_px_1_xx_1.html",
+  "url": "https://web.archive.org/web/20100512082955/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=321&tx=1&px=1&xx=1",
+  "file": "archive/nl/2010/nk-course-2010-0501/bronnen/20100512082955_n.nl_80_wedstrijdsurfen07_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_321_tx_1_px_1_xx_1.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel in het nieuwsbericht, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "35 riders; plaatsen 1 tot en met 35 zonder gaten; netto oplopend; precies één weglating per rider; totaal en netto herrekend (DNC = 36; DNF en BFD = aantal riders zonder DNC in die race + 1): gelijk bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2010-05-12), oorspronkelijk http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen07/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=321&tx=1&px=1&xx=1.",
+  "Gepubliceerd als 'Uitslagen NK Formula Grevelingendam 1-2 mei 2010 - Overall na 6 races' op wedstrijdsurfen.nl (NVW, 3 mei 2010).",
+  "De kolom Subdivision (men, women, master, youth U20, junior U17) staat in division; de kolom Fleet (Gold/Silver) in subdivision. Er is één gezamenlijke rangschikking.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dennis-littel",
+   "sail": "NED 13",
+   "name": "Dennis Littel",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    5.0,
+    1.0,
+    3.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "dirk-doppenberg",
+   "sail": "NED 51",
+   "name": "Dirk Doppenberg",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    3.0,
+    6.0,
+    2.0,
+    6.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 22.0,
+   "net": 16.0
+  },
+  {
+   "rank": 3,
+   "person": "casper-bouman",
+   "sail": "NED 52",
+   "name": "Casper Bouman",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    2.0,
+    5.0,
+    1.0,
+    2.0,
+    9.0,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF"
+   },
+   "discarded": [
+    6
+   ],
+   "total": 54.0,
+   "net": 19.0
+  },
+  {
+   "rank": 4,
+   "person": "pieter-eliens",
+   "sail": "NED 538",
+   "name": "Pieter Eliens",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    6.0,
+    4.0,
+    null,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R3": "BFD"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 57.0,
+   "net": 22.0
+  },
+  {
+   "rank": 5,
+   "person": "adri-keet",
+   "sail": "NED 34",
+   "name": "Adri Keet",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    1.0,
+    3.0,
+    5.0,
+    5.0,
+    null,
+    10.0
+   ],
+   "race_remarks": {
+    "R5": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 59.0,
+   "net": 24.0
+  },
+  {
+   "rank": 6,
+   "person": "denis-standhardt",
+   "sail": "GER 189",
+   "name": "Denis Standhardt",
+   "nationality": "GER",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    8.0,
+    8.0,
+    4.0,
+    3.0,
+    3.0,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF"
+   },
+   "discarded": [
+    6
+   ],
+   "total": 61.0,
+   "net": 26.0
+  },
+  {
+   "rank": 7,
+   "person": "pieter-bartlema",
+   "sail": "NED 77",
+   "name": "Pieter Bartlema",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    9.0,
+    2.0,
+    8.0,
+    9.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 29.0
+  },
+  {
+   "rank": 8,
+   "person": "teade-de-jong",
+   "sail": "NED 777",
+   "name": "Teade de Jong",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    4.0,
+    7.0,
+    9.0,
+    11.0,
+    8.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 45.0,
+   "net": 34.0
+  },
+  {
+   "rank": 9,
+   "person": "marco-kraaijenzank",
+   "sail": "NED 10",
+   "name": "Marco Kraaijenzank",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    10.0,
+    13.0,
+    6.0,
+    8.0,
+    13.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 51.0,
+   "net": 38.0
+  },
+  {
+   "rank": 10,
+   "person": "marc-de-jong",
+   "sail": "NED 103",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    7.0,
+    10.0,
+    11.0,
+    7.0,
+    6.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 50.0,
+   "net": 39.0
+  },
+  {
+   "rank": 11,
+   "person": "kiran-badloe",
+   "sail": "NED 194",
+   "name": "Kiran Badloe",
+   "nationality": "NED",
+   "division": "junior U17",
+   "subdivision": "Gold fleet",
+   "points": [
+    14.0,
+    11.0,
+    10.0,
+    15.0,
+    11.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 69.0,
+   "net": 54.0
+  },
+  {
+   "rank": 12,
+   "person": "jordy-vonk",
+   "sail": "NED 600",
+   "name": "Jordy Vonk",
+   "nationality": "NED",
+   "division": "youth U20",
+   "subdivision": "Gold fleet",
+   "points": [
+    16.0,
+    19.0,
+    12.0,
+    14.0,
+    7.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 79.0,
+   "net": 60.0
+  },
+  {
+   "rank": 13,
+   "person": "tomas-van-zelst",
+   "sail": "NED 228",
+   "name": "Tomas van Zelst",
+   "nationality": "NED",
+   "division": "youth U20",
+   "subdivision": "Gold fleet",
+   "points": [
+    15.0,
+    14.0,
+    13.0,
+    16.0,
+    12.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 77.0,
+   "net": 61.0
+  },
+  {
+   "rank": 14,
+   "person": "ingmar-daldorf",
+   "sail": "NED 191",
+   "name": "Ingmar Daldorf",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    20.0,
+    18.0,
+    14.0,
+    12.0,
+    10.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 86.0,
+   "net": 66.0
+  },
+  {
+   "rank": 15,
+   "person": "klaas-sybrand-jissink",
+   "sail": "NED 42",
+   "name": "Klaas Sybrand Jissink",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    18.0,
+    15.0,
+    7.0,
+    10.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 120.0,
+   "net": 85.0
+  },
+  {
+   "rank": 16,
+   "person": "john-munten",
+   "sail": "NED 180",
+   "name": "John Munten",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    17.0,
+    21.0,
+    17.0,
+    18.0,
+    14.0,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF"
+   },
+   "discarded": [
+    6
+   ],
+   "total": 122.0,
+   "net": 87.0
+  },
+  {
+   "rank": 17,
+   "person": "nico-wierstra",
+   "sail": "NED 81",
+   "name": "Nico Wierstra",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    26.0,
+    17.0,
+    22.0,
+    17.0,
+    null,
+    13.0
+   ],
+   "race_remarks": {
+    "R5": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 130.0,
+   "net": 95.0
+  },
+  {
+   "rank": 18,
+   "person": "jan-duiker",
+   "sail": "NED 979",
+   "name": "Jan Duiker",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    11.0,
+    9.0,
+    15.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 140.0,
+   "net": 105.0
+  },
+  {
+   "rank": 19,
+   "person": "peter-van-der-lugt",
+   "sail": "NED 12",
+   "name": "Peter van der Lugt",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    13.0,
+    16.0,
+    null,
+    13.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "BFD",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 147.0,
+   "net": 112.0
+  },
+  {
+   "rank": 20,
+   "person": "marco-van-der-leer",
+   "sail": "NED 207",
+   "name": "Marco vd Leer",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    24.0,
+    26.0,
+    23.0,
+    20.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 163.0,
+   "net": 128.0
+  },
+  {
+   "rank": 21,
+   "person": "femke-van-der-valk",
+   "sail": "NED 19",
+   "name": "Femke vd Valk",
+   "nationality": "NED",
+   "division": "women",
+   "subdivision": "Gold fleet",
+   "gender": "female",
+   "points": [
+    27.0,
+    28.0,
+    25.0,
+    null,
+    15.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 165.0,
+   "net": 130.0
+  },
+  {
+   "rank": 22,
+   "person": "paul-van-der-kaaden",
+   "sail": "NED 993",
+   "name": "Paul van der Kaaden",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    21.0,
+    24.0,
+    16.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 166.0,
+   "net": 131.0
+  },
+  {
+   "rank": 23,
+   "person": "johan-schade",
+   "sail": "GER 185",
+   "name": "Johan Schade",
+   "nationality": "GER",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    19.0,
+    22.0,
+    20.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 166.0,
+   "net": 131.0
+  },
+  {
+   "rank": 24,
+   "person": "martijn-van-citteren",
+   "sail": "NED 170",
+   "name": "Martijn van Citteren",
+   "nationality": "NED",
+   "division": "youth U20",
+   "subdivision": "Gold fleet",
+   "points": [
+    12.0,
+    20.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 172.0,
+   "net": 137.0
+  },
+  {
+   "rank": 25,
+   "person": "thomas-glaser",
+   "sail": "GER 25",
+   "name": "Thomas Gläser",
+   "nationality": "GER",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    25.0,
+    25.0,
+    18.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 173.0,
+   "net": 138.0
+  },
+  {
+   "rank": 26,
+   "person": "patrick-schmelzer",
+   "sail": "GER 127",
+   "name": "Patrick Schmelzer",
+   "nationality": "GER",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    23.0,
+    12.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 175.0,
+   "net": 140.0
+  },
+  {
+   "rank": 27,
+   "person": "ronald-vd-poel",
+   "sail": "NED 21",
+   "name": "Ronald vd Poel",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Silver fleet",
+   "points": [
+    null,
+    null,
+    21.0,
+    19.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 182.0,
+   "net": 146.0
+  },
+  {
+   "rank": 28,
+   "person": "marco-bal",
+   "sail": "NED 838",
+   "name": "Marco Bal",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    28.0,
+    30.0,
+    24.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 187.0,
+   "net": 152.0
+  },
+  {
+   "rank": 29,
+   "person": "vincent-langendam",
+   "sail": "NED 128",
+   "name": "Vincent Langendam",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    22.0,
+    29.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 191.0,
+   "net": 156.0
+  },
+  {
+   "rank": 30,
+   "person": "leon-row",
+   "sail": "NED 244",
+   "name": "Leon Row",
+   "nationality": "NED",
+   "division": "junior U17",
+   "subdivision": "Gold fleet",
+   "points": [
+    null,
+    null,
+    26.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 195.0,
+   "net": 160.0
+  },
+  {
+   "rank": 31,
+   "person": "kay-van-berlo",
+   "sail": "NED 212",
+   "name": "Kay van Berlo",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Gold fleet",
+   "points": [
+    null,
+    null,
+    19.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 196.0,
+   "net": 160.0
+  },
+  {
+   "rank": 32,
+   "person": "pieter-buis",
+   "sail": "NED 136",
+   "name": "Pieter Buis",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    29.0,
+    27.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 196.0,
+   "net": 161.0
+  },
+  {
+   "rank": 33,
+   "person": "cobus-van-der-stel",
+   "sail": "NED 818",
+   "name": "Cobus vd Stel",
+   "nationality": "NED",
+   "division": "master",
+   "subdivision": "Gold fleet",
+   "points": [
+    30.0,
+    23.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 197.0,
+   "net": 161.0
+  },
+  {
+   "rank": 34,
+   "person": "jan-de-jonge",
+   "sail": "NED 787",
+   "name": "Jan de Jonge",
+   "nationality": "NED",
+   "division": "men",
+   "subdivision": "Silver fleet",
+   "points": [
+    null,
+    null,
+    27.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 204.0,
+   "net": 168.0
+  },
+  {
+   "rank": 35,
+   "person": null,
+   "sail": "NED 822",
+   "name": "Merel van Zelst",
+   "nationality": "NED",
+   "division": "women",
+   "subdivision": "Silver fleet",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 212.0,
+   "net": 176.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

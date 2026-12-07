@@ -100,7 +100,7 @@ EVENTS = {
         [HERKOMST,
          "Stand van het NK Formula 2005 na de wedstrijd in Medemblik (bestandsnaam 'stand_2005_na_medemblik'; Sailwave 1.58, voetregel Nederlandse Vereniging voor Wedstijdsurfers [sic], www.wedstrijdsurfen.nl). De pagina zelf heeft geen titel.",
          "TUSSENSTAND: niet bekend of Medemblik de laatste wedstrijd van 2005 was. Data en locaties van de wedstrijden staan niet in de bron.",
-         "Uit de codes volgt de indeling in vijf wedstrijden: R1-R2, R3-R11, R12-R16, R17-R20 en R21-R23 (per blok hetzelfde aantal riders aan de start). Alleen van het laatste blok is de locatie bekend (Medemblik, uit de bestandsnaam). AFGELEID."],
+         "Uit de codes volgt de indeling in vijf wedstrijden: R1-R2, R3-R11, R12-R16, R17-R20 en R21-R23 (per blok hetzelfde aantal riders aan de start). R3-R11 is de Lowland Funsporttour (Grevelingen, 5-8 mei 2005; eigen wedstrijd in het archief); van de andere blokken is alleen bij het laatste de locatie bekend (Medemblik, uit de bestandsnaam). AFGELEID."],
         organizer="Nederlandse Vereniging van Wedstrijdsurfers (NVW)", name_published="stand 2005 na Medemblik"),
     "nk-course-2006": ev(2006, "NK Course 2006", None, None, None,
         [HERKOMST,

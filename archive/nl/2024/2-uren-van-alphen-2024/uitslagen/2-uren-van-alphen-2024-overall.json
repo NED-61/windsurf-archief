@@ -1,0 +1,137 @@
+{
+ "schema_version": 1,
+ "id": "2-uren-van-alphen-2024-overall",
+ "event": {
+  "name": "2 Uren van Alphen 2024",
+  "scope": "nl",
+  "series": "2 Uren van Alphen",
+  "year": 2024,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2024-04-21",
+  "location": "Zegerplas, Alphen aan den Rijn",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "2 uur van Alphen 2024 (44e editie)",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "rondes aflopend, daarna volgorde van finishen (één lijst over alle klassen)",
+  "rank_basis": "gepubliceerd",
+  "laps_published": true
+ },
+ "source": {
+  "name": "wsvzegerplas.nl_2-uur-van-alphen-2024-uitslag-en-fotos_.html",
+  "url": "https://wsvzegerplas.nl/2-uur-van-alphen-2024-uitslag-en-fotos/",
+  "file": "archive/nl/2024/2-uren-van-alphen-2024/bronnen/wsvzegerplas.nl_2-uur-van-alphen-2024-uitslag-en-fotos_.html",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel in het bericht (Plaats, Zeilnummer, Naam, Vereniging, Ronden, Klasse)",
+  "metadata_sources": [],
+  "verified": "7 inschrijvingen; plaatsen 1 tot en met 7 zonder gaten; rondes aflopend; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: pagina op https://wsvzegerplas.nl/2-uur-van-alphen-2024-uitslag-en-fotos/, opgehaald uit Common Crawl (CC-MAIN-2024-42).",
+  "Gepubliceerd in het bericht '2 uur van Alphen 2024 - uitslag en foto's' op wsvzegerplas.nl. De klasse staat in division.",
+  "De laatste rider staat in de bron met een plaats en 0 ronden; zo overgenomen.",
+  "Een tandem (Marco / Sjoerd) heeft een plaats in de lijst en telt mee in de volgorde. De twee personen delen één regel; die is niet aan een rider gekoppeld."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "patric-roelandts",
+   "sail": "BEL-10",
+   "name": "Patric Roelandts",
+   "division": "Open klasse tot 9.5 m",
+   "club": "Hazewinkel (BE)",
+   "total": null,
+   "net": null,
+   "laps": 10,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "peter-dannenburg",
+   "sail": "NED-48",
+   "name": "Peter Dannenburg",
+   "division": "Open klasse tot 9.5 m",
+   "club": "Zegerplas",
+   "total": null,
+   "net": null,
+   "laps": 9,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": null,
+   "name": "Marco / Sjoerd",
+   "division": "Tandem",
+   "club": "Zegerplas",
+   "total": null,
+   "net": null,
+   "laps": 7,
+   "time": null,
+   "remark": null,
+   "unlinked": "tandem (twee personen op één plank)"
+  },
+  {
+   "rank": 4,
+   "person": "andy-zwanenburg",
+   "sail": "NED-305",
+   "name": "Ardy Zwanenburg",
+   "division": "Open klasse tot 7.8 m",
+   "club": "Zegerplas",
+   "total": null,
+   "net": null,
+   "laps": 6,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "bas-sierag",
+   "sail": null,
+   "name": "Bas Sierag",
+   "division": "Open klasse tot 7.8 m",
+   "club": "Zegerplas",
+   "total": null,
+   "net": null,
+   "laps": 4,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 6,
+   "person": "ida-milatz",
+   "sail": null,
+   "name": "Ida Milatz",
+   "division": "Open klasse tot 7.8 m",
+   "club": "Zegerplas",
+   "total": null,
+   "net": null,
+   "laps": 3,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 7,
+   "person": "sonja-duijvesteijn",
+   "sail": null,
+   "name": "Sonja Duijvesteijn",
+   "division": "Open klasse tot 7.8 m",
+   "club": "Zegerplas",
+   "total": null,
+   "net": null,
+   "laps": 0,
+   "time": null,
+   "remark": null
+  }
+ ],
+ "detail": {}
+}

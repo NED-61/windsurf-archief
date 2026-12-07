@@ -32,14 +32,38 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Grote Prijs van Aalsmeer 2000 | Aloha | long_distance | 6 | Sven Akerboom | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-aloha.json |
+| Grote Prijs van Aalsmeer 2000 | Dames Aloha/Jeugd | long_distance | 5 | Priscilla Houtkamp | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-dames-aloha-jeugd.json |
+| Grote Prijs van Aalsmeer 2000 | Formula | long_distance | 26 | Stefan Gideonse | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-formula.json |
+| Grote Prijs van Aalsmeer 2000 | Jeugd | long_distance | 1 | Marco van der Stroom | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-jeugd.json |
+| Grote Prijs van Aalsmeer 2000 | Master | long_distance | 10 | Fred Hastman | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-master.json |
+| Grote Prijs van Aalsmeer 2000 | Mistral | long_distance | 8 | Joeri van Dijk | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-mistral.json |
+| Grote Prijs van Aalsmeer 2000 | Race | long_distance | 12 | Taco Faber | complete | gecontroleerd | archive/nl/2000/gpa-2000/uitslagen/gpa-2000-long-distance-race.json |
 | NK Course 2000 | Race dames | fleet_racing | 5 | Monique Dijs | complete | gecontroleerd | archive/nl/2000/nk-course-2000/uitslagen/nk-2000-course-race-dames.json |
 | NK Course 2000 | Race heren | fleet_racing | 37 | Ben van der Steen | complete | gecontroleerd | archive/nl/2000/nk-course-2000/uitslagen/nk-2000-course-race-heren.json |
 | NK Course 2000 | Race jeugd | fleet_racing | 15 | Roy van Koolwijk | complete | gecontroleerd | archive/nl/2000/nk-course-2000/uitslagen/nk-2000-course-race-jeugd.json |
+
+## nl / 2001
+
+| Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
+|---|---|---|---|---|---|---|---|
+| Grote Prijs van Aalsmeer 2001 | Aloha | long_distance | 10 | Jelle Vermeulen | complete | gecontroleerd | archive/nl/2001/gpa-2001/uitslagen/gpa-2001-long-distance-aloha.json |
+| Grote Prijs van Aalsmeer 2001 | Formula | long_distance | 35 | Ron Ruiter | complete | gecontroleerd | archive/nl/2001/gpa-2001/uitslagen/gpa-2001-long-distance-formula.json |
+| Grote Prijs van Aalsmeer 2001 | Masters | long_distance | 10 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2001/gpa-2001/uitslagen/gpa-2001-long-distance-masters.json |
+| Grote Prijs van Aalsmeer 2001 | Mistral | long_distance | 18 | Joeri van Dijk | complete | gecontroleerd | archive/nl/2001/gpa-2001/uitslagen/gpa-2001-long-distance-mistral.json |
 
 ## nl / 2002
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Grote Prijs van Aalsmeer 2002 | Aloha heren | long_distance | 6 | Daniel Mooijman | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-aloha-heren.json |
+| Grote Prijs van Aalsmeer 2002 | Bic Techno dames | long_distance | 1 | Marlies Schepers | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-bic-techno-dames.json |
+| Grote Prijs van Aalsmeer 2002 | Bic Techno heren | long_distance | 2 | Dorian v Rijsselbergh | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-bic-techno-heren.json |
+| Grote Prijs van Aalsmeer 2002 | Formula dames | long_distance | 2 | Erna Driessen | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-formula-dames.json |
+| Grote Prijs van Aalsmeer 2002 | Formula heren | long_distance | 30 | Dennis Littel | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-formula-heren.json |
+| Grote Prijs van Aalsmeer 2002 | Masters heren | long_distance | 2 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-masters-heren.json |
+| Grote Prijs van Aalsmeer 2002 | Raceboard dames | long_distance | 5 | Priscilla Houtkamp | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-raceboard-dames.json |
+| Grote Prijs van Aalsmeer 2002 | Raceboard heren | long_distance | 9 | Joeri van Dijk | complete | gecontroleerd | archive/nl/2002/gpa-2002/uitslagen/gpa-2002-long-distance-raceboard-heren.json |
 | NK Course 2002 | Aloha | series_standings | 1 | Sebastiaan Grasstek | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-aloha.json |
 | NK Course 2002 | Formula dames | series_standings | 5 | Cindy Koopman | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-formula-dames.json |
 | NK Course 2002 | Formula heren | series_standings | 63 | Ron Ruiter | complete | gecontroleerd | archive/nl/2002/nk-course-2002/uitslagen/nk-2002-course-formula-heren.json |
@@ -58,6 +82,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2004 | Overall | long_distance | 23 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2004/2-uren-van-alphen-2004/uitslagen/2-uren-van-alphen-2004-overall.json |
 | NK Course 2004, Grevelingen | Formula Windsurfing | fleet_racing | 65 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula.json |
 | NK Course 2004, Muiderzand | Formula Windsurfing | fleet_racing | 44 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0612/uitslagen/nk-2004-0612-course-formula.json |
 
@@ -66,6 +91,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | Cool Shoe Crossing 2005 | Overall | fleet_racing | 52 | Pat van Hoof | complete | gecontroleerd | archive/nl/2005/cool-shoe-crossing-2005/uitslagen/cool-shoe-crossing-2005-overall.json |
+| Lowland Funsporttour 2005 | Formula | fleet_racing | 57 | Dennis Littel | complete | gecontroleerd | archive/nl/2005/lowland-funsporttour-2005/uitslagen/lowland-funsporttour-2005-course-formula.json |
 | NK Course 2005 | Formula, gold fleet | fleet_racing | 66 | Dennis Littel | partial | gecontroleerd | archive/nl/2005/nk-course-2005/uitslagen/nk-2005-course-formula-gold.json |
 
 ## nl / 2006
@@ -76,6 +102,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | F2 Speedchallenge 2006 | Speed | speed | 11 | Dennis Littel | complete | gecontroleerd | archive/nl/2006/f2-speedchallenge-2006/uitslagen/f2-speedchallenge-2006-speed.json |
 | Holland Windsurfing Serie 2006 | Overall | fleet_racing | 71 | Nick van der Hoorn | complete | gecontroleerd | archive/nl/2006/holland-windsurfing-serie-2006/uitslagen/holland-windsurfing-serie-2006-course-overall.json |
 | Lowlandcup 2006 | Formula, gold fleet | fleet_racing | 36 | Dennis Littel | complete | gecontroleerd | archive/nl/2006/lowlandcup-2006/uitslagen/lowlandcup-2006-course-formula-gold.json |
+| Lowlandcup 2006 | Slalom | fleet_racing | 54 | Ron Ruiter | complete | gecontroleerd | archive/nl/2006/lowlandcup-2006/uitslagen/lowlandcup-2006-slalom-overall.json |
 | Mastergames 2006 | Dames | fleet_racing | 7 | Marlies Schepers | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-dames.json |
 | Mastergames 2006 | Kids | fleet_racing | 14 | Kjell De Bruyn | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-kids.json |
 | Mastergames 2006 | Masters | fleet_racing | 23 | Peter Bonne | complete | gecontroleerd | archive/nl/2006/mastergames-2006/uitslagen/mastergames-2006-masters.json |
@@ -300,6 +327,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2010 | Overall | long_distance | 20 | Nick van der Hoorn | complete | gecontroleerd | archive/nl/2010/2-uren-van-alphen-2010/uitslagen/2-uren-van-alphen-2010-overall.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno Open | fleet_racing | 3 | Lisette Schoots | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-open.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno U15 | fleet_racing | 8 | Sara Wennekes | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-u15.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno U17 | fleet_racing | 10 | Jort Min | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-u17.json |
@@ -328,6 +356,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Holland Windsurfing Serie 2010, Ter Aar | Open 7.8 m2 | fleet_racing | 4 | Jaap Nispeling | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-0328/uitslagen/holland-windsurfing-serie-2010-0328-course-open-7-8-m2.json |
 | Holland Windsurfing Serie 2010, Ter Aar | Open 9.5 m2 | fleet_racing | 5 | Robbert-Jan van Velzen | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-0328/uitslagen/holland-windsurfing-serie-2010-0328-course-open-9-5-m2.json |
 | Island Race Almere 2010 | Overall | fleet_racing | 24 | Adri Keet | complete | gecontroleerd | archive/nl/2010/island-race-almere-2010/uitslagen/island-race-almere-2010-overall.json |
+| NK Course 2010, Grevelingen | Formula | fleet_racing | 35 | Dennis Littel | complete | gecontroleerd | archive/nl/2010/nk-course-2010-0501/uitslagen/nk-2010-0501-course-formula.json |
 | Open NK BIC Techno 2010 | Techno Dames | fleet_racing | 6 | Sara Wennekes | complete | gecontroleerd | archive/nl/2010/nk-techno-293-2010/uitslagen/nk-techno-293-2010-course-techno-dames.json |
 | Open NK BIC Techno 2010 | Techno Open | fleet_racing | 4 | Lisette Schoots | complete | gecontroleerd | archive/nl/2010/nk-techno-293-2010/uitslagen/nk-techno-293-2010-course-techno-open.json |
 | Open NK BIC Techno 2010 | Techno U17 | fleet_racing | 12 | Jort Min | complete | gecontroleerd | archive/nl/2010/nk-techno-293-2010/uitslagen/nk-techno-293-2010-course-techno-u17.json |
@@ -522,6 +551,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2021 | Overall | long_distance | 26 | Joost Pastoor / Marco van der Laan | complete | gecontroleerd | archive/nl/2021/2-uren-van-alphen-2021/uitslagen/2-uren-van-alphen-2021-overall.json |
 | Grote Prijs van Aalsmeer 2021 | BIC Techno t/m 16 jaar | long_distance | 3 | Leverne Van Wanum | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-bic-techno-t-m-16.json |
 | Grote Prijs van Aalsmeer 2021 | Foil | long_distance | 15 | Max Baaijen | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-foil.json |
 | Grote Prijs van Aalsmeer 2021 | IQ Foil | long_distance | 17 | Skip Brull | complete | gecontroleerd | archive/nl/2021/gpa-2021/uitslagen/gpa-2021-long-distance-iq-foil.json |
@@ -539,6 +569,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2022 | Overall | long_distance | 27 | Jurgen van Laarhoven | complete | gecontroleerd | archive/nl/2022/2-uren-van-alphen-2022/uitslagen/2-uren-van-alphen-2022-overall.json |
 | DAM-X 2022 | F | Men 19+ | fleet_racing | 29 | Floris Wondergem | complete | gecontroleerd | archive/nl/2022/dam-x-2022/uitslagen/dam-x-2022-slalom-f-men-19.json |
 | DAM-X 2022 | G | Boys t/m 14 | fleet_racing | 8 | Julian Koldeweid | complete | gecontroleerd | archive/nl/2022/dam-x-2022/uitslagen/dam-x-2022-slalom-g-boys-tm-14.json |
 | DAM-X 2022 | H | Guys 15 t/m 18 | fleet_racing | 28 | Brendan LORHO | complete | gecontroleerd | archive/nl/2022/dam-x-2022/uitslagen/dam-x-2022-slalom-h-guys-15-tm-18.json |
@@ -599,6 +630,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2024 | Overall | long_distance | 7 | Patric Roelandts | complete | gecontroleerd | archive/nl/2024/2-uren-van-alphen-2024/uitslagen/2-uren-van-alphen-2024-overall.json |
 | DAM-X 2024 | E- Profleet FOIL | fleet_racing | 24 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2024/dam-x-2024/uitslagen/dam-x-2024-slalom-e-profleet-foil.json |
 | DAM-X 2024 | F- Youth Pro | fleet_racing | 16 | Skip Brull | complete | gecontroleerd | archive/nl/2024/dam-x-2024/uitslagen/dam-x-2024-slalom-f-youth-pro.json |
 | DAM-X 2024 | H- Retired Pro | fleet_racing | 9 | Peter van der Lugt | complete | gecontroleerd | archive/nl/2024/dam-x-2024/uitslagen/dam-x-2024-slalom-h-retired-pro.json |
@@ -1306,4 +1338,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1080 bron(nen), 452 verwerkt._
+_Registry: 1092 bron(nen), 464 verwerkt._

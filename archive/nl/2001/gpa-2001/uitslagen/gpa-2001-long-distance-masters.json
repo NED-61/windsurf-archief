@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2001-long-distance-masters",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2001",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2001,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2001-10-07",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Masters",
+  "class_label_published": "MASTERS",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20020204113612_www.wsca.nl_80_pages_groteprijs2k1_uitslagen2001.htm",
+  "url": "https://web.archive.org/web/20020204113612/http://www.wsca.nl:80/pages/groteprijs2k1/uitslagen2001.htm",
+  "file": "archive/nl/2001/gpa-2001/bronnen/20020204113612_www.wsca.nl_80_pages_groteprijs2k1_uitslagen2001.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per klasse, cel voor cel",
+  "metadata_sources": [],
+  "verified": "10 riders; plaatsen 1 tot en met 6 zonder gaten; punten volgens het oude olympische systeem (0 - 3 - 5,7 - 8 - 10 - 11,7, daarna plaats + 6): gelijk; alle riders zonder finish hebben dezelfde score (17); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2002-02-04), oorspronkelijk http://www.wsca.nl:80/pages/groteprijs2k1/uitslagen2001.htm.",
+  "Gepubliceerd als 'Grote prijs van Aalsmeer Westeinderplassen 2001 - 7 october 2001', 'MASTERS - Official results after 1 races'.",
+  "In total en net de gepubliceerde punten (oude olympische puntentelling, winnaar 0).",
+  "De bron schrijft namen in kleine letters en soms aan elkaar ('johan vanderlippe'); in name staat de gewone schrijfwijze met hoofdletters en losse tussenvoegsels, in name_published de tekst uit de bron. Tikfouten in de bron zijn niet verbeterd.",
+  "Zeilnummers die met HES of MAS beginnen zijn kennelijk nummers van de organisatie voor riders zonder eigen nummer.",
+  "DNF staat zonder plaats; de plaats die de bron ervoor geeft (gedeeld, na de laatste finisher) staat in rank_published. Wie DNF heeft is gestart en telt mee als deelnemer."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dick-hoekstra",
+   "sail": "H-81",
+   "name": "Dick Hoekstra",
+   "name_published": "dick hoekstra",
+   "total": 0.0,
+   "net": 0.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "lloyd-vd-velden",
+   "sail": "H-558",
+   "name": "Lloyd van der Velde",
+   "name_published": "lloyd vander velde",
+   "total": 3.0,
+   "net": 3.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "jan-rhijnbeen",
+   "sail": "H-121",
+   "name": "Jan Fhijnbeen",
+   "name_published": "jan fhijnbeen",
+   "total": 5.7,
+   "net": 5.7,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "dick-van-der-starre",
+   "sail": "H-1112",
+   "name": "Dick van der Starre",
+   "name_published": "dick vander starre",
+   "total": 8.0,
+   "net": 8.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "hans-mooren",
+   "sail": "H-340",
+   "name": "Hans Mooren",
+   "name_published": "hans mooren",
+   "total": 10.0,
+   "net": 10.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 6,
+   "person": "wim-van-riel",
+   "sail": "H-466",
+   "name": "Wim van Riel",
+   "name_published": "wim vanriel",
+   "total": 11.7,
+   "net": 11.7,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": null,
+   "person": "erwin-salgo",
+   "sail": "MAS-1",
+   "name": "Erwin Salgo",
+   "name_published": "erwin salgo",
+   "total": 17.0,
+   "net": 17.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 7
+  },
+  {
+   "rank": null,
+   "person": "martien-vermeulen",
+   "sail": "H-465",
+   "name": "Martien Vermeulen",
+   "name_published": "martien vermeulen",
+   "total": 17.0,
+   "net": 17.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 7
+  },
+  {
+   "rank": null,
+   "person": "rund-van-wees",
+   "sail": "H-508",
+   "name": "Rund van Wees",
+   "name_published": "rund van wees",
+   "total": 17.0,
+   "net": 17.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 7
+  },
+  {
+   "rank": null,
+   "person": "jaap-nispeling",
+   "sail": "H-4416",
+   "name": "Jaap Nispeling",
+   "name_published": "jaap nispeling",
+   "total": 17.0,
+   "net": 17.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 7
+  }
+ ],
+ "detail": {}
+}

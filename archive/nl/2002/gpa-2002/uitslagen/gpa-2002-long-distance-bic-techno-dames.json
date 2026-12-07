@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2002-long-distance-bic-techno-dames",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2002",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-10-06",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": "women",
+  "class": "Bic Techno dames",
+  "class_label_published": "bic techno - dames",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20021212041430_www.wsca.nl_80_gpa2002_results_gpa2002.htm",
+  "url": "https://web.archive.org/web/20021212041430/http://www.wsca.nl:80/gpa2002/results_gpa2002.htm",
+  "file": "archive/nl/2002/gpa-2002/bronnen/20021212041430_www.wsca.nl_80_gpa2002_results_gpa2002.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel, cel voor cel; gesplitst op klasse en dames/heren",
+  "metadata_sources": [],
+  "verified": "1 riders; geen rider met een plaats; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2002-12-12), oorspronkelijk http://www.wsca.nl:80/gpa2002/results_gpa2002.htm.",
+  "Gepubliceerd als 'Official results - WindSurf Club Aalsmeer - GPA 2002 - zondag 6 oktober 2002': één tabel met naam, zeilnummer, klasse, dames/heren en uitslag; hier klasse 'bic techno', dames.",
+  "De bron geeft per rider alleen de plaats of dnf/dns; geen rondes, tijden of punten.",
+  "DNF staat zonder plaats. Wie DNF heeft is gestart en telt mee als deelnemer."
+ ],
+ "entries": [
+  {
+   "rank": null,
+   "person": "marlies-schepers",
+   "sail": "527",
+   "name": "Marlies Schepers",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "gender": "female"
+  }
+ ],
+ "detail": {}
+}

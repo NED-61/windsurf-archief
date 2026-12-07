@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2000-long-distance-jeugd",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2000",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2000,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Jeugd",
+  "class_label_published": "Jeugd",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20010803120811_www.wsca.nl_80_uitslagen.htm",
+  "url": "https://web.archive.org/web/20010803120811/http://www.wsca.nl:80/uitslagen.htm",
+  "file": "archive/nl/2000/gpa-2000/bronnen/20010803120811_www.wsca.nl_80_uitslagen.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per klasse, cel voor cel",
+  "metadata_sources": [],
+  "verified": "1 riders; geen rider met een plaats; punten volgens het oude olympische systeem (0 - 3 - 5,7 - 8 - 10 - 11,7, daarna plaats + 6): gelijk; alle riders zonder finish hebben dezelfde score (3); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2001-08-03), oorspronkelijk http://www.wsca.nl:80/uitslagen.htm.",
+  "Gepubliceerd als 'Grote Prijs Aalsmeer 2000 Westeinder Plassen - results after 1 races', klasse 'Jeugd'.",
+  "In total en net de gepubliceerde punten (oude olympische puntentelling, winnaar 0).",
+  "De bron zet het tussenvoegsel achteraan ('Joeri Dijk van'); in name staat de gewone volgorde, in name_published de tekst uit de bron.",
+  "DNF staat zonder plaats; de plaats die de bron ervoor geeft (gedeeld, na de laatste finisher) staat in rank_published. Wie DNF heeft is gestart en telt mee als deelnemer."
+ ],
+ "entries": [
+  {
+   "rank": null,
+   "person": "marco-van-der-stroom",
+   "sail": "H-10",
+   "name": "Marco van der Stroom",
+   "name_published": "Marco Stroom van der",
+   "total": 3.0,
+   "net": 3.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 1
+  }
+ ],
+ "detail": {}
+}

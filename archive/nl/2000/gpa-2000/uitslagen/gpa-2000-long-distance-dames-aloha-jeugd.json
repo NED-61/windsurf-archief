@@ -1,0 +1,103 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2000-long-distance-dames-aloha-jeugd",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2000",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2000,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": "women",
+  "class": "Dames Aloha/Jeugd",
+  "class_label_published": "Dames Aloha/Jeugd",
+  "equipment": null
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20010803120811_www.wsca.nl_80_uitslagen.htm",
+  "url": "https://web.archive.org/web/20010803120811/http://www.wsca.nl:80/uitslagen.htm",
+  "file": "archive/nl/2000/gpa-2000/bronnen/20010803120811_www.wsca.nl_80_uitslagen.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per klasse, cel voor cel",
+  "metadata_sources": [],
+  "verified": "5 riders; plaatsen 1 tot en met 5 zonder gaten; punten volgens het oude olympische systeem (0 - 3 - 5,7 - 8 - 10 - 11,7, daarna plaats + 6): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2001-08-03), oorspronkelijk http://www.wsca.nl:80/uitslagen.htm.",
+  "Gepubliceerd als 'Grote Prijs Aalsmeer 2000 Westeinder Plassen - results after 1 races', klasse 'Dames Aloha/Jeugd'.",
+  "In total en net de gepubliceerde punten (oude olympische puntentelling, winnaar 0).",
+  "De bron zet het tussenvoegsel achteraan ('Joeri Dijk van'); in name staat de gewone volgorde, in name_published de tekst uit de bron."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "priscilla-houtkamp",
+   "sail": "H-204",
+   "name": "Priscilla Houtkamp",
+   "total": 0.0,
+   "net": 0.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "marieke-vd-vlis",
+   "sail": "H-8",
+   "name": "Marieke van der Vlis",
+   "name_published": "Marieke Vlis van der",
+   "total": 3.0,
+   "net": 3.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "iris-van-riel",
+   "sail": "H-446",
+   "name": "Iris van Riel",
+   "name_published": "Iris Riel van",
+   "total": 5.7,
+   "net": 5.7,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "annelis-hogenboom",
+   "sail": "H-597",
+   "name": "Annelis Hogenboom",
+   "total": 8.0,
+   "net": 8.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "nikki-van-riel",
+   "sail": "H-436",
+   "name": "Nikki van Riel",
+   "name_published": "Nikki Riel van",
+   "total": 10.0,
+   "net": 10.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  }
+ ],
+ "detail": {}
+}

@@ -694,7 +694,9 @@ def event_doc(slug, rs):
     old = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     notes = [n for n in old.get("notes", []) if n not in e["notes"]] + e["notes"]
     d = {**old, "event_slug": slug, "scope": e["scope"], "name": e["name"], "series": e["series"], "year": e["year"], "stop_number": e.get("stop_number"), "stops_known": None,
-         "date": e["date"], "date_end": e["date_end"], "location": e["location"], "discipline": e["discipline"], "classes": [r["id"] for r in rs],
+         "date": e["date"], "date_end": e["date_end"], "location": e["location"], "discipline": e["discipline"],
+         # results of other importers in the same event stay (slalom of Lowlandcup 2006: import_wayback_ronde2.py)
+         "classes": [r["id"] for r in rs] + [c for c in old.get("classes", []) if c not in {r["id"] for r in rs} and (ev_dir(slug) / "uitslagen" / f"{c}.json").exists()],
          "metadata_sources": e["meta_sources"], "notes": notes}
     for k in ("organizer", "name_published"):
         if e.get(k): d[k] = e[k]

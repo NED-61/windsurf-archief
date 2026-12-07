@@ -3,6 +3,47 @@
  "uitleg": "Welke races van een seizoensklassement (format.season_standings) een losse wedstrijddag zijn die ook als eigen wedstrijd in het archief staat. Per koppeling: stop = id van de daguitslag, season = id van het seizoensklassement, races = {race van de dag: race van het seizoen}. Afgeleid uit de punten per race door tools/import_dagen.py (tools/seizoen.py) en nagerekend door tools/archive.py verify: voor elke rider die in allebei staat moet elke race hetzelfde zijn; elk verschil staat met toelichting in known_differences.",
  "links": [
   {
+   "stop": "lowland-funsporttour-2005-course-formula",
+   "season": "nk-2005-course-formula-gold",
+   "races": {
+    "R1": "R3",
+    "R2": "R4",
+    "R3": "R5",
+    "R4": "R6",
+    "R5": "R7",
+    "R6": "R8",
+    "R7": "R9",
+    "R8": "R10",
+    "R9": "R11"
+   },
+   "riders": 57,
+   "cells_equal": 493,
+   "cells": 513,
+   "known_differences": [
+    "Marc de Jong race R5/R7: RDG tegen 13.0",
+    "Leendert van Gaalen race R8/R10: 24.0 tegen 23.0",
+    "Christiaan Snouck Hurgonje race R5/R7: 13.0 tegen 14.0",
+    "Robert-jan van Velzen race R8/R10: 20.0 tegen 19.0",
+    "Pascal Sommers race R8/R10: 22.0 tegen 21.0",
+    "Jan Willem Eckhart race R8/R10: 21.0 tegen 20.0",
+    "Peter van de Lugt race R8/R10: 25.0 tegen 24.0",
+    "Thorvald Verlaeckt race R8/R10: 23.0 tegen 22.0",
+    "Richard Konstapel race R5/R7: 14.0 tegen 15.0",
+    "Sebastiaan van Grasstek race R8/R10: 28.0 tegen 27.0",
+    "Erwin Marges race R8/R10: 26.0 tegen 25.0",
+    "Wim Claessens race R8/R10: 30.0 tegen 29.0",
+    "Christoper Waerzegger race R8/R10: 31.0 tegen 30.0",
+    "Patrick de Gouwen race R8/R10: 29.0 tegen 28.0",
+    "Pieter Schuteper race R8/R10: 32.0 tegen 31.0",
+    "Jeffrey van Hoe race R8/R10: 33.0 tegen 32.0",
+    "Teade de Jong race R8/R10: 34.0 tegen 33.0",
+    "Robby Hermans race R8/R10: 27.0 tegen 26.0",
+    "Jeffrey Forcez race R8/R10: 35.0 tegen 34.0",
+    "Pieter Bartlema race R6/R8: DNC tegen 44.0"
+   ],
+   "toelichting": "De uitslag van de Lowland Funsporttour (mei 2005) is later in de stand van het NK nog aangepast. Race 5: Marc de Jong heeft in de daguitslag RDG (13 punten), in de stand de 13e plaats, en de twee riders daarachter staan één plaats lager. Race 8: Alexander Verhage (DSQ) had kennelijk plaats 19; in de stand zijn de riders daarachter één plaats opgeschoven. Race 6: Pieter Bartlema heeft in de daguitslag DNC, in de stand plaats 44. Beide bronnen staan zoals gepubliceerd in het archief."
+  },
+  {
    "stop": "lowlandcup-2006-course-formula-gold",
    "season": "nk-2006-course-formula",
    "races": {

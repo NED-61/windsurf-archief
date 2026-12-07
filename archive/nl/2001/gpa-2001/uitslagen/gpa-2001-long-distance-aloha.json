@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2001-long-distance-aloha",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2001",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2001,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2001-10-07",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Aloha",
+  "class_label_published": "ALOHA",
+  "equipment": "aloha"
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20020204113612_www.wsca.nl_80_pages_groteprijs2k1_uitslagen2001.htm",
+  "url": "https://web.archive.org/web/20020204113612/http://www.wsca.nl:80/pages/groteprijs2k1/uitslagen2001.htm",
+  "file": "archive/nl/2001/gpa-2001/bronnen/20020204113612_www.wsca.nl_80_pages_groteprijs2k1_uitslagen2001.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per klasse, cel voor cel",
+  "metadata_sources": [],
+  "verified": "10 riders; plaatsen 1 tot en met 8 zonder gaten; punten volgens het oude olympische systeem (0 - 3 - 5,7 - 8 - 10 - 11,7, daarna plaats + 6): gelijk; alle riders zonder finish hebben dezelfde score (17); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2002-02-04), oorspronkelijk http://www.wsca.nl:80/pages/groteprijs2k1/uitslagen2001.htm.",
+  "Gepubliceerd als 'Grote prijs van Aalsmeer Westeinderplassen 2001 - 7 october 2001', 'ALOHA - Official results after 1 races'.",
+  "In total en net de gepubliceerde punten (oude olympische puntentelling, winnaar 0).",
+  "De bron schrijft namen in kleine letters en soms aan elkaar ('johan vanderlippe'); in name staat de gewone schrijfwijze met hoofdletters en losse tussenvoegsels, in name_published de tekst uit de bron. Tikfouten in de bron zijn niet verbeterd.",
+  "Zeilnummers die met HES of MAS beginnen zijn kennelijk nummers van de organisatie voor riders zonder eigen nummer.",
+  "DNF staat zonder plaats; de plaats die de bron ervoor geeft (gedeeld, na de laatste finisher) staat in rank_published. Wie DNF heeft is gestart en telt mee als deelnemer."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jelle-vermeulen",
+   "sail": "H-253",
+   "name": "Jelle Vermeulen",
+   "name_published": "jelle vermeulen",
+   "total": 0.0,
+   "net": 0.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "bob-van-der-scheur",
+   "sail": "H-210",
+   "name": "Bob van der Scheur",
+   "name_published": "bob vander scheur",
+   "total": 3.0,
+   "net": 3.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "priscilla-houtkamp",
+   "sail": "H-204",
+   "name": "Pricilla Houtkamp",
+   "name_published": "pricilla houtkamp",
+   "total": 5.7,
+   "net": 5.7,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "daniel-mooijman",
+   "sail": "H-235",
+   "name": "Daniel Mooijman",
+   "name_published": "daniel mooijman",
+   "total": 8.0,
+   "net": 8.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "sebastiaan-grasstek",
+   "sail": "H-179",
+   "name": "Sebastiaan van Grasstek",
+   "name_published": "sebastiaan van grasstek",
+   "total": 10.0,
+   "net": 10.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 6,
+   "person": "annelis-hogenboom",
+   "sail": "H-597",
+   "name": "Annelies Hogenboom",
+   "name_published": "annelies hogenboom",
+   "total": 11.7,
+   "net": 11.7,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 7,
+   "person": "vick-van-der-hoorn",
+   "sail": "HES-10",
+   "name": "Vick van der Hoorn",
+   "name_published": "vick vander hoorn",
+   "total": 13.0,
+   "net": 13.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": 8,
+   "person": "sebastiaan-kentrop",
+   "sail": "H-429",
+   "name": "Sebastiaan Kentrop",
+   "name_published": "sebastiaan kentrop",
+   "total": 14.0,
+   "net": 14.0,
+   "laps": null,
+   "time": null,
+   "remark": null
+  },
+  {
+   "rank": null,
+   "person": "glen-van-riel",
+   "sail": "HES-11",
+   "name": "Glen van Riel",
+   "name_published": "glen van riel",
+   "total": 17.0,
+   "net": 17.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 9
+  },
+  {
+   "rank": null,
+   "person": "sanne-wouters",
+   "sail": "H-139",
+   "name": "Sanne Wouters",
+   "name_published": "sanne wouters",
+   "total": 17.0,
+   "net": 17.0,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "rank_published": 9
+  }
+ ],
+ "detail": {}
+}

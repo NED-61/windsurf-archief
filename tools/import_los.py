@@ -925,6 +925,7 @@ def sailkey(s):
     d = re.sub(r"\D", "", s).lstrip("0")
     if not d: return None
     c = re.sub(r"[^A-Za-z]", "", s).upper()
+    if c in ("H", "HOL"): c = "NED"                                  # H was the Dutch sail letter until NED came in ('H-77' = 'NED 77')
     return (c[:3] or None, d)
 
 
@@ -1000,7 +1001,7 @@ def link_people(results, dry):
     for r in order:
         index()
         for e in r["entries"]:
-            if e.get("counted") is False:           # telt niet mee (NK-regel): geen koppeling aan een rider
+            if e.get("counted") is False or e.get("unlinked"):   # telt niet mee (NK-regel), of geen één rider (tandem, geen naam in de bron): geen koppeling
                 e["person"] = None; continue
             key, sk = norm(e["name"]), sailkey(e.get("sail"))
             pid, why = None, None

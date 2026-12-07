@@ -1,0 +1,120 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2002-long-distance-aloha-heren",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2002",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2002,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2002-10-06",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": "men",
+  "class": "Aloha heren",
+  "class_label_published": "aloha - heren",
+  "equipment": "aloha"
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20021212041430_www.wsca.nl_80_gpa2002_results_gpa2002.htm",
+  "url": "https://web.archive.org/web/20021212041430/http://www.wsca.nl:80/gpa2002/results_gpa2002.htm",
+  "file": "archive/nl/2002/gpa-2002/bronnen/20021212041430_www.wsca.nl_80_gpa2002_results_gpa2002.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel, cel voor cel; gesplitst op klasse en dames/heren",
+  "metadata_sources": [],
+  "verified": "6 riders; plaatsen 1 tot en met 5 zonder gaten; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2002-12-12), oorspronkelijk http://www.wsca.nl:80/gpa2002/results_gpa2002.htm.",
+  "Gepubliceerd als 'Official results - WindSurf Club Aalsmeer - GPA 2002 - zondag 6 oktober 2002': één tabel met naam, zeilnummer, klasse, dames/heren en uitslag; hier klasse 'aloha', heren.",
+  "De bron geeft per rider alleen de plaats of dnf/dns; geen rondes, tijden of punten.",
+  "DNF staat zonder plaats. Wie DNF heeft is gestart en telt mee als deelnemer.",
+  "'v/d' in een naam staat in name als 'v.d.'; de tekst uit de bron staat in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "daniel-mooijman",
+   "sail": "235",
+   "name": "Daniel Mooijman",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 2,
+   "person": "sebastiaan-grasstek",
+   "sail": "179",
+   "name": "Sebastiaan van Grassbek",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 3,
+   "person": "nick-van-der-hoorn",
+   "sail": "147",
+   "name": "Nick v.d. Hoorn",
+   "name_published": "Nick v/d Hoorn",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 4,
+   "person": "sebastiaan-kentrop",
+   "sail": "429",
+   "name": "Sebastiaan Kentrop",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 5,
+   "person": "richard-kentrop",
+   "sail": "428",
+   "name": "Richard Kentrop",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": null,
+   "person": "marco-van-der-stroom",
+   "sail": null,
+   "name": "Marco v.d. Stroom",
+   "name_published": "Marco v/d/ Stroom",
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": null,
+   "remark": "DNF",
+   "gender": "male"
+  }
+ ],
+ "detail": {}
+}

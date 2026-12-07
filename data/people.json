@@ -1653,6 +1653,41 @@
      "sail": "34",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Adri Keet",
+     "sail": "H-34",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Adri Keet",
+     "sail": "34",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Adri Keet",
+     "sail": "NED 34",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Adri Keet",
+     "sail": "NED 34",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Adri Keet",
+     "sail": "NED 34",
+     "division": "master",
+     "match": "naam"
     }
    ]
   },
@@ -1979,6 +2014,47 @@
      "sail": "2",
      "division": "Espoir",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Adriaan van Rijsselberghe",
+     "sail": "H-82",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Adriaan v Rijsselberghe",
+     "sail": "82",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Adriaan Rijsselberghe",
+     "sail": "NED 2",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Adriaan v Rijsselberghe",
+     "sail": "NED 2",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "aike-rijsterborgh",
+   "name": "Aike Rijsterborgh",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Aike Rijsterborgh",
+     "sail": null,
+     "division": "Open 7,8"
     }
    ]
   },
@@ -2387,7 +2463,9 @@
   {
    "id": "alex-hamel",
    "name": "Alex Hamel",
-   "aliases": [],
+   "aliases": [
+    "Alex Haenel"
+   ],
    "appearances": [
     {
      "event": "lowlandcup-2006-course-formula-gold",
@@ -2402,6 +2480,13 @@
      "sail": "GER 41",
      "division": "youth",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Alex Haenel",
+     "sail": "GER 41",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -2410,7 +2495,8 @@
    "name": "Alex Noordegraaf",
    "aliases": [
     "ALEX NOORDERGRAAF",
-    "Alex Noordergraaf"
+    "Alex Noordergraaf",
+    "Alex Noordgraaf"
    ],
    "appearances": [
     {
@@ -2446,6 +2532,34 @@
      "name": "Alex Noordegraaf",
      "sail": "76",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Alex Noordergraaf",
+     "sail": "H-76",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Alex Noordegraaf",
+     "sail": "H-76",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Alex Noordgraaf",
+     "sail": "76",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Alex Noordegraaf",
+     "sail": "NED 76",
+     "division": "male",
      "match": "naam"
     }
    ]
@@ -2813,6 +2927,33 @@
      "sail": "675",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Alexander Verhage",
+     "sail": "NED 675",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Alexander Verhage",
+     "sail": "NED 75",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "alfons-zuidgeest",
+   "name": "Alfons Zuidgeest",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Alfons Zuidgeest",
+     "sail": "HES-9",
+     "division": null
     }
    ]
   },
@@ -3324,6 +3465,19 @@
    ]
   },
   {
+   "id": "andre-rila",
+   "name": "Andre Rila",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Andre Rila",
+     "sail": "H-1000",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "andrea-martinex",
    "name": "Andrea Martínez",
    "aliases": [
@@ -3820,6 +3974,13 @@
      "sail": "362",
      "division": "Open Master",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Andries Warreman",
+     "sail": "132",
+     "division": "Open 7.8 m2",
+     "match": "naam"
     }
    ]
   },
@@ -3892,6 +4053,20 @@
      "sail": "305",
      "division": "Techno293",
      "match": "naam+zeilnummer"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Ardy Zwanenburg",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2024-overall",
+     "name": "Ardy Zwanenburg",
+     "sail": "NED-305",
+     "division": "Open klasse tot 7.8 m",
+     "match": "naam"
     }
    ]
   },
@@ -4424,6 +4599,28 @@
    ]
   },
   {
+   "id": "annelis-hogenboom",
+   "name": "Annelis Hogenboom",
+   "aliases": [
+    "Annelies Hogenboom"
+   ],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-dames-aloha-jeugd",
+     "name": "Annelis Hogenboom",
+     "sail": "H-597",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Annelies Hogenboom",
+     "sail": "H-597",
+     "division": null,
+     "match": "naam+zeilnummer"
+    }
+   ]
+  },
+  {
    "id": "anniek-schut",
    "name": "Anniek Schut",
    "aliases": [],
@@ -4649,6 +4846,19 @@
    ]
   },
   {
+   "id": "anton-grootings",
+   "name": "Anton Grootings",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Anton Grootings",
+     "sail": null,
+     "division": "Windsurfer LT"
+    }
+   ]
+  },
+  {
    "id": "anton-leering",
    "name": "Anton Leering",
    "aliases": [],
@@ -4809,6 +5019,19 @@
      "sail": null,
      "division": null,
      "bib": "48"
+    }
+   ]
+  },
+  {
+   "id": "arjan-van-der-hout",
+   "name": "Arjan van der Hout",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Arjan van der Hout",
+     "sail": "H-1347",
+     "division": "Raceboard"
     }
    ]
   },
@@ -5644,6 +5867,26 @@
    ]
   },
   {
+   "id": "auke-laarmans",
+   "name": "Auke Laarmans",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Auke Laarmans",
+     "sail": null,
+     "division": "Open 7.8"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Auke Laarmans",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
+    }
+   ]
+  },
+  {
    "id": "aukje-meppelink",
    "name": "Aukje Meppelink",
    "aliases": [
@@ -5829,6 +6072,19 @@
      "sail": null,
      "division": "D",
      "bib": "148"
+    }
+   ]
+  },
+  {
+   "id": "barrie-nispeling",
+   "name": "Barrie Nispeling",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Barrie Nispeling",
+     "sail": "H-295",
+     "division": null
     }
    ]
   },
@@ -6170,6 +6426,13 @@
      "event": "holland-windsurfing-serie-2007-course-overall",
      "name": "Bart King",
      "sail": "1509",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-aloha",
+     "name": "Bart King",
+     "sail": "H-423",
      "division": null,
      "match": "naam"
     }
@@ -6722,6 +6985,19 @@
    ]
   },
   {
+   "id": "bas-lacaroix",
+   "name": "Bas Lacaroix",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Bas Lacaroix",
+     "sail": "482",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "bas-leijen",
    "name": "Bas Leijen",
    "aliases": [
@@ -7025,6 +7301,33 @@
    ]
   },
   {
+   "id": "bas-sierag",
+   "name": "Bas Sierag",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Bas Sierag",
+     "sail": null,
+     "division": "Open 7.8"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Bas Sierag",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2024-overall",
+     "name": "Bas Sierag",
+     "sail": null,
+     "division": "Open klasse tot 7.8 m",
+     "match": "naam"
+    }
+   ]
+  },
+  {
    "id": "bas-strooij",
    "name": "Bas Strooij",
    "aliases": [],
@@ -7199,6 +7502,13 @@
      "sail": "Z2",
      "division": "Open Master",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Ben Boon",
+     "sail": "Z-24",
+     "division": "Raceboard",
+     "match": "naam"
     }
    ]
   },
@@ -7304,6 +7614,13 @@
      "name": "Ben vd Steen",
      "sail": "57",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Ben van der Steen",
+     "sail": "NED 57",
+     "division": "male",
      "match": "naam"
     }
    ]
@@ -8831,6 +9148,19 @@
    ]
   },
   {
+   "id": "bob-van-der-scheur",
+   "name": "Bob van der Scheur",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Bob van der Scheur",
+     "sail": "H-210",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "boris",
    "name": "Boris",
    "aliases": [],
@@ -9687,6 +10017,13 @@
      "sail": "33",
      "division": "Open Dame O",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Carlijn Vermeulen",
+     "sail": "H-293",
+     "division": "Aloha",
+     "match": "naam"
     }
    ]
   },
@@ -9861,6 +10198,34 @@
      "sail": "NED52",
      "division": null,
      "bib": "15",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Casper Bouman",
+     "sail": "H-70",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Casper Bouman",
+     "sail": "H-52",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Casper Bouman",
+     "sail": "NED 52",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Casper Bouman",
+     "sail": "NED 52",
+     "division": "men",
      "match": "naam"
     }
    ],
@@ -10504,6 +10869,19 @@
    ]
   },
   {
+   "id": "chris",
+   "name": "Chris",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Chris",
+     "sail": "GER 99",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "chris-bond",
    "name": "Chris Bond",
    "aliases": [],
@@ -10678,7 +11056,8 @@
    "id": "christiaan-snouck-hurgonje",
    "name": "Christiaan Snouck Hurgonje",
    "aliases": [
-    "Christiaan S Hungronje"
+    "Christiaan S Hungronje",
+    "Christiaan Snouck Hurgronje"
    ],
    "appearances": [
     {
@@ -10715,6 +11094,20 @@
      "sail": "112",
      "division": "Espoir",
      "match": "bevestigd"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Christiaan Snouck Hurgronje",
+     "sail": "443",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Christiaan Snouck Hurgonje",
+     "sail": "NED 112",
+     "division": "youth",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -10979,7 +11372,8 @@
    "aliases": [
     "Christoper Waerzegger",
     "Chistophe Waerzeggers",
-    "Christophe Waerzeggers"
+    "Christophe Waerzeggers",
+    "Christoph Waerzegger"
    ],
    "appearances": [
     {
@@ -11031,6 +11425,20 @@
      "sail": "BEL 29",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Christoper Waerzegger",
+     "sail": "BEL 29",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Christoph Waerzegger",
+     "sail": "BEL 29",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -11186,6 +11594,13 @@
      "name": "Cindy Koopman",
      "sail": "166",
      "division": "Open Dame O",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Cindy Koopman",
+     "sail": "H-166",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -11349,6 +11764,13 @@
      "name": "Cobus vd Stel",
      "sail": "NED 818",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Cobus vd Stel",
+     "sail": "NED 818",
+     "division": "master",
      "match": "naam"
     }
    ]
@@ -12019,7 +12441,9 @@
   {
    "id": "daan-spackler",
    "name": "Daan Spackler",
-   "aliases": [],
+   "aliases": [
+    "Daan Spachler"
+   ],
    "appearances": [
     {
      "event": "nk-1998-funboard-overall",
@@ -12057,6 +12481,20 @@
      "division": "H",
      "bib": "3",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Daan Spackler",
+     "sail": "H-534",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Daan Spachler",
+     "sail": "H-534",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -12366,6 +12804,26 @@
      "sail": null,
      "division": "Masters 35 plus",
      "bib": "168",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "daniel-mooijman",
+   "name": "Daniel Mooijman",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Daniel Mooijman",
+     "sail": "H-235",
+     "division": null
+    },
+    {
+     "event": "gpa-2002-long-distance-aloha-heren",
+     "name": "Daniel Mooijman",
+     "sail": "235",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -12952,6 +13410,13 @@
      "name": "De Bruijne",
      "sail": "BEL 14",
      "division": "G-FW-male"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "De Bruijne",
+     "sail": "BEL 14",
+     "division": "male",
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -13038,6 +13503,13 @@
      "name": "Denis Standhardt",
      "sail": "GER 189",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Denis Standhardt",
+     "sail": "GER 189",
+     "division": "men",
      "match": "naam"
     }
    ]
@@ -13187,6 +13659,26 @@
      "event": "schotsmancup-2012-slalom-gold",
      "name": "Dennis Klaaysen",
      "sail": "NED 192",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "dennis-knecht",
+   "name": "Dennis Knecht",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Dennis Knecht",
+     "sail": "H-977",
+     "division": null
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Dennis Knecht",
+     "sail": "977",
      "division": null,
      "match": "naam"
     }
@@ -13563,6 +14055,48 @@
      "division": null,
      "bib": "87",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Dennis Littel",
+     "sail": "H-334",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Dennis Littel",
+     "sail": "H-334",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Dennis Littel",
+     "sail": "334",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Dennis Littel",
+     "sail": "NED 13",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Dennis Littel",
+     "sail": "NED 13",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Dennis Littel",
+     "sail": "NED 13",
+     "division": "men",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -13665,6 +14199,27 @@
      "sail": "H 81",
      "division": "Masters",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Dick Hoekstra",
+     "sail": "H-81",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-masters-heren",
+     "name": "Dick Hoekstra",
+     "sail": "H81",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Dick Hoekstra",
+     "sail": "H-81",
+     "division": "Open",
+     "match": "naam"
     }
    ]
   },
@@ -13677,6 +14232,19 @@
      "event": "regiocup-zuid-2009-slalom-zilver",
      "name": "Dick van Citteren",
      "sail": "NED 178",
+     "division": null
+    }
+   ]
+  },
+  {
+   "id": "dick-van-der-starre",
+   "name": "Dick van der Starre",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Dick van der Starre",
+     "sail": "H-1112",
      "division": null
     }
    ]
@@ -14195,6 +14763,20 @@
      "sail": "2868",
      "division": "Kona",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Dion van Laarhoven",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Dion van Laarhoven",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ]
   },
@@ -14403,6 +14985,20 @@
      "division": null,
      "bib": "4",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Dirk Doppenberg",
+     "sail": "NED 51",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Dirk Doppenberg",
+     "sail": "NED 51",
+     "division": "men",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -14493,6 +15089,13 @@
      "sail": "150",
      "division": "Youth",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Dirk Snoek",
+     "sail": "NED 150",
+     "division": "youth",
+     "match": "naam"
     }
    ]
   },
@@ -14579,6 +15182,19 @@
      "sail": "NED-490",
      "division": "Youth",
      "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "djoeke-van-de-zandt",
+   "name": "Djoeke van de Zandt",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Djoeke van de Zandt",
+     "sail": null,
+     "division": "Windsurfer LT"
     }
    ]
   },
@@ -14764,7 +15380,9 @@
     "Dorian v Rijsselberghe",
     "Dorian van Rijselberghe",
     "Dorian Risselberghe",
-    "Dorian Van Rijsselberghe"
+    "Dorian Van Rijsselberghe",
+    "Doran Rupselberghe",
+    "Dorian v Rijsselbergh"
    ],
    "appearances": [
     {
@@ -14866,19 +15484,49 @@
      "sail": "82",
      "division": "Youth",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-aloha",
+     "name": "Doran Rupselberghe",
+     "sail": "H-820",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "gpa-2002-long-distance-bic-techno-heren",
+     "name": "Dorian v Rijsselbergh",
+     "sail": "820",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Dorian Risselberghe",
+     "sail": "NED 82",
+     "division": "youth",
+     "match": "naam"
     }
    ]
   },
   {
    "id": "douwe-jan-monsma",
    "name": "Douwe Jan Monsma",
-   "aliases": [],
+   "aliases": [
+    "Douwe Monsma"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-formula-heren",
      "name": "Douwe Jan Monsma",
      "sail": "495",
      "division": "Espoir"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Douwe Monsma",
+     "sail": "495",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -15108,6 +15756,13 @@
      "sail": null,
      "division": null,
      "bib": "511"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Edgar Berger",
+     "sail": "H-186",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -15224,7 +15879,8 @@
    "name": "Edwin de koning",
    "aliases": [
     "Edwin de Koning",
-    "Edwin Koning"
+    "Edwin Koning",
+    "Edwin de King"
    ],
    "appearances": [
     {
@@ -15260,6 +15916,27 @@
      "name": "Edwin de Koning",
      "sail": "53",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Edwin Koning",
+     "sail": "H-53",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Edwin de King",
+     "sail": "H-53",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Edwin de Koning",
+     "sail": "53",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -15619,6 +16296,13 @@
      "name": "Elco Vlaar",
      "sail": "108",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Elco Vlaar",
+     "sail": "H-108",
+     "division": "Raceboard",
      "match": "naam"
     }
    ]
@@ -16464,6 +17148,19 @@
    ]
   },
   {
+   "id": "erna",
+   "name": "Erna",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Erna",
+     "sail": "NED 4",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "erna-driessen",
    "name": "Erna Driessen",
    "aliases": [],
@@ -16479,6 +17176,13 @@
      "event": "nk-1999-course-race-dames",
      "name": "Erna Driessen",
      "sail": "H-134",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-dames",
+     "name": "Erna Driessen",
+     "sail": "341",
      "division": null,
      "match": "naam"
     }
@@ -16593,6 +17297,26 @@
      "sail": "NED 127",
      "division": "senior",
      "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Erwin Marges",
+     "sail": "NED 127",
+     "division": "male",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "erwin-salgo",
+   "name": "Erwin Salgo",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Erwin Salgo",
+     "sail": "MAS-1",
+     "division": null
     }
    ]
   },
@@ -17525,6 +18249,26 @@
    ]
   },
   {
+   "id": "evelien-roubroeks",
+   "name": "Evelien Roubroeks",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Evelien Roubroeks",
+     "sail": null,
+     "division": "Open 7.8"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Evelien Roubroeks",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
+    }
+   ]
+  },
+  {
    "id": "evelien-van-de-panne",
    "name": "Evelien van de Panne",
    "aliases": [],
@@ -17798,6 +18542,20 @@
      "event": "ronde-om-texel-1996-long-distance-windsurf",
      "name": "Fabian Otto",
      "sail": null,
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Fabian Otto",
+     "sail": "H-50",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Fabian Otto",
+     "sail": "H-50",
      "division": null,
      "match": "naam"
     }
@@ -18328,6 +19086,13 @@
      "sail": "19",
      "division": "Dames",
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Femke vd Valk",
+     "sail": "NED 19",
+     "division": "women",
+     "match": "bevestigd"
     }
    ],
    "confirmed": [
@@ -19698,6 +20463,33 @@
    ]
   },
   {
+   "id": "frank-wendel",
+   "name": "Frank Wendel",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Frank Wendel",
+     "sail": "H-905",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Frank Wendel",
+     "sail": "H-905",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Frank Wendel",
+     "sail": "ned 905",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
    "id": "franky-janssens",
    "name": "Franky Janssens",
    "aliases": [],
@@ -19985,6 +20777,13 @@
      "sail": "202",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Fred Hastman",
+     "sail": "H-202",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -20157,6 +20956,13 @@
      "name": "Frenk Dongelmans",
      "sail": "Z4734",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Frenk Dongelmans",
+     "sail": "Z-11",
+     "division": "Raceboard",
      "match": "naam"
     }
    ]
@@ -20540,6 +21346,13 @@
      "sail": "H-301",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Gerard Nakken",
+     "sail": "H-301",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -20566,6 +21379,20 @@
      "name": "Gerard Rotteveel",
      "sail": "441",
      "division": "Master",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Gerard Rotteveel",
+     "sail": "H-441",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Gerard Rotteveel",
+     "sail": "441",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -20602,7 +21429,8 @@
    "name": "Gerrij Ruiter",
    "aliases": [
     "Gerry Ruiter",
-    "GERRY RUITER"
+    "GERRY RUITER",
+    "Gerry Ruiler"
    ],
    "appearances": [
     {
@@ -20680,6 +21508,41 @@
      "name": "Gerrij Ruiter",
      "sail": "333",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Gerry Ruiter",
+     "sail": "H-333",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Gerry Ruiter",
+     "sail": "H-333",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Gerry Ruiler",
+     "sail": "333",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Gerry Ruiter",
+     "sail": "NED 333",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Gerry Ruiter",
+     "sail": "NED 333",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -21152,6 +22015,32 @@
      "division": null,
      "bib": "08",
      "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "gjalt-vlam",
+   "name": "Gjalt Vlam",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Gjalt Vlam",
+     "sail": "H-6500",
+     "division": null
+    }
+   ]
+  },
+  {
+   "id": "glen-van-riel",
+   "name": "Glen van Riel",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Glen van Riel",
+     "sail": "HES-11",
+     "division": null
     }
    ]
   },
@@ -21947,6 +22836,20 @@
      "division": "M",
      "bib": "6",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Hans Mooren",
+     "sail": "H-340",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Hans Mooren",
+     "sail": "H-340",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -22190,6 +23093,19 @@
      "name": "Harmen Bakker",
      "sail": null,
      "division": null
+    }
+   ]
+  },
+  {
+   "id": "harold-elfering",
+   "name": "Harold Elfering",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Harold Elfering",
+     "sail": null,
+     "division": "Windsurfer LT"
     }
    ]
   },
@@ -23223,6 +24139,20 @@
      "name": "Henk van Wijk",
      "sail": "109",
      "division": null
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Henk van Wijk",
+     "sail": "H-109",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Henk van Wijk",
+     "sail": "Z109",
+     "division": "Open 7.8 m2",
+     "match": "naam"
     }
    ]
   },
@@ -23408,13 +24338,30 @@
   {
    "id": "herman-vd-berg",
    "name": "Herman vd Berg",
-   "aliases": [],
+   "aliases": [
+    "Herman van der Berg",
+    "Herman v.d. Berg"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-formula-heren",
      "name": "Herman vd Berg",
      "sail": "971",
      "division": "Male"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Herman van der Berg",
+     "sail": "H-44",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Herman v.d. Berg",
+     "sail": "44",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -24294,6 +25241,13 @@
      "sail": "149",
      "division": "Techno293",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Huub van der Hoorn",
+     "sail": "149",
+     "division": "BIC Techno U15",
+     "match": "naam"
     }
    ]
   },
@@ -24605,6 +25559,40 @@
      "name": "Ian Versluis",
      "sail": "NED 402",
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Ian Versluis",
+     "sail": "402",
+     "division": "BIC Techno U15",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "ida-milatz",
+   "name": "Ida Milatz",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Ida Milatz",
+     "sail": null,
+     "division": "Open 7.8"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Ida Milatz",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2024-overall",
+     "name": "Ida Milatz",
+     "sail": null,
+     "division": "Open klasse tot 7.8 m",
      "match": "naam"
     }
    ]
@@ -25265,6 +26253,13 @@
      "division": null,
      "bib": "23",
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Ingmar Daldorf",
+     "sail": "NED 191",
+     "division": "men",
+     "match": "naam"
     }
    ]
   },
@@ -25804,6 +26799,46 @@
      "name": "Iris van Riel",
      "sail": "446",
      "division": "Female"
+    },
+    {
+     "event": "gpa-2000-long-distance-dames-aloha-jeugd",
+     "name": "Iris van Riel",
+     "sail": "H-446",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-dames",
+     "name": "Iris van Riel",
+     "sail": "ned 446",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "isa-veldhuijzen",
+   "name": "Isa Veldhuijzen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Isa Veldhuijzen",
+     "sail": null,
+     "division": "Open 7.8"
+    }
+   ]
+  },
+  {
+   "id": "isa-veldhuyzen",
+   "name": "Isa Veldhuyzen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Isa Veldhuyzen",
+     "sail": null,
+     "division": "Open 7,8"
     }
    ]
   },
@@ -25964,6 +26999,19 @@
      "event": "sta-clubcompetitie-2016-0522-bt-u15",
      "name": "Ivo Lankhorst",
      "sail": "TIIT",
+     "division": null
+    }
+   ]
+  },
+  {
+   "id": "ivo-van-der-haagen",
+   "name": "Ivo van der Haagen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Ivo van der Haagen",
+     "sail": "H-535",
      "division": null
     }
    ]
@@ -26279,6 +27327,34 @@
      "name": "Jaap Nispeling",
      "sail": "4416",
      "division": "Open Master",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Jaap Nispeling",
+     "sail": "H-4416",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Jaap Nispeling",
+     "sail": "H-4416",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Jaap Nispeling",
+     "sail": "H-4416",
+     "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Jaap Nispeling",
+     "sail": "4416",
+     "division": "Rondbodem",
      "match": "naam"
     }
    ]
@@ -26913,6 +27989,13 @@
      "sail": "BEL 76",
      "division": "men",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Jan Bruggeman",
+     "sail": "BEL 76",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -26977,6 +28060,13 @@
      "name": "Jan de Jonge",
      "sail": "787",
      "division": "Masters",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Jan de Jonge",
+     "sail": "NED 787",
+     "division": "men",
      "match": "naam"
     }
    ]
@@ -27138,6 +28228,13 @@
      "sail": "NED 979",
      "division": "men",
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Jan Duiker",
+     "sail": "NED 979",
+     "division": "master",
+     "match": "naam"
     }
    ]
   },
@@ -27241,6 +28338,19 @@
      "event": "regiocup-zuid-2009-slalom-zilver",
      "name": "Jan-Jaap Meijer",
      "sail": null,
+     "division": null
+    }
+   ]
+  },
+  {
+   "id": "jan-kortekaas",
+   "name": "Jan Kortekaas",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Jan Kortekaas",
+     "sail": "H-89",
      "division": null
     }
    ]
@@ -27526,7 +28636,8 @@
    "id": "jan-rhijnbeen",
    "name": "Jan Rhijnbeen",
    "aliases": [
-    "JAN RHIJNBEEN"
+    "JAN RHIJNBEEN",
+    "Jan Fhijnbeen"
    ],
    "appearances": [
     {
@@ -27534,6 +28645,13 @@
      "name": "JAN RHIJNBEEN",
      "sail": "0121",
      "division": "Heren"
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Jan Fhijnbeen",
+     "sail": "H-121",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -28087,6 +29205,20 @@
      "name": "Jan Willem Eckhardt",
      "sail": "110",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Jan Willem Eckhart",
+     "sail": "NED 110",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Jan Willem Eckhardt",
+     "sail": "NED 110",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -28980,6 +30112,13 @@
      "sail": "BEL 91",
      "division": "G-FW-male",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Jeffrey Forcez",
+     "sail": "BEL 91",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -29075,6 +30214,20 @@
      "name": "Jeffrey Van Hoe",
      "sail": "BEL 6",
      "division": "men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Jeffrey van Hoe",
+     "sail": "BEL 6",
+     "division": "youth",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Jeffrey van Hoe",
+     "sail": "BEL 6",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -29398,6 +30551,27 @@
      "sail": "253",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-aloha",
+     "name": "Jelle Vermeulen",
+     "sail": "H-253",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Jelle Vermeulen",
+     "sail": "H-253",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Jelle Vermeulen",
+     "sail": "ned 25",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -29426,6 +30600,26 @@
      "sail": null,
      "division": "J",
      "bib": "4"
+    }
+   ]
+  },
+  {
+   "id": "jelmer-van-beek",
+   "name": "Jelmer van Beek",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Jelmer van Beek",
+     "sail": "H-20",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Jelmer van Beek",
+     "sail": "H-20",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -29654,7 +30848,8 @@
    "name": "Jeroen Coppens",
    "aliases": [
     "JEROEN COPPENS",
-    "Jeroen Koppens"
+    "Jeroen Koppens",
+    "Jeroen Loppens"
    ],
    "appearances": [
     {
@@ -29712,6 +30907,13 @@
      "sail": "540",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Jeroen Loppens",
+     "sail": "H-540",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -29913,6 +31115,13 @@
      "name": "Jeroen Giesen",
      "sail": "111",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Jeroen Giesen",
+     "sail": "111",
+     "division": "BIC Techno U17",
      "match": "naam"
     }
    ]
@@ -31621,6 +32830,41 @@
      "sail": "77",
      "division": "Male",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Joeri van Dijk",
+     "sail": "H-77",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Joeri van Dijk",
+     "sail": "H-77",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Joeri van Dijk",
+     "sail": "ned 77",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Joeri van Dijk",
+     "sail": "H-77",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Joeri van Dijk",
+     "sail": "NED 1",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -31754,6 +32998,13 @@
      "sail": "Z4",
      "division": "Open",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Johan Commelin",
+     "sail": "Z4",
+     "division": "Open 7.8 m2",
+     "match": "naam"
     }
    ]
   },
@@ -31795,6 +33046,19 @@
      "sail": null,
      "division": null,
      "bib": "34"
+    }
+   ]
+  },
+  {
+   "id": "johan-schade",
+   "name": "Johan Schade",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Johan Schade",
+     "sail": "GER 185",
+     "division": "men"
     }
    ]
   },
@@ -31891,13 +33155,29 @@
   {
    "id": "johan-tas",
    "name": "Johan Tas",
-   "aliases": [],
+   "aliases": [
+    "Johan"
+   ],
    "appearances": [
     {
      "event": "nk-2005-course-formula-gold",
      "name": "Johan Tas",
      "sail": "NED 168",
      "division": "G-FW-male"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Johan Tas",
+     "sail": "NED 168",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Johan",
+     "sail": "NED 168",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -32011,6 +33291,34 @@
      "name": "Johan vd Lippe",
      "sail": "828",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Johan van der Lippe",
+     "sail": "H-828",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Johan van der Lippe",
+     "sail": "H-828",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Johan van der Lippe",
+     "sail": "828",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Johan van der Lippe",
+     "sail": "H-828",
+     "division": "Open",
      "match": "naam"
     }
    ]
@@ -32483,6 +33791,13 @@
      "division": null,
      "bib": "188",
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "John Munten",
+     "sail": "NED 180",
+     "division": "master",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -32509,6 +33824,32 @@
      "sail": null,
      "division": null,
      "bib": "47"
+    }
+   ]
+  },
+  {
+   "id": "john-schreveling",
+   "name": "John Schreveling",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "John Schreveling",
+     "sail": null,
+     "division": "Windsurfer LT"
+    }
+   ]
+  },
+  {
+   "id": "john-schrevelius",
+   "name": "John Schrevelius",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "John Schrevelius",
+     "sail": null,
+     "division": "Windsurfer LT"
     }
    ]
   },
@@ -33459,6 +34800,13 @@
      "division": null,
      "bib": "30",
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Jordy Vonk",
+     "sail": "NED 600",
+     "division": "youth U20",
+     "match": "naam"
     }
    ]
   },
@@ -33738,6 +35086,13 @@
      "name": "Joris van Essen",
      "sail": "1111",
      "division": "RSX",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Joris van Essen",
+     "sail": "1111",
+     "division": "BIC Techno U17",
      "match": "naam"
     }
    ]
@@ -34546,6 +35901,20 @@
      "sail": "1494",
      "division": "Kona",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Jurgen van Laarhoven",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Jurgen van Laarhoven",
+     "sail": null,
+     "division": "Rondbodem",
+     "match": "naam"
     }
    ]
   },
@@ -34783,6 +36152,13 @@
      "name": "Jurian Velthuis",
      "sail": "663",
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Jurian Velthuis",
+     "sail": null,
+     "division": "Windsurfer LT",
      "match": "naam"
     }
    ]
@@ -35133,6 +36509,19 @@
    ]
   },
   {
+   "id": "karlheinz-freund",
+   "name": "Karlheinz Freund",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Karlheinz Freund",
+     "sail": "G-1",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "karlijn-boots",
    "name": "Karlijn Boots",
    "aliases": [],
@@ -35413,6 +36802,13 @@
      "name": "Kay van Berlo",
      "sail": "NED 212",
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Kay van Berlo",
+     "sail": "NED 212",
+     "division": "men",
      "match": "naam"
     }
    ],
@@ -35738,7 +37134,8 @@
    "name": "Kenny de Jager",
    "aliases": [
     "Kenny DE JAGER",
-    "Kenny De Jager"
+    "Kenny De Jager",
+    "Kenny de Jaeger"
    ],
    "appearances": [
     {
@@ -35832,6 +37229,13 @@
      "sail": "BEL 9",
      "division": "Formula",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Kenny de Jaeger",
+     "sail": "BEL 98",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -36217,6 +37621,13 @@
      "event": "ijspegel-trofee-2026-windsurfer",
      "name": "Kevin Mevissen",
      "sail": "1179",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Kevin Mevissen",
+     "sail": "H-79",
      "division": null,
      "match": "naam"
     }
@@ -36739,6 +38150,13 @@
      "sail": "NED 9",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Kiran Badloe",
+     "sail": "NED 194",
+     "division": "junior U17",
+     "match": "naam"
     }
    ]
   },
@@ -37018,6 +38436,27 @@
      "sail": "42",
      "division": "Heren",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Klaas Sybrand Jissink",
+     "sail": "NED 315",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Klaas Sybrand Jissink",
+     "sail": "NED 1",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Klaas Sybrand Jissink",
+     "sail": "NED 42",
+     "division": "men",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -37105,6 +38544,13 @@
      "sail": "GER 771",
      "division": "master",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Klaus Meissgeier",
+     "sail": "GER 771",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -37151,6 +38597,13 @@
      "event": "schotsmancup-2012-slalom-zilver",
      "name": "Ko de Visser",
      "sail": "H252",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Ko de Visser",
+     "sail": "H-252",
      "division": null,
      "match": "naam"
     }
@@ -37333,6 +38786,19 @@
    ]
   },
   {
+   "id": "koen-sierag",
+   "name": "Koen Sierag",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Koen Sierag",
+     "sail": null,
+     "division": "Open 7,8"
+    }
+   ]
+  },
+  {
    "id": "koen-sonck",
    "name": "Koen Sonck",
    "aliases": [],
@@ -37415,6 +38881,20 @@
      "name": "Koen Sonck",
      "sail": "12",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Koen Sonck",
+     "sail": "BEL 12",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Koen Sonck",
+     "sail": "BEL 12",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -37540,6 +39020,13 @@
      "name": "Kristian Lindekilder",
      "sail": "DEN 50",
      "division": "G-FW-male"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Kristian Lindekilder",
+     "sail": "DEN 50",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -37645,6 +39132,13 @@
      "name": "Kurosh Kiana",
      "sail": "DEN 13",
      "division": "G-FW-male"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Kurosh Kiana",
+     "sail": "DEN 13",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -38208,6 +39702,13 @@
      "sail": "338",
      "division": "Espoir",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Leendert van Gaalen",
+     "sail": "NED 338",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -38629,6 +40130,13 @@
      "name": "Leon Row",
      "sail": "244",
      "division": "Techno293",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Leon Row",
+     "sail": "NED 244",
+     "division": "junior U17",
      "match": "naam"
     }
    ]
@@ -39268,15 +40776,44 @@
    ]
   },
   {
+   "id": "lieung-faber",
+   "name": "Lieung Faber",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Lieung Faber",
+     "sail": "H-498",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "lieuwe-faber",
    "name": "Lieuwe Faber",
-   "aliases": [],
+   "aliases": [
+    "Lieuw B Faber"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-formula-heren",
      "name": "Lieuwe Faber",
      "sail": "498",
      "division": "Male"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Lieuwe Faber",
+     "sail": "H-498",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Lieuw B Faber",
+     "sail": "498",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -39601,6 +41138,19 @@
    ]
   },
   {
+   "id": "lilian-van-riel",
+   "name": "Lilian van Riel",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Lilian van Riel",
+     "sail": "H-419",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "lilou-bavinck",
    "name": "Lilou Bavinck",
    "aliases": [],
@@ -39871,7 +41421,8 @@
    "id": "lloyd-vd-velden",
    "name": "Lloyd vd Velden",
    "aliases": [
-    "LLOYD VD VELDE"
+    "LLOYD VD VELDE",
+    "Lloyd van der Velde"
    ],
    "appearances": [
     {
@@ -39886,6 +41437,13 @@
      "name": "Lloyd vd Velden",
      "sail": "558",
      "division": "Master",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Lloyd van der Velde",
+     "sail": "H-558",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -40755,6 +42313,20 @@
      "sail": "98",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Lucien van Delst",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Lucien van Delst",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -41157,6 +42729,20 @@
      "event": "nk-1999-course-race-heren",
      "name": "Maarten Hak",
      "sail": "H-351",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Maarten Hak",
+     "sail": "H-351",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Maarten Hak",
+     "sail": "351",
      "division": null,
      "match": "naam"
     }
@@ -41601,6 +43187,27 @@
      "name": "Maikel Houtkamp",
      "sail": "895",
      "division": "Male"
+    },
+    {
+     "event": "gpa-2000-long-distance-aloha",
+     "name": "Maikel Houtkamp",
+     "sail": "H-895",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Maikel Houtkamp",
+     "sail": "H-895",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Maikel Houtkamp",
+     "sail": "ned 895",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -41699,6 +43306,26 @@
      "sail": null,
      "division": null,
      "bib": "30"
+    }
+   ]
+  },
+  {
+   "id": "manon-wouters",
+   "name": "Manon Wouters",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Manon Wouters",
+     "sail": "H-409",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Manon Wouters",
+     "sail": "H-409",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -41966,7 +43593,8 @@
    "name": "Marc De Barse",
    "aliases": [
     "Marc de BARSE",
-    "Marc De Barse (M)"
+    "Marc De Barse (M)",
+    "Marc de Barse"
    ],
    "appearances": [
     {
@@ -41996,6 +43624,13 @@
      "sail": "NED 263",
      "division": null,
      "match": "naam+zeilnummer"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Marc de Barse",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
     }
    ]
   },
@@ -42393,6 +44028,48 @@
      "name": "Marc de Jong",
      "sail": "103",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Marc de Jong",
+     "sail": "H-103",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Marc de Jong",
+     "sail": "H-103",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Marc de Jong",
+     "sail": "103",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Marc de Jong",
+     "sail": "NED 103",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Mark de Jong",
+     "sail": "NED 103",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Marc de Jong",
+     "sail": "NED 103",
+     "division": "men",
      "match": "naam"
     }
    ]
@@ -43198,6 +44875,19 @@
    ]
   },
   {
+   "id": "marcel-van-den-ploeg",
+   "name": "Marcel van den Ploeg",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Marcel van den Ploeg",
+     "sail": null,
+     "division": "Windsurfer LT"
+    }
+   ]
+  },
+  {
    "id": "marcel-van-der-ploeg",
    "name": "Marcel van der Ploeg",
    "aliases": [
@@ -43442,6 +45132,13 @@
      "sail": "031",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Marcel van der Ploeg",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ]
   },
@@ -43678,6 +45375,13 @@
      "sail": "NED 838",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Marco Bal",
+     "sail": "NED 838",
+     "division": "men",
+     "match": "naam"
     }
    ]
   },
@@ -43825,6 +45529,13 @@
      "division": null,
      "bib": "43",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Marco Boone",
+     "sail": "H-1119",
+     "division": null,
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -43863,7 +45574,8 @@
     "Marko Kraayenzank",
     "Marco Kaaijenzank",
     "Marco Kaayenzank",
-    "Marco Kraaienzank"
+    "Marco Kraaienzank",
+    "Marco Kraaijenrank"
    ],
    "appearances": [
     {
@@ -43983,6 +45695,41 @@
      "name": "Marco Kraayenzank",
      "sail": "105",
      "division": "Espoir",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Marco Kraaijenzank",
+     "sail": "H-105",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Marco Kraaijenzank",
+     "sail": "H-105",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Marco Kraaijenrank",
+     "sail": "105",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Marco Kraijenzank",
+     "sail": "H-105",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Marco Kraaijenzank",
+     "sail": "NED 10",
+     "division": "men",
      "match": "naam"
     }
    ]
@@ -44338,7 +46085,8 @@
     "Marco vd Leer",
     "Van der Leer",
     "Marco van Leer",
-    "Marco van de Leer"
+    "Marco van de Leer",
+    "Marco"
    ],
    "appearances": [
     {
@@ -44609,6 +46357,20 @@
      "sail": "NED 538",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Marco",
+     "sail": "NED 107",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Marco vd Leer",
+     "sail": "NED 207",
+     "division": "men",
+     "match": "naam"
     }
    ]
   },
@@ -44630,6 +46392,42 @@
      "name": "Marco vd Lippe",
      "sail": "448",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Marco van der Lippe",
+     "sail": "H-448",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Marco van der Lippe",
+     "sail": "ned 448",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "marco-van-der-stroom",
+   "name": "Marco van der Stroom",
+   "aliases": [
+    "Marco v.d. Stroom"
+   ],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-jeugd",
+     "name": "Marco van der Stroom",
+     "sail": "H-10",
+     "division": null
+    },
+    {
+     "event": "gpa-2002-long-distance-aloha-heren",
+     "name": "Marco v.d. Stroom",
+     "sail": null,
+     "division": null,
      "match": "naam"
     }
    ]
@@ -44925,6 +46723,13 @@
      "sail": "7",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Marga Stalman",
+     "sail": "H-27",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -44990,13 +46795,29 @@
   {
    "id": "marieke-vd-vlis",
    "name": "Marieke vd Vlis",
-   "aliases": [],
+   "aliases": [
+    "Marieke van der Vlis"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-formula-dames",
      "name": "Marieke vd Vlis",
      "sail": "381",
      "division": "Female"
+    },
+    {
+     "event": "gpa-2000-long-distance-dames-aloha-jeugd",
+     "name": "Marieke van der Vlis",
+     "sail": "H-8",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Marieke van der Vlis",
+     "sail": "H-1389",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -45458,6 +47279,20 @@
      "division": "D",
      "bib": "69",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Marjan de Ron",
+     "sail": "H-55",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Marjan de Ron",
+     "sail": "H-1",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -45869,6 +47704,13 @@
      "sail": "130",
      "division": "Open",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Mark Kientz",
+     "sail": "H-285",
+     "division": "Raceboard",
+     "match": "naam"
     }
    ]
   },
@@ -46222,6 +48064,20 @@
      "sail": "666",
      "division": "Espoir",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Markus Bouman",
+     "sail": "NED 666",
+     "division": "youth",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Markus Bouman",
+     "sail": "NED 6",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -46282,6 +48138,27 @@
      "sail": null,
      "division": null,
      "bib": "65",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Marlies Schepers",
+     "sail": "H-527",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Marlies Schepers",
+     "sail": "H-527",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-bic-techno-dames",
+     "name": "Marlies Schepers",
+     "sail": "527",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -46359,6 +48236,26 @@
      "sail": null,
      "division": null,
      "bib": "66",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "martien-vermeulen",
+   "name": "Martien Vermeulen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Martien Vermeulen",
+     "sail": "H-645",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Martien Vermeulen",
+     "sail": "H-465",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -46761,6 +48658,13 @@
      "name": "Martijn van Citteren",
      "sail": "170",
      "division": "Youth/Junior",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Martijn van Citteren",
+     "sail": "NED 170",
+     "division": "youth U20",
      "match": "naam"
     }
    ]
@@ -47219,6 +49123,19 @@
    ]
   },
   {
+   "id": "martin-brummelkamp",
+   "name": "Martin Brummelkamp",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Martin Brummelkamp",
+     "sail": null,
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "martin-de-ruijter",
    "name": "Martin de Ruijter",
    "aliases": [],
@@ -47380,6 +49297,13 @@
      "name": "Mathias Mocenon",
      "sail": "BEL 100",
      "division": "G-FW-youth (m)"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Mathias Mocenon",
+     "sail": "BEL 100",
+     "division": "youth",
+     "match": "naam"
     }
    ]
   },
@@ -48288,7 +50212,8 @@
    "name": "Maurice van Grasstek",
    "aliases": [
     "Maurice Grasstek",
-    "Maurice Van Grasstek"
+    "Maurice Van Grasstek",
+    "Maurice van Grastek"
    ],
    "appearances": [
     {
@@ -48801,6 +50726,20 @@
      "name": "Maurice van Grasstek",
      "sail": "279",
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Maurice van Grastek",
+     "sail": "H-179",
+     "division": "Aloha",
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Maurice van Grasstek",
+     "sail": "279",
+     "division": "BIC Techno Open",
      "match": "naam"
     }
    ]
@@ -51157,6 +53096,19 @@
    ]
   },
   {
+   "id": "michael-appel",
+   "name": "Michael Appel",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Michael Appel",
+     "sail": "Z-174",
+     "division": "Raceboard"
+    }
+   ]
+  },
+  {
    "id": "michael-brand",
    "name": "Michael Brand",
    "aliases": [],
@@ -51427,6 +53379,20 @@
      "sail": "1578",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Michel Kunkeler",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Michel Kunkeler",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ]
   },
@@ -51590,6 +53556,20 @@
      "sail": "104",
      "division": "Open",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Michiel Bart",
+     "sail": "H-104",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Michiel Bart",
+     "sail": "NED 104",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -51645,6 +53625,13 @@
      "name": "Michiel Rijkaert",
      "sail": "NED 220",
      "division": "senior",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Michiel Rijkaert",
+     "sail": "NED 3111",
+     "division": "male",
      "match": "naam"
     }
    ]
@@ -52777,6 +54764,13 @@
      "sail": "H-94",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Monique Dijs",
+     "sail": "H-94",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -52903,6 +54897,19 @@
      "name": "Nagui Daen",
      "sail": "BEL 881",
      "division": "onder 20"
+    }
+   ]
+  },
+  {
+   "id": "natascha-dannenburg",
+   "name": "Natascha Dannenburg",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Natascha Dannenburg",
+     "sail": "H-630",
+     "division": null
     }
    ]
   },
@@ -53147,7 +55154,9 @@
   {
    "id": "nick-de-ruyter",
    "name": "Nick de Ruyter",
-   "aliases": [],
+   "aliases": [
+    "Niek de ruiter"
+   ],
    "appearances": [
     {
      "event": "nk-2009-course-formula-gold",
@@ -53220,6 +55229,13 @@
      "division": null,
      "bib": "22",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Niek de ruiter",
+     "sail": "NED 183",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -53271,6 +55287,13 @@
      "name": "Nick De Wannemaeker",
      "sail": "BEL 101",
      "division": "men",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Nick de Wannemaeker",
+     "sail": "BEL 101",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -53462,7 +55485,8 @@
     "Nick Hoorn",
     "Nick Van Der Hoorn",
     "Vd Hoorn",
-    "Nick van de hoorn"
+    "Nick van de hoorn",
+    "Nick v.d. Hoorn"
    ],
    "appearances": [
     {
@@ -53667,6 +55691,20 @@
      "name": "Nick van der Hoorn",
      "sail": "147",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-aloha-heren",
+     "name": "Nick v.d. Hoorn",
+     "sail": "147",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Nick van der Hoorn",
+     "sail": "147",
+     "division": "Rondbodem",
      "match": "naam"
     }
    ],
@@ -53971,6 +56009,20 @@
      "sail": "NED81",
      "division": null,
      "bib": "8",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Nico Wiersma",
+     "sail": "NED 33",
+     "division": null,
+     "match": "bevestigd"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Nico Wierstra",
+     "sail": "NED 81",
+     "division": "master",
      "match": "naam"
     }
    ],
@@ -54586,6 +56638,27 @@
      "sail": "4",
      "division": "Youth",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-dames-aloha-jeugd",
+     "name": "Nikki van Riel",
+     "sail": "H-436",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Nikki van Riel",
+     "sail": "H-446",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-dames",
+     "name": "Nikki van Riel",
+     "sail": "ned 43",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -54912,6 +56985,19 @@
      "name": "Okker van Batenburg",
      "sail": "P1",
      "division": "Open"
+    }
+   ]
+  },
+  {
+   "id": "olaf-groen",
+   "name": "Olaf Groen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Olaf Groen",
+     "sail": null,
+     "division": "Windsurfer LT"
     }
    ]
   },
@@ -55322,6 +57408,20 @@
      "sail": "BEL 7",
      "division": "men",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Pascal Sommers",
+     "sail": "BEL 7",
+     "division": "youth",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Pascal Sommers",
+     "sail": "BEL 7",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -55689,7 +57789,9 @@
   {
    "id": "pat-van-hoof",
    "name": "Pat van Hoof",
-   "aliases": [],
+   "aliases": [
+    "Pat v Hoof"
+   ],
    "appearances": [
     {
      "event": "cool-shoe-crossing-2005-overall",
@@ -55697,6 +57799,13 @@
      "sail": null,
      "division": null,
      "bib": "19"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Pat v Hoof",
+     "sail": "BEL 52",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -55747,6 +57856,13 @@
      "sail": "BEL 10",
      "division": "Men",
      "match": "naam+zeilnummer"
+    },
+    {
+     "event": "2-uren-van-alphen-2024-overall",
+     "name": "Patric Roelandts",
+     "sail": "BEL-10",
+     "division": "Open klasse tot 9.5 m",
+     "match": "naam"
     }
    ]
   },
@@ -55804,7 +57920,8 @@
    "name": "Patrick de Cauwer",
    "aliases": [
     "Patrick de Gouwen",
-    "Patrick De Cauwer"
+    "Patrick De Cauwer",
+    "Patrick de Caauwer"
    ],
    "appearances": [
     {
@@ -55843,6 +57960,20 @@
      "division": null,
      "bib": "1",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Patrick de Gouwen",
+     "sail": "BEL 144",
+     "division": "male",
+     "match": "bevestigd"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Patrick de Caauwer",
+     "sail": "BEL 144",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ],
    "confirmed": [
@@ -56058,6 +58189,20 @@
      "name": "Patrik Schmelzer",
      "sail": "GER 127",
      "division": "Formula",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Patrick Schmelzer",
+     "sail": "GER 127",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Patrick Schmelzer",
+     "sail": "GER 127",
+     "division": "master",
      "match": "naam"
     }
    ]
@@ -56294,6 +58439,27 @@
      "sail": "873",
      "division": "Open Master",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Paul Motshagen",
+     "sail": "H-873",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Paul Motshagen",
+     "sail": "H-873",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-bic-techno-heren",
+     "name": "Paul Motshagen",
+     "sail": "873",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -56432,6 +58598,13 @@
      "name": "Paul van der Kaaden",
      "sail": "NED 993",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Paul van der Kaaden",
+     "sail": "NED 993",
+     "division": "men",
      "match": "naam"
     }
    ]
@@ -56784,6 +58957,13 @@
      "division": null,
      "bib": "170",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Paul van der Sluijs",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ]
   },
@@ -56798,6 +58978,19 @@
      "sail": null,
      "division": null,
      "bib": "45"
+    }
+   ]
+  },
+  {
+   "id": "paul-wennekes",
+   "name": "Paul Wennekes",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Paul Wennekes",
+     "sail": "A1",
+     "division": "Open 9.5 m2"
     }
    ]
   },
@@ -56984,6 +59177,13 @@
      "sail": null,
      "division": null,
      "bib": "4"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Peter Claes",
+     "sail": "BEL 777",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -57051,6 +59251,41 @@
      "sail": null,
      "division": null,
      "bib": "172",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Peter Dannenburg",
+     "sail": "H-48",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Peter Dannenburg",
+     "sail": "630",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Peter Dannenburg",
+     "sail": null,
+     "division": "Open 7.8",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Peter Dannenburg",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2024-overall",
+     "name": "Peter Dannenburg",
+     "sail": "NED-48",
+     "division": "Open klasse tot 9.5 m",
      "match": "naam"
     }
    ]
@@ -57955,6 +60190,20 @@
      "sail": "NED 12",
      "division": "men",
      "match": "bevestigd"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Peter van de Lugt",
+     "sail": "NED 111",
+     "division": "male",
+     "match": "bevestigd"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Peter van der Lugt",
+     "sail": "NED 12",
+     "division": "men",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -58577,6 +60826,19 @@
    ]
   },
   {
+   "id": "petra-van-der-linden",
+   "name": "Petra van der Linden",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Petra van der Linden",
+     "sail": "H-31",
+     "division": "Raceboard"
+    }
+   ]
+  },
+  {
    "id": "petro-ludwich",
    "name": "Petro Ludwich",
    "aliases": [],
@@ -59187,6 +61449,27 @@
      "division": null,
      "bib": "24",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Pieter Bartlema",
+     "sail": "NED 7777",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Pieter Bartlema",
+     "sail": "NED 113",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Pieter Bartlema",
+     "sail": "NED 77",
+     "division": "men",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -59333,6 +61616,13 @@
      "name": "Pieter Buis",
      "sail": "NED 136",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Pieter Buis",
+     "sail": "NED 136",
+     "division": "master",
      "match": "naam"
     }
    ]
@@ -59919,6 +62209,48 @@
      "division": null,
      "bib": "34",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Pieter Eliens",
+     "sail": "H-538",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Pieter Eliens",
+     "sail": "H-538",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Pieter Eliens",
+     "sail": "538",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Pieter Eliens",
+     "sail": "NED 538",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Pieter Eliens",
+     "sail": "NED 538",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Pieter Eliens",
+     "sail": "NED 538",
+     "division": "master",
+     "match": "naam"
     }
    ]
   },
@@ -59996,6 +62328,13 @@
      "name": "Pieter Schuteper",
      "sail": "BEL 230",
      "division": "G-FW-male"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Pieter Schuteper",
+     "sail": "BEL 230",
+     "division": "male",
+     "match": "naam"
     }
    ]
   },
@@ -60155,7 +62494,9 @@
   {
    "id": "priscilla-houtkamp",
    "name": "Priscilla Houtkamp",
-   "aliases": [],
+   "aliases": [
+    "Pricilla Houtkamp"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-longboard",
@@ -60168,6 +62509,34 @@
      "name": "Priscilla Houtkamp",
      "sail": "204",
      "division": "Women",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-dames-aloha-jeugd",
+     "name": "Priscilla Houtkamp",
+     "sail": "H-204",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Pricilla Houtkamp",
+     "sail": "H-204",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-dames",
+     "name": "Priscilla Houtkamp",
+     "sail": "ned 204",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Priscilla Houtkamp",
+     "sail": "H-204",
+     "division": "Raceboard",
      "match": "naam"
     }
    ]
@@ -60413,6 +62782,20 @@
      "sail": "H-456",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Ramon Schoenmaker",
+     "sail": "H-456",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Ramon Schoenmaker",
+     "sail": "H-456",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -60545,6 +62928,26 @@
      "sail": "72",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Ramses Landman",
+     "sail": "NED 72",
+     "division": "male",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "randy-zandberg",
+   "name": "Randy Zandberg",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Randy Zandberg",
+     "sail": null,
+     "division": "Open 9,5"
     }
    ]
   },
@@ -60697,6 +63100,20 @@
      "name": "Randy Zandbergen",
      "sail": "347",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Randy Zandbergen",
+     "sail": "H-347",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Randy Zandbergen",
+     "sail": "347",
+     "division": "Open 7.8 m2",
      "match": "naam"
     }
    ]
@@ -61010,6 +63427,20 @@
      "name": "Remco Bakker",
      "sail": "857",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Remco Bakker",
+     "sail": "NED 15",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Remco Bakker",
+     "sail": "NED 15",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -61448,7 +63879,8 @@
    "id": "rene-dannenberg",
    "name": "Rene Dannenberg",
    "aliases": [
-    "René Dannenburg"
+    "René Dannenburg",
+    "Rene Dannenburg"
    ],
    "appearances": [
     {
@@ -61470,6 +63902,20 @@
      "name": "Rene Dannenberg",
      "sail": "80",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Rene Dannenburg",
+     "sail": "H-80",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Rene Dannenburg",
+     "sail": "80",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -61624,6 +64070,13 @@
      "sail": "NED 2223",
      "division": "D",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Rene Griffioen",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ]
   },
@@ -61664,6 +64117,20 @@
      "name": "René Jansen",
      "sail": "Z4",
      "division": "club A",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "René Jansen",
+     "sail": "H-231",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "René Jansen",
+     "sail": "Z14",
+     "division": "Open 7.8 m2",
      "match": "naam"
     }
    ]
@@ -61715,7 +64182,8 @@
    "aliases": [
     "Rene Glasz",
     "René Glasz",
-    "RENé GLASZ"
+    "RENé GLASZ",
+    "Rene Glass"
    ],
    "appearances": [
     {
@@ -61857,6 +64325,41 @@
      "sail": "123",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Rene Glasz",
+     "sail": "H-123",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Rene Glasz",
+     "sail": "H-123",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Rene Glass",
+     "sail": "123",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Rene Glasz",
+     "sail": "NED 123",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Rene Glasz",
+     "sail": "NED 123",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -61986,6 +64489,34 @@
      "sail": "N",
      "division": "Dames",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Renske Molenwijk",
+     "sail": "H-874",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Renske Molenwijk",
+     "sail": "H-874",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-dames",
+     "name": "Renske Molenwijk",
+     "sail": "H 874",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Renske Molenwijk",
+     "sail": "H-874",
+     "division": "Open",
+     "match": "naam"
     }
    ]
   },
@@ -62107,6 +64638,13 @@
      "name": "Richard Kentrop",
      "sail": "428",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-aloha-heren",
+     "name": "Richard Kentrop",
+     "sail": "428",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -62237,6 +64775,20 @@
      "sail": "18",
      "division": "Masters",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Richard Konstapel",
+     "sail": "NED 18",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Richard Konstapel",
+     "sail": "NED 18",
+     "division": null,
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -62305,6 +64857,20 @@
      "name": "Richard Schreuder",
      "sail": "NED 9999",
      "division": "B"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Richard Schreuder",
+     "sail": null,
+     "division": "Kona",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Richard Schreuder",
+     "sail": null,
+     "division": "Open 9,5",
+     "match": "naam"
     }
    ]
   },
@@ -62566,6 +65132,20 @@
      "sail": "23",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Rik Roering",
+     "sail": "H-4",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Rick Roering",
+     "sail": "H-419",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -62737,6 +65317,19 @@
      "sail": "NED 174",
      "division": "B",
      "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "rj-knecht",
+   "name": "R.J. Knecht",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "R.J. Knecht",
+     "sail": "1977",
+     "division": null
     }
    ]
   },
@@ -63031,6 +65624,13 @@
      "name": "Rob Tiddens",
      "sail": "1713",
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Rob Tiddens",
+     "sail": null,
+     "division": "Windsurfer LT",
      "match": "naam"
     }
    ]
@@ -63388,6 +65988,20 @@
      "sail": "BEL 126",
      "division": "men",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Robby Hermans",
+     "sail": "BEL 126",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Robby Hermans",
+     "sail": "BEL 126",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -63699,7 +66313,9 @@
     "Robbert-jan van Velzen",
     "Van velzen",
     "Robert Jan van Velzen",
-    "Robbert-Jan van Velzen 240"
+    "Robbert-Jan van Velzen 240",
+    "Robbert Jan van Velzen",
+    "Robbertjan van Velsen"
    ],
    "appearances": [
     {
@@ -64003,6 +66619,41 @@
      "sail": "240",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Robbert Jan van Velzen",
+     "sail": "H-240",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Robbertjan van Velsen",
+     "sail": "H-240",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Robbert Jan van Velzen",
+     "sail": "240",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Robert-jan van Velzen",
+     "sail": "NED 240",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Robert-Jan van Velzen",
+     "sail": "NED 240",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -64039,6 +66690,19 @@
      "sail": "NED 107",
      "division": null,
      "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "robert-lek",
+   "name": "Robert Lek",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Robert Lek",
+     "sail": "H-678",
+     "division": null
     }
    ]
   },
@@ -64229,6 +66893,19 @@
      "sail": "NED 7771",
      "division": "D",
      "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "robert-van-egmond",
+   "name": "Robert van Egmond",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Robert van Egmond",
+     "sail": null,
+     "division": "Open 7,8"
     }
    ]
   },
@@ -64651,6 +67328,13 @@
      "name": "Robin Vonk",
      "sail": "NED-361",
      "division": null
+    },
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Robin Vonk",
+     "sail": "H-361",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -64817,6 +67501,20 @@
      "name": "Roger van Tongeren",
      "sail": "48",
      "division": "Heren",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Roger van Tongeren",
+     "sail": "H-838",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Roger van Tongeren",
+     "sail": "H-529",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -65456,6 +68154,34 @@
      "sail": "1111",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Ron Ruiter",
+     "sail": "H-1111",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Ron Ruiter",
+     "sail": "H-1111",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Ron Ruiter",
+     "sail": "NED 1111",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Ron Ruiter",
+     "sail": "NED 1111",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -65679,6 +68405,27 @@
      "sail": "NED 19",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Ronald de Jong",
+     "sail": "H-29",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Ronald de Jong",
+     "sail": "H-29",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Ronald de Jong",
+     "sail": "3341",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -65797,6 +68544,27 @@
      "sail": "11",
      "division": "Open Master",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Ronald Giesen",
+     "sail": "119",
+     "division": "Open 7.8 m2",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Ronald Giesen",
+     "sail": null,
+     "division": "Open 7.8",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Ronald Giesen",
+     "sail": null,
+     "division": "Open 7,8",
+     "match": "naam"
     }
    ]
   },
@@ -65808,7 +68576,8 @@
     "Ronald Poel",
     "Ronald van de Poel",
     "Ronald van der Poel",
-    "Ronald Van Der Poel"
+    "Ronald Van Der Poel",
+    "Ronald v.d. Poel"
    ],
    "appearances": [
     {
@@ -65945,6 +68714,41 @@
      "sail": "NED 21",
      "division": "Men",
      "match": "bevestigd"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Ronald van der Poel",
+     "sail": "H-218",
+     "division": null,
+     "match": "bevestigd"
+    },
+    {
+     "event": "gpa-2002-long-distance-masters-heren",
+     "name": "Ronald v.d. Poel",
+     "sail": "H218",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Ronald van der Poel",
+     "sail": "H-218",
+     "division": "Open",
+     "match": "bevestigd"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Ronald vd Poel",
+     "sail": "NED 21",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Ronald vd Poel",
+     "sail": "NED 21",
+     "division": "men",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -66227,6 +69031,27 @@
      "sail": "97",
      "division": "Espoir",
      "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Roy van Koolwijk",
+     "sail": "97",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Roy van Koolwijk",
+     "sail": "NED 97",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Roy van Koolwijk",
+     "sail": "NED 97",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -66440,6 +69265,19 @@
    ]
   },
   {
+   "id": "rund-van-wees",
+   "name": "Rund van Wees",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Rund van Wees",
+     "sail": "H-508",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "rutger-huitema",
    "name": "Rutger Huitema",
    "aliases": [],
@@ -66518,6 +69356,19 @@
      "event": "f2-speedchallenge-2006-speed",
      "name": "Ruud Kersten",
      "sail": null,
+     "division": null
+    }
+   ]
+  },
+  {
+   "id": "ruud-romeyn",
+   "name": "Ruud Romeyn",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Ruud Romeyn",
+     "sail": "H-452",
      "division": null
     }
    ]
@@ -67051,6 +69902,13 @@
      "sail": "NED 8",
      "division": "Youth (U20)",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Sam Wennekes",
+     "sail": "823",
+     "division": "BIC Techno U15",
+     "match": "naam"
     }
    ]
   },
@@ -67287,7 +70145,9 @@
    "id": "sander-vd-vlis",
    "name": "Sander vd Vlis",
    "aliases": [
-    "Sander van der Vlis"
+    "Sander van der Vlis",
+    "Sander van de Vlis",
+    "Sander v.d. Vlis"
    ],
    "appearances": [
     {
@@ -67316,6 +70176,27 @@
      "name": "Sander vd Vlis",
      "sail": "389",
      "division": "Espoir",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Sander van de Vlis",
+     "sail": "H-389",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Sander van der Vlis",
+     "sail": "H-309",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Sander v.d. Vlis",
+     "sail": "389",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -67461,6 +70342,19 @@
      "division": null,
      "bib": "161",
      "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "sanne-wouters",
+   "name": "Sanne Wouters",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Sanne Wouters",
+     "sail": "H-139",
+     "division": null
     }
    ]
   },
@@ -67722,6 +70616,26 @@
      "sail": "203",
      "division": "Techno293 Dame T",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Sara Wennekes",
+     "sail": "203",
+     "division": "BIC Techno U15",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "saskia-smoorenburg",
+   "name": "Saskia Smoorenburg",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-mistral",
+     "name": "Saskia Smoorenburg",
+     "sail": "H-2",
+     "division": null
     }
    ]
   },
@@ -67997,6 +70911,27 @@
      "sail": "733",
      "division": null,
      "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-dames",
+     "name": "Saskia van Smoorenburg",
+     "sail": null,
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Saskia van Smoorenburg",
+     "sail": "H-733",
+     "division": "Raceboard",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Saskia van Smoorenburg",
+     "sail": "733",
+     "division": "Open 9.5 m2",
+     "match": "naam"
     }
    ]
   },
@@ -68133,7 +71068,8 @@
    "name": "Sebastiaan Grasstek",
    "aliases": [
     "Sebastiaan van Grasstek",
-    "Sebastiaan vd Grasstek"
+    "Sebastiaan vd Grasstek",
+    "Sebastiaan van Grassbek"
    ],
    "appearances": [
     {
@@ -68232,6 +71168,34 @@
      "name": "Sebastiaan van Grasstek",
      "sail": null,
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-aloha",
+     "name": "Sebastiaan Grasstek",
+     "sail": "H-179",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Sebastiaan van Grasstek",
+     "sail": "H-179",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-aloha-heren",
+     "name": "Sebastiaan van Grassbek",
+     "sail": "179",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Sebastiaan van Grasstek",
+     "sail": "NED 1101",
+     "division": "youth",
      "match": "naam"
     }
    ]
@@ -68336,6 +71300,20 @@
      "name": "Sebastiaan Kentrop",
      "sail": "429",
      "division": "Open",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Sebastiaan Kentrop",
+     "sail": "H-429",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-aloha-heren",
+     "name": "Sebastiaan Kentrop",
+     "sail": "429",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -68583,6 +71561,19 @@
      "sail": null,
      "division": "Boys t/m 14",
      "bib": "47"
+    }
+   ]
+  },
+  {
+   "id": "selwijn-runeman",
+   "name": "Selwijn Runeman",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Selwijn Runeman",
+     "sail": "182",
+     "division": null
     }
    ]
   },
@@ -69496,6 +72487,19 @@
    ]
   },
   {
+   "id": "sjaak-besseling",
+   "name": "Sjaak Besseling",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-master",
+     "name": "Sjaak Besseling",
+     "sail": "H-387",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "sjirk-bult",
    "name": "Sjirk Bult",
    "aliases": [],
@@ -69721,6 +72725,13 @@
      "sail": "401",
      "division": "Techno293",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Sjors Hardholt",
+     "sail": "401",
+     "division": "BIC Techno U17",
+     "match": "naam"
     }
    ]
   },
@@ -69914,6 +72925,26 @@
    ]
   },
   {
+   "id": "sonja-duijvesteijn",
+   "name": "Sonja Duijvesteijn",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Sonja Duijvesteijn",
+     "sail": null,
+     "division": "Open 7.8"
+    },
+    {
+     "event": "2-uren-van-alphen-2024-overall",
+     "name": "Sonja Duijvesteijn",
+     "sail": null,
+     "division": "Open klasse tot 7.8 m",
+     "match": "naam"
+    }
+   ]
+  },
+  {
    "id": "sp-van-gelderen",
    "name": "S.P. van Gelderen",
    "aliases": [],
@@ -70078,6 +73109,27 @@
      "name": "Stefan Gideonse",
      "sail": "119",
      "division": "Men",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Stefan Gideonse",
+     "sail": "H-119",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Stefan Gideonse",
+     "sail": "NED 119",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Stefan Gideonse",
+     "sail": "NED 119",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -70282,15 +73334,70 @@
    ]
   },
   {
+   "id": "stefan-van-heusen",
+   "name": "Stefan van Heusen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Stefan van Heusen",
+     "sail": "H-131",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "stefan-van-paasen",
    "name": "Stefan van Paasen",
-   "aliases": [],
+   "aliases": [
+    "Stepan van Paasen"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-longboard",
      "name": "Stefan van Paasen",
      "sail": "56",
      "division": "Male"
+    },
+    {
+     "event": "gpa-2002-long-distance-raceboard-heren",
+     "name": "Stepan van Paasen",
+     "sail": "ned 56",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "2-uren-van-alphen-2004-overall",
+     "name": "Stefan van Paasen",
+     "sail": "H-56",
+     "division": "Raceboard",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "stefan-veldhuijsen",
+   "name": "Stefan Veldhuijsen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Stefan Veldhuijsen",
+     "sail": null,
+     "division": "Open 7,8"
+    }
+   ]
+  },
+  {
+   "id": "stefan-velthuijsen",
+   "name": "Stefan Velthuijsen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Stefan Velthuijsen",
+     "sail": null,
+     "division": "Open 7.8"
     }
    ]
   },
@@ -71111,6 +74218,19 @@
    ]
   },
   {
+   "id": "stijn-van-hoevelaak",
+   "name": "Stijn van Hoevelaak",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Stijn van Hoevelaak",
+     "sail": null,
+     "division": "Open 7.8"
+    }
+   ]
+  },
+  {
    "id": "stijn-willems",
    "name": "Stijn Willems",
    "aliases": [],
@@ -71195,6 +74315,13 @@
      "sail": null,
      "division": null,
      "bib": "1"
+    },
+    {
+     "event": "gpa-2000-long-distance-aloha",
+     "name": "Sven Akerboom",
+     "sail": "H-628",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -71400,13 +74527,36 @@
   {
    "id": "taco-faber",
    "name": "Taco Faber",
-   "aliases": [],
+   "aliases": [
+    "T Faber"
+   ],
    "appearances": [
     {
      "event": "nk-2002-course-formula-heren",
      "name": "Taco Faber",
      "sail": "198",
      "division": "Male"
+    },
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Taco Faber",
+     "sail": "H-198",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "T Faber",
+     "sail": "H-198",
+     "division": null,
+     "match": "naam+zeilnummer"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-heren",
+     "name": "Taco Faber",
+     "sail": "198",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -71699,6 +74849,27 @@
      "name": "Teade de Jong",
      "sail": "777",
      "division": "Youth",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Teade de Jong",
+     "sail": "NED 777",
+     "division": "youth",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Teade de Jong",
+     "sail": "NED 777",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Teade de Jong",
+     "sail": "NED 777",
+     "division": "men",
      "match": "naam"
     }
    ]
@@ -72357,6 +75528,13 @@
      "sail": "NED 666",
      "division": "youth",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Thijs Westbroek",
+     "sail": "NED 660",
+     "division": "youth",
+     "match": "naam"
     }
    ]
   },
@@ -72631,6 +75809,13 @@
      "sail": "GER 25",
      "division": "Men",
      "match": "naam+zeilnummer"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Thomas Gläser",
+     "sail": "GER 25",
+     "division": "master",
+     "match": "naam"
     }
    ]
   },
@@ -72871,6 +76056,13 @@
      "sail": "NED 55",
      "division": "Light",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Thomas van der Sluijs",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -72917,7 +76109,9 @@
   {
    "id": "thorvald-verlaeckt",
    "name": "Thorvald Verlaeckt",
-   "aliases": [],
+   "aliases": [
+    "Thorvald Verlaekt"
+   ],
    "appearances": [
     {
      "event": "lowlandcup-2006-course-formula-gold",
@@ -72946,6 +76140,20 @@
      "sail": "BEL 5",
      "division": "senior",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Thorvald Verlaeckt",
+     "sail": "BEL 5",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Thorvald Verlaekt",
+     "sail": "BEL 5",
+     "division": null,
+     "match": "naam+zeilnummer"
     }
    ]
   },
@@ -73571,6 +76779,26 @@
      "name": "Timo de Jong",
      "sail": "NED-682",
      "division": "Master"
+    }
+   ]
+  },
+  {
+   "id": "tjalling-molenwijk",
+   "name": "Tjalling Molenwijk",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Tjalling Molenwijk",
+     "sail": "H-195",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Tjalling Molenwijk",
+     "sail": "H-195",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -74346,6 +77574,13 @@
      "division": null,
      "bib": "32",
      "match": "bevestigd"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Tomas van Zelst",
+     "sail": "NED 228",
+     "division": "youth U20",
+     "match": "naam"
     }
    ],
    "confirmed": [
@@ -74399,6 +77634,40 @@
      "sail": null,
      "division": null,
      "bib": "120"
+    },
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Ton Hoeberichts",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2022-overall",
+     "name": "Ton Hoeberichts",
+     "sail": null,
+     "division": "Windsurfer LT",
+     "match": "naam"
+    }
+   ]
+  },
+  {
+   "id": "ton-kortekaas",
+   "name": "Ton Kortekaas",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Ton Kortekaas",
+     "sail": "H-299",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Ton Kortekaas",
+     "sail": "H-299",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -74412,6 +77681,32 @@
      "name": "Ton van Lingen",
      "sail": "888",
      "division": "Open Master"
+    }
+   ]
+  },
+  {
+   "id": "ton-veldhuijzen",
+   "name": "Ton Veldhuijzen",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "2-uren-van-alphen-2021-overall",
+     "name": "Ton Veldhuijzen",
+     "sail": null,
+     "division": "Open 7.8"
+    }
+   ]
+  },
+  {
+   "id": "ton-warmerdam",
+   "name": "Ton Warmerdam",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-mistral",
+     "name": "Ton Warmerdam",
+     "sail": "HES-4",
+     "division": null
     }
    ]
   },
@@ -74742,6 +78037,13 @@
      "sail": "Z12",
      "division": "Open",
      "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Twan Daniëls",
+     "sail": "Z12",
+     "division": "BIC Techno U15",
+     "match": "naam"
     }
    ]
   },
@@ -74981,6 +78283,19 @@
    ]
   },
   {
+   "id": "ulrich",
+   "name": "Ulrich",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Ulrich",
+     "sail": "GER 9",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "ulrich-hemink",
    "name": "Ulrich Hemink",
    "aliases": [],
@@ -75164,6 +78479,19 @@
    ]
   },
   {
+   "id": "vick-van-der-hoorn",
+   "name": "Vick van der Hoorn",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2001-long-distance-aloha",
+     "name": "Vick van der Hoorn",
+     "sail": "HES-10",
+     "division": null
+    }
+   ]
+  },
+  {
    "id": "victor-van-der-blom",
    "name": "Victor van der Blom",
    "aliases": [
@@ -75268,6 +78596,20 @@
      "sail": null,
      "division": null,
      "bib": "1",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Vincent Bendit",
+     "sail": "BEL 53",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Vincent Benoit",
+     "sail": "BEL 53",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -75689,6 +79031,13 @@
      "sail": "D441",
      "division": "Open",
      "match": "naam"
+    },
+    {
+     "event": "nk-2010-0501-course-formula",
+     "name": "Vincent Langendam",
+     "sail": "NED 128",
+     "division": "men",
+     "match": "naam"
     }
    ]
   },
@@ -75928,6 +79277,27 @@
      "sail": null,
      "division": "D",
      "bib": "24",
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2000-long-distance-formula",
+     "name": "Wendy Littel",
+     "sail": "H-3341",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2001-long-distance-formula",
+     "name": "Wendy Littel",
+     "sail": "H-335",
+     "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "gpa-2002-long-distance-formula-dames",
+     "name": "Wendy Littel",
+     "sail": "335",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -76424,6 +79794,20 @@
      "sail": "315",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Wilko Dijkstra",
+     "sail": "NED 58",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Wilko Dijkstra",
+     "sail": null,
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -76663,6 +80047,20 @@
      "name": "Wim Claessens",
      "sail": "BEL 30",
      "division": "men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Wim Claessens",
+     "sail": "BEL 30",
+     "division": "male",
+     "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Wim Claessens",
+     "sail": "BEL 30",
+     "division": null,
      "match": "naam"
     }
    ]
@@ -76918,6 +80316,26 @@
    ]
   },
   {
+   "id": "wim-van-riel",
+   "name": "Wim van Riel",
+   "aliases": [],
+   "appearances": [
+    {
+     "event": "gpa-2000-long-distance-race",
+     "name": "Wim van Riel",
+     "sail": "H-466",
+     "division": null
+    },
+    {
+     "event": "gpa-2001-long-distance-masters",
+     "name": "Wim van Riel",
+     "sail": "H-466",
+     "division": null,
+     "match": "naam"
+    }
+   ]
+  },
+  {
    "id": "wim-van-tiggele",
    "name": "Wim van Tiggele",
    "aliases": [],
@@ -76947,6 +80365,13 @@
      "name": "Wim van Tiggele",
      "sail": "44",
      "division": "Open Master",
+     "match": "naam"
+    },
+    {
+     "event": "2-uren-van-alphen-2010-overall",
+     "name": "Wim van Tiggele",
+     "sail": "D44",
+     "division": "Open 7.8 m2",
      "match": "naam"
     }
    ]
@@ -77135,6 +80560,13 @@
      "sail": "GER 3",
      "division": "Men",
      "match": "naam"
+    },
+    {
+     "event": "lowlandcup-2006-slalom-overall",
+     "name": "Wolfgang Dreschner",
+     "sail": "GER 3333",
+     "division": null,
+     "match": "naam"
     }
    ]
   },
@@ -77183,6 +80615,13 @@
      "name": "Wolfgang Verlaeckt",
      "sail": "BEL 3",
      "division": "men",
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Wolfgang Verlaeckt",
+     "sail": "BEL 3",
+     "division": "male",
      "match": "naam"
     }
    ]
@@ -78029,6 +81468,13 @@
      "name": "Yves Grossen",
      "sail": "BEL 8",
      "division": null,
+     "match": "naam"
+    },
+    {
+     "event": "lowland-funsporttour-2005-course-formula",
+     "name": "Yves Grossen",
+     "sail": "BEL 808",
+     "division": "male",
      "match": "naam"
     }
    ]
@@ -79201,6 +82647,105 @@
    "similarity": 0.86,
    "source": "import_web_ronde2",
    "reason": "'Ymke De Bruijne' (gpa-2026-long-distance-rookies) lijkt op 'Imke de Bruin', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "saskia-smoorenburg",
+    "saskia-van-smoorenburg"
+   ],
+   "similarity": 1.0,
+   "source": "import_wayback_ronde2",
+   "reason": "'Saskia Smoorenburg' (gpa-2000-long-distance-mistral) lijkt op 'Saskia van Smoorenburg', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "vick-van-der-hoorn",
+    "nick-van-der-hoorn"
+   ],
+   "similarity": 0.94,
+   "source": "import_wayback_ronde2",
+   "reason": "'Vick van der Hoorn' (gpa-2001-long-distance-aloha) lijkt op 'Nick van der Hoorn', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "marcel-van-den-ploeg",
+    "marcel-van-der-ploeg"
+   ],
+   "similarity": 1.0,
+   "source": "import_wayback_ronde2",
+   "reason": "'Marcel van den Ploeg' (2-uren-van-alphen-2021-overall) lijkt op 'Marcel van der Ploeg', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "harold-elfering",
+    "harold-elfring"
+   ],
+   "similarity": 0.97,
+   "source": "import_wayback_ronde2",
+   "reason": "'Harold Elfering' (2-uren-van-alphen-2022-overall) lijkt op 'Harold Elfring', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "randy-zandberg",
+    "randy-zandbergen"
+   ],
+   "similarity": 0.93,
+   "source": "import_wayback_ronde2",
+   "reason": "'Randy Zandberg' (2-uren-van-alphen-2022-overall) lijkt op 'Randy Zandbergen', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "john-schreveling",
+    "john-schrevelius"
+   ],
+   "similarity": 0.88,
+   "source": "import_wayback_ronde2",
+   "reason": "'John Schreveling' (2-uren-van-alphen-2022-overall) lijkt op 'John Schrevelius', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "stefan-veldhuijsen",
+    "stefan-velthuijsen"
+   ],
+   "similarity": 0.94,
+   "source": "import_wayback_ronde2",
+   "reason": "'Stefan Veldhuijsen' (2-uren-van-alphen-2022-overall) lijkt op 'Stefan Velthuijsen', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "olaf-groen",
+    "olaf-groene"
+   ],
+   "similarity": 0.95,
+   "source": "import_wayback_ronde2",
+   "reason": "'Olaf Groen' (2-uren-van-alphen-2022-overall) lijkt op 'Olaf Groene', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "isa-veldhuyzen",
+    "isa-veldhuijzen"
+   ],
+   "similarity": 0.9,
+   "source": "import_wayback_ronde2",
+   "reason": "'Isa Veldhuyzen' (2-uren-van-alphen-2022-overall) lijkt op 'Isa Veldhuijzen', zonder gelijk zeilnummer"
+  },
+  {
+   "people": [
+    "lieung-faber",
+    "lieuwe-faber"
+   ],
+   "similarity": 0.83,
+   "source": "import_wayback_ronde2",
+   "reason": "'Lieung Faber' en 'Lieuwe Faber': zelfde achternaam en zelfde zeilnummer, de naam verschilt"
+  },
+  {
+   "people": [
+    "marco-van-der-stroom",
+    "max-van-der-storm"
+   ],
+   "similarity": 0.81,
+   "source": "import_wayback_ronde2",
+   "reason": "'Marco van der Stroom' en 'Max van der Storm': zelfde zeilnummer en een naam die erop lijkt"
   }
  ]
 }

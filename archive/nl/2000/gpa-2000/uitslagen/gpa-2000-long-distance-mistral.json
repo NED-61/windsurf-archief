@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2000-long-distance-mistral",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2000",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "year": 2000,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Mistral",
+  "class_label_published": "Mistral",
+  "equipment": "mistral"
+ },
+ "format": {
+  "type": "long_distance",
+  "ranking": "zoals gepubliceerd: per klasse de volgorde van finishen in één race",
+  "rank_basis": "gepubliceerd per klasse",
+  "laps_published": false
+ },
+ "source": {
+  "name": "20010803120811_www.wsca.nl_80_uitslagen.htm",
+  "url": "https://web.archive.org/web/20010803120811/http://www.wsca.nl:80/uitslagen.htm",
+  "file": "archive/nl/2000/gpa-2000/bronnen/20010803120811_www.wsca.nl_80_uitslagen.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de tabel per klasse, cel voor cel",
+  "metadata_sources": [],
+  "verified": "8 riders; plaatsen 1 tot en met 8 zonder gaten; punten volgens het oude olympische systeem (0 - 3 - 5,7 - 8 - 10 - 11,7, daarna plaats + 6): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2001-08-03), oorspronkelijk http://www.wsca.nl:80/uitslagen.htm.",
+  "Gepubliceerd als 'Grote Prijs Aalsmeer 2000 Westeinder Plassen - results after 1 races', klasse 'Mistral'.",
+  "In total en net de gepubliceerde punten (oude olympische puntentelling, winnaar 0).",
+  "De bron zet het tussenvoegsel achteraan ('Joeri Dijk van'); in name staat de gewone volgorde, in name_published de tekst uit de bron."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joeri-van-dijk",
+   "sail": "H-77",
+   "name": "Joeri van Dijk",
+   "name_published": "Joeri Dijk van",
+   "total": 0.0,
+   "net": 0.0,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 2,
+   "person": "kevin-mevissen",
+   "sail": "H-79",
+   "name": "Kevin Mevissen",
+   "total": 3.0,
+   "net": 3.0,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 3,
+   "person": "casper-bouman",
+   "sail": "H-70",
+   "name": "Casper Bouman",
+   "total": 5.7,
+   "net": 5.7,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 4,
+   "person": "marco-kraaijenzank",
+   "sail": "H-105",
+   "name": "Marco Kraaijenzank",
+   "total": 8.0,
+   "net": 8.0,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 5,
+   "person": "marjan-de-ron",
+   "sail": "H-55",
+   "name": "Marjan de Ron",
+   "name_published": "Marjan Ron de",
+   "total": 10.0,
+   "net": 10.0,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "female"
+  },
+  {
+   "rank": 6,
+   "person": "robin-vonk",
+   "sail": "H-361",
+   "name": "Robin Vonk",
+   "total": 11.7,
+   "net": 11.7,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 7,
+   "person": "frank-wendel",
+   "sail": "H-905",
+   "name": "Frank Wendel",
+   "total": 13.0,
+   "net": 13.0,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "male"
+  },
+  {
+   "rank": 8,
+   "person": "saskia-smoorenburg",
+   "sail": "H-2",
+   "name": "Saskia Smoorenburg",
+   "total": 14.0,
+   "net": 14.0,
+   "laps": null,
+   "time": null,
+   "remark": null,
+   "gender": "female"
+  }
+ ],
+ "detail": {}
+}

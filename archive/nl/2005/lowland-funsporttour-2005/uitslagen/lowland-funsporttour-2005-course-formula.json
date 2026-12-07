@@ -1,0 +1,1547 @@
+{
+ "schema_version": 1,
+ "id": "lowland-funsporttour-2005-course-formula",
+ "event": {
+  "name": "Lowland Funsporttour 2005",
+  "scope": "nl",
+  "series": "NK Course",
+  "year": 2005,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2005-05-05",
+  "location": "Grevelingen",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Formula",
+  "class_label_published": "Lowland Funsporttour - Final results",
+  "equipment": "formula"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9"
+  ],
+  "discards": 2,
+  "races_to_count": 7,
+  "discards_marked": false,
+  "scoring_system": "Sailwave 1.58, zoals gepubliceerd: 'Final results Sailed:9 Discards:2 To count:7 Entries:57'; lage punten, punten = plaats",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid uit de gepubliceerde netto-scores: DNC telt 58 punten (aantal inschrijvingen + 1), een andere code het aantal riders zonder DNC in die race + 1. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20060306145102_w.formulawindsurfing.org_80_filez_news_050509_Final_20results_20Lowland_20Funsporttour.htm",
+  "url": "https://web.archive.org/web/20060306145102/http://www.formulawindsurfing.org:80/filez/news/050509/Final%20results%20Lowland%20Funsporttour.htm",
+  "file": "local-only/nl/2005/lowland-funsporttour-2005/bronnen/20060306145102_w.formulawindsurfing.org_80_filez_news_050509_Final_20results_20Lowland_20Funsporttour.htm",
+  "type": "html",
+  "retrieved": "2026-12-05",
+  "method": "BeautifulSoup: de Sailwave-tabel, cel voor cel; letters = code",
+  "metadata_sources": [],
+  "verified": "57 riders (bron: Entries 57); plaatsen 1 tot en met 53, daarna vier riders gedeeld 54; netto oplopend; netto herrekend (beste 7 van 9; DNC = 58, een andere code = aantal riders zonder DNC in die race + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: bewaarde pagina in de Wayback Machine (2006-03-06), oorspronkelijk http://www.formulawindsurfing.org:80/filez/news/050509/Final%20results%20Lowland%20Funsporttour.htm.",
+  "De bron geeft alleen het netto (kolom 'Nett'), geen totaal, en markeert niet welke twee races zijn weggelaten.",
+  "Bij een code toont de bron geen punten: in points staat dan null en de code in race_remarks. 'RDG(13)' is overgenomen als 13 punten met code RDG.",
+  "De kolom Class (male, youth) staat in division. De kolom 'birth' (geboortedatum) is niet overgenomen.",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dennis-littel",
+   "sail": "NED 13",
+   "name": "Dennis Littel",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    null,
+    1.0,
+    1.0,
+    1.0,
+    6.0,
+    2.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "ben-vd-steen",
+   "sail": "NED 57",
+   "name": "Ben van der Steen",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    2.0,
+    5.0,
+    2.0,
+    1.0,
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 13.0
+  },
+  {
+   "rank": 3,
+   "person": "ramses-landman",
+   "sail": "NED 72",
+   "name": "Ramses Landman",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    4.0,
+    3.0,
+    3.0,
+    2.0,
+    6.0,
+    2.0,
+    5.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 24.0
+  },
+  {
+   "rank": 4,
+   "person": "ron-ruiter",
+   "sail": "NED 1111",
+   "name": "Ron Ruiter",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    12.0,
+    2.0,
+    6.0,
+    3.0,
+    5.0,
+    6.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 25.0
+  },
+  {
+   "rank": 5,
+   "person": "casper-bouman",
+   "sail": "NED 52",
+   "name": "Casper Bouman",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    5.0,
+    4.0,
+    5.0,
+    10.0,
+    2.0,
+    4.0,
+    4.0,
+    11.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 34.0
+  },
+  {
+   "rank": 6,
+   "person": "stefan-gideonse",
+   "sail": "NED 119",
+   "name": "Stefan Gideonse",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    13.0,
+    14.0,
+    4.0,
+    5.0,
+    7.0,
+    5.0,
+    10.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 36.0
+  },
+  {
+   "rank": 7,
+   "person": "adri-keet",
+   "sail": "NED 34",
+   "name": "Adri Keet",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    3.0,
+    7.0,
+    10.0,
+    9.0,
+    null,
+    8.0,
+    8.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R5": "BFD"
+   },
+   "total": null,
+   "net": 47.0
+  },
+  {
+   "rank": 8,
+   "person": "wolfgang-verlaeckt",
+   "sail": "BEL 3",
+   "name": "Wolfgang Verlaeckt",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    9.0,
+    8.0,
+    8.0,
+    6.0,
+    4.0,
+    10.0,
+    9.0,
+    14.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 51.0
+  },
+  {
+   "rank": 9,
+   "person": "pieter-eliens",
+   "sail": "NED 538",
+   "name": "Pieter Eliens",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    19.0,
+    11.0,
+    14.0,
+    4.0,
+    11.0,
+    7.0,
+    6.0,
+    null,
+    11.0
+   ],
+   "race_remarks": {
+    "R8": "DNC"
+   },
+   "total": null,
+   "net": 64.0
+  },
+  {
+   "rank": 10,
+   "person": "roy-van-koolwijk",
+   "sail": "NED 97",
+   "name": "Roy van Koolwijk",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    7.0,
+    null,
+    7.0,
+    12.0,
+    16.0,
+    12.0,
+    7.0,
+    10.0,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 71.0
+  },
+  {
+   "rank": 11,
+   "person": "joeri-van-dijk",
+   "sail": "NED 1",
+   "name": "Joeri van Dijk",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    6.0,
+    9.0,
+    11.0,
+    11.0,
+    9.0,
+    13.0,
+    13.0,
+    17.0,
+    null
+   ],
+   "race_remarks": {
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 72.0
+  },
+  {
+   "rank": 12,
+   "person": "marc-de-jong",
+   "sail": "NED 103",
+   "name": "Marc de Jong",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    11.0,
+    10.0,
+    17.0,
+    13.0,
+    13.0,
+    9.0,
+    11.0,
+    10.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R5": "RDG",
+    "R8": "RDG"
+   },
+   "total": null,
+   "net": 73.0
+  },
+  {
+   "rank": 13,
+   "person": "gerrij-ruiter",
+   "sail": "NED 333",
+   "name": "Gerry Ruiter",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    20.0,
+    15.0,
+    18.0,
+    8.0,
+    12.0,
+    16.0,
+    14.0,
+    4.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 79.0
+  },
+  {
+   "rank": 14,
+   "person": "leendert-van-gaalen",
+   "sail": "NED 338",
+   "name": "Leendert van Gaalen",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    8.0,
+    6.0,
+    9.0,
+    14.0,
+    10.0,
+    20.0,
+    null,
+    24.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R7": "DNC"
+   },
+   "total": null,
+   "net": 83.0
+  },
+  {
+   "rank": 15,
+   "person": "markus-bouman",
+   "sail": "NED 666",
+   "name": "Markus Bouman",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    10.0,
+    null,
+    12.0,
+    7.0,
+    19.0,
+    11.0,
+    17.0,
+    16.0,
+    12.0
+   ],
+   "race_remarks": {
+    "R2": "BFD"
+   },
+   "total": null,
+   "net": 85.0
+  },
+  {
+   "rank": 16,
+   "person": "renee-glasz",
+   "sail": "NED 123",
+   "name": "Rene Glasz",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    14.0,
+    12.0,
+    15.0,
+    17.0,
+    8.0,
+    14.0,
+    16.0,
+    12.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 88.0
+  },
+  {
+   "rank": 17,
+   "person": "adriaan-van-rijsselberge",
+   "sail": "NED 2",
+   "name": "Adriaan Rijsselberghe",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    15.0,
+    13.0,
+    13.0,
+    null,
+    18.0,
+    15.0,
+    18.0,
+    9.0,
+    8.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "total": null,
+   "net": 91.0
+  },
+  {
+   "rank": 18,
+   "person": "wilko-dijkstra",
+   "sail": "NED 58",
+   "name": "Wilko Dijkstra",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    null,
+    19.0,
+    20.0,
+    16.0,
+    21.0,
+    19.0,
+    12.0,
+    18.0,
+    15.0
+   ],
+   "race_remarks": {
+    "R1": "DNC"
+   },
+   "total": null,
+   "net": 119.0
+  },
+  {
+   "rank": 19,
+   "person": "christiaan-snouck-hurgonje",
+   "sail": "NED 112",
+   "name": "Christiaan Snouck Hurgonje",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    null,
+    16.0,
+    21.0,
+    18.0,
+    13.0,
+    18.0,
+    15.0,
+    null,
+    18.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R8": "DNC"
+   },
+   "total": null,
+   "net": 119.0
+  },
+  {
+   "rank": 20,
+   "person": "klaas-sybrand-jissink",
+   "sail": "NED 315",
+   "name": "Klaas Sybrand Jissink",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    36.0,
+    20.0,
+    24.0,
+    null,
+    17.0,
+    21.0,
+    19.0,
+    13.0,
+    19.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "total": null,
+   "net": 133.0
+  },
+  {
+   "rank": 21,
+   "person": "koen-sonck",
+   "sail": "BEL 12",
+   "name": "Koen Sonck",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    25.0,
+    25.0,
+    28.0,
+    25.0,
+    22.0,
+    17.0,
+    26.0,
+    8.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 139.0
+  },
+  {
+   "rank": 22,
+   "person": "alexander-verhage",
+   "sail": "NED 675",
+   "name": "Alexander Verhage",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    24.0,
+    17.0,
+    22.0,
+    22.0,
+    20.0,
+    22.0,
+    20.0,
+    null,
+    23.0
+   ],
+   "race_remarks": {
+    "R8": "DSQ"
+   },
+   "total": null,
+   "net": 146.0
+  },
+  {
+   "rank": 23,
+   "person": "remco-bakker",
+   "sail": "NED 15",
+   "name": "Remco Bakker",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    18.0,
+    24.0,
+    23.0,
+    26.0,
+    27.0,
+    28.0,
+    23.0,
+    15.0,
+    20.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 149.0
+  },
+  {
+   "rank": 24,
+   "person": "robert-jan-van-velzen",
+   "sail": "NED 240",
+   "name": "Robert-jan van Velzen",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    21.0,
+    21.0,
+    30.0,
+    21.0,
+    23.0,
+    25.0,
+    24.0,
+    20.0,
+    25.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 155.0
+  },
+  {
+   "rank": 25,
+   "person": "pascal-sommers",
+   "sail": "BEL 7",
+   "name": "Pascal Sommers",
+   "nationality": "BEL",
+   "division": "youth",
+   "points": [
+    22.0,
+    26.0,
+    25.0,
+    20.0,
+    25.0,
+    26.0,
+    22.0,
+    22.0,
+    21.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 157.0
+  },
+  {
+   "rank": 26,
+   "person": "jan-willem-eckhardt",
+   "sail": "NED 110",
+   "name": "Jan Willem Eckhart",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    34.0,
+    27.0,
+    27.0,
+    24.0,
+    26.0,
+    24.0,
+    25.0,
+    21.0,
+    22.0
+   ],
+   "race_remarks": {},
+   "total": null,
+   "net": 169.0
+  },
+  {
+   "rank": 27,
+   "person": "dorian-van-rijsselberge",
+   "sail": "NED 82",
+   "name": "Dorian Risselberghe",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    26.0,
+    null,
+    31.0,
+    27.0,
+    24.0,
+    27.0,
+    27.0,
+    null,
+    24.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R8": "DNC"
+   },
+   "total": null,
+   "net": 186.0
+  },
+  {
+   "rank": 28,
+   "person": "peter-van-der-lugt",
+   "sail": "NED 111",
+   "name": "Peter van de Lugt",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    29.0,
+    29.0,
+    33.0,
+    null,
+    29.0,
+    36.0,
+    29.0,
+    25.0,
+    26.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "total": null,
+   "net": 200.0
+  },
+  {
+   "rank": 29,
+   "person": "thorvald-verlaeckt",
+   "sail": "BEL 5",
+   "name": "Thorvald Verlaeckt",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    30.0,
+    18.0,
+    29.0,
+    null,
+    null,
+    23.0,
+    21.0,
+    23.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 202.0
+  },
+  {
+   "rank": 30,
+   "person": "richard-konstapel",
+   "sail": "NED 18",
+   "name": "Richard Konstapel",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    17.0,
+    22.0,
+    19.0,
+    23.0,
+    14.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 211.0
+  },
+  {
+   "rank": 31,
+   "person": "sebastiaan-grasstek",
+   "sail": "NED 1101",
+   "name": "Sebastiaan van Grasstek",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    33.0,
+    null,
+    null,
+    28.0,
+    32.0,
+    31.0,
+    36.0,
+    28.0,
+    28.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "total": null,
+   "net": 216.0
+  },
+  {
+   "rank": 32,
+   "person": "kristian-lindekilder",
+   "sail": "DEN 50",
+   "name": "Kristian Lindekilder",
+   "nationality": "DEN",
+   "division": "male",
+   "points": [
+    16.0,
+    null,
+    16.0,
+    15.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "BFD",
+    "R5": "BFD",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 238.0
+  },
+  {
+   "rank": 33,
+   "person": "erwin-marges",
+   "sail": "NED 127",
+   "name": "Erwin Marges",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    32.0,
+    32.0,
+    null,
+    29.0,
+    30.0,
+    null,
+    34.0,
+    26.0,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R6": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 241.0
+  },
+  {
+   "rank": 34,
+   "person": "dirk-snoek",
+   "sail": "NED 150",
+   "name": "Dirk Snoek",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    28.0,
+    30.0,
+    null,
+    30.0,
+    31.0,
+    32.0,
+    null,
+    null,
+    35.0
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R7": "DNC",
+    "R8": "DNC"
+   },
+   "total": null,
+   "net": 244.0
+  },
+  {
+   "rank": 35,
+   "person": "kurosh-kiana",
+   "sail": "DEN 13",
+   "name": "Kurosh Kiana",
+   "nationality": "DEN",
+   "division": "male",
+   "points": [
+    31.0,
+    31.0,
+    null,
+    19.0,
+    28.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "BFD",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 261.0
+  },
+  {
+   "rank": 36,
+   "person": "wim-claessens",
+   "sail": "BEL 30",
+   "name": "Wim Claessens",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    39.0,
+    35.0,
+    34.0,
+    null,
+    null,
+    41.0,
+    41.0,
+    30.0,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 278.0
+  },
+  {
+   "rank": 37,
+   "person": "johan-tas",
+   "sail": "NED 168",
+   "name": "Johan Tas",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    27.0,
+    28.0,
+    32.0,
+    null,
+    33.0,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 294.0
+  },
+  {
+   "rank": 38,
+   "person": "christoph-waerzeggers",
+   "sail": "BEL 29",
+   "name": "Christoper Waerzegger",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    30.0,
+    32.0,
+    31.0,
+    29.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 296.0
+  },
+  {
+   "rank": 39,
+   "person": "michiel-rijkaert",
+   "sail": "NED 3111",
+   "name": "Michiel Rijkaert",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    32.0,
+    34.0,
+    43.0,
+    42.0,
+    null,
+    30.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R8": "DNC"
+   },
+   "total": null,
+   "net": 297.0
+  },
+  {
+   "rank": 40,
+   "person": "alex-noordegraaf",
+   "sail": "NED 76",
+   "name": "Alex Noordegraaf",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    23.0,
+    23.0,
+    26.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 304.0
+  },
+  {
+   "rank": 41,
+   "person": "patrick-de-cauwer",
+   "sail": "BEL 144",
+   "name": "Patrick de Gouwen",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    39.0,
+    31.0,
+    29.0,
+    31.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 304.0
+  },
+  {
+   "rank": 42,
+   "person": "pieter-schuteper",
+   "sail": "BEL 230",
+   "name": "Pieter Schuteper",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    33.0,
+    40.0,
+    32.0,
+    32.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 311.0
+  },
+  {
+   "rank": 43,
+   "person": "jeffrey-van-hoe",
+   "sail": "BEL 6",
+   "name": "Jeffrey van Hoe",
+   "nationality": "BEL",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    34.0,
+    39.0,
+    33.0,
+    33.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 313.0
+  },
+  {
+   "rank": 44,
+   "person": "teade-de-jong",
+   "sail": "NED 777",
+   "name": "Teade de Jong",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    35.0,
+    38.0,
+    34.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "total": null,
+   "net": 315.0
+  },
+  {
+   "rank": 45,
+   "person": "robby-hermans",
+   "sail": "BEL 126",
+   "name": "Robby Hermans",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    29.0,
+    28.0,
+    27.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 316.0
+  },
+  {
+   "rank": 46,
+   "person": "michiel-bart",
+   "sail": "NED 104",
+   "name": "Michiel Bart",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    37.0,
+    34.0,
+    null,
+    31.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 334.0
+  },
+  {
+   "rank": 47,
+   "person": "jeffrey-forcez",
+   "sail": "BEL 91",
+   "name": "Jeffrey Forcez",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    37.0,
+    35.0,
+    35.0,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 339.0
+  },
+  {
+   "rank": 48,
+   "person": "mathias-mocenon",
+   "sail": "BEL 100",
+   "name": "Mathias Mocenon",
+   "nationality": "BEL",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    30.0,
+    null,
+    27.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R8": "DNC"
+   },
+   "total": null,
+   "net": 347.0
+  },
+  {
+   "rank": 49,
+   "person": "thijs-westbroek",
+   "sail": "NED 660",
+   "name": "Thijs Westbroek",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    35.0,
+    33.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 358.0
+  },
+  {
+   "rank": 50,
+   "person": "yves-grossen",
+   "sail": "BEL 808",
+   "name": "Yves Grossen",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    40.0,
+    33.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 363.0
+  },
+  {
+   "rank": 51,
+   "person": "vincent-benoit",
+   "sail": "BEL 53",
+   "name": "Vincent Bendit",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    38.0,
+    37.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 365.0
+  },
+  {
+   "rank": 52,
+   "person": "de-bruijne",
+   "sail": "BEL 14",
+   "name": "De Bruijne",
+   "nationality": "BEL",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    42.0,
+    43.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 375.0
+  },
+  {
+   "rank": 53,
+   "person": "pieter-bartlema",
+   "sail": "NED 7777",
+   "name": "Pieter Bartlema",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    38.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 386.0
+  },
+  {
+   "rank": 54,
+   "person": null,
+   "sail": "BEL 98",
+   "name": "Kenny de Jager",
+   "nationality": "BEL",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 406.0,
+   "counted": false
+  },
+  {
+   "rank": 54,
+   "person": null,
+   "sail": "BEL 101",
+   "name": "Nick de Wannemaeker",
+   "nationality": "BEL",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 406.0,
+   "counted": false
+  },
+  {
+   "rank": 54,
+   "person": null,
+   "sail": "NED 238",
+   "name": "Marcel Veenstra",
+   "nationality": "NED",
+   "division": "youth",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 406.0,
+   "counted": false
+  },
+  {
+   "rank": 54,
+   "person": null,
+   "sail": "NED 30",
+   "name": "Theo Bakker",
+   "nationality": "NED",
+   "division": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC",
+    "R6": "DNC",
+    "R7": "DNC",
+    "R8": "DNC",
+    "R9": "DNC"
+   },
+   "total": null,
+   "net": 406.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}
