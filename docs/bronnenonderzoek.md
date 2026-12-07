@@ -231,3 +231,21 @@ In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenom
 - *Niet leesbaar:* NK Speed 2015 (de tabel is een plaatje).
 - *Geen uitslag:* Kampioenen 2013 en 2014 (overzichten).
 - *Nog te doen:* NK Wave 2016 (stand na 27 maart) en 2017 en NK Freestyle 2017. Dat zijn lijsten met alleen plaatsen; daar moet de site eerst een vorm voor krijgen.
+
+**Lading 5a: oudere uitslagen van bewaarde webpagina's** (`tools/import_wayback_ronde2.py`, 7 december 2026), 27 uitslagen:
+
+- Grote Prijs van Aalsmeer 2000, 2001 en 2002 (wsca.nl), per klasse. De datum van 2000 staat niet op de pagina en is open gelaten.
+- 2 Uren van Alphen 2004, 2010, 2021, 2022 en 2024, per jaar één lijst over alle klassen. Een tandem houdt zijn plaats in de lijst, maar is niet aan een rider gekoppeld.
+- NK Formula Grevelingendam, 1-2 mei 2010. Die wedstrijd stond al in het archief, maar zonder uitslag.
+- Lowland Funsporttour, 5-8 mei 2005. De negen races zijn R3-R11 van de stand van het NK Formula 2005. Van de 513 scores zijn er 493 gelijk; de andere 20 zijn later in de stand aangepast. Op de originele pagina staan geboortedatums, daarom staat die niet in git.
+- Slalom Grevelingen, 28 mei 2006, toegevoegd aan de Lowlandcup 2006. Plaats en datum passen bij dat weekend, maar de slalompagina noemt de naam Lowlandcup niet.
+
+Niet ingevoerd:
+
+- 2 Uren van Alphen 2011 en 2012 en de Grote Prijs van Aalsmeer 2017: de clubs verwijzen naar een bestand met de volledige uitslag, maar dat staat niet meer online en niet in de Wayback Machine.
+- 2 Uren van Alphen 2001 (alleen de eerste drie) en 2013, 2014, 2016 en 2018 (alleen clubleden).
+- Bic Techno bij de slalom van 28 mei 2006: alleen voornamen, en de laatste regel is niet compleet.
+- Nissan Funsporttour Almere 2003: dezelfde uitslag als NK Course 2003, Almere, die al in het archief staat.
+- De tussenstanden van het NK Formula 2004 en van Zuid-Holland Windsurfing (24 april 2005).
+
+Nog uit te zoeken: de andere weekenden van de Funsporttour 2002 en 2003, en de uitslag van Grevelingendam van 22-23 mei 2004 naast die in het archief.
