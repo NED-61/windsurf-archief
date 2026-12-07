@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "id": "nk-windsurfer-lt-long-distance-2026-heavy",
+ "event": {
+  "name": "NK Windsurfer LT Long Distance 2026",
+  "scope": "nl",
+  "series": "NK Windsurfer LT Long Distance",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-10-17",
+  "location": "Grevelingenmeer",
+  "discipline": "long_distance",
+  "gender": null,
+  "class": "Heavy",
+  "class_label_published": "Heavy",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2026-ODCWindsurferLongDistance-windsurfer.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/ODCWindsurferLongDistance",
+  "file": "local-only/nl/2026/nk-windsurfer-lt-long-distance-2026/bronnen/manage2sail-2026-ODCWindsurferLongDistance-windsurfer.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Open Nederlands Kampioenschap Windsurfer Marathon' (19 september 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "plaats: het Grevelingenmeer, 17 oktober 2026"
+   }
+  ],
+  "verified": "17 riders; plaatsen 1 tot en met 17 zonder gaten; netto oplopend; geen dubbele namen; punten gelijk aan die in de overall-uitslag"
+ },
+ "coverage": "complete",
+ "subranking_of": "nk-windsurfer-lt-long-distance-2026-overall",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/ODCWindsurferLongDistance (opgehaald in december 2026).",
+  "Gepubliceerd als 'Heavy' bij 'Open Dutch Championship Windsurfer Long Distance 2026' op manage2sail.com, bijgewerkt op 2026-10-21.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Deelklassement van nk-windsurfer-lt-long-distance-2026-overall: de punten zijn die van de overall-uitslag. Telt in het archief niet als extra start.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 031",
+   "nationality": "NED",
+   "name": "Marcel van der Ploeg",
+   "name_published": "Marcel van der PLOEG",
+   "club": "Voornse Windsurfers",
+   "points": [
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 4.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "albert-meppelink",
+   "sail": "NED 165",
+   "nationality": "NED",
+   "name": "Albert Meppelink",
+   "name_published": "Albert MEPPELINK",
+   "club": "WSV Almere Centraal",
+   "points": [
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 5.0,
+   "net": 5.0
+  },
+  {
+   "rank": 3,
+   "person": "harold-elfring",
+   "sail": "NED 2891",
+   "nationality": "NED",
+   "name": "Harold Elfring",
+   "name_published": "Harold ELFRING",
+   "club": "KON Ned Zeil en Roeivereeniging",
+   "points": [
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 8.0,
+   "net": 8.0
+  },
+  {
+   "rank": 4,
+   "person": "jurian-velthuis",
+   "sail": "NED 663",
+   "nationality": "NED",
+   "name": "Jurian Velthuis",
+   "name_published": "Jurian VELTHUIS",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 9.0,
+   "net": 9.0
+  },
+  {
+   "rank": 5,
+   "person": "andre-hauschke",
+   "sail": "GER 7591",
+   "nationality": "GER",
+   "name": "André Hauschke",
+   "name_published": "André HAUSCHKE",
+   "club": "Rheinische Windsurfing Gemeinschaft e.V.",
+   "points": [
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 10.0,
+   "net": 10.0
+  },
+  {
+   "rank": 6,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "nationality": "NED",
+   "name": "Paul van der Sluijs",
+   "name_published": "Paul van der SLUIJS",
+   "club": "Windsurfclub Aalsmeer",
+   "points": [
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 11.0,
+   "net": 11.0
+  },
+  {
+   "rank": 7,
+   "person": "leverne-van-wanum",
+   "sail": "NED 1105",
+   "nationality": "NED",
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne van WANUM",
+   "club": "Surfclub ter Aar",
+   "points": [
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 12.0,
+   "net": 12.0
+  },
+  {
+   "rank": 8,
+   "person": "marco-ootes",
+   "sail": "NED 950",
+   "nationality": "NED",
+   "name": "Marco Ootes",
+   "name_published": "Marco OOTES",
+   "club": "WV Wormer",
+   "points": [
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 13.0,
+   "net": 13.0
+  },
+  {
+   "rank": 9,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "nationality": "NED",
+   "name": "Erwin van der Wiel",
+   "name_published": "Erwin van der WIEL",
+   "club": "WVA",
+   "points": [
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 14.0,
+   "net": 14.0
+  },
+  {
+   "rank": 10,
+   "person": "jurgen-van-laarhoven",
+   "sail": "NED 138",
+   "nationality": "NED",
+   "name": "Jurgen van Laarhoven",
+   "name_published": "Jurgen van LAARHOVEN",
+   "club": "WSC Oostvoorne",
+   "points": [
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 16.0,
+   "net": 16.0
+  },
+  {
+   "rank": 11,
+   "person": "rene-griffioen",
+   "sail": "NED 2223",
+   "nationality": "NED",
+   "name": "René Griffioen",
+   "name_published": "René GRIFFIOEN",
+   "club": "WV Makkum",
+   "points": [
+    19.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 19.0,
+   "net": 19.0
+  },
+  {
+   "rank": 12,
+   "person": "lucien-vdelst",
+   "sail": "NED 067",
+   "nationality": "NED",
+   "name": "Lucien van Delst",
+   "name_published": "Lucien van DELST",
+   "club": "Windsurfclub Aalsmeer",
+   "points": [
+    20.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 20.0,
+   "net": 20.0
+  },
+  {
+   "rank": 13,
+   "person": "ramon-van-de-laar",
+   "sail": null,
+   "sail_published": "BB XXX",
+   "name": "Ramon van de Laar",
+   "name_published": "Ramon van de LAAR",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    23.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 23.0,
+   "net": 23.0
+  },
+  {
+   "rank": 14,
+   "person": "bobbie-korver",
+   "sail": "NED 281",
+   "nationality": "NED",
+   "name": "Bobbie Korver",
+   "name_published": "Bobbie KORVER",
+   "points": [
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 24.0,
+   "net": 24.0
+  },
+  {
+   "rank": 15,
+   "person": "martijn-aarts",
+   "sail": "NED 408",
+   "nationality": "NED",
+   "name": "Martijn Aarts",
+   "name_published": "Martijn AARTS",
+   "points": [
+    26.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 26.0,
+   "net": 26.0
+  },
+  {
+   "rank": 16,
+   "person": "mario-lehmann",
+   "sail": "GER 120",
+   "nationality": "GER",
+   "name": "Mario Lehmann",
+   "name_published": "Mario LEHMANN",
+   "club": "Windsurfing Club Jade e. V.",
+   "points": [
+    29.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 29.0,
+   "net": 29.0
+  },
+  {
+   "rank": 17,
+   "person": null,
+   "sail": "NED 289",
+   "nationality": "NED",
+   "name": "Anthony Halma",
+   "name_published": "Anthony HALMA",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    34.0
+   ],
+   "race_remarks": {
+    "1": "DNC"
+   },
+   "discarded": [],
+   "total": 34.0,
+   "net": 34.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

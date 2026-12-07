@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2025-0601-course-windsurfer",
+ "event": {
+  "name": "Holland Windsurfing Serie 2025, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2025,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2025-06-01",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "Windsurfer",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025HWS40-windsurfer.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+  "file": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-windsurfer.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "15 riders; plaatsen 1 tot en met 15 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 16 punten (15 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/2025HWS40 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Windsurfer' op manage2sail.com, bijgewerkt op 2025-06-01; daar niet als officieel gemarkeerd.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "'BIB nn' of 'LYC nn' in de kolom zeilnummer is een startnummer (in bib).",
+  "Schrijffout in de bron: Tim VERMAESENLUTGERT is Tim Vermaesen.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "ron-hartog",
+   "sail": "NED 752",
+   "nationality": "NED",
+   "name": "Ron Hartog",
+   "name_published": "Ron HARTOG",
+   "club": "WV Wormer",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "sam-van-diepen",
+   "sail": "NED 704",
+   "nationality": "NED",
+   "name": "Sam van Diepen",
+   "name_published": "Sam van DIEPEN",
+   "club": "Wvwormer",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 12.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 031",
+   "nationality": "NED",
+   "name": "Marcel van der Ploeg",
+   "name_published": "Marcel van der PLOEG",
+   "club": "Voornse Windsurfers",
+   "points": [
+    3.0,
+    3.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "wim-peter-van-tiggele",
+   "sail": "NED 447",
+   "nationality": "NED",
+   "name": "Wim-Peter van Tiggele",
+   "name_published": "Wim-Peter van TIGGELE",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    5.0,
+    4.0,
+    7.0,
+    5.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 25.0,
+   "net": 18.0
+  },
+  {
+   "rank": 5,
+   "person": "albert-meppelink",
+   "sail": "NED 0165",
+   "nationality": "NED",
+   "name": "Albert Meppelink",
+   "name_published": "Albert MEPPELINK",
+   "club": "WSV Almere Centraal",
+   "points": [
+    4.0,
+    5.0,
+    6.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 25.0,
+   "net": 19.0
+  },
+  {
+   "rank": 6,
+   "person": "erwin-van-logchem",
+   "sail": null,
+   "sail_published": "LYC 18",
+   "bib": "18",
+   "name": "Erwin van Logchem",
+   "name_published": "Erwin van LOGCHEM",
+   "points": [
+    7.0,
+    6.0,
+    5.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 33.0,
+   "net": 25.0
+  },
+  {
+   "rank": 7,
+   "person": "stefan-roest",
+   "sail": "NED 1718",
+   "nationality": "NED",
+   "name": "Stefan Roest",
+   "name_published": "Stefan ROEST",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 35.0,
+   "net": 27.0
+  },
+  {
+   "rank": 8,
+   "person": "davey-van-balen",
+   "sail": null,
+   "sail_published": "LYC 38",
+   "bib": "38",
+   "name": "Davey van Balen",
+   "name_published": "Davey van BALEN",
+   "points": [
+    9.0,
+    9.0,
+    10.0,
+    7.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 43.0,
+   "net": 33.0
+  },
+  {
+   "rank": 9,
+   "person": "leroy-wevers",
+   "sail": "NED 904",
+   "nationality": "NED",
+   "name": "Leroy Wevers",
+   "name_published": "Leroy WEVERS",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    6.0,
+    7.0,
+    4.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 49.0,
+   "net": 33.0
+  },
+  {
+   "rank": 10,
+   "person": "tim-vermaesen",
+   "sail": null,
+   "sail_published": "LYC 07",
+   "bib": "07",
+   "name": "Tim Vermaesen",
+   "name_published": "Tim VERMAESENLUTGERT",
+   "points": [
+    10.0,
+    10.0,
+    11.0,
+    11.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 51.0,
+   "net": 40.0
+  },
+  {
+   "rank": 11,
+   "person": "ingrid-van-overbeek",
+   "sail": "NED 0328",
+   "nationality": "NED",
+   "name": "Ingrid van Overbeek",
+   "name_published": "Ingrid van OVERBEEK",
+   "points": [
+    12.0,
+    12.0,
+    9.0,
+    9.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 53.0,
+   "net": 41.0
+  },
+  {
+   "rank": 12,
+   "person": "anthony-halma",
+   "sail": "NED 289",
+   "nationality": "NED",
+   "name": "Anthony Halma",
+   "name_published": "Anthony HALMA",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    11.0,
+    11.0,
+    12.0,
+    12.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 58.0,
+   "net": 46.0
+  },
+  {
+   "rank": 13,
+   "person": "stijn-lameij",
+   "sail": null,
+   "sail_published": "LYC 05",
+   "bib": "05",
+   "name": "Stijn Lameij",
+   "name_published": "Stijn LAMEIJ",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    13.0,
+    13.0,
+    13.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 59.0,
+   "net": 46.0
+  },
+  {
+   "rank": 14,
+   "person": "mees-van-de-berg",
+   "sail": null,
+   "sail_published": "LYC 27",
+   "bib": "27",
+   "name": "Mees van de Berg",
+   "name_published": "Mees van de BERG",
+   "points": [
+    16.0,
+    16.0,
+    14.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 78.0,
+   "net": 62.0
+  },
+  {
+   "rank": 15,
+   "person": null,
+   "sail": "NED 767",
+   "nationality": "NED",
+   "name": "Marc Lameij",
+   "name_published": "Marc LAMEIJ",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    16.0,
+    16.0,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 80.0,
+   "net": 64.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

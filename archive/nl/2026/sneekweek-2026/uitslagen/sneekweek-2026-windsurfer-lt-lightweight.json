@@ -1,0 +1,645 @@
+{
+ "schema_version": 1,
+ "id": "sneekweek-2026-windsurfer-lt-lightweight",
+ "event": {
+  "name": "Sneekweek 2026",
+  "scope": "nl",
+  "series": "Sneekweek",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer LT lightweight",
+  "class_label_published": "Windsurfer LT Lightweight",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "discards": 2,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "2026-Sneekweek-LT-lightweight.html",
+  "url": "https://www.sneekweek.nl/uitslagen/2026/sneekweek/windsurfer-lt-lightweight/",
+  "file": "archive/nl/2026/sneekweek-2026/bronnen/2026-Sneekweek-LT-lightweight.html",
+  "type": "web",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "20 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 11 races, elke rij compleet; rangschikking oplopend op netto; 2 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.sneekweek.nl/uitslagen/2026/sneekweek/windsurfer-lt-lightweight/.",
+  "Gepubliceerd als 'Uitslag Windsurfer LT Lightweight, Sneekweek 2026 - Sneekweek', bijgewerkt op 2026-08-06 17:18 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks. Weggelaten scores staan tussen haakjes.",
+  "Race 7 en 8 hebben (bijna) bij iedereen dezelfde plaats. Waarschijnlijk is dat één race die twee keer telt; dat staat niet in de bron.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "stephan-van-den-berg",
+   "sail": "1054",
+   "name": "Stephan van den Berg",
+   "name_published": "Stephan VAN DEN BERG",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    9
+   ],
+   "total": null,
+   "net": 11.0
+  },
+  {
+   "rank": 2,
+   "person": "peter-van-schie",
+   "sail": "92",
+   "name": "Peter van Schie",
+   "name_published": "Peter Van Schie",
+   "points": [
+    2.0,
+    9.0,
+    2.0,
+    1.0,
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    5.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    11
+   ],
+   "total": null,
+   "net": 20.0
+  },
+  {
+   "rank": 3,
+   "person": "jan-schombara",
+   "sail": "184",
+   "name": "Jan Schombara",
+   "points": [
+    4.0,
+    1.0,
+    4.0,
+    5.0,
+    2.0,
+    4.0,
+    6.0,
+    6.0,
+    7.0,
+    6.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    9,
+    11
+   ],
+   "total": null,
+   "net": 38.0
+  },
+  {
+   "rank": 4,
+   "person": "lennart-cnossen",
+   "sail": "611",
+   "name": "Lennart Cnossen",
+   "points": [
+    8.0,
+    4.0,
+    3.0,
+    4.0,
+    null,
+    3.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {
+    "5": "OCS"
+   },
+   "discarded": [
+    1,
+    5
+   ],
+   "total": null,
+   "net": 42.0
+  },
+  {
+   "rank": 5,
+   "person": "hank-hendrikx",
+   "sail": "937",
+   "name": "Hank Hendrikx",
+   "points": [
+    5.0,
+    3.0,
+    5.0,
+    3.0,
+    6.0,
+    5.0,
+    8.0,
+    8.0,
+    9.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7,
+    9
+   ],
+   "total": null,
+   "net": 43.0
+  },
+  {
+   "rank": 6,
+   "person": "sam-van-diepen",
+   "sail": "704",
+   "name": "Sam van Diepen",
+   "points": [
+    3.0,
+    10.0,
+    6.0,
+    12.0,
+    4.0,
+    8.0,
+    3.0,
+    3.0,
+    4.0,
+    9.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    4
+   ],
+   "total": null,
+   "net": 46.0
+  },
+  {
+   "rank": 7,
+   "person": "hertbert-weynand",
+   "sail": "97",
+   "name": "Herbert Weynand",
+   "points": [
+    6.0,
+    7.0,
+    7.0,
+    9.0,
+    10.0,
+    12.0,
+    4.0,
+    4.0,
+    5.0,
+    1.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5,
+    6
+   ],
+   "total": null,
+   "net": 50.0
+  },
+  {
+   "rank": 8,
+   "person": "wieger-van-brug",
+   "sail": "1999",
+   "name": "Wieger van Brug",
+   "points": [
+    7.0,
+    8.0,
+    8.0,
+    6.0,
+    9.0,
+    7.0,
+    7.0,
+    7.0,
+    10.0,
+    8.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5,
+    9
+   ],
+   "total": null,
+   "net": 60.0
+  },
+  {
+   "rank": 9,
+   "person": "leroy-wevers",
+   "sail": "904",
+   "name": "Leroy Wevers",
+   "points": [
+    9.0,
+    6.0,
+    9.0,
+    11.0,
+    5.0,
+    9.0,
+    9.0,
+    9.0,
+    12.0,
+    10.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    9
+   ],
+   "total": null,
+   "net": 75.0
+  },
+  {
+   "rank": 10,
+   "person": "karl-matysik",
+   "sail": "705",
+   "name": "Karl Matysik",
+   "points": [
+    10.0,
+    13.0,
+    10.0,
+    8.0,
+    7.0,
+    10.0,
+    11.0,
+    11.0,
+    8.0,
+    11.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    11
+   ],
+   "total": null,
+   "net": 86.0
+  },
+  {
+   "rank": 11,
+   "person": "bernd-neumann",
+   "sail": "19",
+   "name": "Bernd Neumann",
+   "points": [
+    13.0,
+    12.0,
+    13.0,
+    14.0,
+    8.0,
+    6.0,
+    10.0,
+    10.0,
+    11.0,
+    12.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    4
+   ],
+   "total": null,
+   "net": 93.0
+  },
+  {
+   "rank": 12,
+   "person": "kees-tijsen",
+   "sail": "1451",
+   "name": "Kees Tijsen",
+   "points": [
+    12.0,
+    5.0,
+    11.0,
+    7.0,
+    11.0,
+    11.0,
+    12.0,
+    12.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    9,
+    10
+   ],
+   "total": null,
+   "net": 94.0
+  },
+  {
+   "rank": 13,
+   "person": "jelle-de-kruijk",
+   "sail": "1902",
+   "name": "Jelle de Kruijk",
+   "points": [
+    15.0,
+    15.0,
+    15.0,
+    16.0,
+    14.0,
+    14.0,
+    13.0,
+    13.0,
+    14.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "10": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    10,
+    11
+   ],
+   "total": null,
+   "net": 129.0
+  },
+  {
+   "rank": 14,
+   "person": "fred-hastman",
+   "sail": "202",
+   "name": "Fred Hastman",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 134.0
+  },
+  {
+   "rank": 15,
+   "person": "stijn-lameij",
+   "sail": "599",
+   "name": "Stijn Lameij",
+   "points": [
+    14.0,
+    14.0,
+    14.0,
+    10.0,
+    13.0,
+    13.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC",
+    "10": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    7,
+    8
+   ],
+   "total": null,
+   "net": 141.0
+  },
+  {
+   "rank": 16,
+   "person": "chris-bierwag",
+   "sail": "1109",
+   "name": "Chris Bierwag",
+   "points": [
+    11.0,
+    11.0,
+    12.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    15.0,
+    14.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    4,
+    5
+   ],
+   "total": null,
+   "net": 147.0
+  },
+  {
+   "rank": 17,
+   "person": "hessel-turkstra",
+   "sail": "639",
+   "name": "Hessel Turkstra",
+   "points": [
+    16.0,
+    17.0,
+    16.0,
+    17.0,
+    16.0,
+    16.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC",
+    "10": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    7,
+    8
+   ],
+   "total": null,
+   "net": 161.0
+  },
+  {
+   "rank": 18,
+   "person": "bjorn-velthuis",
+   "sail": "1908",
+   "name": "Bjorn Velthuis",
+   "points": [
+    17.0,
+    16.0,
+    null,
+    15.0,
+    15.0,
+    17.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "3": "DNF",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC",
+    "10": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    3,
+    7
+   ],
+   "total": null,
+   "net": 164.0
+  },
+  {
+   "rank": 19,
+   "person": "mark-siersma",
+   "sail": "1045",
+   "name": "Mark Siersma",
+   "name_published": "Mark SIERSMA",
+   "points": [
+    null,
+    null,
+    null,
+    13.0,
+    12.0,
+    15.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC",
+    "10": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 166.0
+  },
+  {
+   "rank": 20,
+   "person": null,
+   "sail": "79",
+   "name": "Kevin Mevissen",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC",
+    "5": "DNC",
+    "6": "DNC",
+    "7": "DNC",
+    "8": "DNC",
+    "9": "DNC",
+    "10": "DNC",
+    "11": "DNC"
+   },
+   "discarded": [
+    1,
+    2
+   ],
+   "total": null,
+   "net": 189.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

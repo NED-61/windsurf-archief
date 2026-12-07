@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "id": "surf-safari-2026-course-division-ii-a",
+ "event": {
+  "name": "Surf Safari 2026",
+  "scope": "nl",
+  "series": "Surf Safari",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-06-07",
+  "location": "Beekse Bergen, Hilvarenbeek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division II A",
+  "class_label_published": "Division-II A (max. 6.8m2) Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 6, Scoring system: Appendix B'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "20260714_Surfari.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260714_Surfari.pdf",
+  "file": "archive/nl/2026/surf-safari-2026/bronnen/20260714_Surfari.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen",
+  "metadata_sources": [],
+  "verified": "6 riders (bron: Entries 6); plaatsen 1 tot en met 6 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 7 punten (6 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "surf-safari-2026-course-overall",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260714_Surfari.pdf.",
+  "Gepubliceerd als 'Division-II A (max. 6.8m2) Class' ('Sailed: 5, Discards: 1, To count: 4, Entries: 6, Scoring system: Appendix B'), definitief op 7 juni 2026.",
+  "De nummers in de bron zijn startnummers (bib); zeilnummers staan er niet in. U18 staat in division.",
+  "Deelklassement van surf-safari-2026-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lennart-cnossen",
+   "sail": null,
+   "name": "Lennart Cnossen",
+   "name_published": "Lennart CNOSSEN",
+   "gender": "male",
+   "club": "De Doordrijvers",
+   "bib": "197",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "henk-griffioen",
+   "sail": null,
+   "name": "Henk Griffioen",
+   "name_published": "Henk GRIFFIOEN",
+   "gender": "male",
+   "club": "Watersportvereniging vinkeveen abcoude",
+   "bib": "242",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 12.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "leroy-wevers",
+   "sail": null,
+   "name": "Leroy Wevers",
+   "name_published": "Leroy WEVERS",
+   "gender": "male",
+   "club": "WSDP",
+   "bib": "110",
+   "points": [
+    3.0,
+    3.0,
+    2.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 14.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "rob-tiddens",
+   "sail": null,
+   "name": "Rob Tiddens",
+   "name_published": "Rob TIDDENS",
+   "gender": "male",
+   "club": "Wsv De Doordrijvers",
+   "bib": "162",
+   "points": [
+    5.0,
+    4.0,
+    5.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 21.0,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "jurgen-van-laarhoven",
+   "sail": null,
+   "name": "Jurgen van Laarhoven",
+   "name_published": "Jurgen VAN LAARHOVEN",
+   "gender": "male",
+   "club": "WSDP",
+   "bib": "188",
+   "points": [
+    4.0,
+    5.0,
+    4.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 27.0,
+   "net": 20.0
+  },
+  {
+   "rank": 6,
+   "person": "pieter-van-wijngaarden",
+   "sail": null,
+   "name": "Pieter van Wijngaarden",
+   "name_published": "Pieter VAN WIJNGAARDEN",
+   "club": "WSDP",
+   "bib": "207",
+   "points": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 33.0,
+   "net": 26.0
+  }
+ ],
+ "detail": {}
+}

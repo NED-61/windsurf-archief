@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2025-foil",
+ "event": {
+  "name": "IJspegel Trofee 2025",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2025,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2025-11-16",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Foil",
+  "class_label_published": "Foil",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025-ijspegel-foil.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+  "file": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-foil.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "8 riders; plaatsen 1 tot en met 8 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; geen weglatingen; codes tellen 9 punten (8 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Foil' op manage2sail.com, bijgewerkt op 2025-11-30.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "De bron noemt alleen 'Foil', zonder te zeggen of het windfoils zijn.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "tom-jansen",
+   "sail": "NED 594",
+   "nationality": "NED",
+   "name": "Tom Jansen",
+   "name_published": "Tom JANSEN",
+   "club": "Surfclub ter Aar",
+   "points": [
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 5.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "thijs-dijkstra",
+   "sail": "NED 297",
+   "nationality": "NED",
+   "name": "Thijs Dijkstra",
+   "name_published": "Thijs DIJKSTRA",
+   "club": "Surfclub ter Aar",
+   "points": [
+    2.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 6.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "jari-de-keijzer",
+   "sail": "NED 604",
+   "nationality": "NED",
+   "name": "Jari de Keijzer",
+   "name_published": "Jari de KEIJZER",
+   "club": "Surfclub ter Aar",
+   "points": [
+    3.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 7.0,
+   "net": 7.0
+  },
+  {
+   "rank": 4,
+   "person": "mischa-oosterbaan",
+   "sail": "NED 486",
+   "nationality": "NED",
+   "name": "Mischa Oosterbaan",
+   "name_published": "Mischa OOSTERBAAN",
+   "club": "Surfclub ter Aar",
+   "points": [
+    4.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 13.0,
+   "net": 13.0
+  },
+  {
+   "rank": 5,
+   "person": "julian-visser",
+   "sail": "NED 497",
+   "nationality": "NED",
+   "name": "Julian Visser",
+   "name_published": "Julian VISSER",
+   "club": "Surfclub ter Aar",
+   "points": [
+    5.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 16.0,
+   "net": 16.0
+  },
+  {
+   "rank": 6,
+   "person": "albert-prins",
+   "sail": null,
+   "sail_published": "NED 0",
+   "name": "Albert Prins",
+   "name_published": "Albert PRINS",
+   "club": "WSC Reeuwijk",
+   "points": [
+    9.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R1": "DNC"
+   },
+   "discarded": [],
+   "total": 19.0,
+   "net": 19.0
+  },
+  {
+   "rank": 7,
+   "person": "sepp-aalberse",
+   "sail": null,
+   "sail_published": "BIB Bib",
+   "name": "Sepp Aalberse",
+   "name_published": "Sepp AALBERSE",
+   "club": "Surfclub ter Aar",
+   "points": [
+    6.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 20.0,
+   "net": 20.0
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "NED 160",
+   "nationality": "NED",
+   "name": "Marijn Schouten",
+   "name_published": "Marijn SCHOUTEN",
+   "club": "rtc Almere",
+   "points": [
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC"
+   },
+   "discarded": [],
+   "total": 27.0,
+   "net": 27.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

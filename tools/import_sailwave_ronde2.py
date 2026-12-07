@@ -95,6 +95,8 @@ def entries_of(tab):
         if not norm(raw_name): raise SystemExit(f"rij zonder naam in '{tab['heading']}': {c}")      # een kolomkop die NAME_COLS niet kent
         e = {"rank": r["rank"], "person": None, "sail": (f"{nat} {sail}" if nat and sail and not sail.upper().startswith(nat.upper()) else sail) or None,
              "name": repair(raw_name)}
+        mw = re.fullmatch(r"(.+?) \(([MW])\)", e["name"])                  # HWS 2026: 'Lennart Cnossen (M)'
+        if mw: e.update(name=mw[1], gender="male" if mw[2] == "M" else "female")
         if e["name"] != raw_name: e["name_published"] = raw_name
         if nat: e["nationality"] = nat
         cat = col(c, ("klasse", "class"))

@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2025-0622-course-iqfoil",
+ "event": {
+  "name": "Holland Windsurfing Serie 2025, Oostvoorne",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2025,
+  "stop_number": 6,
+  "stops_known": null,
+  "date": "2025-06-22",
+  "location": "Oostvoorne",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "iQFOiL",
+  "class_label_published": "iQFOiL",
+  "equipment": "foil"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025HWS6-iqfoil.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+  "file": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-iqfoil.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "5 riders; plaatsen 1 tot en met 5 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 6 punten (5 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/2025HWS6 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'iQFOiL' op manage2sail.com, bijgewerkt op 2025-07-03; daar niet als officieel gemarkeerd.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "'BIB nn' of 'LYC nn' in de kolom zeilnummer is een startnummer (in bib)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jari-de-keijzer",
+   "sail": "NED 465",
+   "nationality": "NED",
+   "name": "Jari de Keijzer",
+   "name_published": "Jari de KEIJZER",
+   "club": "Surfclub ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "thijs-dijkstra",
+   "sail": "NED 297",
+   "nationality": "NED",
+   "name": "Thijs Dijkstra",
+   "name_published": "Thijs DIJKSTRA",
+   "club": "Surfclub ter Aar",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 12.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "leverne-van-wanum",
+   "sail": null,
+   "sail_published": "BIB 11",
+   "bib": "11",
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne van WANUM",
+   "club": "Surfclub ter Aar",
+   "points": [
+    3.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "tom-jansen",
+   "sail": null,
+   "sail_published": "BIB 05",
+   "bib": "05",
+   "name": "Tom Jansen",
+   "name_published": "Tom JANSEN",
+   "club": "Surfclub ter Aar",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "julian-visser",
+   "sail": null,
+   "sail_published": "BIB 01",
+   "bib": "01",
+   "name": "Julian Visser",
+   "name_published": "Julian VISSER",
+   "club": "Surfclub ter Aar",
+   "points": [
+    5.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 29.0,
+   "net": 23.0
+  }
+ ],
+ "detail": {}
+}

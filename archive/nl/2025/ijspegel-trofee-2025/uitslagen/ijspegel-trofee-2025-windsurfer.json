@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2025-windsurfer",
+ "event": {
+  "name": "IJspegel Trofee 2025",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2025,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2025-11-16",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "Windsurfer",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025-ijspegel-windsurfer.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+  "file": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-windsurfer.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "9 riders; plaatsen 1 tot en met 9 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 10 punten (9 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Windsurfer' op manage2sail.com, bijgewerkt op 2025-11-30.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "'BIB nn' of 'LYC nn' in de kolom zeilnummer is een startnummer (in bib).",
+  "Schrijffout in de bron: Leverne Van Wansum is Leverne van Wanum."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 031",
+   "nationality": "NED",
+   "name": "Marcel van der Ploeg",
+   "name_published": "Marcel van der PLOEG",
+   "club": "Voornse Windsurfers",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 5.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "lennart-cnossen",
+   "sail": "NED 611",
+   "nationality": "NED",
+   "name": "Lennart Cnossen",
+   "name_published": "Lennart CNOSSEN",
+   "club": "WSV de Doordrijvers",
+   "points": [
+    3.0,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 5.0
+  },
+  {
+   "rank": 3,
+   "person": "wim-peter-van-tiggele",
+   "sail": "NED 447",
+   "nationality": "NED",
+   "name": "Wim-Peter van Tiggele",
+   "name_published": "Wim-Peter van TIGGELE",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    2.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 11.0,
+   "net": 8.0
+  },
+  {
+   "rank": 4,
+   "person": "leroy-wevers",
+   "sail": "NED 904",
+   "nationality": "NED",
+   "name": "Leroy Wevers",
+   "name_published": "Leroy WEVERS",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    4.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 18.0,
+   "net": 13.0
+  },
+  {
+   "rank": 5,
+   "person": "ingard-borgel",
+   "sail": "GER 640",
+   "nationality": "GER",
+   "name": "Ingard Borgel",
+   "name_published": "Ingard BORGEL",
+   "club": "Windsurfing Club Jade e. V.",
+   "points": [
+    8.0,
+    8.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 24.0,
+   "net": 16.0
+  },
+  {
+   "rank": 6,
+   "person": "leverne-van-wanum",
+   "sail": null,
+   "sail_published": "BIB 18",
+   "bib": "18",
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne Van Wansum",
+   "club": "Surfclub ter Aar",
+   "points": [
+    5.0,
+    5.0,
+    7.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 23.0,
+   "net": 16.0
+  },
+  {
+   "rank": 7,
+   "person": "mike-rekelhof",
+   "sail": null,
+   "sail_published": "BIB 14",
+   "bib": "14",
+   "name": "Mike Rekelhof",
+   "name_published": "Mike REKELHOF",
+   "club": "Surfclub ter Aar",
+   "points": [
+    7.0,
+    6.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 26.0,
+   "net": 19.0
+  },
+  {
+   "rank": 8,
+   "person": "richard-chardet",
+   "sail": null,
+   "sail_published": "BIB 06",
+   "bib": "06",
+   "name": "Richard Chardet",
+   "club": "Surfclub ter Aar",
+   "points": [
+    6.0,
+    7.0,
+    8.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 31.0,
+   "net": 21.0
+  },
+  {
+   "rank": 9,
+   "person": "joas-berlage",
+   "sail": null,
+   "sail_published": "BIB 11",
+   "bib": "11",
+   "name": "Joas Berlage",
+   "club": "Surfclub ter Aar",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 37.0,
+   "net": 27.0
+  }
+ ],
+ "detail": {}
+}

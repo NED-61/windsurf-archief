@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-course-division-ii-a-max-6-8m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division-II A (max. 6.8m2)",
+  "class_label_published": "WindSurfing + Division-II A (max. 6.8m2) Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "STA",
+   "Reeuwijk",
+   "WSCA",
+   "Oostvoorne",
+   "Leidschendam"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 8, Scoring system: Appendix A'; punten = plaats per wedstrijddag",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026/bronnen/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen; een tabel die op de volgende pagina doorloopt samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Wedstrijd wordt niet verplaatst' (24 oktober 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "de finale in Dordrecht (25 oktober) ging niet door: 'De huidige stand is daarmee ook de definitieve eindstand.'"
+   }
+  ],
+  "verified": "8 riders (bron: Entries 8); plaatsen 1 tot en met 8 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 9 punten (8 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf.",
+  "Gepubliceerd als 'Holland Windsurfing Serie Overall 2026 - WindSurfing + Division-II A (max. 6.8m2) Class' ('Sailed: 5, Discards: 1, To count: 4, Entries: 8, Scoring system: Appendix A').",
+  "Per wedstrijddag telt de plaats in de eigen klasse. STA = Ter Aar (29 maart), WSCA = Aalsmeer. Codes tellen het aantal inschrijvingen + 1.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "De regels staan in de pdf niet precies op volgorde van plaats; hier wel."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "rob-tiddens",
+   "sail": "NED 1713",
+   "nationality": "NED",
+   "name": "Rob Tiddens",
+   "name_published": "Rob TIDDENS",
+   "gender": "male",
+   "club": "Wsv De Doordrijvers",
+   "points": [
+    2.0,
+    1.0,
+    4.0,
+    2.0,
+    9.0
+   ],
+   "race_remarks": {
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 18.0,
+   "net": 9.0
+  },
+  {
+   "rank": 2,
+   "person": "pieter-van-wijngaarden",
+   "sail": "NED 1001",
+   "nationality": "NED",
+   "name": "Pieter van Wijngaarden",
+   "name_published": "Pieter VAN WIJNGAARDEN",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    3.0,
+    3.0,
+    2.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "Oostvoorne": "DNF",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 26.0,
+   "net": 17.0
+  },
+  {
+   "rank": 3,
+   "person": "leroy-wevers",
+   "sail": "NED 904",
+   "nationality": "NED",
+   "name": "Leroy Wevers",
+   "name_published": "Leroy WEVERS",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    9.0,
+    9.0,
+    1.0,
+    9.0,
+    1.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 29.0,
+   "net": 20.0
+  },
+  {
+   "rank": 4,
+   "person": "lennart-cnossen",
+   "sail": "NED 611",
+   "nationality": "NED",
+   "name": "Lennart Cnossen",
+   "name_published": "Lennart CNOSSEN",
+   "gender": "male",
+   "club": "Wsv De Doordrijvers",
+   "points": [
+    1.0,
+    9.0,
+    9.0,
+    1.0,
+    9.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 29.0,
+   "net": 20.0
+  },
+  {
+   "rank": 5,
+   "person": "jurgen-van-laarhoven",
+   "sail": "NED 138",
+   "nationality": "NED",
+   "name": "Jurgen van Laarhoven",
+   "name_published": "Jurgen VAN LAARHOVEN",
+   "gender": "male",
+   "club": "WVO",
+   "points": [
+    9.0,
+    2.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNF",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 29.0
+  },
+  {
+   "rank": 6,
+   "person": "harold-korn",
+   "sail": "NED 611",
+   "nationality": "NED",
+   "name": "Harold Korn",
+   "name_published": "Harold KORN",
+   "gender": "male",
+   "club": "WV.IJburg",
+   "points": [
+    9.0,
+    9.0,
+    3.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 39.0,
+   "net": 30.0
+  },
+  {
+   "rank": 7,
+   "person": "dick-boef",
+   "sail": "NED 3",
+   "nationality": "NED",
+   "name": "Dick Boef",
+   "name_published": "Dick BOEF",
+   "gender": "male",
+   "club": "WSCR",
+   "points": [
+    9.0,
+    4.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 31.0
+  },
+  {
+   "rank": 8,
+   "person": "dion-van-laarhoven",
+   "sail": "NED 137",
+   "nationality": "NED",
+   "name": "Dion van Laarhoven",
+   "name_published": "Dion VAN LAARHOVEN",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    9.0,
+    5.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 41.0,
+   "net": 32.0
+  }
+ ],
+ "detail": {}
+}

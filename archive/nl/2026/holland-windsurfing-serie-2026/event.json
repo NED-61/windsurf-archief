@@ -1,0 +1,34 @@
+{
+ "event_slug": "holland-windsurfing-serie-2026",
+ "scope": "nl",
+ "name": "Holland Windsurfing Serie 2026",
+ "series": "Holland Windsurfing Serie",
+ "year": 2026,
+ "stop_number": null,
+ "stops_known": null,
+ "date": null,
+ "date_end": null,
+ "location": null,
+ "discipline": "course_race",
+ "classes": [
+  "holland-windsurfing-serie-2026-course-iqfoil",
+  "holland-windsurfing-serie-2026-course-division-ii-a-max-6-8m2",
+  "holland-windsurfing-serie-2026-course-division-ii-c-max-9-5m2",
+  "holland-windsurfing-serie-2026-course-raceboard",
+  "holland-windsurfing-serie-2026-course-windsurfer",
+  "holland-windsurfing-serie-2026-course-techno-293"
+ ],
+ "metadata_sources": [
+  {
+   "name": "hollandwindsurfing.nl: 'Wedstrijd wordt niet verplaatst' (24 oktober 2026)",
+   "url": "https://hollandwindsurfing.nl/",
+   "used_for": "de finale in Dordrecht (25 oktober) ging niet door: 'De huidige stand is daarmee ook de definitieve eindstand.'"
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "Eindstand van 2026. De pdf heet nog 'Tussenstand na 5 races' (21 oktober 2026), maar de zesde en laatste wedstrijd (Dordrecht, 25 oktober) ging niet door. Holland Windsurfing schreef op 24 oktober: 'De huidige stand is daarmee ook de definitieve eindstand.'",
+  "Er is ook een stand met alle klassen door elkaar (80 riders); die is niet opgenomen, omdat dezelfde riders al in hun eigen klasse staan."
+ ],
+ "organizer": "Holland Windsurfing"
+}

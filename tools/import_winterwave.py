@@ -158,11 +158,13 @@ EVENTS = {
                   "Het jaar staat niet in de uitslag: 2025 volgt uit de NVW-kalender (NVW Cup #2, 13 en 14 september 2025). In de planning van maart 2025 heette het weekend 'NVW Cup #2 + ONK Slalom'; volgens de NVW-update van 22 juli 2025 was het geen kwalificatie voor het ONK. Het ONK Slalom 2025 was op 1 en 2 november (zie nk-slalom-2025).",
                   "De amateurfleet is opgenomen (keuze van de gebruiker, 12 oktober 2026).",
                   "'Groep 3 - Profleet Fin 1' staat op winterwave met één race die niet gestart is en zonder punten: niet opgenomen."]},
-    "windsurfer-lt-plane-2025": {"year": 2025, "name": "Windsurfer LT 2025, W.S.D. Plané", "series": None, "date": None, "date_end": None, "location": None,
-        "discipline": "course_race", "organizer": "W.S.D. Plané", "name_published": "Windsurfer LT 2025",
-        "meta_sources": [],
+    "windsurfer-lt-plane-2025": {"year": 2025, "name": "NK Windsurfer LT Slalom 2025", "series": "NK Windsurfer LT Slalom", "date": "2025-11-29", "date_end": None, "location": "Delft",
+        "discipline": "slalom", "organizer": "W.S.D. Plané", "name_published": "Windsurfer LT 2025",
+        "meta_sources": [{"name": "manage2sail: 2025 ONK Slalom - Windsurfer LT - Windsurfing Delft Plané", "url": "https://www.manage2sail.com/nl-NL/event/1e0b1e26-6560-4f7d-8bde-55950754a3d8",
+                          "used_for": "naam, datum (29 november 2025) en organiserende vereniging: dezelfde 15 riders met dezelfde plaatsen per race"}],
         "notes": ["Gepubliceerd op scoring.winterwave.nl onder de organisatie 'W.S.D. Plané' als 'Windsurfer LT 2025', met drie gewichtsklassen (Heavy, Medium, Light) van elk vijf riders en vijf races.",
-                  "Geen deel van de Windsurfer LT Jaarprijs 2025: geen blok races in de jaarprijs met dezelfde riders. Datum en locatie staan niet in de bron. Opgenomen op aanwijzing van de gebruiker (12 oktober 2026).",
+                  "Dit is het ONK Slalom van de Windsurfer LT-klasse: op manage2sail.com staat dezelfde uitslag als '2025 ONK Slalom - Windsurfer LT - Windsurfing Delft Plané', 29 november 2025. Daar staan de drie groepen samen in één lijst van 15 riders, zonder weglating en niet als officieel gemarkeerd; die lijst is niet apart opgenomen.",
+                  "Geen deel van de Windsurfer LT Jaarprijs 2025. Opgenomen op aanwijzing van de gebruiker (12 oktober 2026); naam, datum en plaats aangevuld in december 2026. De plaats volgt uit de organiserende vereniging.",
                   "De bron zet (M) of (W) achter de naam: dat staat in gender; de naam zonder die aanduiding staat in name, de gepubliceerde naam in name_published."]},
 }
 

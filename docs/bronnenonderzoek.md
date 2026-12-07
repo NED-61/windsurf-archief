@@ -113,7 +113,7 @@ Zonder volledige link in de notities, maar wel genoemd: een stand van de Island 
 
 Een paar gaten zijn waarschijnlijk **echt leeg**, en dat is ook nuttig om te weten. Volgens een verslag van de slotwedstrijd in Monnickendam was er in het seizoen 2008 **geen officiële slalomuitslag**. Daarom werd op de laatste dag een downwind-slalom gevaren ([Bron](https://stevebodner.blogspot.com/2008/10/2008-dutch-formula-and-slalom.html)). Het gat bij NK Slalom 2008 is dus waarschijnlijk geen zoekprobleem. Bij de Dutch Open Formula op de Grevelingendam in juli 2011 zegt het verslag zelf dat **er geen uitslag is gepubliceerd** ([Bron](https://ukwindsurfing.com/news/2011/formula-report-dutch-open/)). Van de Dutch Open met Pasen 2012 bestaan alleen de dagplaatsen van drie Britse deelnemers ([Bron](https://ukwindsurfing.com/news/2012/uk-formula-holland/)). De North Sea Cup 2013 had geen Nederlandse wedstrijd: alleen Oostende, Herne Bay en Wimereux. Daar ontbreekt dus niets ([Bron](https://internationalwindsurfing.com/2013/06/21/the-2013-north-sea-cup-concludes-overall-winners-announced/)).
 
-Een paar bronnen lijken op windsurfuitslagen, maar zijn het niet. De "UITSLAGEN"-PDF's van sharpie.nl gaan over de Sharpie, een zeilboot. De "classic"-PDF's met NED-codes op iwwfed-ea.org gaan over waterskiën (slalom, tricks, jump). gps-speedsurfing.com toont sessies die mensen zelf opsturen, geen wedstrijden. Op Manage2Sail en Sailwave zijn geen Nederlandse windsurfuitslagen gevonden. De huidige site van de Dutch Youth Regatta en de totaaluitslagen van 2016 en 2025 op sail-world.com hebben geen windsurfklassen ([Bron](https://www.sail-world.com/news/189329/Dutch-Youth-Regatta-overall), [Bron](https://www.sail-world.com/news/286737/2025-Dutch-Youth-Regatta-overall)). Zonder enig resultaat bleven de zoektochten naar NK Slalom vóór 2007 en in 2010, 2011, 2013, 2015 en 2016, NK Funboard behalve 1998, de NK Tour 2001-2002, NK Wave, NK Freestyle, NK Speed en NK Raceboard. Hetzelfde geldt voor de Gooimeer Funcup, de Tjeukemeer Fries Formula, de IJsselmeerrace Makkum, Den Helder-De Cocksdorp, de Eurocup Lelystad, de Regio Cups van 2024 en voor alle **111 wedstrijden uit de kalenders van 1998, 2001, 2002, 2007 en 2009** die in het register op een uitslag wachten.
+Een paar bronnen lijken op windsurfuitslagen, maar zijn het niet. De "UITSLAGEN"-PDF's van sharpie.nl gaan over de Sharpie, een zeilboot. De "classic"-PDF's met NED-codes op iwwfed-ea.org gaan over waterskiën (slalom, tricks, jump). gps-speedsurfing.com toont sessies die mensen zelf opsturen, geen wedstrijden. Op Sailwave zelf zijn geen Nederlandse windsurfuitslagen gevonden; op manage2sail.com later wel (zie lading 5b). De huidige site van de Dutch Youth Regatta en de totaaluitslagen van 2016 en 2025 op sail-world.com hebben geen windsurfklassen ([Bron](https://www.sail-world.com/news/189329/Dutch-Youth-Regatta-overall), [Bron](https://www.sail-world.com/news/286737/2025-Dutch-Youth-Regatta-overall)). Zonder enig resultaat bleven de zoektochten naar NK Slalom vóór 2007 en in 2010, 2011, 2013, 2015 en 2016, NK Funboard behalve 1998, de NK Tour 2001-2002, NK Wave, NK Freestyle, NK Speed en NK Raceboard. Hetzelfde geldt voor de Gooimeer Funcup, de Tjeukemeer Fries Formula, de IJsselmeerrace Makkum, Den Helder-De Cocksdorp, de Eurocup Lelystad, de Regio Cups van 2024 en voor alle **111 wedstrijden uit de kalenders van 1998, 2001, 2002, 2007 en 2009** die in het register op een uitslag wachten.
 
 ## Wat nu: eerst lezen, dan pas importeren
 
@@ -221,7 +221,7 @@ In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenom
   - Holland Windsurfing Serie 2016, Ter Aar (3 april, HWS1 en STA1): 37 riders in 8 klassen, gelijk aan het aantal in het nieuwsbericht van de club.
   - Clubwedstrijd STA 2, 22 mei 2016: 11 inschrijvingen in 6 klassen.
 - *Niet ingevoerd:* van Surfclub Ter Aar: IJspegel 2014 en STA 2 en 3 van 2014 (alleen een pagina met een link, de uitslag zelf is niet bewaard), de clubwedstrijden van 2011 (idem) en het Weekend van Ter Aar 2012 (teams met alleen voornamen).
-- *Niet ingevoerd:* Kleine Sneekweek 2023 en 2024 (Common Crawl). Alleen race 1 heeft scores, de andere races staan op '-', en de klassennamen (< en > 85 kg) spreken elkaar tegen tussen de kopieën. Mogelijk een tussenstand tijdens de wedstrijd, dus niet aantoonbaar volledig.
+- Kleine Sneekweek 2023 en 2024: eerst niet ingevoerd, omdat de kopieën in Common Crawl ook een tussenstand konden zijn. De pagina's op kws-sneek.nl tonen in december 2026 nog steeds dezelfde ene race, dus dat is de einduitslag. Ingevoerd in lading 5b.
 
 **Bewust niet ingevoerd** uit de NVW-map:
 - *Al in het archief:* Overall-Klassement-Shortboard 2018, de tussenstanden ONK 2019, NK Slalom 2017 en 2018.
@@ -248,4 +248,40 @@ Niet ingevoerd:
 - Nissan Funsporttour Almere 2003: dezelfde uitslag als NK Course 2003, Almere, die al in het archief staat.
 - De tussenstanden van het NK Formula 2004 en van Zuid-Holland Windsurfing (24 april 2005).
 
-Nog uit te zoeken: de andere weekenden van de Funsporttour 2002 en 2003, en de uitslag van Grevelingendam van 22-23 mei 2004 naast die in het archief.
+Uitgezocht in lading 5b: de andere weekenden van de Funsporttour 2002 en 2003, en Grevelingen 22-23 mei 2004.
+
+**Lading 5b, eerste deel: de rest van de bewaarde pagina's** (`tools/import_wayback_ronde3.py`, 7 december 2026), 54 uitslagen van 30 wedstrijden:
+
+- NK Course 2002 (Grevelingen en Almere) en 2003 (7 juni en Hargen), Almere Marathon 2003.
+- NK Course 2006: de gepubliceerde einduitslag vervangt de tussenstand, met de silver fleet erbij. NK Slalom 2009: de vrouwen.
+- Gooimeer Funcup 2002 en 2003, Kampioenschap Zuid-Holland Windsurfing 2002.
+- Zes wedstrijddagen van de Holland Windsurfing Serie 2006, 2 Uur van Alphen 2006.
+- The Real Trip 2002, 2004 en 2008, The Mission 2004.
+- Regiocups 2004, 2007, 2008 en 2009.
+
+**Lading 5b, tweede deel: losse bestanden en nieuwe uitslagen van 2025 en 2026** (`tools/import_web_ronde4.py`, 7 december 2026), 67 uitslagen van 20 wedstrijden:
+
+- Holland Windsurfing Serie 2026: eindstand, Oostvoorne en Leidschendam. De pdf van de eindstand heet nog 'tussenstand na 5 races', maar de laatste wedstrijd ging niet door en de organisatie noemt deze stand definitief.
+- Holland Windsurfing Serie 2025: Delft, Oostvoorne, Dordrecht en Leidschendam. Een eindstand van 2025 is niet gevonden.
+- Windsurfer LT: tussenstand van de Jaarprijs 2026, de wedstrijddag van 28 juni 2026 en het NK Long Distance 2026 (Grevelingenmeer).
+- Surf Safari 2026, IJspegel Trofee 2025, Sneekweek 2026, de klasse vanaf 80 kg van de Sneekweek 2025, Kleine Sneekweek 2023 en 2024.
+- NK Slalom 2017, stop Lelystad (4 juni).
+- North Sea Cup 2012 (RS:X, Raceboard, Techno 293) en 2014 (Bic Techno).
+- NK Course 2004, Grevelingen (22-23 mei): de lijst van de NVW met Formula en Formula Experience apart. Die vervangt de lijst waarin beide klassen door elkaar stonden.
+
+Al in het archief, dus niet nog een keer ingevoerd:
+
+- ONK Slalom Windsurfer LT 2025 (manage2sail). Dat is dezelfde wedstrijd als 'Windsurfer LT Plané 2025' van winterwave: dezelfde 15 riders en dezelfde races. Die heeft nu de juiste naam, datum en plaats.
+- De Windsurfer-klasse van de Holland Windsurfing Serie in Oostvoorne 2026. Die voer samen met de Windsurfer LT en staat daar één keer.
+- Slalom XL 2010.
+
+Niet ingevoerd:
+
+- Round Texel 2016 (de pdf gaat over catamarans), SPA Regatta 2004 (alleen een top 10 van een tussenstand), King of the Dam 2004 (alleen een aankondiging) en ONK Course Foil 2025 (alleen de podiums).
+- Holland Windsurfing Serie 2026 in Reeuwijk en Aalsmeer, Oliebollenrace en NK Tandem 2026: op manage2sail staat geen uitslag.
+- Lijsten van de Holland Windsurfing Serie waarin alle klassen door elkaar staan: dezelfde riders staan al in hun eigen klasse.
+- Clubkampioenschappen van WSV Zegerplas 2010-2023: interne clubwedstrijden, ook met kinderen. Max beslist of die in het archief horen.
+
+**Manage2sail als bron.** De site vraagt programma's om niet te zoeken en geen documenten of rapporten te downloaden (robots.txt). Gebruik dus alleen de pagina van een wedstrijd en de uitslag die deze pagina zelf laadt, met 5 seconden tussen de verzoeken. In die gegevens staan woonplaatsen: de originelen gaan daarom naar `local-only/`.
+
+**Ronde om Texel = ONK Long Distance.** Volgens Max is het ONK Long Distance voor de windsurfers de Ronde om Texel. Zulke uitslagen horen dus bij de reeks Ronde om Texel. Het NK Long Distance van de Windsurfer LT is een andere wedstrijd.

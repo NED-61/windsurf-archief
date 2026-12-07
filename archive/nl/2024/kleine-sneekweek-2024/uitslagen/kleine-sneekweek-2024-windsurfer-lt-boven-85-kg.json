@@ -1,0 +1,120 @@
+{
+ "schema_version": 1,
+ "id": "kleine-sneekweek-2024-windsurfer-lt-boven-85-kg",
+ "event": {
+  "name": "Kleine Sneekweek 2024",
+  "scope": "nl",
+  "series": "Kleine Sneekweek",
+  "year": 2024,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Sneekermeer, Sneek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer LT boven 85 kg",
+  "class_label_published": "Windsurfer LT >85 kg",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1"
+  ],
+  "discards": 0,
+  "scoring_system": "lage punten (ZW-Scoring); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die alle gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "2024-KleineSneekweek-LT-85-2.html",
+  "url": "https://www.kws-sneek.nl/uitslagen/2024/kleine-sneekweek/windsurfer-lt-85-kg-2",
+  "file": "archive/nl/2024/kleine-sneekweek-2024/bronnen/2024-KleineSneekweek-LT-85-2.html",
+  "type": "web",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup: de uitslagtabel van de pagina cel voor cel (ZW-Scoring); '(..)' = weggelaten",
+  "metadata_sources": [],
+  "verified": "5 riders; plaatsen oplopend vanaf 1 (gedeeld: 4); 1 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.kws-sneek.nl/uitslagen/2024/kleine-sneekweek/windsurfer-lt-85-kg-2.",
+  "Gepubliceerd als 'Windsurfer LT >85 kg | KWS Sneek', bijgewerkt op 2024-05-09 19:00 (ZW-Scoring).",
+  "Codes staan in de bron zonder punten: in points staat null en de code in race_remarks.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "albert-meppelink",
+   "sail": "165",
+   "name": "Albert Meppelink",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": "jeroen-hendrikx",
+   "sail": "1199",
+   "name": "Jeroen Hendrikx",
+   "points": [
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 2.0
+  },
+  {
+   "rank": 3,
+   "person": "simon-van-der-sluijs",
+   "sail": "15",
+   "name": "Simon van der Sluijs",
+   "points": [
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 4,
+   "person": null,
+   "sail": "1984",
+   "name": "Schato Franswa",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "1": "DNS"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 6.0,
+   "counted": false
+  },
+  {
+   "rank": 4,
+   "person": null,
+   "sail": "3025",
+   "name": "Robbert Wijnandts",
+   "points": [
+    null
+   ],
+   "race_remarks": {
+    "1": "DNS"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 6.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

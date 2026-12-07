@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2025-division-ii-c",
+ "event": {
+  "name": "IJspegel Trofee 2025",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2025,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2025-11-16",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division II C (9,5 m²)",
+  "class_label_published": "Division-II C (9,5m2)",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025-ijspegel-division-ii-c-9-5m2.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+  "file": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-division-ii-c-9-5m2.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Division-II C (9,5m2)' op manage2sail.com, bijgewerkt op 2025-11-30.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-barse",
+   "sail": "NED 263",
+   "nationality": "NED",
+   "name": "Marc de Barse",
+   "name_published": "Marc de BARSE",
+   "club": "WSC Reeuwijk",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 4.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "georges-van-wensveen",
+   "sail": "NED 612",
+   "nationality": "NED",
+   "name": "Georges van Wensveen",
+   "name_published": "Georges van WENSVEEN",
+   "club": "Watersportvereniging Woerden",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "erwin-van-der-wiel",
+   "sail": null,
+   "sail_published": "- -",
+   "name": "Erwin van der Wiel",
+   "name_published": "Erwin van der WIEL",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 12.0,
+   "net": 9.0
+  }
+ ],
+ "detail": {}
+}

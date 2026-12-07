@@ -1,0 +1,30 @@
+{
+ "event_slug": "windsurfer-lt-jaarprijs-2026-0628",
+ "scope": "nl",
+ "name": "Windsurfer LT Jaarprijs 2026, Oostvoorne",
+ "series": "Windsurfer LT Jaarprijs",
+ "year": 2026,
+ "stop_number": 4,
+ "stops_known": null,
+ "date": "2026-06-28",
+ "date_end": null,
+ "location": "Oostvoorne",
+ "discipline": "course_race",
+ "classes": [
+  "windsurfer-lt-jaarprijs-2026-0628-course-overall",
+  "windsurfer-lt-jaarprijs-2026-0628-course-a",
+  "windsurfer-lt-jaarprijs-2026-0628-course-b",
+  "windsurfer-lt-jaarprijs-2026-0628-course-c",
+  "windsurfer-lt-jaarprijs-2026-0628-course-d",
+  "windsurfer-lt-jaarprijs-2026-0628-course-dames"
+ ],
+ "metadata_sources": [],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "Vierde wedstrijddag van de Windsurfer LT Jaarprijs 2026, samen met stop 4 van de Holland Windsurfing Serie (holland-windsurfing-serie-2026-0628). De overall-uitslag telde daar voor de klasse Windsurfer.",
+  "Dit is de verbeterde uitslag van 1 juli 2026. In de eerste versie (28 juni) ontbrak Jelle de Kruijk, die later is toegevoegd.",
+  "De races van deze dag tellen ook mee in het jaarklassement windsurfer-lt-jaarprijs-2026; welke races dat zijn staat in data/seizoen_dagen.json.",
+  "Het lichaamsgewicht dat in de pdf achter de namen staat is niet overgenomen; het origineel staat daarom in local-only/ en niet in git."
+ ],
+ "organizer": "Windsurfer LT Nederland"
+}

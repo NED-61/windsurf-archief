@@ -5,7 +5,8 @@ Zet om (scope nl):
 - NK Race 1999 ('Open Nederlandse Kampioenschappen Race 1999 - Eindstand', scan van een afdruk van ssn.nl van 6 mei 1999):
   heren, dames en jeugd. Overgetikt van het beeld (tabel T) en nagerekend.
 - NK Formula 1999 ('Surfclub Gooimeer, ONK FW', 10 oktober 1999; scan). Overgetikt (tabel T) en nagerekend.
-- NK Course 2004: Grevelingen (22/23 mei) en Muiderzand (12/13 juni), uitslag op de homepage van Adri Keet (Sailwave).
+- NK Course 2004: Muiderzand (12/13 juni), uitslag op de homepage van Adri Keet (Sailwave). De pagina over de Grevelingen (22/23 mei) wordt alleen nog bewaard als bron:
+  de uitslag komt sinds december 2026 van de site van de NVW (tools/import_web_ronde4.py), met verbeterde scores en Formula Experience apart.
 - NK Course 2005: stand Formula gold fleet 'na Medemblik' (Sailwave 1.58), 23 races. Tussenstand.
 - NK Course 2006: 'NKtotaal2006' (Excel-export, 1 september 2006) wordt alleen nog bewaard als bron. De uitslag en event.json komen sinds december 2026 uit de
   gepubliceerde einduitslag (tools/import_wayback_ronde3.py), die cel voor cel gelijk is op één tikfout na.
@@ -85,12 +86,7 @@ EVENTS = {
          "Locatie AFGELEID uit de naam van de organiserende club (Surfclub Gooimeer); de plaats zelf staat niet in de bron.",
          "Los evenement naast NK Race 1999 (ander kampioenschap, andere datum); daarom de datum in de mapnaam."],
         organizer="Surfclub Gooimeer", name_published="SURFCLUB GOOIMEER, ONK FW"),
-    "nk-course-2004-0522": ev(2004, "NK Course 2004, Grevelingen", "2004-05-22", "2004-05-23", "Grevelingen",
-        [HERKOMST,
-         "Uitslag op de homepage van Adri Keet onder de kop 'Grevelingen NK 2004, 22/23 mei' ('de eerste wedstrijd van het seizoen'); volgens die pagina vier races op zaterdag en vijf op zondag. De pagina verwijst voor het nieuws naar de NVW (www.wedstrijdsurfen.nl).",
-         "Het stopnummer staat niet in de bron (datum in de mapnaam). Het veld is internationaal: een groot aantal Belgische riders (zeilnummers met 'B').",
-         "De pagina bevat ook het wedstrijdverslag van Adri Keet; om die tekst (publicatie niet afgesproken) staat het origineel in local-only/ en niet in git."],
-        name_published="Grevelingen NK 2004, 22/23 mei"),
+    "nk-course-2004-0522": ev(2004, "NK Course 2004, Grevelingen", "2004-05-22", "2004-05-23", "Grevelingen", [HERKOMST]),      # only for the place of the source file; event.json: import_web_ronde4.py
     "nk-course-2004-0612": ev(2004, "NK Course 2004, Muiderzand", "2004-06-12", "2004-06-13", "Muiderzand",
         [HERKOMST,
          "Uitslag op de homepage van Adri Keet onder de kop 'Muiderzand NK 2004, 12/13 juni' (Markermeer); volgens die pagina vier races op zaterdag en één op zondag. De pagina verwijst voor uitslagen en video naar de NVW (www.wedstrijdsurfen.nl).",
@@ -629,26 +625,6 @@ NET_ONLY = ("De bron geeft alleen het netto (kolom '{}'), geen totaal, en markee
             "alleen daarmee kloppen alle gepubliceerde netto-scores.")
 
 
-def build_2004_grevelingen():
-    slug = "nk-course-2004-0522"; src = bron("Grevelingen_0504.htm")
-    rows = next(t for t in leaf_tables(soup_of(src)) if any(r and r[0] == "Pos" for r in t))
-    hi = next(i for i, r in enumerate(rows) if r[0] == "Pos")
-    head = rows[hi]; races = head[5:-1]
-    assert head[:5] == ["Pos", "Klasse", "Groep", "Zeilnr", "Naam"] and races == [f"R{i}" for i in range(1, 10)] and head[-1] == "Pts", head
-    entries = []
-    for r in rows[hi + 1:]:
-        assert len(r) == len(head), r
-        e = {"rank": int(r[0]), "person": None, "sail": r[3], "name": r[4], "division": r[2], "subdivision": r[1]}
-        assert not cells_to(e, races, r[5:-1])
-        e.update(total=None, net=num(r[-1]))
-        entries.append(e)
-    return [finish_2004(slug, src, "nk-2004-0522-course-formula", entries, races, "Pts",
-                        ["Uitslag van het NK-weekeinde op de Grevelingen van 22 en 23 mei 2004 (Sailwave-tabel op de homepage van Adri Keet): negen races, één vloot.",
-                         "De kolom Klasse (FW = Formula Windsurfing, FWY = jeugd, FE = Formula Experience) staat in subdivision, de kolom Groep (Male, Master, Female) in division.",
-                         "Zeilnummers zoals gepubliceerd: Belgische riders met een 'B' of 'b' achter het nummer ('8 b', '5 B'), twee met 'vyf10' en 'vyf7'. Ron Ruiter heeft in R1 5.3 punten (zo gepubliceerd; vermoedelijk toegekende punten).",
-                         "Jelle Vermeulen staat twee keer in de bron: op plaats 32 met zeilnummer 253 en op plaats 61 met 465 en in alle races DNC."])]
-
-
 def build_2004_muiderzand():
     import html as H
     slug = "nk-course-2004-0612"; src = bron("Muiderzand_0604.htm")
@@ -968,7 +944,7 @@ def build_wsh_2025():
     return out
 
 
-BUILDERS = [("nk-course-1999", build_race_1999), ("nk-course-1999-1010", build_fw_1999), ("nk-course-2004-0522", build_2004_grevelingen),
+BUILDERS = [("nk-course-1999", build_race_1999), ("nk-course-1999-1010", build_fw_1999),
             ("nk-course-2004-0612", build_2004_muiderzand), ("nk-course-2005", build_2005), ("nk-course-2007", build_2007),
             ("nk-slalom-2007", build_slalom_2007), ("nk-course-2009-stop1", build_2009_grevelingendam), ("nk-course-2009-stop2", build_2009_scheveningen),
             ("wsh-windsurf-weekend-2025", build_wsh_2025)]

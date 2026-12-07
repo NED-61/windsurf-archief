@@ -11,7 +11,10 @@
  "location": "Grevelingendam",
  "discipline": "course_race",
  "classes": [
-  "north-sea-cup-2012-course-formula"
+  "north-sea-cup-2012-course-formula",
+  "north-sea-cup-2012-course-rs-x",
+  "north-sea-cup-2012-course-raceboard",
+  "north-sea-cup-2012-course-techno-293"
  ],
  "metadata_sources": [
   {
@@ -22,8 +25,8 @@
  ],
  "notes": [
   "Gepubliceerd als 'North Sea Cup 2012 - WWT en Nederlandse Vereniging van Wedstrijdsurfers - North Sea Cup Grevelingendam - 28 en 29 april 2012 - Einduitslag Formula Windsurfing Class' (Sailwave 2.5). Datum en locatie staan in de bron.",
-  "Alleen de klasse Formula Windsurfing is aangeleverd; andere klassen van dit evenement staan niet in het archief.",
-  "Scope nl zoals North Sea Cup 2015 (aanwijzing van de gebruiker, 4 oktober 2026). De North Sea Cup was een reeks met ook een Britse wedstrijd ('North Sea Cup – UK', Herne Bay, 2-4 juni 2012, volgens de klassensite); het veld is internationaal."
+  "Scope nl zoals North Sea Cup 2015 (aanwijzing van de gebruiker, 4 oktober 2026). De North Sea Cup was een reeks met ook een Britse wedstrijd ('North Sea Cup – UK', Herne Bay, 2-4 juni 2012, volgens de klassensite); het veld is internationaal.",
+  "De klassen RS:X, Raceboard en Techno 293 komen van de sites van de internationale Raceboard- en Techno 293-klasse (tools/import_web_ronde4.py, december 2026). De geboortejaren in die bestanden zijn niet overgenomen; de originelen staan daarom in local-only/ en niet in git."
  ],
  "organizer": "WWT en Nederlandse Vereniging van Wedstrijdsurfers",
  "name_published": "North Sea Cup 2012"

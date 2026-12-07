@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-course-techno-293",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "WindSurfing + Techno293 Class",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "WSCA"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 1, Discards: 0, To count: 1, Entries: 1, Scoring system: Appendix A'; punten = plaats per wedstrijddag",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026/bronnen/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen; een tabel die op de volgende pagina doorloopt samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Wedstrijd wordt niet verplaatst' (24 oktober 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "de finale in Dordrecht (25 oktober) ging niet door: 'De huidige stand is daarmee ook de definitieve eindstand.'"
+   }
+  ],
+  "verified": "1 riders (bron: Entries 1); plaatsen 1 tot en met 1 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; geen weglatingen; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf.",
+  "Gepubliceerd als 'Holland Windsurfing Serie Overall 2026 - WindSurfing + Techno293 Class' ('Sailed: 1, Discards: 0, To count: 1, Entries: 1, Scoring system: Appendix A').",
+  "Per wedstrijddag telt de plaats in de eigen klasse. STA = Ter Aar (29 maart), WSCA = Aalsmeer. Codes tellen het aantal inschrijvingen + 1.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kian-van-grasstek",
+   "sail": "NED 179",
+   "nationality": "NED",
+   "name": "Kian van Grasstek",
+   "gender": "male",
+   "club": "SCTA",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0
+  }
+ ],
+ "detail": {}
+}

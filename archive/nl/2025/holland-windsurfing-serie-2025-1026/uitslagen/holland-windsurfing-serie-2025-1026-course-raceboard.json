@@ -1,0 +1,96 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2025-1026-course-raceboard",
+ "event": {
+  "name": "Holland Windsurfing Serie 2025, Leidschendam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2025,
+  "stop_number": 8,
+  "stops_known": null,
+  "date": "2025-10-26",
+  "location": "Leidschendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "Raceboard",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025HWS8-raceboard.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/2025HWS8",
+  "file": "local-only/nl/2025/holland-windsurfing-serie-2025-1026/bronnen/manage2sail-2025HWS8-raceboard.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; geen weglatingen; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/2025HWS8 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Raceboard' op manage2sail.com, bijgewerkt op 2025-10-26.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "Alleen R1 heeft punten; R2, R3, R4, R5 staat leeg in de bron en is weggelaten."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jan-willem-baan",
+   "sail": "NED 778",
+   "nationality": "NED",
+   "name": "Jan Willem Baan",
+   "name_published": "Jan Willem BAAN",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0
+  },
+  {
+   "rank": 2,
+   "person": "bert-peters",
+   "sail": "NED 124",
+   "nationality": "NED",
+   "name": "Bert Peters",
+   "name_published": "Bert PETERS",
+   "points": [
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 2.0,
+   "net": 2.0
+  },
+  {
+   "rank": 3,
+   "person": "saskia-van-smoorenburg",
+   "sail": "NED 733",
+   "nationality": "NED",
+   "name": "Saskia van Smoorenburg",
+   "name_published": "Saskia van SMOORENBURG",
+   "club": "Surfclub ter Aar",
+   "points": [
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 3.0,
+   "net": 3.0
+  }
+ ],
+ "detail": {}
+}

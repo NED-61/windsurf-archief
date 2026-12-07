@@ -1,0 +1,1235 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-course-windsurfer",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "WindSurfing + Windsurfer Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "STA",
+   "Reeuwijk",
+   "WSCA",
+   "Oostvoorne",
+   "Leidschendam"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 43, Scoring system: Appendix A'; punten = plaats per wedstrijddag",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026/bronnen/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen; een tabel die op de volgende pagina doorloopt samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Wedstrijd wordt niet verplaatst' (24 oktober 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "de finale in Dordrecht (25 oktober) ging niet door: 'De huidige stand is daarmee ook de definitieve eindstand.'"
+   }
+  ],
+  "verified": "43 riders (bron: Entries 43); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 44 punten (43 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf.",
+  "Gepubliceerd als 'Holland Windsurfing Serie Overall 2026 - WindSurfing + Windsurfer Class' ('Sailed: 5, Discards: 1, To count: 4, Entries: 43, Scoring system: Appendix A').",
+  "Per wedstrijddag telt de plaats in de eigen klasse. STA = Ter Aar (29 maart), WSCA = Aalsmeer. Codes tellen het aantal inschrijvingen + 1.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "De regels staan in de pdf niet precies op volgorde van plaats; hier wel.",
+  "Oostvoorne: de plaats in de overall-uitslag van de Windsurfer LT Jaarprijs van die dag (windsurfer-lt-jaarprijs-2026-0628).",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 031",
+   "nationality": "NED",
+   "name": "Marcel van der Ploeg",
+   "name_published": "Marcel VAN DER PLOEG",
+   "gender": "male",
+   "club": "VW",
+   "points": [
+    1.0,
+    44.0,
+    2.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 51.0,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "elise-philipsen",
+   "sail": "NED 2607",
+   "nationality": "NED",
+   "name": "Elise Philipsen",
+   "name_published": "Elise PHILIPSEN",
+   "gender": "female",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    9.0,
+    3.0,
+    8.0,
+    31.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 56.0,
+   "net": 25.0
+  },
+  {
+   "rank": 3,
+   "person": "leverne-van-wanum",
+   "sail": "NED 1105",
+   "nationality": "NED",
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne VAN WANUM",
+   "gender": "female",
+   "club": "SCTA",
+   "points": [
+    5.0,
+    1.0,
+    7.0,
+    14.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 71.0,
+   "net": 27.0
+  },
+  {
+   "rank": 4,
+   "person": "stijn-lameij",
+   "sail": "NED 599",
+   "nationality": "NED",
+   "name": "Stijn Lameij",
+   "name_published": "Stijn LAMEIJ",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    7.0,
+    44.0,
+    5.0,
+    29.0,
+    3.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 88.0,
+   "net": 44.0
+  },
+  {
+   "rank": 5,
+   "person": "hetty-van-stenis",
+   "sail": "8441",
+   "name": "Hetty van Stenis",
+   "name_published": "Hetty VAN STENIS",
+   "gender": "female",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    12.0,
+    2.0,
+    10.0,
+    34.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 102.0,
+   "net": 58.0
+  },
+  {
+   "rank": 6,
+   "person": "wim-peter-van-tiggele",
+   "sail": "NED 447",
+   "nationality": "NED",
+   "name": "Wim-Peter van Tiggele",
+   "name_published": "Wim-Peter VAN TIGGELE",
+   "gender": "male",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    4.0,
+    44.0,
+    4.0,
+    12.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 108.0,
+   "net": 64.0
+  },
+  {
+   "rank": 7,
+   "person": "ingard-borgel",
+   "sail": "GER 640",
+   "nationality": "GER",
+   "name": "Ingard Borgel",
+   "name_published": "Ingard BORGEL",
+   "gender": "female",
+   "club": "WCJ",
+   "points": [
+    6.0,
+    44.0,
+    6.0,
+    21.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 121.0,
+   "net": 77.0
+  },
+  {
+   "rank": 8,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "nationality": "NED",
+   "name": "Paul van der Sluijs",
+   "name_published": "Paul VAN DER SLUIJS",
+   "gender": "male",
+   "club": "WSCA",
+   "points": [
+    44.0,
+    44.0,
+    1.0,
+    5.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 138.0,
+   "net": 94.0
+  },
+  {
+   "rank": 9,
+   "person": "harold-elfring",
+   "sail": "NED 2891",
+   "nationality": "NED",
+   "name": "Harold Elfring",
+   "name_published": "Harold ELFRING",
+   "gender": "male",
+   "club": "KNZRV",
+   "points": [
+    44.0,
+    44.0,
+    3.0,
+    4.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 139.0,
+   "net": 95.0
+  },
+  {
+   "rank": 10,
+   "person": "leroy-wevers",
+   "sail": "NED 904",
+   "nationality": "NED",
+   "name": "Leroy Wevers",
+   "name_published": "Leroy WEVERS",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    3.0,
+    44.0,
+    44.0,
+    7.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 142.0,
+   "net": 98.0
+  },
+  {
+   "rank": 11,
+   "person": "henk-griffioen",
+   "sail": "NED 378",
+   "nationality": "NED",
+   "name": "Henk Griffioen",
+   "name_published": "Henk GRIFFIOEN",
+   "gender": "male",
+   "club": "Watersportvereniging vinkeveen abcoude",
+   "points": [
+    2.0,
+    44.0,
+    44.0,
+    10.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 144.0,
+   "net": 100.0
+  },
+  {
+   "rank": 12,
+   "person": "nina-boons",
+   "sail": "82",
+   "name": "Nina Boons",
+   "name_published": "Nina BOONS",
+   "gender": "female",
+   "club": "VVW I-O",
+   "points": [
+    10.0,
+    44.0,
+    44.0,
+    44.0,
+    6.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 148.0,
+   "net": 104.0
+  },
+  {
+   "rank": 13,
+   "person": "davey-van-balen",
+   "sail": "NED 079",
+   "nationality": "NED",
+   "name": "Davey van Balen",
+   "name_published": "Davey VAN BALEN",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    8.0,
+    44.0,
+    9.0,
+    44.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 149.0,
+   "net": 105.0
+  },
+  {
+   "rank": 14,
+   "person": "lucien-vdelst",
+   "sail": "NED 067",
+   "nationality": "NED",
+   "name": "Lucien van Delst",
+   "name_published": "Lucien VAN DELST",
+   "gender": "male",
+   "club": "WSCA",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    23.0,
+    2.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 157.0,
+   "net": 113.0
+  },
+  {
+   "rank": 15,
+   "person": "peter-van-schie",
+   "sail": "NED 0092",
+   "nationality": "NED",
+   "name": "Peter van Schie",
+   "name_published": "Peter VAN SCHIE",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    1.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 177.0,
+   "net": 133.0
+  },
+  {
+   "rank": 16,
+   "person": "albert-meppelink",
+   "sail": "NED 165",
+   "nationality": "NED",
+   "name": "Albert Meppelink",
+   "name_published": "Albert MEPPELINK",
+   "gender": "male",
+   "club": "WSVAC",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    2.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 178.0,
+   "net": 134.0
+  },
+  {
+   "rank": 17,
+   "person": "anne-jelmer-drent",
+   "sail": "NED 899",
+   "nationality": "NED",
+   "name": "Anne-Jelmer Drent",
+   "name_published": "Anne-Jelmer DRENT",
+   "gender": "male",
+   "club": "Rutbeek Surfivors",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    44.0,
+    4.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 180.0,
+   "net": 136.0
+  },
+  {
+   "rank": 18,
+   "person": "ron-hartog",
+   "sail": "NED 752",
+   "nationality": "NED",
+   "name": "Ron Hartog",
+   "name_published": "Ron HARTOG",
+   "gender": "male",
+   "club": "WVW",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    6.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 182.0,
+   "net": 138.0
+  },
+  {
+   "rank": 19,
+   "person": "arnold-brinkman",
+   "sail": "NED 662",
+   "nationality": "NED",
+   "name": "Arnold Brinkman",
+   "name_published": "Arnold BRINKMAN",
+   "gender": "male",
+   "club": "Vlietlanden",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    44.0,
+    7.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 183.0,
+   "net": 139.0
+  },
+  {
+   "rank": 20,
+   "person": "hertbert-weynand",
+   "sail": "GER 097",
+   "nationality": "GER",
+   "name": "Herbert Weynand",
+   "name_published": "Herbert WEYNAND",
+   "gender": "male",
+   "club": "WCJ",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    8.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 184.0,
+   "net": 140.0
+  },
+  {
+   "rank": 21,
+   "person": "kevin-mevissen",
+   "sail": "NED 1179",
+   "nationality": "NED",
+   "name": "Kevin Mevissen",
+   "name_published": "Kevin MEVISSEN",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    44.0,
+    8.5
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 184.5,
+   "net": 140.5
+  },
+  {
+   "rank": 21,
+   "person": "maurice-van-grasstek",
+   "sail": "NED 0279",
+   "nationality": "NED",
+   "name": "Maurice van Grasstek",
+   "name_published": "Maurice VAN GRASSTEK",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    44.0,
+    8.5
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 184.5,
+   "net": 140.5
+  },
+  {
+   "rank": 23,
+   "person": "manuel-voskamp",
+   "sail": "NED 494",
+   "nationality": "NED",
+   "name": "Manuel Voskamp",
+   "name_published": "Manuel VOSKAMP",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    9.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 185.0,
+   "net": 141.0
+  },
+  {
+   "rank": 24,
+   "person": "bart-grandiek",
+   "sail": "NED 417",
+   "nationality": "NED",
+   "name": "Bart Grandiek",
+   "name_published": "Bart GRANDIEK",
+   "gender": "male",
+   "club": "W.V.W",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    11.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 187.0,
+   "net": 143.0
+  },
+  {
+   "rank": 25,
+   "person": "michel-kunkeler",
+   "sail": "NED 1578",
+   "nationality": "NED",
+   "name": "Michel Kunkeler",
+   "name_published": "Michel KUNKELER",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    11.0,
+    44.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 187.0,
+   "net": 143.0
+  },
+  {
+   "rank": 26,
+   "person": "anthony-halma",
+   "sail": "NED 289",
+   "nationality": "NED",
+   "name": "Anthony Halma",
+   "name_published": "Anthony HALMA",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    11.0,
+    44.0,
+    44.0,
+    44.0,
+    44.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 187.0,
+   "net": 143.0
+  },
+  {
+   "rank": 27,
+   "person": "jurian-velthuis",
+   "sail": "NED 663",
+   "nationality": "NED",
+   "name": "Jurian Velthuis",
+   "name_published": "Jurian VELTHUIS",
+   "gender": "male",
+   "club": "WSCBB",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    13.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 189.0,
+   "net": 145.0
+  },
+  {
+   "rank": 28,
+   "person": "piet-van-dooren",
+   "sail": null,
+   "sail_published": "NED No number",
+   "name": "Piet van Dooren",
+   "name_published": "Piet VAN DOOREN",
+   "gender": "male",
+   "club": "Windsurfclub Beekse Bergen",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    15.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 191.0,
+   "net": 147.0
+  },
+  {
+   "rank": 29,
+   "person": "kees-tijsen",
+   "sail": "NED 1451",
+   "nationality": "NED",
+   "name": "Kees Tijsen",
+   "name_published": "Kees TIJSEN",
+   "gender": "male",
+   "club": "WVA",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    16.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 192.0,
+   "net": 148.0
+  },
+  {
+   "rank": 30,
+   "person": "simon-van-der-sluijs",
+   "sail": "NED 15",
+   "nationality": "NED",
+   "name": "Simon van der Sluijs",
+   "name_published": "Simon VAN DER SLUIJS",
+   "gender": "male",
+   "club": "SVSE",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    17.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 193.0,
+   "net": 149.0
+  },
+  {
+   "rank": 31,
+   "person": "marco-ootes",
+   "sail": "NED 950",
+   "nationality": "NED",
+   "name": "Marco Ootes",
+   "name_published": "Marco OOTES",
+   "gender": "male",
+   "club": "WVW",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    18.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 194.0,
+   "net": 150.0
+  },
+  {
+   "rank": 32,
+   "person": "chris-massenberg",
+   "sail": "NED 1333",
+   "nationality": "NED",
+   "name": "Chris Massenberg",
+   "name_published": "Chris MASSENBERG",
+   "gender": "male",
+   "club": "EWVA",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    19.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 195.0,
+   "net": 151.0
+  },
+  {
+   "rank": 33,
+   "person": "jeroen-onck",
+   "sail": "NED 145",
+   "nationality": "NED",
+   "name": "Jeroen Onck",
+   "name_published": "Jeroen ONCK",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    20.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 196.0,
+   "net": 152.0
+  },
+  {
+   "rank": 34,
+   "person": "anita-jansen",
+   "sail": "NED 1132",
+   "nationality": "NED",
+   "name": "Anita Jansen",
+   "name_published": "Anita JANSEN",
+   "gender": "female",
+   "club": "IWCA",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    22.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 198.0,
+   "net": 154.0
+  },
+  {
+   "rank": 35,
+   "person": "rob-van-der-linde",
+   "sail": null,
+   "sail_published": "RvdL",
+   "name": "Rob v.d. Linde",
+   "gender": "male",
+   "club": "VW",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    24.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 200.0,
+   "net": 156.0
+  },
+  {
+   "rank": 36,
+   "person": "lex-teeuwen",
+   "sail": "NED 144",
+   "nationality": "NED",
+   "name": "Lex Teeuwen",
+   "name_published": "Lex TEEUWEN",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    25.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 201.0,
+   "net": 157.0
+  },
+  {
+   "rank": 37,
+   "person": "wouter-van-aalst",
+   "sail": "2314",
+   "name": "Wouter van Aalst",
+   "name_published": "Wouter VAN AALST",
+   "gender": "male",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    26.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 202.0,
+   "net": 158.0
+  },
+  {
+   "rank": 38,
+   "person": "patrick-coomans",
+   "sail": "LT 478",
+   "name": "Patrick Coomans",
+   "name_published": "Patrick COOMANS",
+   "gender": "male",
+   "club": "Windsurfclub Beekse Bergen",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    27.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 203.0,
+   "net": 159.0
+  },
+  {
+   "rank": 39,
+   "person": "giny-cnossen",
+   "sail": "NED 1950",
+   "nationality": "NED",
+   "name": "Giny Cnossen",
+   "name_published": "Giny CNOSSEN",
+   "gender": "female",
+   "club": "Wsv De Doordrijvers",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    28.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 204.0,
+   "net": 160.0
+  },
+  {
+   "rank": 40,
+   "person": "ron-van-stenis",
+   "sail": "X 689",
+   "name": "Ron van Stenis",
+   "name_published": "Ron VAN STENIS",
+   "gender": "male",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    30.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 206.0,
+   "net": 162.0
+  },
+  {
+   "rank": 41,
+   "person": "ingrid-van-overbeek",
+   "sail": "NED 0328",
+   "nationality": "NED",
+   "name": "Ingrid van Overbeek",
+   "name_published": "Ingrid VAN OVERBEEK",
+   "gender": "female",
+   "club": "WSDP",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    32.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 208.0,
+   "net": 164.0
+  },
+  {
+   "rank": 42,
+   "person": "bjorn-velthuis",
+   "sail": "NED 1908",
+   "nationality": "NED",
+   "name": "Bjorn Velthuis",
+   "name_published": "Bjorn VELTHUIS",
+   "gender": "male",
+   "club": "WSCBB",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    33.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 209.0,
+   "net": 165.0
+  },
+  {
+   "rank": 43,
+   "person": null,
+   "sail": "NED 1902",
+   "nationality": "NED",
+   "name": "Jelle de Kruijk",
+   "name_published": "Jelle DE KRUIJK",
+   "gender": "male",
+   "club": "WSH",
+   "points": [
+    44.0,
+    44.0,
+    44.0,
+    44.0,
+    44.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 220.0,
+   "net": 176.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,99 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-0913-course-division-ii-c-max-9-5m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026, Leidschendam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": 5,
+  "stops_known": null,
+  "date": "2026-09-13",
+  "location": "Leidschendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division-II C (max. 9.5m2)",
+  "class_label_published": "WindSurfing + Division-II C (max. 9.5m2) Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 2, Scoring system: Appendix B'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "20260913_HWS_Leidschendam-Vlietland.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/09/20260913_HWS_Leidschendam-Vlietland.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026-0913/bronnen/20260913_HWS_Leidschendam-Vlietland.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabel van de Sailwave-pdf via de lijnen van de cellen",
+  "metadata_sources": [],
+  "verified": "2 riders (bron: Entries 2); plaatsen 1 tot en met 2 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 3 punten (2 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/09/20260913_HWS_Leidschendam-Vlietland.pdf.",
+  "Gepubliceerd als 'WindSurfing + Division-II C (max. 9.5m2) Class - Results are final as of 15:39 on September 13, 2026'.",
+  "Achter de namen staat in de bron (M) of (W); dat staat hier in gender."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-barse",
+   "sail": "NED 263",
+   "nationality": "NED",
+   "name": "Marc de Barse",
+   "name_published": "Marc De Barse",
+   "gender": "male",
+   "club": "WSC Reeuwijk",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "nationality": "NED",
+   "name": "Erwin van der Wiel",
+   "gender": "male",
+   "club": "WVA",
+   "points": [
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {
+    "R1": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 11.0,
+   "net": 8.0
+  }
+ ],
+ "detail": {}
+}

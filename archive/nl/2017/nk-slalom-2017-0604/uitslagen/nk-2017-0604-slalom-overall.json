@@ -1,0 +1,811 @@
+{
+ "schema_version": 1,
+ "id": "nk-2017-0604-slalom-overall",
+ "event": {
+  "name": "NK Slalom 2017, Lelystad",
+  "scope": "nl",
+  "series": "NK Slalom",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2017-06-04",
+  "location": "Lelystad",
+  "discipline": "slalom",
+  "gender": null,
+  "class": "Overall",
+  "class_label_published": "NK SLALOM - PROVESIONAL RESULTS JUNE 4TH 2017",
+  "equipment": null
+ },
+ "format": {
+  "type": "elimination",
+  "eliminations": 4,
+  "discards": [
+   1
+  ],
+  "heats_published": false,
+  "no_result_points": 42.0,
+  "eliminations_without_points": [],
+  "scoring_observed": "punten per eliminatie = plaats, winnaar = 0,7; 42 = geen resultaat in die eliminatie (aantal riders)"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_sacha_wp-content_uploads_2017_06_Result-Lelystad-2017.pdf",
+  "url": "http://www.wedstrijdsurfen.nl/sacha/wp-content/uploads/2017/06/Result-Lelystad-2017.pdf",
+  "file": "archive/nl/2017/nk-slalom-2017-0604/bronnen/wedstrijdsurfen.nl_sacha_wp-content_uploads_2017_06_Result-Lelystad-2017.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf, veld voor veld",
+  "metadata_sources": [],
+  "verified": "42 riders; plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend (1 weglating, de slechtste score): gelijk bij alle riders; geen dubbele namen; eliminatie 1-4 vergeleken met nk-2017-slalom-heren (geen resultaat = 42 hier, 45 daar): 3 verschillen (Erwin van Logchem el. 4: 30 tegen 45; Mack van der Eerenbeemt el. 4: 28 tegen 45; Bart Snippert el. 4: 29 tegen 45)"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: http://www.wedstrijdsurfen.nl/sacha/wp-content/uploads/2017/06/Result-Lelystad-2017.pdf, opgehaald uit Common Crawl (CC-MAIN-2017-30).",
+  "Voorlopige uitslag van 4 juni 2017 ('PROVESIONAL RESULTS'). Alleen de punten per eliminatie; geen heats en finales.",
+  "De bron geeft geen statuscodes: 42 punten (het aantal riders) is geen resultaat in die eliminatie. De weglating is niet gemarkeerd; discarded wijst de laatste eliminatie met de slechtste score aan.",
+  "Telt niet mee: 5 ingeschreven rider(s) met in elke eliminatie de hoogste score (geen resultaat; de bron geeft geen statuscodes, dus DNC/DNF is afgeleid) hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jordy-vonk",
+   "sail": "Ned 69",
+   "name": "Jordy Vonk",
+   "division": null,
+   "points": [
+    0.7,
+    0.7,
+    2.0,
+    2.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 5.4,
+   "net": 3.4
+  },
+  {
+   "rank": 2,
+   "person": "ethan-westera",
+   "sail": "Aru 4",
+   "name": "Ethan Westera",
+   "division": null,
+   "points": [
+    2.0,
+    3.0,
+    0.7,
+    3.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 8.7,
+   "net": 5.7
+  },
+  {
+   "rank": 3,
+   "person": "adriaan-van-rijsselberge",
+   "sail": "Ned 2",
+   "name": "Adriaan van Rijsselberge",
+   "division": null,
+   "points": [
+    3.0,
+    6.0,
+    4.0,
+    4.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 17.0,
+   "net": 11.0
+  },
+  {
+   "rank": 4,
+   "person": "ingmar-daldorf",
+   "sail": "Ned 191",
+   "name": "Ingmar Daldorf",
+   "division": null,
+   "points": [
+    8.0,
+    4.0,
+    21.0,
+    0.7
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 33.7,
+   "net": 12.7
+  },
+  {
+   "rank": 5,
+   "person": "dorian-van-rijsselberge",
+   "sail": "Ned 8",
+   "name": "Dorian van Rijsselberge",
+   "division": null,
+   "points": [
+    10.0,
+    2.0,
+    3.0,
+    8.0
+   ],
+   "discarded": [
+    1
+   ],
+   "total": 23.0,
+   "net": 13.0
+  },
+  {
+   "rank": 6,
+   "person": "ennio-dal-pont",
+   "sail": "Ned 46",
+   "name": "Ennio Dal Pont",
+   "division": null,
+   "points": [
+    4.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 19.0,
+   "net": 14.0
+  },
+  {
+   "rank": 7,
+   "person": "teade-de-jong",
+   "sail": "Ned 777",
+   "name": "Teade de Jong",
+   "division": null,
+   "points": [
+    5.0,
+    7.0,
+    8.0,
+    6.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 26.0,
+   "net": 18.0
+  },
+  {
+   "rank": 8,
+   "person": "jakob-kooij",
+   "sail": "Ned 99",
+   "name": "Jakob Kooij",
+   "division": null,
+   "points": [
+    16.0,
+    11.0,
+    7.0,
+    7.0
+   ],
+   "discarded": [
+    1
+   ],
+   "total": 41.0,
+   "net": 25.0
+  },
+  {
+   "rank": 9,
+   "person": "alessio-botten-samiento",
+   "sail": "Per 20",
+   "name": "Alessio Botten Samiento",
+   "division": null,
+   "points": [
+    6.0,
+    8.0,
+    42.0,
+    11.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 67.0,
+   "net": 25.0
+  },
+  {
+   "rank": 10,
+   "person": "bas-mulder",
+   "sail": "Ned 92",
+   "name": "Bas Mulder",
+   "division": null,
+   "points": [
+    13.0,
+    17.0,
+    6.0,
+    9.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 45.0,
+   "net": 28.0
+  },
+  {
+   "rank": 11,
+   "person": "coen-swijnenburg",
+   "sail": "Ned 262",
+   "name": "Coen Swijnenburg",
+   "division": null,
+   "points": [
+    12.0,
+    9.0,
+    9.0,
+    20.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 50.0,
+   "net": 30.0
+  },
+  {
+   "rank": 12,
+   "person": "pieter-eliens",
+   "sail": "Ned 538",
+   "name": "Pieter Eliens",
+   "division": null,
+   "points": [
+    8.0,
+    10.0,
+    13.0,
+    20.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 51.0,
+   "net": 31.0
+  },
+  {
+   "rank": 13,
+   "person": "adri-keet",
+   "sail": "Ned 34",
+   "name": "Adri Keet",
+   "division": null,
+   "points": [
+    11.0,
+    12.0,
+    11.0,
+    10.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 44.0,
+   "net": 32.0
+  },
+  {
+   "rank": 14,
+   "person": "tomas-van-zelst",
+   "sail": "Ned 28",
+   "name": "Tomas van Zelst",
+   "division": null,
+   "points": [
+    9.0,
+    14.0,
+    12.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 77.0,
+   "net": 35.0
+  },
+  {
+   "rank": 15,
+   "person": "thom-vd-sande",
+   "sail": "Ned 184",
+   "name": "Thom vd Sande",
+   "division": null,
+   "points": [
+    17.0,
+    19.0,
+    16.0,
+    12.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 64.0,
+   "net": 45.0
+  },
+  {
+   "rank": 16,
+   "person": "mark-tjon",
+   "sail": "Aru 7",
+   "name": "Mark Tjon",
+   "division": null,
+   "points": [
+    15.0,
+    15.0,
+    23.0,
+    20.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 73.0,
+   "net": 50.0
+  },
+  {
+   "rank": 17,
+   "person": "maurits-franken",
+   "sail": "Ned 35",
+   "name": "Maurits Franken",
+   "division": null,
+   "points": [
+    14.0,
+    13.0,
+    24.0,
+    23.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 74.0,
+   "net": 50.0
+  },
+  {
+   "rank": 18,
+   "person": "marco-van-der-leer",
+   "sail": "Ned 207",
+   "name": "Marco van der Leer",
+   "division": null,
+   "points": [
+    18.0,
+    20.0,
+    17.0,
+    21.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 76.0,
+   "net": 55.0
+  },
+  {
+   "rank": 19,
+   "person": "bart-waardijk",
+   "sail": "Ned 189",
+   "name": "Bart Waardijk",
+   "division": null,
+   "points": [
+    22.0,
+    26.0,
+    19.0,
+    14.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 81.0,
+   "net": 55.0
+  },
+  {
+   "rank": 20,
+   "person": "robert-de-leeuw",
+   "sail": "Ned 118",
+   "name": "Robert de Leeuw",
+   "division": null,
+   "points": [
+    24.0,
+    24.0,
+    20.0,
+    16.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 84.0,
+   "net": 60.0
+  },
+  {
+   "rank": 21,
+   "person": "jelle-van-der-veen",
+   "sail": "Ned 225",
+   "name": "Jelle van der Veen",
+   "division": null,
+   "points": [
+    42.0,
+    22.0,
+    27.0,
+    15.0
+   ],
+   "discarded": [
+    1
+   ],
+   "total": 106.0,
+   "net": 64.0
+  },
+  {
+   "rank": 22,
+   "person": "max-baaijen",
+   "sail": "Ned 61",
+   "name": "Max Baaijen",
+   "division": null,
+   "points": [
+    19.0,
+    21.0,
+    25.0,
+    25.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 90.0,
+   "net": 65.0
+  },
+  {
+   "rank": 23,
+   "person": "pieter-bartlema",
+   "sail": "Ned 77",
+   "name": "Pieter Bartlema",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    15.0,
+    13.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 112.0,
+   "net": 70.0
+  },
+  {
+   "rank": 24,
+   "person": "martijn-van-noord",
+   "sail": "Ned 703",
+   "name": "Martijn van Noord",
+   "division": null,
+   "points": [
+    21.0,
+    25.0,
+    26.0,
+    26.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 98.0,
+   "net": 72.0
+  },
+  {
+   "rank": 25,
+   "person": "twan-verseput",
+   "sail": "Ned 127",
+   "name": "Twan Verseput",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    10.0,
+    20.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 114.0,
+   "net": 72.0
+  },
+  {
+   "rank": 26,
+   "person": "milan-kuppens",
+   "sail": "Ned 169",
+   "name": "Milan Kuppens",
+   "division": null,
+   "points": [
+    20.0,
+    16.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 120.0,
+   "net": 78.0
+  },
+  {
+   "rank": 27,
+   "person": "peter-mulder",
+   "sail": "Ned 95",
+   "name": "Peter Mulder",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    14.0,
+    22.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 120.0,
+   "net": 78.0
+  },
+  {
+   "rank": 28,
+   "person": "erwin-van-logchem",
+   "sail": "Ned 760",
+   "name": "Erwin van Logchem",
+   "division": null,
+   "points": [
+    25.0,
+    27.0,
+    29.0,
+    30.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 111.0,
+   "net": 81.0
+  },
+  {
+   "rank": 29,
+   "person": "maarten-oussoren",
+   "sail": "Aru 11",
+   "name": "Maarten Oussoren",
+   "division": null,
+   "points": [
+    42.0,
+    18.0,
+    22.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 124.0,
+   "net": 82.0
+  },
+  {
+   "rank": 30,
+   "person": "vincent-jansen",
+   "sail": "Ned 199",
+   "name": "Vincent Jansen",
+   "division": null,
+   "points": [
+    26.0,
+    29.0,
+    28.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 125.0,
+   "net": 83.0
+  },
+  {
+   "rank": 31,
+   "person": "rolf-de-ruiter",
+   "sail": "Ned 177",
+   "name": "Rolf de Ruiter",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    18.0,
+    27.0
+   ],
+   "discarded": [
+    2
+   ],
+   "total": 129.0,
+   "net": 87.0
+  },
+  {
+   "rank": 32,
+   "person": "rolf-hauf",
+   "sail": "Ger 786",
+   "name": "Rolf Hauf",
+   "division": null,
+   "points": [
+    42.0,
+    28.0,
+    42.0,
+    24.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 136.0,
+   "net": 94.0
+  },
+  {
+   "rank": 33,
+   "person": "jeroen-giesen",
+   "sail": "Ned 111",
+   "name": "Jeroen Giesen",
+   "division": null,
+   "points": [
+    23.0,
+    42.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 149.0,
+   "net": 107.0
+  },
+  {
+   "rank": 34,
+   "person": "joost-van-vucht",
+   "sail": "Ned 247",
+   "name": "Joost van Vucht",
+   "division": null,
+   "points": [
+    42.0,
+    23.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 149.0,
+   "net": 107.0
+  },
+  {
+   "rank": 35,
+   "person": "mack-van-der-eerenbeemt",
+   "sail": "Aru 9",
+   "name": "Mack van der Eerenbeemt",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    28.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 154.0,
+   "net": 112.0
+  },
+  {
+   "rank": 36,
+   "person": "bart-snippert",
+   "sail": "x57",
+   "name": "Bart Snippert",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    29.0
+   ],
+   "discarded": [
+    3
+   ],
+   "total": 155.0,
+   "net": 113.0
+  },
+  {
+   "rank": 37,
+   "person": "arie-de-bie",
+   "sail": "Ned 226",
+   "name": "Arie de Bie",
+   "division": null,
+   "points": [
+    42.0,
+    30.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 156.0,
+   "net": 114.0
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "Ned 222",
+   "name": "Erik Smeets",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 168.0,
+   "net": 126.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "Ned 152",
+   "name": "Joris Bosman",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 168.0,
+   "net": 126.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "Ned 175",
+   "name": "Fabian van Stijn",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 168.0,
+   "net": 126.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "Ned 277",
+   "name": "Bob Rietbergen",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 168.0,
+   "net": 126.0,
+   "counted": false
+  },
+  {
+   "rank": 38,
+   "person": null,
+   "sail": "Ned 53",
+   "name": "Anton Geesink",
+   "division": null,
+   "points": [
+    42.0,
+    42.0,
+    42.0,
+    42.0
+   ],
+   "discarded": [
+    4
+   ],
+   "total": 168.0,
+   "net": 126.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

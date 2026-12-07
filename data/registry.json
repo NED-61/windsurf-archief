@@ -16739,6 +16739,649 @@
    "outputs": [
     "archive/nl/2006/holland-windsurfing-serie-2006-0611/uitslagen/holland-windsurfing-serie-2006-0611-course-overall.json"
    ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "87986774e5712c0573fe9f58046f20283babc1c3a71024a84282cd7ec8f11f25",
+   "archived": "archive/nl/2026/holland-windsurfing-serie-2026/bronnen/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-division-ii-a-max-6-8m2.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-division-ii-c-max-9-5m2.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-iqfoil.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-raceboard.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-techno-293.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/20260628_HWS-04.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "75c7ce047b72d50c4e3e919018717d23f3f16a9edcbf7285998749687521e8af",
+   "archived": "local-only/nl/2026/holland-windsurfing-serie-2026-0628/bronnen/20260628_HWS-04.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260628_HWS-04.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-division-ii-a-max-6-8m2.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-division-ii-c-max-9-5m2.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-iqfoil.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/20260913_HWS_Leidschendam-Vlietland.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "275366a5870e5c2072e689e3b0cc0e1b43da6d374626f30280377d6a8d26cd8e",
+   "archived": "archive/nl/2026/holland-windsurfing-serie-2026-0913/bronnen/20260913_HWS_Leidschendam-Vlietland.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/09/20260913_HWS_Leidschendam-Vlietland.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-division-ii-a-max-6-8m2.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-division-ii-c-max-9-5m2.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-raceboard.json",
+    "archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS40-division-ii-a.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "b881a5c17f2682604cfc4512361bca99bd2d44c3b2e7fb54391515ea286246c4",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-division-ii-a.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-division-ii-a-max-6-8m2.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS40-division-ii-c.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "8a77f35d7091cf65fb51a464b0c40edbc6b9bc99b3118b1dd29db6d0c82ec0d4",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-division-ii-c.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-division-ii-c-max-9-5m2.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS40-open-windsurf-board.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "521d5cb7b1c4cf2bd201bca65744f29f01f17b4ff330ec9b818b297a2c14b62b",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-open-windsurf-board.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-open-windsurf-board.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS40-raceboard.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "836492e452281ad71c7f72ad7b93f91582f970b1a62cfa63d2a7dde965d54115",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-raceboard.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS40-techno293.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "b793bbf4cc6b270abcf65336fadfeab65217f9f725062a95c2610c69d3ea3151",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-techno293.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-techno-293.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS40-windsurfer.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "2d7f6ff0c1e44264ef1977e545460a3334bc3a0913825be47f30815724e5f9ed",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-windsurfer.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS6-division-ii-a-max-6-8m2.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "3e41dbbce85df1eeede995494fa6f0875c1197231171caa27d5b2bbb787c11a0",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-division-ii-a-max-6-8m2.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-division-ii-a-max-6-8m2.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS6-division-ii-c-max-9-5m2.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "a71ecd9f337915029903350593050b9713422221db41d742c71fd13d0220fa45",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-division-ii-c-max-9-5m2.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-division-ii-c-max-9-5m2.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS6-iqfoil.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "942441f2513dd61c7afc8ba3875830a26361ea5230efd8d9ef3edf871be1fa6a",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-iqfoil.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-iqfoil.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS6-raceboard.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "971ccc5c733b7bed44027cd9ba26c877b98a082d1d056c554abf076c2d8c7c2f",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-raceboard.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS6-windsurfer.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "6c5b7a4923e1e2315f1b8553cc10c2162598287f4fa3a7ca32f5922ec785dfb0",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-windsurfer.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS7-raceboard.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "df2f977c693a94745751f917c34d523c800baf50cdc3135dbfafabaa460f355a",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-0921/bronnen/manage2sail-2025HWS7-raceboard.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS7",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-0921/uitslagen/holland-windsurfing-serie-2025-0921-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025HWS8-raceboard.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "f23390c6f98421160eebbf344182d8ab636fe31f713573679b3fae8832b0cfad",
+   "archived": "local-only/nl/2025/holland-windsurfing-serie-2025-1026/bronnen/manage2sail-2025HWS8-raceboard.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/2025HWS8",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/holland-windsurfing-serie-2025-1026/uitslagen/holland-windsurfing-serie-2025-1026-course-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/Jaarprijs-tussenstand-na-4-races.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9cdd28b380ede0eb79c23a2808ba368e72f3f37d069f2ac5213450f70412fc8d",
+   "archived": "local-only/nl/2026/windsurfer-lt-jaarprijs-2026/bronnen/Jaarprijs-tussenstand-na-4-races.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/07/Jaarprijs-tussenstand-na-4-races.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-a.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-b.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-c.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-d.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-dames.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/_dl_36da3e50_Uitslag-Oostvoorne.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "661046a46907e0edfc56614f893b8e9345d56d50d4f0b76e240b7cee259eea73",
+   "archived": "local-only/nl/2026/windsurfer-lt-jaarprijs-2026-0628/bronnen/Uitslag-Oostvoorne.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/07/Uitslag-Oostvoorne.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-a.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-b.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-c.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-d.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-dames.json",
+    "archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2026-ODCWindsurferLongDistance-windsurfer.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "3c80c0a198492f2cb3f20dc3717872e639abde8bd279be4eb248ce9074b04503",
+   "archived": "local-only/nl/2026/nk-windsurfer-lt-long-distance-2026/bronnen/manage2sail-2026-ODCWindsurferLongDistance-windsurfer.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/ODCWindsurferLongDistance",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-dames.json",
+    "archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-heavy.json",
+    "archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-light.json",
+    "archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/20260714_Surfari.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "1d581f23805aa070e5d911b8400444496e425c2720dadf2415bdaff7f05b5863",
+   "archived": "archive/nl/2026/surf-safari-2026/bronnen/20260714_Surfari.pdf",
+   "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260714_Surfari.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-dames.json",
+    "archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-division-ii-a.json",
+    "archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-jeugd-u18.json",
+    "archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-overall.json",
+    "archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-raceboard.json",
+    "archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025-ijspegel-division-ii-c-9-5m2.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "191ee5a3e272ca3669a06981b9fa17b0a036c01fa0877b9747c8b86acbbcfc8a",
+   "archived": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-division-ii-c-9-5m2.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-division-ii-c.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025-ijspegel-foil.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "32e54b2581a7de5fa68c5fc3559cf4c7aa9a6cb36bd72dcc4166a18fccdd8481",
+   "archived": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-foil.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-foil.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025-ijspegel-raceboard-9-5m2.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e96702b4a0ebd0bdde8230a9e8a9ab584a73548a2e996fc022d348ea38ec54de",
+   "archived": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-raceboard-9-5m2.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-raceboard.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025-ijspegel-techno293.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "a20f8adc236754b17a9678f41aae97c48deaee626903e9d9df2a65d29be02819",
+   "archived": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-techno293.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-techno-293.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/m2s/manage2sail-2025-ijspegel-windsurfer.json",
+   "received": "2026-12-07",
+   "type": "json",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9766193053b32ee810567837c252a6a68c23ea1e63c520862a9aa2430cfe0456",
+   "archived": "local-only/nl/2025/ijspegel-trofee-2025/bronnen/manage2sail-2025-ijspegel-windsurfer.json",
+   "url": "https://www.manage2sail.com/nl-NL/event/75cc2f0e-d429-4c62-ab8c-cf48f737d2f2",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-windsurfer.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2025-Sneekweek-LT-vanaf80.html",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "5a72fe60c1aa834a37bf2d6befe4be83b2698d11f2472cdf58d15fb9333116a3",
+   "archived": "archive/nl/2025/sneekweek-2025/bronnen/2025-Sneekweek-LT-vanaf80.html",
+   "url": "https://www.sneekweek.nl/uitslagen/2025/sneekweek/windsurfer-lt-vanaf-80kg/",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-vanaf-80-kg.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-Sneekweek-LT-heavyweight.html",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e8b56b84a019d1e380ef7d40f9750da53adde990a8341418e30152e51a60401d",
+   "archived": "archive/nl/2026/sneekweek-2026/bronnen/2026-Sneekweek-LT-heavyweight.html",
+   "url": "https://www.sneekweek.nl/uitslagen/2026/sneekweek/windsurfer-lt-heavyweight/",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2026/sneekweek-2026/uitslagen/sneekweek-2026-windsurfer-lt-heavyweight.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-Sneekweek-LT-lightweight.html",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e5450ee64510e8848c322b3ce607ce683441bce83cf7fe006cafe1079ca01689",
+   "archived": "archive/nl/2026/sneekweek-2026/bronnen/2026-Sneekweek-LT-lightweight.html",
+   "url": "https://www.sneekweek.nl/uitslagen/2026/sneekweek/windsurfer-lt-lightweight/",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2026/sneekweek-2026/uitslagen/sneekweek-2026-windsurfer-lt-lightweight.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2026-Sneekweek-LT-dames.html",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "1d74248159076dcff2d606307644892f561364dfd29a208387a21c0c64b413f8",
+   "archived": "archive/nl/2026/sneekweek-2026/bronnen/2026-Sneekweek-LT-dames.html",
+   "url": "https://www.sneekweek.nl/uitslagen/2026/sneekweek/windsurfer-lt-dames/",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2026/sneekweek-2026/uitslagen/sneekweek-2026-windsurfer-lt-dames.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2023-KleineSneekweek-LT.html",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "7d2e493bde03c55d533bb7d2d3668eb24ca34ac2ef804cde0901e173669d93fe",
+   "archived": "archive/nl/2023/kleine-sneekweek-2023/bronnen/2023-KleineSneekweek-LT.html",
+   "url": "https://www.kws-sneek.nl/uitslagen/2023/kleine-sneekweek-2023/windsurfer-lt",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2023/kleine-sneekweek-2023/uitslagen/kleine-sneekweek-2023-windsurfer-lt.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/web/2024-KleineSneekweek-LT-85-2.html",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "b849d56467811f166ff8e32102baed6fcb0bd85ca805766953e6461dae07464b",
+   "archived": "archive/nl/2024/kleine-sneekweek-2024/bronnen/2024-KleineSneekweek-LT-85-2.html",
+   "url": "https://www.kws-sneek.nl/uitslagen/2024/kleine-sneekweek/windsurfer-lt-85-kg-2",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2024/kleine-sneekweek-2024/uitslagen/kleine-sneekweek-2024-windsurfer-lt-boven-85-kg.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/org_raceboard/raceboard.org_wp-content_uploads_sites_3_2022_02_2012_RB-NOrth-Sea-Cup-NED.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "a6ee9e5509a2e586d13f200e6cd1b0322e590848be1234dbfa30861dc14ac73c",
+   "archived": "local-only/nl/2012/north-sea-cup-2012/bronnen/raceboard.org_wp-content_uploads_sites_3_2022_02_2012_RB-NOrth-Sea-Cup-NED.pdf",
+   "url": "https://raceboard.org/wp-content/uploads/sites/3/2022/02/2012_RB-NOrth-Sea-Cup-NED.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-raceboard.json",
+    "archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-rs-x.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/org_techno293/techno293.org_wp-content_uploads_sites_2_2022_02_2012_North-Sea-Cup_NED.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "9c743ad9ffb0208a1a304dcadbb2f9fa4cc65afa4a05be19af73e9f297823e7c",
+   "archived": "local-only/nl/2012/north-sea-cup-2012/bronnen/techno293.org_wp-content_uploads_sites_2_2022_02_2012_North-Sea-Cup_NED.pdf",
+   "url": "https://techno293.org/wp-content/uploads/sites/2/2022/02/2012_North-Sea-Cup_NED.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py; origineel met persoonsgegevens, niet in git",
+   "outputs": [
+    "archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-techno-293.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/org_techno293/techno293.org_wp-content_uploads_sites_2_2022_02_2014_NOrth-Sea-Cup-NED.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "e8714c0f6a075ccb03f84810b2c029e00495afb0239c05c5b6f970b5586ccd62",
+   "archived": "archive/nl/2014/north-sea-cup-2014/bronnen/techno293.org_wp-content_uploads_sites_2_2022_02_2014_NOrth-Sea-Cup-NED.pdf",
+   "url": "https://techno293.org/wp-content/uploads/sites/2/2022/02/2014_NOrth-Sea-Cup-NED.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-bic-techno.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/commoncrawl/nl_wedstrijdsurfen/wedstrijdsurfen.nl_sacha_wp-content_uploads_2017_06_Result-Lelystad-2017.pdf",
+   "received": "2026-12-07",
+   "type": "pdf",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "cf39e65b3b03d931e3667c7c03a232b46afb51a709f9a97f6c048fab12607064",
+   "archived": "archive/nl/2017/nk-slalom-2017-0604/bronnen/wedstrijdsurfen.nl_sacha_wp-content_uploads_2017_06_Result-Lelystad-2017.pdf",
+   "url": "http://www.wedstrijdsurfen.nl/sacha/wp-content/uploads/2017/06/Result-Lelystad-2017.pdf",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2017/nk-slalom-2017-0604/uitslagen/nk-2017-0604-slalom-overall.json"
+   ]
+  },
+  {
+   "ref": "inbox/los/bronnenonderzoek-2026-12-05/wayback/20050126221746_rfen.nl_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_42_tx_1_px_1_xx_1",
+   "received": "2026-12-07",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-07",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "d81ba63366fc49b6259c44c72714bed2c05e2f38b9cabfb63b9f4dc2d3f07953",
+   "archived": "archive/nl/2004/nk-course-2004-0522/bronnen/20050126221746_rfen.nl_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_42_tx_1_px_1_xx_1.html",
+   "url": "https://web.archive.org/web/20050126221746/http://www.wedstrijdsurfen.nl:80/wedstrijdsurfen/wedstrijdsurfen_FE/index.php?dx=100&ax=900&ix=42&tx=1&px=1&xx=1",
+   "notes": "bronnenonderzoek december 2026; verwerkt met tools/import_web_ronde4.py",
+   "outputs": [
+    "archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula-experience.json",
+    "archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula.json"
+   ]
   }
  ]
 }

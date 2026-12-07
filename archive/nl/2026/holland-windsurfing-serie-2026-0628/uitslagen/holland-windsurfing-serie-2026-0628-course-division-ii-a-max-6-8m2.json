@@ -1,0 +1,133 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-0628-course-division-ii-a-max-6-8m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026, Oostvoorne",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2026-06-28",
+  "location": "Oostvoorne",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division-II A (max. 6.8m2)",
+  "class_label_published": "HWS / DIV II A",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "3",
+   "4"
+  ],
+  "discards": 0,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die de gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20260628_HWS-04.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260628_HWS-04.pdf",
+  "file": "local-only/nl/2026/holland-windsurfing-serie-2026-0628/bronnen/20260628_HWS-04.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [],
+  "verified": "4 riders; plaatsen oplopend vanaf 1 (gedeeld: 3); 3 races, elke rij compleet; rangschikking oplopend op netto; geen weglatingen; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260628_HWS-04.pdf.",
+  "Gepubliceerd als 'Oostvoorne HWS - Uitslag: HWS / DIV II A' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept.",
+  "Race 2 staat niet in de tabel van deze klasse: alleen race 1, 3 en 4 tellen, zonder weglating.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lennart-cnossen",
+   "sail": "NED 611",
+   "name": "Lennart Cnossen",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "rob-tiddens",
+   "sail": "NED 1713",
+   "name": "Rob Tiddens",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    2.0,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": "NED 138",
+   "name": "Jurgen van Laarhoven",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 15.0,
+   "counted": false
+  },
+  {
+   "rank": 3,
+   "person": null,
+   "sail": "NED 1001",
+   "name": "Pieter van Wijngaarden",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [],
+   "total": null,
+   "net": 15.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

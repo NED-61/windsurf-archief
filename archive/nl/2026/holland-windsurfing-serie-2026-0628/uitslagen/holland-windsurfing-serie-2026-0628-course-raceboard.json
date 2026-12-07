@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-0628-course-raceboard",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026, Oostvoorne",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2026-06-28",
+  "location": "Oostvoorne",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "HWS / Raceboard",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die de gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "20260628_HWS-04.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260628_HWS-04.pdf",
+  "file": "local-only/nl/2026/holland-windsurfing-serie-2026-0628/bronnen/20260628_HWS-04.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [],
+  "verified": "6 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 4 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260628_HWS-04.pdf.",
+  "Gepubliceerd als 'Oostvoorne HWS - Uitslag: HWS / Raceboard' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jan-willem-baan",
+   "sail": "NED 778",
+   "name": "Jan Willem Baan",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "jasper-overvliet",
+   "sail": "NED 1095",
+   "name": "Jasper Overvliet",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    4.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "bas-van-der-velden",
+   "sail": "NED 266",
+   "name": "Bas van der Velden",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    2.0,
+    3.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 8.0,
+   "name_published": "Bas van der Velde"
+  },
+  {
+   "rank": 4,
+   "person": "saskia-van-smoorenburg",
+   "sail": "NED 733",
+   "name": "Saskia van Smoorenburg",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    3.0,
+    4.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 9.0
+  },
+  {
+   "rank": 5,
+   "person": "ramon-van-de-laar",
+   "sail": null,
+   "name": "Ramon van de Laar",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    null,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 17.0,
+   "sail_published": "NED 1"
+  },
+  {
+   "rank": 6,
+   "person": null,
+   "sail": "NED 168",
+   "name": "Kor-Marten Lok",
+   "nationality": "NED",
+   "division": null,
+   "points": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "1": "DNC",
+    "2": "DNC",
+    "3": "DNC",
+    "4": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 21.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

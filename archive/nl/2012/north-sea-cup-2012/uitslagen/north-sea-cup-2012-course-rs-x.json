@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "id": "north-sea-cup-2012-course-rs-x",
+ "event": {
+  "name": "North Sea Cup 2012",
+  "scope": "nl",
+  "series": "North Sea Cup",
+  "year": 2012,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2012-04-28",
+  "location": "Grevelingendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "RS:X",
+  "class_label_published": "Einduitslag RS-X Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 1,
+  "races_to_count": 6,
+  "scoring_system": "Sailwave 2.5, zoals gepubliceerd: 'Sailed: 7, Discards: 1, To count: 6, Entries: 8, Scoring system: Appendix A Appendix B'",
+  "code_points_published": false,
+  "code_points": 9.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen: elke code telt 9 punten (inschrijvingen + 1); de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "raceboard.org_wp-content_uploads_sites_3_2022_02_2012_RB-NOrth-Sea-Cup-NED.pdf",
+  "url": "https://raceboard.org/wp-content/uploads/sites/3/2022/02/2012_RB-NOrth-Sea-Cup-NED.pdf",
+  "file": "local-only/nl/2012/north-sea-cup-2012/bronnen/raceboard.org_wp-content_uploads_sites_3_2022_02_2012_RB-NOrth-Sea-Cup-NED.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de Sailwave-pdf, veld voor veld",
+  "metadata_sources": [],
+  "verified": "8 riders (bron: Entries 8); plaatsen 1 tot en met 8 zonder gaten; netto oplopend; totaal en netto herrekend (elke code = 9, 1 weglating): gelijk bij alle riders; weglating zoals gemarkeerd: netto klopt bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://raceboard.org/wp-content/uploads/sites/3/2022/02/2012_RB-NOrth-Sea-Cup-NED.pdf, opgehaald uit Common Crawl (CC-MAIN-2024-30).",
+  "Gepubliceerd als 'North Sea Cup 2012 - WWT en Nederlandse Vereniging van Wedstrijdsurfers - Einduitslag RS-X Class'.",
+  "Een weggelaten score staat in de bron met een minteken ('-4') of tussen haakjes ('(DNF)'). Bij een code staat in points null en de code in race_remarks.",
+  "Het geboortejaar dat in de bron staat is niet overgenomen."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "sara-wennekes",
+   "sail": null,
+   "sail_published": "+",
+   "name": "Sara Wennekes",
+   "name_published": "Sara WENNEKES",
+   "nationality": "NED",
+   "division": "Youth (U20)",
+   "points": [
+    4.0,
+    1.0,
+    2.0,
+    3.0,
+    1.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 16.0,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "huig-jan-tak",
+   "sail": "NED 465",
+   "nationality": "NED",
+   "name": "Huig-Jan Tak",
+   "name_published": "Huig-Jan TAK",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    2.0,
+    2.0,
+    3.0,
+    1.0,
+    4.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 16.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "matthijs-van-t-hoff",
+   "sail": "NED 216",
+   "nationality": "NED",
+   "name": "Matthijs van 't Hoff",
+   "name_published": "Matthijs VAN'T HOFF",
+   "division": "Youth (U20)",
+   "points": [
+    1.0,
+    3.0,
+    1.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 16.0,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "edward-filliers",
+   "sail": "BEL 104",
+   "nationality": "BEL",
+   "name": "Edward Filliers",
+   "name_published": "Edward FILLIERS",
+   "division": "Youth (U20)",
+   "points": [
+    3.0,
+    8.0,
+    4.0,
+    4.0,
+    6.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 35.0,
+   "net": 27.0
+  },
+  {
+   "rank": 5,
+   "person": "joris-van-essen",
+   "sail": "NED 1111",
+   "nationality": "NED",
+   "name": "Joris van Essen",
+   "name_published": "Joris VAN ESSEN",
+   "division": "Youth (U20)",
+   "points": [
+    5.0,
+    4.0,
+    null,
+    null,
+    2.0,
+    1.0,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 39.0,
+   "net": 30.0
+  },
+  {
+   "rank": 6,
+   "person": "morgan-van-cleven",
+   "sail": "FRA 23",
+   "nationality": "FRA",
+   "name": "Morgan van Cleven",
+   "name_published": "Morgan VAN CLEVEN",
+   "division": "Women",
+   "gender": "female",
+   "points": [
+    8.0,
+    6.0,
+    6.0,
+    6.0,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 41.0,
+   "net": 33.0
+  },
+  {
+   "rank": 7,
+   "person": "birger-coucke",
+   "sail": "BEL 134",
+   "nationality": "BEL",
+   "name": "Birger Coucke",
+   "name_published": "Birger COUCKE",
+   "division": "Youth (U20)",
+   "points": [
+    7.0,
+    7.0,
+    5.0,
+    5.0,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 51.0,
+   "net": 42.0
+  },
+  {
+   "rank": 8,
+   "person": "bjorn-coucke",
+   "sail": "BEL 135",
+   "nationality": "BEL",
+   "name": "Bjorn Coucke",
+   "name_published": "Bjorn COUCKE",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    6.0,
+    5.0,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 56.0,
+   "net": 47.0
+  }
+ ],
+ "detail": {}
+}

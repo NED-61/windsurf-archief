@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "id": "windsurfer-lt-jaarprijs-2026-0628-course-d",
+ "event": {
+  "name": "Windsurfer LT Jaarprijs 2026, Oostvoorne",
+  "scope": "nl",
+  "series": "Windsurfer LT Jaarprijs",
+  "year": 2026,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2026-06-28",
+  "location": "Oostvoorne",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Gewichtsklasse D",
+  "class_label_published": "Windsurfer LT / D",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "discards": 1,
+  "scoring_system": "RRS 2025-2028 Appendix B - Lage punten (ZW); codes volgens regel A5.2: elke code = aantal inschrijvingen + 1",
+  "code_points_published": false,
+  "code_points_basis": "afgeleid: de regel die de gepubliceerde netto-scores verklaart; de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "Uitslag-Oostvoorne.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/07/Uitslag-Oostvoorne.pdf",
+  "file": "local-only/nl/2026/windsurfer-lt-jaarprijs-2026-0628/bronnen/Uitslag-Oostvoorne.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: woordposities (tekst-pdf uit ZW via 'Microsoft: Print To PDF'); elke cel toegewezen aan de racekolom met dezelfde rechterkant; weglatingen herkend aan de schuine streep door de cel; rijen in volgorde (gedeelde plaatsen mogelijk)",
+  "metadata_sources": [],
+  "verified": "6 riders; plaatsen oplopend vanaf 1, zonder gedeelde plaatsen; 4 races, elke rij compleet; rangschikking oplopend op netto; 1 weglating(en) per rider, steeds de slechtste score; netto herrekend uit de racepunten met regel A5.2 (elke code = aantal inschrijvingen + 1): gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "windsurfer-lt-jaarprijs-2026-0628-course-overall",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/07/Uitslag-Oostvoorne.pdf.",
+  "Gepubliceerd als 'VWSV Oostvoorne - Oostvoorne race 4 - Uitslag: Windsurfer LT / D' (ZW Zeilwedstrijden programma).",
+  "Codes staan in de bron in kleine letters en zonder punten: in points staat null en de code (in hoofdletters) in race_remarks. Weggelaten scores zijn schuin doorgestreept.",
+  "Het lichaamsgewicht achter de namen is niet overgenomen; de gewichtsklasse staat in division.",
+  "Deelklassement van windsurfer-lt-jaarprijs-2026-0628-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "paul-van-der-sluijs",
+   "sail": "NED 1314",
+   "name": "Paul van der Sluijs",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "simon-van-der-sluijs",
+   "sail": "NED 15",
+   "name": "Simon van der Sluijs",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    2.0,
+    2.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": null,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "chris-massenberg",
+   "sail": "NED 1333",
+   "name": "Chris Massenberg",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    3.0,
+    4.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": null,
+   "net": 8.0
+  },
+  {
+   "rank": 4,
+   "person": "lucien-vdelst",
+   "sail": "NED 67",
+   "name": "Luciën van Delst",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    4.0,
+    3.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 10.0
+  },
+  {
+   "rank": 5,
+   "person": "lex-teeuwen",
+   "sail": "NED 144",
+   "name": "Lex Teeuwen",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": null,
+   "net": 15.0
+  },
+  {
+   "rank": 6,
+   "person": "ron-van-stenis",
+   "sail": "NED 689",
+   "name": "Ron van Stenis",
+   "nationality": "NED",
+   "gender": "male",
+   "division": "D",
+   "points": [
+    6.0,
+    6.0,
+    6.0,
+    null
+   ],
+   "race_remarks": {
+    "4": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": null,
+   "net": 18.0
+  }
+ ],
+ "detail": {}
+}

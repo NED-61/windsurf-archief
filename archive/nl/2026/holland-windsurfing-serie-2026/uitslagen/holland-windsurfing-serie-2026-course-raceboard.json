@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-course-raceboard",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "WindSurfing + Raceboard Class",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "STA",
+   "Reeuwijk",
+   "WSCA",
+   "Oostvoorne",
+   "Leidschendam"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 12, Scoring system: Appendix A'; punten = plaats per wedstrijddag",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026/bronnen/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen; een tabel die op de volgende pagina doorloopt samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Wedstrijd wordt niet verplaatst' (24 oktober 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "de finale in Dordrecht (25 oktober) ging niet door: 'De huidige stand is daarmee ook de definitieve eindstand.'"
+   }
+  ],
+  "verified": "12 riders (bron: Entries 12); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 13 punten (12 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf.",
+  "Gepubliceerd als 'Holland Windsurfing Serie Overall 2026 - WindSurfing + Raceboard Class' ('Sailed: 5, Discards: 1, To count: 4, Entries: 12, Scoring system: Appendix A').",
+  "Per wedstrijddag telt de plaats in de eigen klasse. STA = Ter Aar (29 maart), WSCA = Aalsmeer. Codes tellen het aantal inschrijvingen + 1.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jan-willem-baan",
+   "sail": "NED 778",
+   "nationality": "NED",
+   "name": "Jan Willem Baan",
+   "name_published": "Jan Willem BAAN",
+   "gender": "male",
+   "points": [
+    1.0,
+    3.0,
+    13.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {
+    "WSCA": "DNC"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 21.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "saskia-van-smoorenburg",
+   "sail": "NED 733",
+   "nationality": "NED",
+   "name": "Saskia van Smoorenburg",
+   "name_published": "Saskia VAN SMOORENBURG",
+   "gender": "female",
+   "club": "SCTA",
+   "points": [
+    2.0,
+    6.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 18.0,
+   "net": 12.0
+  },
+  {
+   "rank": 3,
+   "person": "jasper-overvliet",
+   "sail": "NED 1095",
+   "nationality": "NED",
+   "name": "Jasper Overvliet",
+   "name_published": "Jasper OVERVLIET",
+   "gender": "male",
+   "club": "WSCR",
+   "points": [
+    3.0,
+    5.0,
+    3.0,
+    2.0,
+    13.0
+   ],
+   "race_remarks": {
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 26.0,
+   "net": 13.0
+  },
+  {
+   "rank": 4,
+   "person": "remko-streep",
+   "sail": "NED 609",
+   "nationality": "NED",
+   "name": "Remko Streep",
+   "name_published": "Remko STREEP",
+   "gender": "male",
+   "club": "WSCA",
+   "points": [
+    13.0,
+    4.0,
+    1.0,
+    13.0,
+    2.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 33.0,
+   "net": 20.0
+  },
+  {
+   "rank": 5,
+   "person": "bas-van-der-velden",
+   "sail": "NED 266",
+   "nationality": "NED",
+   "name": "Bas van der Velden",
+   "name_published": "Bas VAN DER VELDEN",
+   "gender": "male",
+   "club": "WVO",
+   "points": [
+    13.0,
+    13.0,
+    4.0,
+    3.0,
+    13.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 46.0,
+   "net": 33.0
+  },
+  {
+   "rank": 6,
+   "person": "peter-dannenburg",
+   "sail": "NED 48",
+   "nationality": "NED",
+   "name": "Peter Dannenburg",
+   "name_published": "Peter DANNENBURG",
+   "gender": "male",
+   "club": "WSVZ",
+   "points": [
+    13.0,
+    7.0,
+    13.0,
+    13.0,
+    1.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 47.0,
+   "net": 34.0
+  },
+  {
+   "rank": 7,
+   "person": "jan-de-muyer",
+   "sail": "BEL 13",
+   "nationality": "BEL",
+   "name": "Jan de Muyer",
+   "name_published": "Jan DE MUYER",
+   "gender": "male",
+   "club": "WS Hazewinkel",
+   "points": [
+    13.0,
+    1.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 53.0,
+   "net": 40.0
+  },
+  {
+   "rank": 8,
+   "person": "patric-roelandts",
+   "sail": "BEL 10",
+   "nationality": "BEL",
+   "name": "Patric Roelandts",
+   "gender": "male",
+   "club": "Windsurfing Hazewinkel",
+   "points": [
+    13.0,
+    2.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 54.0,
+   "net": 41.0
+  },
+  {
+   "rank": 9,
+   "person": "albert-grooters",
+   "sail": "NED 1964",
+   "nationality": "NED",
+   "name": "Albert Grooters",
+   "name_published": "Albert GROOTERS",
+   "gender": "male",
+   "club": "VWDTP",
+   "points": [
+    4.0,
+    13.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 56.0,
+   "net": 43.0
+  },
+  {
+   "rank": 10,
+   "person": "ramon-van-de-laar",
+   "sail": null,
+   "sail_published": "NON NONE",
+   "name": "Ramon van de Laar",
+   "name_published": "Ramon VAN DE LAAR",
+   "gender": "male",
+   "club": "WSCBB",
+   "points": [
+    13.0,
+    13.0,
+    13.0,
+    5.0,
+    13.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 57.0,
+   "net": 44.0
+  },
+  {
+   "rank": 11,
+   "person": null,
+   "sail": "ESP 3",
+   "nationality": "ESP",
+   "name": "Pieter van Wijngaarden",
+   "name_published": "Pieter VAN WIJNGAARDEN",
+   "gender": "male",
+   "club": "WSDP",
+   "points": [
+    13.0,
+    13.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNC",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 65.0,
+   "net": 52.0,
+   "counted": false
+  },
+  {
+   "rank": 11,
+   "person": null,
+   "sail": "NED 168",
+   "nationality": "NED",
+   "name": "Kor-Marten Lok",
+   "name_published": "Kor-Marten LOK",
+   "gender": "male",
+   "club": "WSVDZ",
+   "points": [
+    13.0,
+    13.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNC",
+    "WSCA": "DNC",
+    "Oostvoorne": "DNF",
+    "Leidschendam": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 65.0,
+   "net": 52.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

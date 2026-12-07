@@ -180,7 +180,8 @@ STAT_MIN = 6
 BUNDEL = {"Holland Windsurfing Serie", "NK Course", "NK Slalom", "Windsurfer LT Jaarprijs", "Gooimeer Funcup", "Regiocup Midden", "Regiocup Noord", "Regiocup Zuid"}
 ALLEEN_EINDSTAND = {"Holland Windsurfing Serie"}      # many small days: a stop never counts for wins, also when the final standing of that year is missing
 GEEN_STOPS = {("NK Course", 1999)}                     # NK Race and NK Formula: two championships in one year, not two stops
-EINDSTAND = {"nk-slalom-2026"}                         # last stop and final standing in one (foil: 27 rounds over both stops)
+EINDSTAND = {"nk-slalom-2017",                          # final standing over the whole year, per elimination
+             "nk-slalom-2026"}                          # last stop and final standing in one (foil: 27 rounds over both stops)
 
 
 def zet_stops(events):
@@ -359,6 +360,11 @@ def slugify(s):
 REEKS_MIN = 2   # een reekspagina vanaf zoveel edities in het archief; een reeks met één editie heeft alleen de wedstrijdpagina (bereikplan B1.1)
 
 
+# Reeksen met een tweede naam (Max, 7 december 2026: "onk longdistance is ook wel rondje texel"): zin op de reekspagina, en woorden waarop de edities ook te vinden zijn.
+REEKS_OOK = {"Ronde om Texel": ("Voor de windsurfers is dit ook het open NK (ONK) Long Distance, soms ONK Marathon genoemd. De klasse Windsurfer LT heeft een eigen wedstrijd: "
+                                '<a href="nk-windsurfer-lt-long-distance.html">NK Windsurfer LT Long Distance</a>.', "Rondje Texel Round Texel ONK NK Long Distance Longdistance Marathon")}
+
+
 def reeksen(events):
     """Wedstrijdreeksen met een eigen pagina, op slug: naam en edities op datum. Zet ook ev["reeks"] (de slug) bij elke editie, voor de links."""
     per = defaultdict(list)
@@ -461,7 +467,7 @@ def remark_html(rem):
 
 
 def event_meta_line(ev):
-    if ev["series"] in BUNDEL and any(r["format"].get("season_standings") for r in ev["results"]):        # no 'Datum onbekend, locatie onbekend'
+    if ev["series"] in BUNDEL and (any(r["format"].get("season_standings") for r in ev["results"]) or (ev["slug"] in EINDSTAND and not ev["date"])):        # no 'Datum onbekend, locatie onbekend'
         kop = "Tussenstand van het jaar" if all(r.get("provisional") for r in ev["results"]) else "Einduitslag over het hele jaar"
         return kop + (f", organisatie {esc(ev['organizer'])}" if ev.get("organizer") else "")
     bits = []
@@ -1024,10 +1030,11 @@ def reeks_page(P, R, apps):
   <details class="tbl-view"><summary>Als tabel</summary><table class="list"><thead><tr><th scope="col">Jaar</th><th scope="col" class="num">Riders</th></tr></thead><tbody>{tbl}</tbody></table></details>
 </section>"""
     last = es[-1]
+    ook = f"<p>{REEKS_OOK[name][0]}</p>" if name in REEKS_OOK else ""
     body = f"""{crumbs([("wedstrijden.html", "Wedstrijden"), (None, name)], 1)}
 <header class="ph">
   <h1>{esc(name)}</h1>
-  <p class="lede">{f"{len(ys)} jaren en {n_stops(sum(map(is_stop, es)))}" if any(map(is_stop, es)) else f"{len(es)} edities"} in het archief, van {ys[0]} tot en met {ys[-1]}, met {len(sub)} riders en {starts_n} starts. Laatste editie: <a href="../wedstrijd/{esc(last['slug'])}.html">{esc(last['name'])}</a>.</p>
+  <p class="lede">{f"{len(ys)} jaren en {n_stops(sum(map(is_stop, es)))}" if any(map(is_stop, es)) else f"{len(es)} edities"} in het archief, van {ys[0]} tot en met {ys[-1]}, met {len(sub)} riders en {starts_n} starts. Laatste editie: <a href="../wedstrijd/{esc(last['slug'])}.html">{esc(last['name'])}</a>.</p>{ook}
 </header>
 <section class="block">
   <h2>Winnaars per editie</h2>
@@ -1516,7 +1523,7 @@ def write_js_data(out, P, events, results, apps):
         youth_by[pid] = all(is_youth_class(x["r"]) for x in a)   # alleen in jeugdklassen gevaren
         years = sorted({x["ev"]["year"] for x in a})
         riders.append([pid, p["name"], " ".join(p.get("aliases", [])), " ".join(sails), len(a), f"{years[0]}–{years[-1]}" if years[0] != years[-1] else str(years[0])])
-    evs = [[e["slug"], e["name"], e["year"], " ".join(class_label(r) for r in e["results"])] for e in events.values()]
+    evs = [[e["slug"], e["name"], e["year"], " ".join([class_label(r) for r in e["results"]] + [REEKS_OOK.get(e["series"], ("", ""))[1]]).strip()] for e in events.values()]
     evs += [[*jaargang(stops[0]), stops[0]["year"], ""] for e, stops in bundel(list(events.values())) if e is None]
     (out / "assets/search-index.js").write_text("window.ARCHIEF=" + json.dumps({"r": riders, "e": evs}, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
     duel = {"p": {pid: P[pid]["name"] for pid in apps if pid in P},

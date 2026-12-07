@@ -1,0 +1,143 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2025-0601-course-division-ii-c-max-9-5m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2025, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2025,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2025-06-01",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Division-II C (max. 9.5m2)",
+  "class_label_published": "Division-II C",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025HWS40-division-ii-c.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+  "file": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-division-ii-c.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "4 riders; plaatsen 1 tot en met 4 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 5 punten (4 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/2025HWS40 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Division-II C' op manage2sail.com, bijgewerkt op 2025-06-01; daar niet als officieel gemarkeerd.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-de-barse",
+   "sail": "NED 263",
+   "nationality": "NED",
+   "name": "Marc de Barse",
+   "name_published": "Marc de BARSE",
+   "club": "WSC Reeuwijk",
+   "points": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 6.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "peter-wauters",
+   "sail": "BEL 121",
+   "nationality": "BEL",
+   "name": "Peter Wauters",
+   "name_published": "Peter WAUTERS",
+   "points": [
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 9.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "georges-van-wensveen",
+   "sail": "NED 612",
+   "nationality": "NED",
+   "name": "Georges van Wensveen",
+   "name_published": "Georges van WENSVEEN",
+   "club": "Watersportvereniging Woerden",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 16.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "brian-kasto",
+   "sail": "NED 211",
+   "nationality": "NED",
+   "name": "Brian Kasto",
+   "name_published": "Brian KASTO",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {
+    "R1": "DNS",
+    "R2": "DNS",
+    "R3": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 22.0,
+   "net": 17.0
+  }
+ ],
+ "detail": {}
+}

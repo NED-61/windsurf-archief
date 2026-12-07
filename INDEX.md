@@ -103,7 +103,8 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | 2 Uren van Alphen 2004 | Overall | long_distance | 23 | Dick Hoekstra | complete | gecontroleerd | archive/nl/2004/2-uren-van-alphen-2004/uitslagen/2-uren-van-alphen-2004-overall.json |
-| NK Course 2004, Grevelingen | Formula Windsurfing | fleet_racing | 65 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula.json |
+| NK Course 2004, Grevelingen | Formula Experience | fleet_racing | 7 | Teade de Jong | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula-experience.json |
+| NK Course 2004, Grevelingen | Formula Windsurfing | fleet_racing | 59 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0522/uitslagen/nk-2004-0522-course-formula.json |
 | NK Course 2004, Muiderzand | Formula Windsurfing | fleet_racing | 44 | Ben van der Steen | complete | gecontroleerd | archive/nl/2004/nk-course-2004-0612/uitslagen/nk-2004-0612-course-formula.json |
 | Regiocup Midden 2004 (eindklassement) | Overall | series_standings | 27 | Marc de Jong | complete | gecontroleerd | archive/nl/2004/regiocup-midden-2004/uitslagen/regiocup-midden-2004-course-overall.json |
 | Regiocup Midden, 3 april 2004 | Divisie A | fleet_racing | 16 | Adri Keet | complete | gecontroleerd | archive/nl/2004/regiocup-midden-2004-0403/uitslagen/regiocup-midden-2004-0403-course-divisie-a.json |
@@ -437,6 +438,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Course 2012, Grevelingen 30 juni-1 juli | Techno 293 OD | fleet_racing | 17 | Sara Wennekes | complete | gecontroleerd | archive/nl/2012/nk-course-2012-0630/uitslagen/nk-course-2012-0630-techno-293.json |
 | NK Slalom 2012 | Overall | fleet_racing | 57 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2012/nk-slalom-2012/uitslagen/nk-2012-slalom-overall.json |
 | North Sea Cup 2012 | Formula | fleet_racing | 23 | Dennis Littel | complete | gecontroleerd | archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-formula.json |
+| North Sea Cup 2012 | RS:X | fleet_racing | 8 | Sara Wennekes | complete | gecontroleerd | archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-rs-x.json |
+| North Sea Cup 2012 | Raceboard | fleet_racing | 6 | Franck Vanbeselaere | complete | gecontroleerd | archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-raceboard.json |
+| North Sea Cup 2012 | Techno 293 | fleet_racing | 36 | Robert York | complete | gecontroleerd | archive/nl/2012/north-sea-cup-2012/uitslagen/north-sea-cup-2012-course-techno-293.json |
 | Schotsmancup 2012 | Gold fleet | fleet_racing | 6 | Dennis Klaaysen | complete | gecontroleerd | archive/nl/2012/schotsmancup-2012/uitslagen/schotsmancup-2012-slalom-gold.json |
 | Schotsmancup 2012 | Silver fleet | fleet_racing | 8 | Koen Onderbeke | complete | gecontroleerd | archive/nl/2012/schotsmancup-2012/uitslagen/schotsmancup-2012-slalom-zilver.json |
 
@@ -463,6 +467,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | NK Slalom 2014 | Overall | fleet_racing | 29 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2014/nk-slalom-2014/uitslagen/nk-2014-slalom-overall.json |
+| North Sea Cup 2014 | Bic Techno | fleet_racing | 21 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-bic-techno.json |
 | North Sea Cup 2014 | Formula | fleet_racing | 14 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-formula.json |
 | North Sea Cup 2014 | Raceboard, RS-X | fleet_racing | 8 | Karl Lamens | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-raceboard-rsx.json |
 | Ronde om Texel 2014 | Windsurf | long_distance | 34 | Dennis Little | complete | gecontroleerd | archive/nl/2014/ronde-om-texel-2014/uitslagen/ronde-om-texel-2014-long-distance-windsurf.json |
@@ -537,6 +542,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | IJspegel Trofee en Techno Bokaal 2017 | Techno Open | fleet_racing | 1 | Eline Reichgelt | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-techno-open.json |
 | NK Slalom 2017 | Heren (divisies Heren, Jeugd, Master) | elimination | 45 | Jordy Vonk | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-heren.json |
 | NK Slalom 2017 | NK Slalom 2017 - Vrouwen | elimination | 7 | Esther de Geus | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-dames.json |
+| NK Slalom 2017, Lelystad | Overall | elimination | 42 | Jordy Vonk | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017-0604/uitslagen/nk-2017-0604-slalom-overall.json |
 | OKK Course Race 2017 | Foil | fleet_racing | 2 | Marco Boone | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-foil.json |
 | OKK Course Race 2017 | Formula Windsurfing | fleet_racing | 22 | Pieter Eliens | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-formula.json |
 | OKK Course Race 2017 | Raceboard | fleet_racing | 13 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-raceboard.json |
@@ -661,6 +667,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Grote Prijs van Aalsmeer 2023 | Rookies (korte baan) | long_distance | 3 | Neill Chardet | complete | gecontroleerd | archive/nl/2023/gpa-2023/uitslagen/gpa-2023-long-distance-rookies.json |
 | Grote Prijs van Aalsmeer 2023 | Windfoil | long_distance | 17 | Adri Keet | complete | gecontroleerd | archive/nl/2023/gpa-2023/uitslagen/gpa-2023-long-distance-windfoil.json |
 | Grote Prijs van Aalsmeer 2023 | Windsurfer LT / Kona One | long_distance | 19 | Dion Van Laarhoven | complete | gecontroleerd | archive/nl/2023/gpa-2023/uitslagen/gpa-2023-long-distance-windsurfer-lt-kona-one.json |
+| Kleine Sneekweek 2023 | Windsurfer LT | fleet_racing | 11 | Hank Hendrikx | complete | gecontroleerd | archive/nl/2023/kleine-sneekweek-2023/uitslagen/kleine-sneekweek-2023-windsurfer-lt.json |
 | NK Slalom 2023 | Dames | elimination | 5 | Femke van der Veen | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-dames.json |
 | NK Slalom 2023 | Heren | elimination | 32 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-heren.json |
 | NK Slalom 2023 | Heren jeugd | elimination | 25 | Sem Stroosma | complete | gecontroleerd | archive/nl/2023/nk-slalom-2023/uitslagen/nk-2023-slalom-heren-jeugd.json |
@@ -700,6 +707,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Grote Prijs van Aalsmeer 2024 | Rookies (korte baan) | long_distance | 4 | Giny Cnossen | complete | gecontroleerd | archive/nl/2024/gpa-2024/uitslagen/gpa-2024-long-distance-rookies.json |
 | Grote Prijs van Aalsmeer 2024 | Windfoil tot max 9,5 m² | long_distance | 30 | Freerk Blom | complete | gecontroleerd | archive/nl/2024/gpa-2024/uitslagen/gpa-2024-long-distance-windfoil-max-9-5m2.json |
 | Grote Prijs van Aalsmeer 2024 | Windsurfer LT / Kona One | long_distance | 22 | Peter Schie | complete | gecontroleerd | archive/nl/2024/gpa-2024/uitslagen/gpa-2024-long-distance-windsurfer-lt-kona-one.json |
+| Kleine Sneekweek 2024 | Windsurfer LT boven 85 kg | fleet_racing | 5 | Albert Meppelink | complete | gecontroleerd | archive/nl/2024/kleine-sneekweek-2024/uitslagen/kleine-sneekweek-2024-windsurfer-lt-boven-85-kg.json |
 | NK Course 2024 | Formula Foil | fleet_racing | 34 | Freerk BLOM | complete | gecontroleerd | archive/nl/2024/nk-course-2024/uitslagen/nk-2024-course-formula-foil.json |
 | NK Slalom 2024 | Fin (Open & Youth) | elimination | 32 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2024/nk-slalom-2024/uitslagen/nk-2024-slalom-fin.json |
 | NK Slalom 2024 | Foil (Open & Youth) | elimination | 30 | Sem Stroosma | complete | gecontroleerd | archive/nl/2024/nk-slalom-2024/uitslagen/nk-2024-slalom-foil.json |
@@ -784,9 +792,30 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Grote Prijs van Aalsmeer 2025 | Rookies (korte baan) | long_distance | 2 | Imky de Bruine | partial | gecontroleerd | archive/nl/2025/gpa-2025/uitslagen/gpa-2025-long-distance-rookies.json |
 | Grote Prijs van Aalsmeer 2025 | Windfoil tot max 9,5 m² | long_distance | 7 | Kas De Wolf | partial | gecontroleerd | archive/nl/2025/gpa-2025/uitslagen/gpa-2025-long-distance-windfoil-max-9-5m2.json |
 | Grote Prijs van Aalsmeer 2025 | Windsurfer LT / Kona One | long_distance | 6 | Albert Meppelink | partial | gecontroleerd | archive/nl/2025/gpa-2025/uitslagen/gpa-2025-long-distance-windsurfer-lt-kona-one.json |
+| Holland Windsurfing Serie 2025, Delft | Division-II A (max. 6.8m2) | fleet_racing | 4 | Jurgen van Laarhoven | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-division-ii-a-max-6-8m2.json |
+| Holland Windsurfing Serie 2025, Delft | Division-II C (max. 9.5m2) | fleet_racing | 4 | Marc de Barse | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-division-ii-c-max-9-5m2.json |
+| Holland Windsurfing Serie 2025, Delft | Open Windsurf Board | fleet_racing | 2 | Evy van der Wiel | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-open-windsurf-board.json |
+| Holland Windsurfing Serie 2025, Delft | Raceboard | fleet_racing | 3 | Erwin van der Wiel | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-raceboard.json |
+| Holland Windsurfing Serie 2025, Delft | Techno 293 | fleet_racing | 2 | Daniël Roest | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-techno-293.json |
+| Holland Windsurfing Serie 2025, Delft | Windsurfer | fleet_racing | 15 | Ron Hartog | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0601/uitslagen/holland-windsurfing-serie-2025-0601-course-windsurfer.json |
+| Holland Windsurfing Serie 2025, Dordrecht | Raceboard | fleet_racing | 3 | Freek van Baalen | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0921/uitslagen/holland-windsurfing-serie-2025-0921-course-raceboard.json |
+| Holland Windsurfing Serie 2025, Leidschendam | Raceboard | fleet_racing | 3 | Jan Willem Baan | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-1026/uitslagen/holland-windsurfing-serie-2025-1026-course-raceboard.json |
+| Holland Windsurfing Serie 2025, Oostvoorne | Division-II A (max. 6.8m2) | fleet_racing | 3 | Rob Tiddens | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-division-ii-a-max-6-8m2.json |
+| Holland Windsurfing Serie 2025, Oostvoorne | Division-II C (max. 9.5m2) | fleet_racing | 5 | Marc de Barse | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-division-ii-c-max-9-5m2.json |
+| Holland Windsurfing Serie 2025, Oostvoorne | Raceboard | fleet_racing | 6 | Jasper Overvliet | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-raceboard.json |
+| Holland Windsurfing Serie 2025, Oostvoorne | Windsurfer | fleet_racing | 10 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-windsurfer.json |
+| Holland Windsurfing Serie 2025, Oostvoorne | iQFOiL | fleet_racing | 5 | Jari de Keijzer | complete | gecontroleerd | archive/nl/2025/holland-windsurfing-serie-2025-0622/uitslagen/holland-windsurfing-serie-2025-0622-course-iqfoil.json |
+| IJspegel Trofee 2025 | Division II C (9,5 m²) | fleet_racing | 3 | Marc de Barse | complete | gecontroleerd | archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-division-ii-c.json |
+| IJspegel Trofee 2025 | Foil | fleet_racing | 8 | Tom Jansen | complete | gecontroleerd | archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-foil.json |
+| IJspegel Trofee 2025 | Raceboard (9,5 m²) | fleet_racing | 8 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-raceboard.json |
+| IJspegel Trofee 2025 | Techno 293 | fleet_racing | 1 | Kian van Grasstek | complete | gecontroleerd | archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-techno-293.json |
+| IJspegel Trofee 2025 | Windsurfer | fleet_racing | 9 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/ijspegel-trofee-2025/uitslagen/ijspegel-trofee-2025-windsurfer.json |
 | NK Course 2025 | Foil | fleet_racing | 28 | Finn Brüll | complete | gecontroleerd | archive/nl/2025/nk-course-2025/uitslagen/nk-2025-course-foil.json |
 | NK Slalom 2025 | Fin | elimination | 32 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2025/nk-slalom-2025/uitslagen/nk-2025-slalom-fin.json |
 | NK Slalom 2025 | Foil | elimination | 20 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2025/nk-slalom-2025/uitslagen/nk-2025-slalom-foil.json |
+| NK Windsurfer LT Slalom 2025 | Heavy | fleet_racing | 5 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-plane-2025/uitslagen/windsurfer-lt-plane-2025-course-heavy.json |
+| NK Windsurfer LT Slalom 2025 | Light | fleet_racing | 5 | Peter Van Schie | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-plane-2025/uitslagen/windsurfer-lt-plane-2025-course-light.json |
+| NK Windsurfer LT Slalom 2025 | Medium | fleet_racing | 5 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-plane-2025/uitslagen/windsurfer-lt-plane-2025-course-medium.json |
 | NVW Cup 2025, Brouwersdam | Groep 1 - Amateurfleet Fin 1 | fleet_racing | 11 | Sebastiaan Reek | complete | gecontroleerd | archive/nl/2025/nvw-cup-2025-0913/uitslagen/nvw-cup-2025-0913-slalom-groep-1-amateurfleet-fin-1.json |
 | NVW Cup 2025, Brouwersdam | Groep 2 - Amateurfleet Fin 2 | fleet_racing | 7 | Simon Everaert� | complete | gecontroleerd | archive/nl/2025/nvw-cup-2025-0913/uitslagen/nvw-cup-2025-0913-slalom-groep-2-amateurfleet-fin-2.json |
 | NVW Cup 2025, Brouwersdam | Groep 4 - Profleet Fin 2 | fleet_racing | 8 | Brendan LORHO | complete | gecontroleerd | archive/nl/2025/nvw-cup-2025-0913/uitslagen/nvw-cup-2025-0913-slalom-groep-4-profleet-fin-2.json |
@@ -796,15 +825,13 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Ronde om Texel 2025 | Windsurf | long_distance | 26 | Merlijn Boswijk | complete | gecontroleerd | archive/nl/2025/ronde-om-texel-2025/uitslagen/ronde-om-texel-2025-long-distance-windsurf.json |
 | Sneekweek 2025 | Windsurfer LT dames | fleet_racing | 7 | Marga Stalman | complete | gecontroleerd | archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-dames.json |
 | Sneekweek 2025 | Windsurfer LT tot 80 kg | fleet_racing | 15 | Stephan Van Den Berg | complete | gecontroleerd | archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-tot-80-kg.json |
+| Sneekweek 2025 | Windsurfer LT vanaf 80 kg | fleet_racing | 20 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2025/sneekweek-2025/uitslagen/sneekweek-2025-windsurfer-lt-vanaf-80-kg.json |
 | Stonedam Foil Cup 2025 | Heren & Dames 20+ | fleet_racing | 18 | Max Baaijen | complete | gecontroleerd | archive/nl/2025/stonedam-foil-cup-2025/uitslagen/stonedam-foil-cup-2025-foil-heren-dames-20plus.json |
 | Stonedam Foil Cup 2025 | Jeugd U20 | fleet_racing | 14 | Matt de Jong | complete | gecontroleerd | archive/nl/2025/stonedam-foil-cup-2025/uitslagen/stonedam-foil-cup-2025-foil-jeugd-u20.json |
 | WSH Windsurf Weekend 2025 | Division 2, Cat A | fleet_racing | 10 | Lennart CNOSSEN | complete | gecontroleerd | archive/nl/2025/wsh-windsurf-weekend-2025/uitslagen/wsh-windsurf-weekend-2025-course-division-2-cat-a.json |
 | WSH Windsurf Weekend 2025 | Division 2, Cat C | fleet_racing | 8 | Alain CADRE | complete | gecontroleerd | archive/nl/2025/wsh-windsurf-weekend-2025/uitslagen/wsh-windsurf-weekend-2025-course-division-2-cat-c.json |
 | WSH Windsurf Weekend 2025 | Formula Foil | fleet_racing | 26 | Max BAAIJEN | complete | gecontroleerd | archive/nl/2025/wsh-windsurf-weekend-2025/uitslagen/wsh-windsurf-weekend-2025-course-formula-foil.json |
 | WSH Windsurf Weekend 2025 | Raceboard / Windsurfer LT | fleet_racing | 8 | Bas van der VELDEN | complete | gecontroleerd | archive/nl/2025/wsh-windsurf-weekend-2025/uitslagen/wsh-windsurf-weekend-2025-course-raceboard-windsurfer-lt.json |
-| Windsurfer LT 2025, W.S.D. Plané | Heavy | fleet_racing | 5 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-plane-2025/uitslagen/windsurfer-lt-plane-2025-course-heavy.json |
-| Windsurfer LT 2025, W.S.D. Plané | Light | fleet_racing | 5 | Peter Van Schie | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-plane-2025/uitslagen/windsurfer-lt-plane-2025-course-light.json |
-| Windsurfer LT 2025, W.S.D. Plané | Medium | fleet_racing | 5 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-plane-2025/uitslagen/windsurfer-lt-plane-2025-course-medium.json |
 | Windsurfer LT Jaarprijs 2025 | Dames | fleet_racing | 12 | Pascal van Corbach | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025/uitslagen/windsurfer-lt-jaarprijs-2025-course-dames.json |
 | Windsurfer LT Jaarprijs 2025 | Gewichtsklasse A | fleet_racing | 21 | Sam van Diepen | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025/uitslagen/windsurfer-lt-jaarprijs-2025-course-a.json |
 | Windsurfer LT Jaarprijs 2025 | Gewichtsklasse B | fleet_racing | 19 | Jurian Velthuis | complete | gecontroleerd | archive/nl/2025/windsurfer-lt-jaarprijs-2025/uitslagen/windsurfer-lt-jaarprijs-2025-course-b.json |
@@ -845,10 +872,24 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Grote Prijs van Aalsmeer 2026 | Open windsurf tot max 9,5 m² | long_distance | 5 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-open-windsurf-max-9-5m2.json |
 | Grote Prijs van Aalsmeer 2026 | Rookies (korte baan) | long_distance | 3 | Kian Van Grasstek | complete | gecontroleerd | archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-rookies.json |
 | Grote Prijs van Aalsmeer 2026 | Windsurfer LT / Kona One | long_distance | 8 | Paul Van Der Sluijs | complete | gecontroleerd | archive/nl/2026/gpa-2026/uitslagen/gpa-2026-long-distance-windsurfer-lt-kona-one.json |
-| Holland Windsurfing Serie 2026, Ter Aar | Division-II A (max. 6.8m2) | fleet_racing | 3 | Lennart Cnossen (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-division-ii-a-max-6-8m2.json |
-| Holland Windsurfing Serie 2026, Ter Aar | Division-II C (max. 9.5m2) | fleet_racing | 3 | Marc De Barse (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-division-ii-c-max-9-5m2.json |
-| Holland Windsurfing Serie 2026, Ter Aar | Raceboard | fleet_racing | 4 | Jan Willem Baan (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-raceboard.json |
-| Holland Windsurfing Serie 2026, Ter Aar | Windsurfer | fleet_racing | 12 | Marcel van der Ploeg (M) | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-windsurfer.json |
+| Holland Windsurfing Serie 2026 | Division-II A (max. 6.8m2) | fleet_racing | 8 | Rob Tiddens | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-division-ii-a-max-6-8m2.json |
+| Holland Windsurfing Serie 2026 | Division-II C (max. 9.5m2) | fleet_racing | 8 | Marc de Barse | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-division-ii-c-max-9-5m2.json |
+| Holland Windsurfing Serie 2026 | Raceboard | fleet_racing | 12 | Jan Willem Baan | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-raceboard.json |
+| Holland Windsurfing Serie 2026 | Techno 293 | fleet_racing | 1 | Kian van Grasstek | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-techno-293.json |
+| Holland Windsurfing Serie 2026 | Windsurfer | fleet_racing | 43 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-windsurfer.json |
+| Holland Windsurfing Serie 2026 | iQFOiL | fleet_racing | 8 | Julian Visser | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026/uitslagen/holland-windsurfing-serie-2026-course-iqfoil.json |
+| Holland Windsurfing Serie 2026, Leidschendam | Division-II A (max. 6.8m2) | fleet_racing | 1 | Leroy Wevers | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-division-ii-a-max-6-8m2.json |
+| Holland Windsurfing Serie 2026, Leidschendam | Division-II C (max. 9.5m2) | fleet_racing | 2 | Marc de Barse | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-division-ii-c-max-9-5m2.json |
+| Holland Windsurfing Serie 2026, Leidschendam | Raceboard | fleet_racing | 4 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-raceboard.json |
+| Holland Windsurfing Serie 2026, Leidschendam | Windsurfer | fleet_racing | 10 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0913/uitslagen/holland-windsurfing-serie-2026-0913-course-windsurfer.json |
+| Holland Windsurfing Serie 2026, Oostvoorne | Division-II A (max. 6.8m2) | fleet_racing | 4 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-division-ii-a-max-6-8m2.json |
+| Holland Windsurfing Serie 2026, Oostvoorne | Division-II C (max. 9.5m2) | fleet_racing | 4 | Marc de Barse | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-division-ii-c-max-9-5m2.json |
+| Holland Windsurfing Serie 2026, Oostvoorne | Raceboard | fleet_racing | 6 | Jan Willem Baan | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-raceboard.json |
+| Holland Windsurfing Serie 2026, Oostvoorne | iQFOiL | fleet_racing | 3 | Jari de Keijzer | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0628/uitslagen/holland-windsurfing-serie-2026-0628-course-iqfoil.json |
+| Holland Windsurfing Serie 2026, Ter Aar | Division-II A (max. 6.8m2) | fleet_racing | 3 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-division-ii-a-max-6-8m2.json |
+| Holland Windsurfing Serie 2026, Ter Aar | Division-II C (max. 9.5m2) | fleet_racing | 3 | Marc De Barse | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-division-ii-c-max-9-5m2.json |
+| Holland Windsurfing Serie 2026, Ter Aar | Raceboard | fleet_racing | 4 | Jan Willem Baan | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-raceboard.json |
+| Holland Windsurfing Serie 2026, Ter Aar | Windsurfer | fleet_racing | 12 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2026/holland-windsurfing-serie-2026-0329/uitslagen/holland-windsurfing-serie-2026-0329-course-windsurfer.json |
 | IJspegel Trofee 2026 | Division II A (6,8 m²) | fleet_racing | 3 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-a.json |
 | IJspegel Trofee 2026 | Division II C (9,5 m²) | fleet_racing | 1 | Georges van Wensveen | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-division-ii-c.json |
 | IJspegel Trofee 2026 | Foil | fleet_racing | 6 | Thijs Dijkstra | complete | gecontroleerd | archive/nl/2026/ijspegel-trofee-2026/uitslagen/ijspegel-trofee-2026-foil.json |
@@ -870,9 +911,22 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Windsurfer LT 2026 | Light | fleet_racing | 16 | Stephan van den Berg | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-light.json |
 | NK Windsurfer LT 2026 | Medium | fleet_racing | 17 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-medium.json |
 | NK Windsurfer LT 2026 | Overall | fleet_racing | 50 | Stephan van den Berg | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-2026/uitslagen/nk-windsurfer-lt-2026-overall.json |
+| NK Windsurfer LT Long Distance 2026 | Dames | fleet_racing | 5 | Leverne van Wanum | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-dames.json |
+| NK Windsurfer LT Long Distance 2026 | Heavy | fleet_racing | 17 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-heavy.json |
+| NK Windsurfer LT Long Distance 2026 | Light | fleet_racing | 16 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-light.json |
+| NK Windsurfer LT Long Distance 2026 | Overall | fleet_racing | 33 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2026/nk-windsurfer-lt-long-distance-2026/uitslagen/nk-windsurfer-lt-long-distance-2026-overall.json |
 | Ronde om Texel 2026 | Windsurf | long_distance | 33 | Merlijn Boswijk | complete | gecontroleerd | archive/nl/2026/ronde-om-texel-2026/uitslagen/ronde-om-texel-2026-long-distance-windsurf.json |
+| Sneekweek 2026 | Windsurfer LT dames | fleet_racing | 7 | Marga Stalman | complete | gecontroleerd | archive/nl/2026/sneekweek-2026/uitslagen/sneekweek-2026-windsurfer-lt-dames.json |
+| Sneekweek 2026 | Windsurfer LT heavyweight | fleet_racing | 20 | Albert Meppelink | complete | gecontroleerd | archive/nl/2026/sneekweek-2026/uitslagen/sneekweek-2026-windsurfer-lt-heavyweight.json |
+| Sneekweek 2026 | Windsurfer LT lightweight | fleet_racing | 20 | Stephan van den Berg | complete | gecontroleerd | archive/nl/2026/sneekweek-2026/uitslagen/sneekweek-2026-windsurfer-lt-lightweight.json |
 | Stonedam Foil Cup 2026 | Pro | fleet_racing | 24 | Sem Stroosma | complete | gecontroleerd | archive/nl/2026/stonedam-foil-cup-2026/uitslagen/stonedam-foil-cup-2026-foil-pro.json |
 | Stonedam Foil Cup 2026 | Recreational | fleet_racing | 14 | Seppe Wiersema | complete | gecontroleerd | archive/nl/2026/stonedam-foil-cup-2026/uitslagen/stonedam-foil-cup-2026-foil-recreational.json |
+| Surf Safari 2026 | Dames | fleet_racing | 7 | Leverne van Wanum | complete | gecontroleerd | archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-dames.json |
+| Surf Safari 2026 | Division II A | fleet_racing | 6 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-division-ii-a.json |
+| Surf Safari 2026 | Jeugd U18 | fleet_racing | 6 | Jasper Overvliet | complete | gecontroleerd | archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-jeugd-u18.json |
+| Surf Safari 2026 | Overall | fleet_racing | 46 | Lennart Cnossen | complete | gecontroleerd | archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-overall.json |
+| Surf Safari 2026 | Raceboard | fleet_racing | 7 | Sander de Groot | complete | gecontroleerd | archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-raceboard.json |
+| Surf Safari 2026 | Windsurfer | fleet_racing | 33 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2026/surf-safari-2026/uitslagen/surf-safari-2026-course-windsurfer.json |
 | The Real Trip 2026 | Fin Adults men | fleet_racing | 27 | Jeffrey van Hoe | complete | gecontroleerd | archive/nl/2026/the-real-trip-2026/uitslagen/the-real-trip-2026-long-distance-fin-adults-men.json |
 | The Real Trip 2026 | Fin Adults women | fleet_racing | 9 | Jolanda Bruining | complete | gecontroleerd | archive/nl/2026/the-real-trip-2026/uitslagen/the-real-trip-2026-long-distance-fin-adults-women.json |
 | The Real Trip 2026 | Fin Kids (-12) | fleet_racing | 8 | Björn Bruining | complete | gecontroleerd | archive/nl/2026/the-real-trip-2026/uitslagen/the-real-trip-2026-short-course-fin-kids-12.json |
@@ -883,6 +937,18 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | The Real Trip 2026 | LT Adults | fleet_racing | 4 | René Griffioen | complete | gecontroleerd | archive/nl/2026/the-real-trip-2026/uitslagen/the-real-trip-2026-long-distance-lt-adults.json |
 | The Real Trip 2026 | Long course overall | fleet_racing | 130 | Jakob Kooij | complete | gecontroleerd | archive/nl/2026/the-real-trip-2026/uitslagen/the-real-trip-2026-long-distance-long-course-overall.json |
 | United4 Medemblik I 2026 | Formula Foil | fleet_racing | 14 | Finn BRULL | complete | gecontroleerd | archive/nl/2026/united4-2026-0418/uitslagen/united4-2026-0418-course-formula-foil.json |
+| Windsurfer LT Jaarprijs 2026 | Dames | fleet_racing | 11 | Ingard Borgel | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-dames.json |
+| Windsurfer LT Jaarprijs 2026 | Gewichtsklasse A | fleet_racing | 15 | Peter van Schie | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-a.json |
+| Windsurfer LT Jaarprijs 2026 | Gewichtsklasse B | fleet_racing | 23 | Leroy Wevers | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-b.json |
+| Windsurfer LT Jaarprijs 2026 | Gewichtsklasse C | fleet_racing | 17 | Marcel van der Ploeg | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-c.json |
+| Windsurfer LT Jaarprijs 2026 | Gewichtsklasse D | fleet_racing | 15 | Paul van der Sluijs | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-d.json |
+| Windsurfer LT Jaarprijs 2026 | Overall | fleet_racing | 70 | Leroy Wevers | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026/uitslagen/windsurfer-lt-jaarprijs-2026-course-overall.json |
+| Windsurfer LT Jaarprijs 2026, Oostvoorne | Dames | fleet_racing | 7 | Leverne van Wanum | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-dames.json |
+| Windsurfer LT Jaarprijs 2026, Oostvoorne | Gewichtsklasse A | fleet_racing | 8 | Peter van Schie | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-a.json |
+| Windsurfer LT Jaarprijs 2026, Oostvoorne | Gewichtsklasse B | fleet_racing | 12 | Leroy Wevers | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-b.json |
+| Windsurfer LT Jaarprijs 2026, Oostvoorne | Gewichtsklasse C | fleet_racing | 10 | Albert Meppelink | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-c.json |
+| Windsurfer LT Jaarprijs 2026, Oostvoorne | Gewichtsklasse D | fleet_racing | 6 | Paul van der Sluijs | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-d.json |
+| Windsurfer LT Jaarprijs 2026, Oostvoorne | Overall | fleet_racing | 36 | Peter van Schie | complete | gecontroleerd | archive/nl/2026/windsurfer-lt-jaarprijs-2026-0628/uitslagen/windsurfer-lt-jaarprijs-2026-0628-course-overall.json |
 
 ## Openstaand
 
@@ -1392,4 +1458,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1123 bron(nen), 495 verwerkt._
+_Registry: 1159 bron(nen), 531 verwerkt._

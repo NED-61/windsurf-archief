@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-course-iqfoil",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "iQFOiL",
+  "class_label_published": "WindFoiling + iQFOiL Class",
+  "equipment": "foil"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "season_standings": true,
+  "races": [
+   "STA",
+   "Reeuwijk",
+   "Oostvoorne"
+  ],
+  "discards": 1,
+  "races_to_count": 2,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 3, Discards: 1, To count: 2, Entries: 8, Scoring system: Appendix A'; punten = plaats per wedstrijddag",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026/bronnen/HWS-Tussenstand-na-5-races-per-klasse.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen; een tabel die op de volgende pagina doorloopt samengevoegd",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Wedstrijd wordt niet verplaatst' (24 oktober 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "de finale in Dordrecht (25 oktober) ging niet door: 'De huidige stand is daarmee ook de definitieve eindstand.'"
+   }
+  ],
+  "verified": "8 riders (bron: Entries 8); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 9 punten (8 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/10/HWS-Tussenstand-na-5-races-per-klasse.pdf.",
+  "Gepubliceerd als 'Holland Windsurfing Serie Overall 2026 - WindFoiling + iQFOiL Class' ('Sailed: 3, Discards: 1, To count: 2, Entries: 8, Scoring system: Appendix A').",
+  "Per wedstrijddag telt de plaats in de eigen klasse. STA = Ter Aar (29 maart), WSCA = Aalsmeer. Codes tellen het aantal inschrijvingen + 1.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "julian-visser",
+   "sail": "NED 497",
+   "nationality": "NED",
+   "name": "Julian Visser",
+   "name_published": "Julian VISSER",
+   "gender": "male",
+   "club": "SCTA",
+   "points": [
+    9.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {
+    "STA": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "tom-jansen",
+   "sail": "NED 36",
+   "nationality": "NED",
+   "name": "Tom Jansen",
+   "name_published": "Tom JANSEN",
+   "gender": "male",
+   "club": "SCTA",
+   "points": [
+    9.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {
+    "STA": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 4.0
+  },
+  {
+   "rank": 3,
+   "person": "jari-de-keijzer",
+   "sail": "NED 604",
+   "nationality": "NED",
+   "name": "Jari de Keijzer",
+   "name_published": "Jari DE KEIJZER",
+   "gender": "male",
+   "club": "SCTA",
+   "points": [
+    9.0,
+    9.0,
+    1.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 19.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "sepp-aalberse",
+   "sail": null,
+   "sail_published": "BIB 09",
+   "bib": "09",
+   "name": "Sepp Aalberse",
+   "name_published": "Sepp AALBERSE",
+   "gender": "male",
+   "club": "SCTA",
+   "points": [
+    9.0,
+    3.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 21.0,
+   "net": 12.0
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": "NED 241",
+   "nationality": "NED",
+   "name": "Richard Chardet",
+   "name_published": "Richard CHARDET",
+   "gender": "male",
+   "club": "WSVAC",
+   "points": [
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNF",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 27.0,
+   "net": 18.0,
+   "counted": false
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": "NED 297",
+   "nationality": "NED",
+   "name": "Thijs Dijkstra",
+   "name_published": "Thijs DIJKSTRA",
+   "gender": "male",
+   "club": "SCTA",
+   "points": [
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNF",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 27.0,
+   "net": 18.0,
+   "counted": false
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": "NED 261",
+   "nationality": "NED",
+   "name": "Vigo Geerlings",
+   "name_published": "Vigo GEERLINGS",
+   "gender": "male",
+   "club": "WSVAC",
+   "points": [
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNF",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 27.0,
+   "net": 18.0,
+   "counted": false
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": null,
+   "sail_published": "BIB 22",
+   "bib": "22",
+   "name": "Albert Prins",
+   "name_published": "Albert PRINS",
+   "gender": "male",
+   "club": "WSCR",
+   "points": [
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "STA": "DNC",
+    "Reeuwijk": "DNF",
+    "Oostvoorne": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 27.0,
+   "net": 18.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

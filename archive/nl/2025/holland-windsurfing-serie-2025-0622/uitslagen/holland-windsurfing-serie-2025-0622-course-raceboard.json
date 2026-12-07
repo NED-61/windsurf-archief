@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2025-0622-course-raceboard",
+ "event": {
+  "name": "Holland Windsurfing Serie 2025, Oostvoorne",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2025,
+  "stop_number": 6,
+  "stops_known": null,
+  "date": "2025-06-22",
+  "location": "Oostvoorne",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "Raceboard",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025HWS6-raceboard.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/2025HWS6",
+  "file": "local-only/nl/2025/holland-windsurfing-serie-2025-0622/bronnen/manage2sail-2025HWS6-raceboard.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "6 riders; plaatsen 1 tot en met 6 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 7 punten (6 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/2025HWS6 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Raceboard' op manage2sail.com, bijgewerkt op 2025-07-03; daar niet als officieel gemarkeerd.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published.",
+  "'BIB nn' of 'LYC nn' in de kolom zeilnummer is een startnummer (in bib)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jasper-overvliet",
+   "sail": "NED 703",
+   "nationality": "NED",
+   "name": "Jasper Overvliet",
+   "name_published": "Jasper OVERVLIET",
+   "club": "WSC Reeuwijk",
+   "points": [
+    5.0,
+    2.0,
+    4.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 13.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "jan-willem-baan",
+   "sail": "NED 778",
+   "nationality": "NED",
+   "name": "Jan Willem Baan",
+   "name_published": "Jan Willem BAAN",
+   "points": [
+    2.0,
+    1.0,
+    1.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 18.0,
+   "net": 11.0
+  },
+  {
+   "rank": 3,
+   "person": "bas-van-der-velden",
+   "sail": "NED 266",
+   "nationality": "NED",
+   "name": "Bas van der Velden",
+   "name_published": "Bas van der VELDEN",
+   "club": "WV Oostvoorne",
+   "points": [
+    1.0,
+    7.0,
+    3.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R2": "RET",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 25.0,
+   "net": 18.0
+  },
+  {
+   "rank": 4,
+   "person": "kor-marten-lok",
+   "sail": "NED 168",
+   "nationality": "NED",
+   "name": "Kor-Marten Lok",
+   "name_published": "Kor-Marten LOK",
+   "club": "WSV de Zevenwolden",
+   "points": [
+    3.0,
+    7.0,
+    2.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R2": "RET",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 26.0,
+   "net": 19.0
+  },
+  {
+   "rank": 5,
+   "person": "saskia-van-smoorenburg",
+   "sail": null,
+   "sail_published": "BIB 29",
+   "bib": "29",
+   "name": "Saskia van Smoorenburg",
+   "name_published": "Saskia van SMOORENBURG",
+   "club": "Surfclub ter Aar",
+   "points": [
+    4.0,
+    3.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 28.0,
+   "net": 21.0
+  },
+  {
+   "rank": 6,
+   "person": "sjouke-dijkstra",
+   "sail": null,
+   "sail_published": "BIB 07",
+   "bib": "07",
+   "name": "Sjouke Dijkstra",
+   "name_published": "Sjouke DIJKSTRA",
+   "points": [
+    6.0,
+    4.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 31.0,
+   "net": 24.0
+  }
+ ],
+ "detail": {}
+}

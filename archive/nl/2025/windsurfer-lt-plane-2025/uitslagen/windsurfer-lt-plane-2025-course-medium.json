@@ -2,15 +2,15 @@
  "schema_version": 1,
  "id": "windsurfer-lt-plane-2025-course-medium",
  "event": {
-  "name": "Windsurfer LT 2025, W.S.D. Plané",
+  "name": "NK Windsurfer LT Slalom 2025",
   "scope": "nl",
-  "series": null,
+  "series": "NK Windsurfer LT Slalom",
   "year": 2025,
   "stop_number": null,
   "stops_known": null,
-  "date": null,
-  "location": null,
-  "discipline": "course_race",
+  "date": "2025-11-29",
+  "location": "Delft",
+  "discipline": "slalom",
   "gender": null,
   "class": "Medium",
   "class_label_published": "Medium",
@@ -37,7 +37,13 @@
   "type": "web",
   "retrieved": "2026-10-12",
   "method": "vastgelegd via de ingebouwde browser van de desktop-app (fetch van elke pagina op scoring.winterwave.nl; html ongewijzigd bewaard met de sha256 van de ruwe bytes, gebundeld in een json.gz); tabellen gelezen met BeautifulSoup",
-  "metadata_sources": [],
+  "metadata_sources": [
+   {
+    "name": "manage2sail: 2025 ONK Slalom - Windsurfer LT - Windsurfing Delft Plané",
+    "url": "https://www.manage2sail.com/nl-NL/event/1e0b1e26-6560-4f7d-8bde-55950754a3d8",
+    "used_for": "naam, datum (29 november 2025) en organiserende vereniging: dezelfde 15 riders met dezelfde plaatsen per race"
+   }
+  ],
   "verified": "5 riders; plaatsen oplopend (gedeelde plaatsen toegestaan); rangschikking oplopend op netto; totaal = som van de racepunten en netto = totaal - gemarkeerde weglatingen: gelijk; weggelaten scores zijn de slechtste; weglatingen per rider: 1 (5x); geen dubbele namen; punten per race vergeleken met de plaats in de heat (ladder): alle gelijk"
  },
  "coverage": "complete",

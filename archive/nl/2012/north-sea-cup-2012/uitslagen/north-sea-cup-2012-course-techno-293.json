@@ -1,0 +1,1072 @@
+{
+ "schema_version": 1,
+ "id": "north-sea-cup-2012-course-techno-293",
+ "event": {
+  "name": "North Sea Cup 2012",
+  "scope": "nl",
+  "series": "North Sea Cup",
+  "year": 2012,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2012-04-28",
+  "location": "Grevelingendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293",
+  "class_label_published": "Einduitslag Techno 293 OD Class",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 1,
+  "races_to_count": 6,
+  "scoring_system": "Sailwave 2.5, zoals gepubliceerd: 'Sailed: 7, Discards: 1, To count: 6, Entries: 36, Scoring system: Appendix A Appendix B'",
+  "code_points_published": false,
+  "code_points": 37.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen: elke code telt 37 punten (inschrijvingen + 1); de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "techno293.org_wp-content_uploads_sites_2_2022_02_2012_North-Sea-Cup_NED.pdf",
+  "url": "https://techno293.org/wp-content/uploads/sites/2/2022/02/2012_North-Sea-Cup_NED.pdf",
+  "file": "local-only/nl/2012/north-sea-cup-2012/bronnen/techno293.org_wp-content_uploads_sites_2_2022_02_2012_North-Sea-Cup_NED.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de Sailwave-pdf, veld voor veld",
+  "metadata_sources": [],
+  "verified": "36 riders (bron: Entries 36); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend (elke code = 37, 1 weglating): gelijk bij alle riders; weglating zoals gemarkeerd: netto klopt bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://techno293.org/wp-content/uploads/sites/2/2022/02/2012_North-Sea-Cup_NED.pdf, opgehaald uit Common Crawl (CC-MAIN-2023-06).",
+  "Gepubliceerd als 'North Sea Cup 2012 - WWT en Nederlandse Vereniging van Wedstrijdsurfers - Einduitslag Techno 293 OD Class'.",
+  "Een weggelaten score staat in de bron met een minteken ('-4') of tussen haakjes ('(DNF)'). Bij een code staat in points null en de code in race_remarks.",
+  "Het geboortejaar dat in de bron staat is niet overgenomen.",
+  "Telt niet mee: 1 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "robert-york",
+   "sail": "GBR 749",
+   "nationality": "GBR",
+   "name": "Robert York",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    null,
+    2.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {
+    "R4": "OCS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 45.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "huub-van-der-hoorn",
+   "sail": "NED 149",
+   "nationality": "NED",
+   "name": "Huub van der Hoorn",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    2.0,
+    5.0,
+    6.0,
+    1.0,
+    13.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 35.0,
+   "net": 22.0
+  },
+  {
+   "rank": 3,
+   "person": "cameron-coghill",
+   "sail": "GBR 466",
+   "nationality": "GBR",
+   "name": "Cameron Coghill",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    9.0,
+    3.0,
+    7.0,
+    8.0,
+    4.0,
+    10.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": 43.0,
+   "net": 33.0
+  },
+  {
+   "rank": 4,
+   "person": "sam-wennekes",
+   "sail": "NED 823",
+   "nationality": "NED",
+   "name": "Sam Wennekes",
+   "name_published": "Sam WENNEKES",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    4.0,
+    2.0,
+    3.0,
+    3.0,
+    12.0,
+    11.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    7
+   ],
+   "total": 48.0,
+   "net": 35.0
+  },
+  {
+   "rank": 5,
+   "person": "max-van-der-storm",
+   "sail": "NED 116",
+   "nationality": "NED",
+   "name": "Max van der Storm",
+   "name_published": "Max VAN DER STORM",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    5.0,
+    10.0,
+    2.0,
+    2.0,
+    18.0,
+    12.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 55.0,
+   "net": 37.0
+  },
+  {
+   "rank": 6,
+   "person": "jolijn-ten-bos",
+   "sail": "NED 841",
+   "nationality": "NED",
+   "name": "Jolijn ten Bos",
+   "division": "Junior",
+   "subdivision": "U17 Girls",
+   "gender": "female",
+   "points": [
+    6.0,
+    4.0,
+    5.0,
+    null,
+    15.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {
+    "R4": "DNF"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 78.0,
+   "net": 41.0
+  },
+  {
+   "rank": 7,
+   "person": "lorenz-de-clercq",
+   "sail": "BEL 118",
+   "nationality": "BEL",
+   "name": "Lorenz de Clercq",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    15.0,
+    12.0,
+    12.0,
+    20.0,
+    1.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 64.0,
+   "net": 44.0
+  },
+  {
+   "rank": 8,
+   "person": "isis-hoekstra",
+   "sail": "NED 260",
+   "nationality": "NED",
+   "name": "Isis Hoekstra",
+   "division": "Junior",
+   "subdivision": "U17 Girls",
+   "gender": "female",
+   "points": [
+    11.0,
+    8.0,
+    9.0,
+    7.0,
+    8.0,
+    3.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 57.0,
+   "net": 46.0
+  },
+  {
+   "rank": 9,
+   "person": "imke-de-bruyn",
+   "sail": "BEL 22",
+   "nationality": "BEL",
+   "name": "Imke de Bruyn",
+   "name_published": "Imke DE BRUYN",
+   "division": "Junior",
+   "subdivision": "U17 Girls",
+   "gender": "female",
+   "points": [
+    14.0,
+    9.0,
+    13.0,
+    null,
+    3.0,
+    7.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R4": "OCS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 92.0,
+   "net": 55.0
+  },
+  {
+   "rank": 10,
+   "person": "lars-van-someren",
+   "sail": "NED 800",
+   "nationality": "NED",
+   "name": "Lars van Someren",
+   "name_published": "Lars VAN SOMEREN",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    7.0,
+    7.0,
+    8.0,
+    5.0,
+    null,
+    8.0,
+    21.0
+   ],
+   "race_remarks": {
+    "R5": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 93.0,
+   "net": 56.0
+  },
+  {
+   "rank": 11,
+   "person": "dion-van-laarhoven",
+   "sail": "NED 137",
+   "nationality": "NED",
+   "name": "Dion van Laarhoven",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    18.0,
+    null,
+    14.0,
+    11.0,
+    5.0,
+    5.0,
+    8.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 98.0,
+   "net": 61.0
+  },
+  {
+   "rank": 12,
+   "person": "enzo-jonckheere",
+   "sail": "BEL 73",
+   "nationality": "BEL",
+   "name": "Enzo Jonckheere",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    12.0,
+    null,
+    11.0,
+    6.0,
+    11.0,
+    9.0,
+    17.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 103.0,
+   "net": 66.0
+  },
+  {
+   "rank": 13,
+   "person": "ramon-stolk",
+   "sail": "NED 250",
+   "nationality": "NED",
+   "name": "Ramon Stolk",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    3.0,
+    6.0,
+    4.0,
+    4.0,
+    14.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    6
+   ],
+   "total": 105.0,
+   "net": 68.0
+  },
+  {
+   "rank": 14,
+   "person": "karel-de-clercq",
+   "sail": "BEL 119",
+   "nationality": "BEL",
+   "name": "Karel de Clercq",
+   "division": "Open",
+   "points": [
+    8.0,
+    null,
+    10.0,
+    12.0,
+    7.0,
+    21.0,
+    18.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 113.0,
+   "net": 76.0
+  },
+  {
+   "rank": 15,
+   "person": "ian-versluis",
+   "sail": "NED 402",
+   "nationality": "NED",
+   "name": "Ian Versluis",
+   "name_published": "Jan VERSLUIS",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    19.0,
+    null,
+    20.0,
+    10.0,
+    6.0,
+    16.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 115.0,
+   "net": 78.0
+  },
+  {
+   "rank": 16,
+   "person": "sil-hoekstra",
+   "sail": "NED 460",
+   "nationality": "NED",
+   "name": "Sil Hoekstra",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    13.0,
+    11.0,
+    16.0,
+    13.0,
+    20.0,
+    20.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 107.0,
+   "net": 87.0
+  },
+  {
+   "rank": 17,
+   "person": "daniel-van-der-storm",
+   "sail": "NED 181",
+   "nationality": "NED",
+   "name": "Daniël van der Storm",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    17.0,
+    null,
+    21.0,
+    14.0,
+    9.0,
+    17.0,
+    15.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 130.0,
+   "net": 93.0
+  },
+  {
+   "rank": 18,
+   "person": "thomas-de-praetere",
+   "sail": "BEL 122",
+   "nationality": "BEL",
+   "name": "Thomas Depraetere",
+   "division": "Junior",
+   "subdivision": "U17",
+   "points": [
+    10.0,
+    null,
+    15.0,
+    15.0,
+    22.0,
+    13.0,
+    20.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 132.0,
+   "net": 95.0
+  },
+  {
+   "rank": 19,
+   "person": "mattias-van-de-velde",
+   "sail": "BEL 86",
+   "nationality": "BEL",
+   "name": "Mattias van de Velde",
+   "name_published": "Mattias VAN DE VELDE",
+   "division": "Open",
+   "points": [
+    16.0,
+    null,
+    19.0,
+    16.0,
+    21.0,
+    19.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 138.0,
+   "net": 101.0
+  },
+  {
+   "rank": 20,
+   "person": "aimee-vant-hoff",
+   "sail": "NED 218",
+   "nationality": "NED",
+   "name": "Aimée van 't Hoff",
+   "name_published": "Aimee van 't Hoff",
+   "division": "Junior",
+   "subdivision": "U15 Girls",
+   "gender": "female",
+   "points": [
+    21.0,
+    null,
+    22.0,
+    18.0,
+    10.0,
+    15.0,
+    19.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 142.0,
+   "net": 105.0
+  },
+  {
+   "rank": 21,
+   "person": "florian-jonniaux",
+   "sail": "BEL 65",
+   "nationality": "BEL",
+   "name": "Florian Jonniaux",
+   "name_published": "Florian JONNIAUX",
+   "division": "Open",
+   "points": [
+    22.0,
+    null,
+    18.0,
+    19.0,
+    23.0,
+    18.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 153.0,
+   "net": 116.0
+  },
+  {
+   "rank": 22,
+   "person": "thibault-joncheere",
+   "sail": "BEL 140",
+   "nationality": "BEL",
+   "name": "Thibault Joncheere",
+   "name_published": "Thibaut JONCHEERE",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    23.0,
+    9.0,
+    16.0,
+    22.0,
+    12.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 156.0,
+   "net": 119.0
+  },
+  {
+   "rank": 23,
+   "person": "jim-van-someren",
+   "sail": "NED 600",
+   "nationality": "NED",
+   "name": "Jim van Someren",
+   "name_published": "Jim VAN SOMEREN",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    23.0,
+    null,
+    24.0,
+    17.0,
+    24.0,
+    23.0,
+    24.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 172.0,
+   "net": 135.0
+  },
+  {
+   "rank": 24,
+   "person": "anne-lotte-tak",
+   "sail": "NED 464",
+   "nationality": "NED",
+   "name": "Anne-Lotte Tak",
+   "name_published": "Anne-Lotte TAK",
+   "division": "Junior",
+   "subdivision": "U17 Girls",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    17.0,
+    null,
+    17.0,
+    14.0,
+    23.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R4": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 182.0,
+   "net": 145.0
+  },
+  {
+   "rank": 25,
+   "person": "wout-lingier",
+   "sail": "BEL 102",
+   "nationality": "BEL",
+   "name": "Wout Lingier",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    21.0,
+    25.0,
+    27.0,
+    27.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 211.0,
+   "net": 174.0
+  },
+  {
+   "rank": 26,
+   "person": "meike-van-essen",
+   "sail": "NED 109",
+   "nationality": "NED",
+   "name": "Meike van Essen",
+   "division": "Junior",
+   "subdivision": "U17 Girls",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    27.0,
+    24.0,
+    22.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 221.0,
+   "net": 184.0
+  },
+  {
+   "rank": 27,
+   "person": "fanny-cuvereau",
+   "sail": "BEL 141",
+   "nationality": "BEL",
+   "name": "Fanny Cuvereau",
+   "division": "Open",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    26.0,
+    25.0,
+    25.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 224.0,
+   "net": 187.0
+  },
+  {
+   "rank": 28,
+   "person": "eline-debaets",
+   "sail": "BEL R48",
+   "name": "Eline Debaets",
+   "nationality": "BEL",
+   "division": "Junior",
+   "subdivision": "U15 Girls",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    25.0,
+    null,
+    29.0,
+    null,
+    31.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R4": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 233.0,
+   "net": 196.0
+  },
+  {
+   "rank": 29,
+   "person": "vic-louagie",
+   "sail": "BEL 55",
+   "nationality": "BEL",
+   "name": "Vic Louagie",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    26.0,
+    28.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 239.0,
+   "net": 202.0
+  },
+  {
+   "rank": 29,
+   "person": "jan-stockmans",
+   "sail": "BEL 98",
+   "nationality": "BEL",
+   "name": "Jan Stockmans",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    28.0,
+    null,
+    26.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 239.0,
+   "net": 202.0
+  },
+  {
+   "rank": 31,
+   "person": "margot-de-beil",
+   "sail": "BEL 105",
+   "nationality": "BEL",
+   "name": "Margot de Beil",
+   "division": "Junior",
+   "subdivision": "U17 Girls",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    19.0,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 241.0,
+   "net": 204.0
+  },
+  {
+   "rank": 32,
+   "person": "willem-louagie",
+   "sail": "BEL 51",
+   "nationality": "BEL",
+   "name": "Willem Louagie",
+   "name_published": "Willem LOUAGIE",
+   "division": "Junior",
+   "subdivision": "U17 Boys",
+   "gender": "male",
+   "points": [
+    20.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 242.0,
+   "net": 205.0
+  },
+  {
+   "rank": 33,
+   "person": "michael-van-saerland",
+   "sail": "BEL 128",
+   "nationality": "BEL",
+   "name": "Michael van Saerland",
+   "division": "Open",
+   "points": [
+    24.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 246.0,
+   "net": 209.0
+  },
+  {
+   "rank": 34,
+   "person": "arne-debeuf",
+   "sail": "BEL 96",
+   "nationality": "BEL",
+   "name": "Arne Debeuf",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    29.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 251.0,
+   "net": 214.0
+  },
+  {
+   "rank": 35,
+   "person": "michiel-debaets",
+   "sail": "BEL R49",
+   "name": "Michiel Debaets",
+   "nationality": "BEL",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    30.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 252.0,
+   "net": 215.0
+  },
+  {
+   "rank": 36,
+   "person": null,
+   "sail": "BEL 60",
+   "nationality": "BEL",
+   "name": "Elias Jonniaux",
+   "division": "Junior",
+   "subdivision": "U15 Boys",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 259.0,
+   "net": 222.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

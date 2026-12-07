@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "id": "nk-windsurfer-lt-long-distance-2026-dames",
+ "event": {
+  "name": "NK Windsurfer LT Long Distance 2026",
+  "scope": "nl",
+  "series": "NK Windsurfer LT Long Distance",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-10-17",
+  "location": "Grevelingenmeer",
+  "discipline": "long_distance",
+  "gender": "women",
+  "class": "Dames",
+  "class_label_published": "Dames",
+  "equipment": "LT"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "1"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2026-ODCWindsurferLongDistance-windsurfer.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/ODCWindsurferLongDistance",
+  "file": "local-only/nl/2026/nk-windsurfer-lt-long-distance-2026/bronnen/manage2sail-2026-ODCWindsurferLongDistance-windsurfer.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [
+   {
+    "name": "hollandwindsurfing.nl: 'Open Nederlands Kampioenschap Windsurfer Marathon' (19 september 2026)",
+    "url": "https://hollandwindsurfing.nl/",
+    "used_for": "plaats: het Grevelingenmeer, 17 oktober 2026"
+   }
+  ],
+  "verified": "5 riders; plaatsen 1 tot en met 5 zonder gaten; netto oplopend; geen dubbele namen; punten gelijk aan die in de overall-uitslag"
+ },
+ "coverage": "complete",
+ "subranking_of": "nk-windsurfer-lt-long-distance-2026-overall",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/ODCWindsurferLongDistance (opgehaald in december 2026).",
+  "Gepubliceerd als 'Dames' bij 'Open Dutch Championship Windsurfer Long Distance 2026' op manage2sail.com, bijgewerkt op 2026-10-21.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Deelklassement van nk-windsurfer-lt-long-distance-2026-overall: de punten zijn die van de overall-uitslag. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "leverne-van-wanum",
+   "sail": "NED 1105",
+   "nationality": "NED",
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne van WANUM",
+   "club": "Surfclub ter Aar",
+   "points": [
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 12.0,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "ingard-borgel",
+   "sail": "GER 640",
+   "nationality": "GER",
+   "name": "Ingard Borgel",
+   "name_published": "Ingard BORGEL",
+   "club": "Windsurfing Club Jade e. V.",
+   "points": [
+    18.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 18.0,
+   "net": 18.0
+  },
+  {
+   "rank": 3,
+   "person": "giny-cnossen",
+   "sail": "NED 1950",
+   "nationality": "NED",
+   "name": "Giny Cnossen",
+   "name_published": "Giny CNOSSEN",
+   "club": "De Doordrijvers",
+   "points": [
+    22.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 22.0,
+   "net": 22.0
+  },
+  {
+   "rank": 4,
+   "person": "anita-jansen",
+   "sail": "NED 1132",
+   "nationality": "NED",
+   "name": "Anita Jansen",
+   "name_published": "Anita JANSEN",
+   "club": "IWCA",
+   "points": [
+    31.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 31.0,
+   "net": 31.0
+  },
+  {
+   "rank": 5,
+   "person": "ingrid-van-overbeek",
+   "sail": "NED 0328",
+   "nationality": "NED",
+   "name": "Ingrid van Overbeek",
+   "name_published": "Ingrid van OVERBEEK",
+   "club": "Delft Plane",
+   "points": [
+    32.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 32.0,
+   "net": 32.0
+  }
+ ],
+ "detail": {}
+}

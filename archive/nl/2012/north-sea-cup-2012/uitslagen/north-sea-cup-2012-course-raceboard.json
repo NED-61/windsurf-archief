@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "id": "north-sea-cup-2012-course-raceboard",
+ "event": {
+  "name": "North Sea Cup 2012",
+  "scope": "nl",
+  "series": "North Sea Cup",
+  "year": 2012,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2012-04-28",
+  "location": "Grevelingendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "Einduitslag Raceboard Class",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "discards": 1,
+  "races_to_count": 6,
+  "scoring_system": "Sailwave 2.5, zoals gepubliceerd: 'Sailed: 7, Discards: 1, To count: 6, Entries: 6, Scoring system: Appendix A Appendix B'",
+  "code_points_published": false,
+  "code_points": 7.0,
+  "code_points_basis": "afgeleid uit de gepubliceerde totalen: elke code telt 7 punten (inschrijvingen + 1); de bron toont bij een code geen punten. Alleen voor de controle gebruikt."
+ },
+ "source": {
+  "name": "raceboard.org_wp-content_uploads_sites_3_2022_02_2012_RB-NOrth-Sea-Cup-NED.pdf",
+  "url": "https://raceboard.org/wp-content/uploads/sites/3/2022/02/2012_RB-NOrth-Sea-Cup-NED.pdf",
+  "file": "local-only/nl/2012/north-sea-cup-2012/bronnen/raceboard.org_wp-content_uploads_sites_3_2022_02_2012_RB-NOrth-Sea-Cup-NED.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de Sailwave-pdf, veld voor veld",
+  "metadata_sources": [],
+  "verified": "6 riders (bron: Entries 6); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend (elke code = 7, 1 weglating): gelijk bij alle riders; weglating zoals gemarkeerd: netto klopt bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://raceboard.org/wp-content/uploads/sites/3/2022/02/2012_RB-NOrth-Sea-Cup-NED.pdf, opgehaald uit Common Crawl (CC-MAIN-2024-30).",
+  "Gepubliceerd als 'North Sea Cup 2012 - WWT en Nederlandse Vereniging van Wedstrijdsurfers - Einduitslag Raceboard Class'.",
+  "Een weggelaten score staat in de bron met een minteken ('-4') of tussen haakjes ('(DNF)'). Bij een code staat in points null en de code in race_remarks.",
+  "Het geboortejaar dat in de bron staat is niet overgenomen.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "franck-vanbeselaere",
+   "sail": "FRA 1404",
+   "nationality": "FRA",
+   "name": "Franck Vanbeselaere",
+   "name_published": "Franck VANBESELAERE",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 10.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "patrick-puchois",
+   "sail": "FRA 209",
+   "nationality": "FRA",
+   "name": "Patrick Puchois",
+   "name_published": "Patrick PUCHOIS",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    2.0,
+    2.0,
+    null,
+    2.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R3": "DNF"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 24.0,
+   "net": 17.0
+  },
+  {
+   "rank": 3,
+   "person": "saskia-van-smoorenburg",
+   "sail": "NED 733",
+   "nationality": "NED",
+   "name": "Saskia van Smoorenburg",
+   "division": "Women",
+   "gender": "female",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {
+    "R1": "DNC",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 31.0,
+   "net": 24.0
+  },
+  {
+   "rank": 4,
+   "person": "matthias-van-cleven",
+   "sail": "BEL R47",
+   "name": "Matthias van Cleven",
+   "nationality": "BEL",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    4.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 31.0
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": "BEL R44",
+   "name": "Kris Debaets",
+   "nationality": "BEL",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 49.0,
+   "net": 42.0,
+   "counted": false
+  },
+  {
+   "rank": 5,
+   "person": null,
+   "sail": "NED 888",
+   "nationality": "NED",
+   "name": "Ton van Lingen",
+   "division": "Men",
+   "gender": "male",
+   "points": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNF",
+    "R3": "DNF",
+    "R4": "DNF",
+    "R5": "DNF",
+    "R6": "DNF",
+    "R7": "DNF"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 49.0,
+   "net": 42.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

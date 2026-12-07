@@ -1,0 +1,299 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2026-0913-course-windsurfer",
+ "event": {
+  "name": "Holland Windsurfing Serie 2026, Leidschendam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2026,
+  "stop_number": 5,
+  "stops_known": null,
+  "date": "2026-09-13",
+  "location": "Leidschendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "WindSurfing + Windsurfer Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 10, Scoring system: Appendix B'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "20260913_HWS_Leidschendam-Vlietland.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/09/20260913_HWS_Leidschendam-Vlietland.pdf",
+  "file": "archive/nl/2026/holland-windsurfing-serie-2026-0913/bronnen/20260913_HWS_Leidschendam-Vlietland.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabel van de Sailwave-pdf via de lijnen van de cellen",
+  "metadata_sources": [],
+  "verified": "10 riders (bron: Entries 10); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 11 punten (10 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/09/20260913_HWS_Leidschendam-Vlietland.pdf.",
+  "Gepubliceerd als 'WindSurfing + Windsurfer Class - Results are final as of 15:39 on September 13, 2026'.",
+  "Achter de namen staat in de bron (M) of (W); dat staat hier in gender.",
+  "Telt niet mee: 3 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marcel-van-der-ploeg",
+   "sail": "NED 031",
+   "nationality": "NED",
+   "name": "Marcel van der Ploeg",
+   "gender": "male",
+   "club": "Voornse Windsurfers",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 7.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "lucien-vdelst",
+   "sail": null,
+   "name": "Lucien van Delst",
+   "sail_published": "1",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "stijn-lameij",
+   "sail": "NED 599",
+   "nationality": "NED",
+   "name": "Stijn Lameij",
+   "gender": "male",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    3.0,
+    4.0,
+    3.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 16.0,
+   "net": 12.0
+  },
+  {
+   "rank": 4,
+   "person": "elise-philipsen",
+   "sail": "NED 2607",
+   "nationality": "NED",
+   "name": "Elise Philipsen",
+   "gender": "female",
+   "club": "Windkracht Dordrecht",
+   "points": [
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 21.0,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "anne-jelmer-drent",
+   "sail": "NED 899",
+   "nationality": "NED",
+   "name": "Anne-Jelmer Drent",
+   "gender": "male",
+   "club": "Rutbeek Surfivors",
+   "points": [
+    4.0,
+    3.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 21.0,
+   "net": 16.0
+  },
+  {
+   "rank": 6,
+   "person": "nina-boons",
+   "sail": "BEL 82",
+   "nationality": "BEL",
+   "name": "Nina Boons",
+   "gender": "female",
+   "club": "VVW Inside Outside",
+   "points": [
+    6.0,
+    11.0,
+    6.0,
+    6.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 40.0,
+   "net": 29.0
+  },
+  {
+   "rank": 7,
+   "person": "arnold-brinkman",
+   "sail": "NED 662",
+   "nationality": "NED",
+   "name": "Arnold Brinkman",
+   "gender": "male",
+   "points": [
+    7.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 51.0,
+   "net": 40.0
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "NED 767",
+   "nationality": "NED",
+   "name": "Marc Lameij",
+   "gender": "male",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    11.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 55.0,
+   "net": 44.0,
+   "counted": false
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "NED 0279",
+   "nationality": "NED",
+   "name": "Maurice van Grasstek",
+   "gender": "male",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    11.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 55.0,
+   "net": 44.0,
+   "counted": false
+  },
+  {
+   "rank": 8,
+   "person": null,
+   "sail": "NED 1179",
+   "nationality": "NED",
+   "name": "Kevin Mevissen",
+   "gender": "male",
+   "club": "Windsurfing Delft Plane",
+   "points": [
+    11.0,
+    11.0,
+    11.0,
+    11.0,
+    11.0
+   ],
+   "race_remarks": {
+    "R1": "DNF",
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 55.0,
+   "net": 44.0,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

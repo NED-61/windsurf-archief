@@ -1,0 +1,826 @@
+{
+ "schema_version": 1,
+ "id": "surf-safari-2026-course-windsurfer",
+ "event": {
+  "name": "Surf Safari 2026",
+  "scope": "nl",
+  "series": "Surf Safari",
+  "year": 2026,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2026-06-07",
+  "location": "Beekse Bergen, Hilvarenbeek",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Windsurfer",
+  "class_label_published": "Windsurfer Class",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Sailwave, zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 33, Scoring system: Appendix B'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "20260714_Surfari.pdf",
+  "url": "https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260714_Surfari.pdf",
+  "file": "archive/nl/2026/surf-safari-2026/bronnen/20260714_Surfari.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen",
+  "metadata_sources": [],
+  "verified": "33 riders (bron: Entries 33); plaatsen oplopend vanaf 1, met gedeelde plaatsen; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; codes tellen 34 punten (33 inschrijvingen + 1); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "subranking_of": "surf-safari-2026-course-overall",
+ "notes": [
+  "Bron: https://hollandwindsurfing.nl/wp-content/uploads/2026/06/20260714_Surfari.pdf.",
+  "Gepubliceerd als 'Windsurfer Class' ('Sailed: 5, Discards: 1, To count: 4, Entries: 33, Scoring system: Appendix B'), definitief op 7 juni 2026.",
+  "De nummers in de bron zijn startnummers (bib); zeilnummers staan er niet in. U18 staat in division.",
+  "Deelklassement van surf-safari-2026-course-overall: dezelfde races, met de plaatsen per race opnieuw geteld binnen deze groep. Telt in het archief niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dion-van-laarhoven",
+   "sail": null,
+   "name": "Dion van Laarhoven",
+   "name_published": "Dion VAN LAARHOVEN",
+   "gender": "male",
+   "club": "WSD Plane",
+   "bib": "236",
+   "points": [
+    3.0,
+    1.0,
+    4.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 10.0,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "kevin-mevissen",
+   "sail": null,
+   "name": "Kevin Mevissen",
+   "name_published": "Kevin MEVISSEN",
+   "gender": "male",
+   "club": "WSDP",
+   "bib": "227",
+   "points": [
+    1.0,
+    2.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "marcel-van-der-ploeg",
+   "sail": null,
+   "name": "Marcel van der Ploeg",
+   "name_published": "Marcel VAN DER PLOEG",
+   "gender": "male",
+   "club": "VW Oostvoorne",
+   "bib": "194",
+   "points": [
+    2.0,
+    3.0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 11.0,
+   "net": 8.0
+  },
+  {
+   "rank": 4,
+   "person": "maurice-van-grasstek",
+   "sail": null,
+   "name": "Maurice van Grasstek",
+   "name_published": "Maurice VAN GRASSTEK",
+   "gender": "male",
+   "club": "WSDP",
+   "bib": "183",
+   "points": [
+    4.0,
+    4.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 19.0,
+   "net": 15.0
+  },
+  {
+   "rank": 5,
+   "person": "roij-van-koolwijk",
+   "sail": null,
+   "name": "Roij van Koolwijk",
+   "name_published": "Roij VAN KOOLWIJK",
+   "gender": "male",
+   "club": "JTS",
+   "bib": "193",
+   "points": [
+    5.0,
+    12.0,
+    5.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 33.0,
+   "net": 21.0
+  },
+  {
+   "rank": 6,
+   "person": "jurian-velthuis",
+   "sail": null,
+   "name": "Jurian Velthuis",
+   "name_published": "Jurian VELTHUIS",
+   "gender": "male",
+   "bib": "181",
+   "points": [
+    6.0,
+    5.0,
+    6.0,
+    5.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 56.0,
+   "net": 22.0
+  },
+  {
+   "rank": 7,
+   "person": "wim-peter-van-tiggele",
+   "sail": null,
+   "name": "Wim-Peter van Tiggele",
+   "name_published": "Wim-Peter VAN TIGGELE",
+   "gender": "male",
+   "club": "Windkracht Dordrecht",
+   "bib": "206",
+   "points": [
+    8.0,
+    8.0,
+    9.0,
+    7.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 41.0,
+   "net": 32.0
+  },
+  {
+   "rank": 8,
+   "person": "ingard-borgel",
+   "sail": null,
+   "name": "Ingard Borgel",
+   "name_published": "Ingard BORGEL",
+   "gender": "female",
+   "club": "WCJ",
+   "bib": "155",
+   "points": [
+    7.0,
+    9.0,
+    13.0,
+    9.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 46.0,
+   "net": 33.0
+  },
+  {
+   "rank": 8,
+   "person": "leverne-van-wanum",
+   "sail": null,
+   "name": "Leverne van Wanum",
+   "name_published": "Leverne VAN WANUM",
+   "gender": "female",
+   "club": "SCTA",
+   "bib": "199",
+   "points": [
+    12.0,
+    6.0,
+    12.0,
+    8.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 45.0,
+   "net": 33.0
+  },
+  {
+   "rank": 10,
+   "person": "lucien-vdelst",
+   "sail": null,
+   "name": "Lucien van Delst",
+   "name_published": "Lucien VAN DELST",
+   "gender": "male",
+   "club": "WSCA",
+   "bib": "156",
+   "points": [
+    21.0,
+    11.0,
+    7.0,
+    10.5,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 55.5,
+   "net": 34.5
+  },
+  {
+   "rank": 11,
+   "person": "piet-van-dooren",
+   "sail": null,
+   "name": "Piet van Dooren",
+   "name_published": "Piet VAN DOOREN",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "187",
+   "points": [
+    9.0,
+    10.0,
+    8.0,
+    13.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 50.0,
+   "net": 37.0
+  },
+  {
+   "rank": 12,
+   "person": "patrick-coomans",
+   "sail": null,
+   "name": "Patrick Coomans",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "226",
+   "points": [
+    11.0,
+    7.0,
+    11.0,
+    12.0,
+    16.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 57.0,
+   "net": 41.0
+  },
+  {
+   "rank": 13,
+   "person": "sieger-korting",
+   "sail": null,
+   "name": "Sieger Korting",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "239",
+   "points": [
+    10.0,
+    14.0,
+    10.0,
+    10.5,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 55.5,
+   "net": 41.5
+  },
+  {
+   "rank": 14,
+   "person": "stijn-lameij",
+   "sail": null,
+   "name": "Stijn Lameij",
+   "name_published": "Stijn LAMEIJ",
+   "gender": "male",
+   "club": "WSDP",
+   "bib": "196",
+   "division": "U18",
+   "points": [
+    13.0,
+    15.0,
+    17.0,
+    14.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 71.0,
+   "net": 54.0
+  },
+  {
+   "rank": 15,
+   "person": "joost-havermans",
+   "sail": null,
+   "name": "Joost Havermans",
+   "name_published": "Joost HAVERMANS",
+   "gender": "male",
+   "club": "Wsv de schelde",
+   "bib": "218",
+   "points": [
+    15.0,
+    13.0,
+    15.0,
+    20.0,
+    18.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 81.0,
+   "net": 61.0
+  },
+  {
+   "rank": 16,
+   "person": "giny-cnossen",
+   "sail": null,
+   "name": "Giny Cnossen",
+   "name_published": "Giny CNOSSEN",
+   "gender": "female",
+   "club": "De Doordrijvers",
+   "bib": "234",
+   "points": [
+    17.0,
+    22.0,
+    16.0,
+    19.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 87.0,
+   "net": 65.0
+  },
+  {
+   "rank": 17,
+   "person": "job-verbunt",
+   "sail": null,
+   "name": "Job Verbunt",
+   "name_published": "Job VERBUNT",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "222",
+   "points": [
+    18.0,
+    17.0,
+    18.0,
+    16.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 84.0,
+   "net": 66.0
+  },
+  {
+   "rank": 18,
+   "person": "willem-dona",
+   "sail": null,
+   "name": "Willem Dona",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "176",
+   "division": "U18",
+   "points": [
+    19.0,
+    20.0,
+    20.0,
+    17.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 90.0,
+   "net": 70.0
+  },
+  {
+   "rank": 19,
+   "person": "mark-dubbeld",
+   "sail": null,
+   "name": "Mark Dubbeld",
+   "name_published": "Mark DUBBELD",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "244",
+   "points": [
+    20.0,
+    19.0,
+    21.0,
+    15.0,
+    17.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 92.0,
+   "net": 71.0
+  },
+  {
+   "rank": 20,
+   "person": "anne-jelmer-drent",
+   "sail": null,
+   "name": "Anne-Jelmer Drent",
+   "name_published": "Anne-Jelmer DRENT",
+   "gender": "male",
+   "club": "Rutbeek Surfivors",
+   "bib": "209",
+   "points": [
+    14.0,
+    26.0,
+    14.0,
+    18.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 106.0,
+   "net": 72.0
+  },
+  {
+   "rank": 21,
+   "person": "ellen-valentijn",
+   "sail": null,
+   "name": "Ellen Valentijn",
+   "name_published": "Ellen VALENTIJN",
+   "gender": "female",
+   "club": "WSDP",
+   "bib": "159",
+   "points": [
+    16.0,
+    18.0,
+    19.0,
+    23.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 110.0,
+   "net": 76.0
+  },
+  {
+   "rank": 22,
+   "person": "charlotte-leene",
+   "sail": null,
+   "name": "Charlotte Leene",
+   "gender": "female",
+   "club": "WSCBB",
+   "bib": "92",
+   "division": "U18",
+   "points": [
+    29.0,
+    16.0,
+    22.0,
+    21.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 122.0,
+   "net": 88.0
+  },
+  {
+   "rank": 23,
+   "person": "hetty-van-stenis",
+   "sail": null,
+   "name": "Hetty van Stenis",
+   "name_published": "Hetty VAN STENIS",
+   "gender": "female",
+   "club": "Windkracht",
+   "bib": "247",
+   "points": [
+    23.0,
+    23.0,
+    25.0,
+    26.0,
+    19.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 116.0,
+   "net": 90.0
+  },
+  {
+   "rank": 24,
+   "person": "tim-spanjer",
+   "sail": null,
+   "name": "Tim Spanjer",
+   "name_published": "Tim SPANJER",
+   "gender": "male",
+   "bib": "250",
+   "points": [
+    28.0,
+    21.0,
+    26.0,
+    24.0,
+    21.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 120.0,
+   "net": 92.0
+  },
+  {
+   "rank": 24,
+   "person": "ron-van-stenis",
+   "sail": null,
+   "name": "Ron van Stenis",
+   "name_published": "Ron VAN STENIS",
+   "gender": "male",
+   "club": "Windkracht",
+   "bib": "224",
+   "points": [
+    25.0,
+    25.0,
+    23.0,
+    22.0,
+    22.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 117.0,
+   "net": 92.0
+  },
+  {
+   "rank": 26,
+   "person": "guus-dona",
+   "sail": null,
+   "name": "Guus Dona",
+   "name_published": "Guus Donna",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "180",
+   "division": "U18",
+   "points": [
+    31.0,
+    27.0,
+    24.0,
+    27.0,
+    20.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 129.0,
+   "net": 98.0
+  },
+  {
+   "rank": 27,
+   "person": "nina-boons",
+   "sail": null,
+   "name": "Nina Boons",
+   "name_published": "Nina BOONS",
+   "gender": "female",
+   "club": "VVW I-O",
+   "bib": "223",
+   "points": [
+    24.0,
+    24.0,
+    28.0,
+    30.0,
+    26.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 132.0,
+   "net": 102.0
+  },
+  {
+   "rank": 28,
+   "person": "mark-reijnierse",
+   "sail": null,
+   "name": "Mark Reijnierse",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "246",
+   "points": [
+    22.0,
+    29.0,
+    30.0,
+    34.0,
+    24.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 139.0,
+   "net": 105.0
+  },
+  {
+   "rank": 29,
+   "person": "gerard-poirtiers",
+   "sail": null,
+   "name": "Gerard Poirtiers",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "185",
+   "points": [
+    26.0,
+    31.0,
+    32.0,
+    25.0,
+    25.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 139.0,
+   "net": 107.0
+  },
+  {
+   "rank": 30,
+   "person": "ton-jongbloets",
+   "sail": null,
+   "name": "Ton Jongbloets",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "230",
+   "points": [
+    30.0,
+    28.0,
+    29.0,
+    28.0,
+    23.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 138.0,
+   "net": 108.0
+  },
+  {
+   "rank": 31,
+   "person": "dennis-leene",
+   "sail": null,
+   "name": "Dennis Leene",
+   "gender": "male",
+   "club": "WSCBB",
+   "bib": "225",
+   "points": [
+    32.0,
+    30.0,
+    27.0,
+    29.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R5": "DNC"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 152.0,
+   "net": 118.0
+  },
+  {
+   "rank": 32,
+   "person": "mees-van-de-berg",
+   "sail": null,
+   "name": "Mees van de Berg",
+   "name_published": "Mees vd Berg",
+   "gender": "male",
+   "club": "WSDP",
+   "bib": "151",
+   "division": "U18",
+   "points": [
+    33.0,
+    32.0,
+    31.0,
+    34.0,
+    27.0
+   ],
+   "race_remarks": {
+    "R4": "DNC"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 157.0,
+   "net": 123.0
+  },
+  {
+   "rank": 33,
+   "person": "schato-franswa",
+   "sail": null,
+   "name": "Schato Franswa",
+   "name_published": "Schato FRANSWA",
+   "club": "VWDTP",
+   "bib": "179",
+   "points": [
+    27.0,
+    34.0,
+    34.0,
+    34.0,
+    34.0
+   ],
+   "race_remarks": {
+    "R2": "DNC",
+    "R3": "DNC",
+    "R4": "DNC",
+    "R5": "DNC"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 163.0,
+   "net": 129.0
+  }
+ ],
+ "detail": {}
+}

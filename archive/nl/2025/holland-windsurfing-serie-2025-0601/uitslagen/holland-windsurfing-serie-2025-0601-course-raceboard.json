@@ -1,0 +1,118 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2025-0601-course-raceboard",
+ "event": {
+  "name": "Holland Windsurfing Serie 2025, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2025,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2025-06-01",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Raceboard",
+  "class_label_published": "Raceboard",
+  "equipment": "raceboard"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "lage punten (manage2sail)",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "manage2sail-2025HWS40-raceboard.json",
+  "url": "https://www.manage2sail.com/nl-NL/event/2025HWS40",
+  "file": "local-only/nl/2025/holland-windsurfing-serie-2025-0601/bronnen/manage2sail-2025HWS40-raceboard.json",
+  "type": "json",
+  "retrieved": "2026-12-07",
+  "method": "json: de uitslag die de wedstrijdpagina van manage2sail zelf laadt",
+  "metadata_sources": [],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; netto oplopend; totaal en netto herrekend uit de racepunten: gelijk bij alle riders; 1 weglating per rider, steeds de slechtste score; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.manage2sail.com/nl-NL/event/2025HWS40 (opgehaald in december 2026).",
+  "Gepubliceerd als klasse 'Raceboard' op manage2sail.com, bijgewerkt op 2025-06-01; daar niet als officieel gemarkeerd.",
+  "Gegevens van manage2sail.com (de openbare uitslag bij de wedstrijd). De woonplaats die daarin staat is niet overgenomen; het ruwe bestand staat daarom in local-only/ en niet in git.",
+  "Namen staan in de bron met de achternaam in hoofdletters; in name in gewone schrijfwijze, de gepubliceerde naam in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "erwin-van-der-wiel",
+   "sail": "NED 765",
+   "nationality": "NED",
+   "name": "Erwin van der Wiel",
+   "name_published": "Erwin van der WIEL",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 7.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "saskia-van-smoorenburg",
+   "sail": "ESP 3",
+   "nationality": "ESP",
+   "name": "Saskia van Smoorenburg",
+   "name_published": "Saskia van SMOORENBURG",
+   "club": "Surfclub ter Aar",
+   "points": [
+    3.0,
+    2.0,
+    1.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 11.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "jasper-overvliet",
+   "sail": "NED 703",
+   "nationality": "NED",
+   "name": "Jasper Overvliet",
+   "name_published": "Jasper OVERVLIET",
+   "club": "WSC Reeuwijk",
+   "points": [
+    1.0,
+    3.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 12.0,
+   "net": 9.0
+  }
+ ],
+ "detail": {}
+}
