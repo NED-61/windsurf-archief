@@ -196,7 +196,9 @@ abbr[title] { text-decoration: none; color: var(--mut); cursor: help; }
 .chart .bar:hover .m, .chart .bar:focus .m { fill: var(--fg); }
 .chart .bar:focus { outline: none; }
 .tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); font-size: .85rem; padding: .2rem .45rem; border-radius: 3px; white-space: nowrap; transform: translate(-50%, -110%); }
-.tbl-view summary { cursor: pointer; color: var(--link); font-size: .92rem; }
+.tbl-view summary, .stops summary { cursor: pointer; color: var(--link); font-size: .92rem; }
+.stops { margin-top: .4rem; }
+.stops > .evs { margin-top: .75rem; padding-left: 1rem; border-left: 2px solid var(--line); }
 .tbl-view table { margin-top: .5rem; max-width: 14rem; }
 .duel-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .75rem 1.25rem; max-width: 38rem; }
 .duel-form label { display: block; font-size: .9rem; color: var(--mut); margin-bottom: .2rem; }
