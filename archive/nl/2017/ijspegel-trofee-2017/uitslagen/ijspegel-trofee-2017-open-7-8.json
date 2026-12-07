@@ -1,0 +1,100 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2017-open-7-8",
+ "event": {
+  "name": "IJspegel Trofee en Techno Bokaal 2017",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2017-11-05",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 7.8",
+  "class_label_published": "Open 7.8",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 12, Scoring system: Appendix A'",
+  "code_points_published": true,
+  "points_published": "punten per race = plaats in de gezamenlijke start van alle klassen (12 inschrijvingen, codes 13 punten); de plaats per klasse volgt uit de netto-punten, zoals gepubliceerd"
+ },
+ "source": {
+  "name": "IJSPEGEL-2017-results.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2017/11/IJSPEGEL-2017-results.pdf",
+  "file": "archive/nl/2017/ijspegel-trofee-2017/bronnen/IJSPEGEL-2017-results.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "overgetikt van de afbeelding van de pdf (de tekstlaag bestaat uit tekencodes zonder tekentabel); per gedrukte regel tegen de tekencodes van de pdf gecontroleerd (tools/import_web_ronde2.py, ij17_glyph_check)",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: STA Kalender 2017",
+    "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2017/02/STA-Kalender-2017.pdf",
+    "used_for": "wedstrijdkalender 2017: 5 november IJspegel/Techno Bokaal + STA6. Uit Common Crawl (CC-MAIN-2018-43)."
+   }
+  ],
+  "verified": "klasse uit de gezamenlijke uitslag van 12 riders (bron: Entries 12); overgetikt van de afbeelding van de pdf en tegen de tekens in de pdf gelegd: 19 regels, 774 tekens met 59 verschillende tekencodes, geen tegenspraak (elke code steeds hetzelfde teken); 2 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'IJspegel2017 - Overall' (Sailwave, als pdf): alle klassen in één tabel, met de plaats binnen de klasse ('Open 7.8'). De tekst in deze pdf is niet leesbaar (letters als losse tekencodes zonder tekentabel); de uitslag is overgetikt van de afbeelding van de pdf. De kolom Rating is leeg. De vloot (TechnoBokaal bij BT U15, BT U17 en Rookie) is niet apart overgenomen.",
+  "De punten per race zijn de plaatsen in de gezamenlijke start van alle 12 riders (codes 13 punten), zoals gepubliceerd; de plaats in de klasse volgt uit de netto-punten. De vereniging staat in club."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "club": "STA",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "gerardo-vale",
+   "sail": "GV",
+   "name": "Gerardo Valé",
+   "club": "STA",
+   "points": [
+    5.0,
+    6.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 24.0,
+   "net": 18.0,
+   "rank_published": "2nd"
+  }
+ ],
+ "detail": {}
+}

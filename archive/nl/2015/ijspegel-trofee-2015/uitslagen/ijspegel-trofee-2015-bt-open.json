@@ -1,0 +1,77 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2015-bt-open",
+ "event": {
+  "name": "IJspegel Trofee en Techno Bokaal 2015",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2015-11-08",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Bic Techno Open",
+  "class_label_published": "IJspegel trofee 2015 - BT Open Fleet",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 1, Scoring system: Appendix A'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "IJspegel-trofee-en-Techno-Bokaal-2015.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/IJspegel-trofee-en-Techno-Bokaal-2015.pdf",
+  "file": "archive/nl/2015/ijspegel-trofee-2015/bronnen/IJspegel-trofee-en-Techno-Bokaal-2015.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: Uitslagen Techno Bokaal en IJspegel trofee 8 november 2015 (nieuwsbericht)",
+    "url": "https://surfclubteraar.nl/2015/11/24/uitslagen-techno-bokaal-en-ijspegel-trofee-8-november-2015/",
+    "used_for": "datum (zondag 8 november 2015, na een week uitstel door mist en geen wind) en de winnaars van de Techno Bokaal: Joost Vink bij de jongens en Jara van Tol bij de meisjes, allebei van Surfclub Ter Aar. Uit Common Crawl (CC-MAIN-2023-14)."
+   }
+  ],
+  "verified": "1 riders (bron: Entries 1); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'IJspegel trofee en Techno Bokaal 2015 - IJspegel trofee 2015 - BT Open Fleet' (Sailwave 2.4.9, als pdf). De vereniging staat in club."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "jari-de-keijzer",
+   "sail": "604",
+   "name": "Jari de Keijzer",
+   "club": "STA",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0,
+   "rank_published": "1st"
+  }
+ ],
+ "detail": {}
+}

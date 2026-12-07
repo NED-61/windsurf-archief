@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2015-techno-bokaal-bt-u17",
+ "event": {
+  "name": "IJspegel Trofee en Techno Bokaal 2015",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2015-11-08",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno Bokaal, Bic Techno U17",
+  "class_label_published": "Techno Bokaal 2015 - BT U17 Fleet",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 4, Scoring system: Appendix A'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "IJspegel-trofee-en-Techno-Bokaal-2015.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/IJspegel-trofee-en-Techno-Bokaal-2015.pdf",
+  "file": "archive/nl/2015/ijspegel-trofee-2015/bronnen/IJspegel-trofee-en-Techno-Bokaal-2015.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: Uitslagen Techno Bokaal en IJspegel trofee 8 november 2015 (nieuwsbericht)",
+    "url": "https://surfclubteraar.nl/2015/11/24/uitslagen-techno-bokaal-en-ijspegel-trofee-8-november-2015/",
+    "used_for": "datum (zondag 8 november 2015, na een week uitstel door mist en geen wind) en de winnaars van de Techno Bokaal: Joost Vink bij de jongens en Jara van Tol bij de meisjes, allebei van Surfclub Ter Aar. Uit Common Crawl (CC-MAIN-2023-14)."
+   }
+  ],
+  "verified": "4 riders (bron: Entries 4); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto"
+ },
+ "coverage": "complete",
+ "subranking_of": "ijspegel-trofee-2015-techno-bokaal",
+ "notes": [
+  "Gepubliceerd als 'IJspegel trofee en Techno Bokaal 2015 - Techno Bokaal 2015 - BT U17 Fleet' (Sailwave 2.4.9, als pdf). De vereniging staat in club.",
+  "Deelklassement: dezelfde races als het gezamenlijke Techno Bokaal-klassement, met de plaatsen per race opnieuw geteld binnen deze vloot. Telt niet als extra start."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joost-vink",
+   "sail": "148",
+   "name": "Joost Vink",
+   "club": "STA",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 8.0,
+   "net": 6.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "floris-franken",
+   "sail": "9999",
+   "name": "Floris Franken",
+   "club": "Almere",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 11.0,
+   "net": 8.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "luc-schmitz",
+   "sail": "11",
+   "name": "Luc Schmitz",
+   "club": "Almere",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 11.0,
+   "net": 8.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "rick-oostendorp",
+   "sail": "163",
+   "name": "Rick Oostendorp",
+   "club": "STA",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 20.0,
+   "net": 16.0,
+   "rank_published": "4th"
+  }
+ ],
+ "detail": {}
+}

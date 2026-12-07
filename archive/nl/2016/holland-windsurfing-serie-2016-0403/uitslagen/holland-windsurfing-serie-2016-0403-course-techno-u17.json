@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0403-course-techno-u17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Ter Aar",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 1,
+  "stops_known": null,
+  "date": "2016-04-03",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno 293 U17",
+  "class_label_published": "Techno U17 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6"
+  ],
+  "discards": 1,
+  "races_to_count": 5,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 6, Discards: 1, To count: 5, Entries: 7, Scoring system: Appendix A en B'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "Overall-HWS1-STA-3-april-2016.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/04/Overall-HWS1-STA-3-april-2016.pdf",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0403/bronnen/Overall-HWS1-STA-3-april-2016.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: Holland Windsurfing gestart onder ideale omstandigheden (nieuwsbericht, 5 april 2016)",
+    "url": "https://surfclubteraar.nl/2016/04/05/holland-windsurfing-gestart-ideale-omstandigheden/",
+    "used_for": "datum (3 april 2016), HWS1 en STA1 in één wedstrijd, 37 deelnemers, 6 races. Uit Common Crawl (CC-MAIN-2023-23)."
+   },
+   {
+    "name": "Surfclub Ter Aar: STA Kalender 2016",
+    "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/STA-Kalender-2016v3.pdf",
+    "used_for": "wedstrijdkalender 2016: 3 april HWS1 Ter Aar + STA1, 22 mei STA 2, 6 november IJspegel/Techno Bokaal + STA 5; de Holland Windsurfing Series 2016 had tien wedstrijden (HWS1 t/m HWS10). Uit Common Crawl (CC-MAIN-2021-21)."
+   }
+  ],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto; codes tellen 8 punten (inschrijvingen + 1)"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - 3 april SC Ter Aar - Final score HWS 2016 Ter Aar - Techno U17 Klasse' (Sailwave, als pdf). De vereniging staat in club.",
+  "De kolom Groep (soort plank: Open, RS:X, Techno293, Kona, Rondbodem) staat in division, de kolom Dame/Master in subdivision; 'Dame' ook als gender."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joost-vink",
+   "sail": "148",
+   "name": "Joost Vink",
+   "club": "SC Ter Aar",
+   "division": "Techno293",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 7.0,
+   "net": 5.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "luc-schmitz",
+   "sail": "11",
+   "name": "Luc Schmitz",
+   "club": "WSV Almere Centraal",
+   "division": "Techno293",
+   "points": [
+    2.0,
+    3.0,
+    1.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 13.0,
+   "net": 10.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "floris-franken",
+   "sail": "9999",
+   "name": "Floris Franken",
+   "club": "WSV Almere Centraal",
+   "division": "Techno293",
+   "points": [
+    3.0,
+    2.0,
+    3.0,
+    3.0,
+    2.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    6
+   ],
+   "total": 18.0,
+   "net": 13.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "mat-castelein",
+   "sail": "A4",
+   "name": "Mat Castelein",
+   "club": "WSV Almere Centraal",
+   "division": "Techno293",
+   "points": [
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 27.0,
+   "net": 21.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "thijmen-wissenburgh",
+   "sail": "164",
+   "name": "Thijmen Wissenburgh",
+   "club": "WSV Leidschendam",
+   "division": "Techno293",
+   "points": [
+    6.0,
+    7.0,
+    5.0,
+    6.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 32.0,
+   "net": 25.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "mac-koeleman",
+   "sail": "283",
+   "name": "Mac Koeleman",
+   "club": "WSV Zegerplas",
+   "division": "Techno293",
+   "points": [
+    4.0,
+    5.0,
+    7.0,
+    8.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {
+    "R4": "DSQ"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 34.0,
+   "net": 26.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "rick-van-santen",
+   "sail": "L1",
+   "name": "Rick van Santen",
+   "club": "WV Leidschendam",
+   "division": "Techno293",
+   "points": [
+    7.0,
+    6.0,
+    6.0,
+    5.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 38.0,
+   "net": 31.0,
+   "rank_published": "7th"
+  }
+ ],
+ "detail": {}
+}

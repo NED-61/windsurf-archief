@@ -389,6 +389,13 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | Grevelingencup 2015 | Overall | fleet_racing | 40 | Jordy Vonk | complete | gecontroleerd | archive/nl/2015/grevelingencup-2015/uitslagen/grevelingencup-2015-slalom-overall.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Bic Techno Open | fleet_racing | 1 | Jari de Keijzer | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-bt-open.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Open 7.8 | fleet_racing | 4 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-open-7-8.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Open X | fleet_racing | 4 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-open-x.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Techno Bokaal (alle Techno's samen) | fleet_racing | 12 | Joost Vink | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-techno-bokaal.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Techno Bokaal, Bic Techno Rookie | fleet_racing | 4 | Gijs Jonker | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-techno-bokaal-bt-rookie.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Techno Bokaal, Bic Techno U15 | fleet_racing | 4 | Max Kastelein | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-techno-bokaal-bt-u15.json |
+| IJspegel Trofee en Techno Bokaal 2015 | Techno Bokaal, Bic Techno U17 | fleet_racing | 4 | Joost Vink | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-techno-bokaal-bt-u17.json |
 | NK Course 2015 | Formula Windsurfing | fleet_racing | 25 | Teade de Jong | complete | gecontroleerd | archive/nl/2015/nk-course-2015/uitslagen/nk-2015-course-formula.json |
 | NK RS:X 2015 | RS:X 8.5 | fleet_racing | 9 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2015/nk-rsx-2015/uitslagen/nk-2015-rsx-rsx-8-5.json |
 | NK Slalom 2015 | Overall | fleet_racing | 45 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2015/nk-slalom-2015/uitslagen/nk-2015-slalom-overall.json |
@@ -403,6 +410,25 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno Open | fleet_racing | 1 | Rick Oostendorp | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-open.json |
+| Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno U13 | fleet_racing | 1 | Jimmy Cats | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-u13.json |
+| Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno U15 | fleet_racing | 1 | Ivo Lankhorst | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-u15.json |
+| Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno U17 | fleet_racing | 2 | Jeroen Snelderwaard | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-u17.json |
+| Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Open 7.8 | fleet_racing | 4 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-open-7-8.json |
+| Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Open X | fleet_racing | 2 | Pierre Wichers | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-open-x.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Club Rooky | fleet_racing | 1 | Sebastian van der Born | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-club-rooky.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Kona | fleet_racing | 3 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-kona.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Open 7.8 m2 | fleet_racing | 7 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Open 9.5 m2 | fleet_racing | 15 | Fred Hastman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Rondbodem | fleet_racing | 1 | Marc van den Boogaard | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-rondbodem.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Techno 293 Open | fleet_racing | 1 | Ardy Zwanenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Techno 293 U15 | fleet_racing | 2 | Matthijs van Wijngaarden | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Ter Aar | Techno 293 U17 | fleet_racing | 7 | Joost Vink | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-techno-u17.json |
+| IJspegel Trofee en Techno Bokaal 2016 | Bic Techno Rookie | fleet_racing | 1 | Lucas Valé | complete | gecontroleerd | archive/nl/2016/ijspegel-trofee-2016/uitslagen/ijspegel-trofee-2016-bt-rookie.json |
+| IJspegel Trofee en Techno Bokaal 2016 | Bic Techno U15 | fleet_racing | 2 | Gijs Jonker | complete | gecontroleerd | archive/nl/2016/ijspegel-trofee-2016/uitslagen/ijspegel-trofee-2016-bt-u15.json |
+| IJspegel Trofee en Techno Bokaal 2016 | Bic Techno U17 | fleet_racing | 5 | Luc Schmitz | complete | gecontroleerd | archive/nl/2016/ijspegel-trofee-2016/uitslagen/ijspegel-trofee-2016-bt-u17.json |
+| IJspegel Trofee en Techno Bokaal 2016 | Open 7.8 | fleet_racing | 2 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/ijspegel-trofee-2016/uitslagen/ijspegel-trofee-2016-open-7-8.json |
+| IJspegel Trofee en Techno Bokaal 2016 | Open X | fleet_racing | 5 | Rick Roering | complete | gecontroleerd | archive/nl/2016/ijspegel-trofee-2016/uitslagen/ijspegel-trofee-2016-open-x.json |
 | NK Course 2016 | Formula Windsurfing | fleet_racing | 12 | Marc de Jong | complete | gecontroleerd | archive/nl/2016/nk-course-2016/uitslagen/nk-2016-course-formula.json |
 | NK Course 2016 Aalsmeer | Formula Windsurfing | fleet_racing | 9 | Marc de Jong | complete | gecontroleerd | archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-formula.json |
 | NK Course 2016 Aalsmeer | Raceboard | fleet_racing | 4 | Sandy Bakmeijer | complete | gecontroleerd | archive/nl/2016/nk-course-2016-stop1/uitslagen/nk-2016-stop1-course-raceboard.json |
@@ -420,6 +446,12 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| IJspegel Trofee en Techno Bokaal 2017 | Bic Techno U15 | fleet_racing | 4 | Gijs Jonker | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-bt-u15.json |
+| IJspegel Trofee en Techno Bokaal 2017 | Bic Techno U17 | fleet_racing | 2 | Mac Koeleman | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-bt-u17.json |
+| IJspegel Trofee en Techno Bokaal 2017 | Open 7.8 | fleet_racing | 2 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-open-7-8.json |
+| IJspegel Trofee en Techno Bokaal 2017 | Open X | fleet_racing | 1 | Sebastiaan van Grasstek | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-open-x.json |
+| IJspegel Trofee en Techno Bokaal 2017 | Rookie (Bic Techno) | fleet_racing | 2 | Noortje Braam | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-rookie.json |
+| IJspegel Trofee en Techno Bokaal 2017 | Techno Open | fleet_racing | 1 | Eline Reichgelt | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-techno-open.json |
 | NK Slalom 2017 | Heren (divisies Heren, Jeugd, Master) | elimination | 45 | Jordy Vonk | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-heren.json |
 | NK Slalom 2017 | NK Slalom 2017 - Vrouwen | elimination | 7 | Esther de Geus | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-dames.json |
 | OKK Course Race 2017 | Foil | fleet_racing | 2 | Marco Boone | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-foil.json |
@@ -1274,4 +1306,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1074 bron(nen), 446 verwerkt._
+_Registry: 1080 bron(nen), 452 verwerkt._

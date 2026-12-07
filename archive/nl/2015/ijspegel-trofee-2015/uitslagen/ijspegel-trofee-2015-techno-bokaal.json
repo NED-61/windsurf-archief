@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2015-techno-bokaal",
+ "event": {
+  "name": "IJspegel Trofee en Techno Bokaal 2015",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2015,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2015-11-08",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno Bokaal (alle Techno's samen)",
+  "class_label_published": "Techno Bokaal 2015 - Techno Class",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 12, Scoring system: Appendix A'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "Techno-Bokaal-8-november-2015.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/Techno-Bokaal-8-november-2015.pdf",
+  "file": "archive/nl/2015/ijspegel-trofee-2015/bronnen/Techno-Bokaal-8-november-2015.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: Uitslagen Techno Bokaal en IJspegel trofee 8 november 2015 (nieuwsbericht)",
+    "url": "https://surfclubteraar.nl/2015/11/24/uitslagen-techno-bokaal-en-ijspegel-trofee-8-november-2015/",
+    "used_for": "datum (zondag 8 november 2015, na een week uitstel door mist en geen wind) en de winnaars van de Techno Bokaal: Joost Vink bij de jongens en Jara van Tol bij de meisjes, allebei van Surfclub Ter Aar. Uit Common Crawl (CC-MAIN-2023-14)."
+   }
+  ],
+  "verified": "12 riders (bron: Entries 12); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto; codes tellen 13 punten (inschrijvingen + 1)"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Techno Bokaal 2015 - Techno Class' (Sailwave 2.4.9, als pdf): alle Techno-riders in één klassement. De vloot (BT U15, BT U17, BT Rookie) staat in division, de vereniging in club.",
+  "Bij de jongens won Joost Vink de bokaal, bij de meisjes Jara van Tol (8e in dit klassement), volgens het nieuwsbericht van de club."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joost-vink",
+   "sail": "148",
+   "name": "Joost Vink",
+   "club": "STA",
+   "division": "BT U17",
+   "points": [
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 8.0,
+   "net": 6.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "floris-franken",
+   "sail": "9999",
+   "name": "Floris Franken",
+   "club": "Almere",
+   "division": "BT U17",
+   "points": [
+    3.0,
+    3.0,
+    3.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 11.0,
+   "net": 8.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "luc-schmitz",
+   "sail": "11",
+   "name": "Luc Schmitz",
+   "club": "Almere",
+   "division": "BT U17",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 11.0,
+   "net": 8.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "max-kastelein",
+   "sail": "105",
+   "name": "Max Kastelein",
+   "club": "Almere",
+   "division": "BT U15",
+   "points": [
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 21.0,
+   "net": 16.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "mac-koeleman",
+   "sail": "283",
+   "name": "Mac Koeleman",
+   "division": "BT U15",
+   "points": [
+    4.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 24.0,
+   "net": 19.0,
+   "rank_published": "5th"
+  },
+  {
+   "rank": 6,
+   "person": "rick-oostendorp",
+   "sail": "163",
+   "name": "Rick Oostendorp",
+   "club": "STA",
+   "division": "BT U17",
+   "points": [
+    7.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 31.0,
+   "net": 24.0,
+   "rank_published": "6th"
+  },
+  {
+   "rank": 7,
+   "person": "matthijs-van-wijngaarden",
+   "sail": "M1",
+   "name": "Matthijs van Wijngaarden",
+   "club": "STA",
+   "division": "BT U15",
+   "points": [
+    6.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 34.0,
+   "net": 27.0,
+   "rank_published": "7th"
+  },
+  {
+   "rank": 8,
+   "person": "jara-van-tol",
+   "sail": "108",
+   "name": "Jara van Tol",
+   "club": "STA",
+   "division": "BT U15",
+   "points": [
+    8.0,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 32.0,
+   "rank_published": "8th"
+  },
+  {
+   "rank": 9,
+   "person": "gijs-jonker",
+   "sail": "I",
+   "name": "Gijs Jonker",
+   "division": "BT Rookie",
+   "points": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 45.0,
+   "net": 36.0,
+   "rank_published": "9th"
+  },
+  {
+   "rank": 10,
+   "person": "jimmy-cats",
+   "sail": "III",
+   "name": "Jimmy Cats",
+   "club": "STA",
+   "division": "BT Rookie",
+   "points": [
+    10.0,
+    13.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R2": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 53.0,
+   "net": 40.0,
+   "rank_published": "10th"
+  },
+  {
+   "rank": 11,
+   "person": "floortje-zaat",
+   "sail": "10",
+   "name": "Floortje Zaat",
+   "club": "STA",
+   "division": "BT Rookie",
+   "points": [
+    11.0,
+    10.0,
+    11.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    4
+   ],
+   "total": 58.0,
+   "net": 45.0,
+   "rank_published": "11th"
+  },
+  {
+   "rank": 12,
+   "person": "maria-maclean",
+   "sail": "V1",
+   "name": "Maria Maclean",
+   "club": "STA",
+   "division": "BT Rookie",
+   "points": [
+    12.0,
+    11.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R3": "DNS",
+    "R4": "DNS",
+    "R5": "DNS"
+   },
+   "discarded": [
+    3
+   ],
+   "total": 62.0,
+   "net": 49.0,
+   "rank_published": "12th"
+  }
+ ],
+ "detail": {}
+}

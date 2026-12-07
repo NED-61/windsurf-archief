@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2017-bt-u15",
+ "event": {
+  "name": "IJspegel Trofee en Techno Bokaal 2017",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2017-11-05",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Bic Techno U15",
+  "class_label_published": "BT U15",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 12, Scoring system: Appendix A'",
+  "code_points_published": true,
+  "points_published": "punten per race = plaats in de gezamenlijke start van alle klassen (12 inschrijvingen, codes 13 punten); de plaats per klasse volgt uit de netto-punten, zoals gepubliceerd"
+ },
+ "source": {
+  "name": "IJSPEGEL-2017-results.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2017/11/IJSPEGEL-2017-results.pdf",
+  "file": "archive/nl/2017/ijspegel-trofee-2017/bronnen/IJSPEGEL-2017-results.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "overgetikt van de afbeelding van de pdf (de tekstlaag bestaat uit tekencodes zonder tekentabel); per gedrukte regel tegen de tekencodes van de pdf gecontroleerd (tools/import_web_ronde2.py, ij17_glyph_check)",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: STA Kalender 2017",
+    "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2017/02/STA-Kalender-2017.pdf",
+    "used_for": "wedstrijdkalender 2017: 5 november IJspegel/Techno Bokaal + STA6. Uit Common Crawl (CC-MAIN-2018-43)."
+   }
+  ],
+  "verified": "klasse uit de gezamenlijke uitslag van 12 riders (bron: Entries 12); overgetikt van de afbeelding van de pdf en tegen de tekens in de pdf gelegd: 19 regels, 774 tekens met 59 verschillende tekencodes, geen tegenspraak (elke code steeds hetzelfde teken); 4 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto; codes tellen 13 punten (inschrijvingen + 1)"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'IJspegel2017 - Overall' (Sailwave, als pdf): alle klassen in één tabel, met de plaats binnen de klasse ('BT U15'). De tekst in deze pdf is niet leesbaar (letters als losse tekencodes zonder tekentabel); de uitslag is overgetikt van de afbeelding van de pdf. De kolom Rating is leeg. De vloot (TechnoBokaal bij BT U15, BT U17 en Rookie) is niet apart overgenomen.",
+  "De punten per race zijn de plaatsen in de gezamenlijke start van alle 12 riders (codes 13 punten), zoals gepubliceerd; de plaats in de klasse volgt uit de netto-punten. De vereniging staat in club."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "gijs-jonker",
+   "sail": "T4",
+   "name": "Gijs Jonker",
+   "club": "STA",
+   "points": [
+    6.0,
+    5.0,
+    4.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 23.0,
+   "net": 17.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "lucas-vale",
+   "sail": "T18",
+   "name": "Lucas Valé",
+   "club": "STA",
+   "points": [
+    4.0,
+    4.0,
+    6.0,
+    6.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 25.0,
+   "net": 19.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "hazel-van-de-berg",
+   "sail": "HvdB",
+   "name": "Hazel van de Berg",
+   "club": "STA",
+   "points": [
+    7.0,
+    10.0,
+    8.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 45.0,
+   "net": 35.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "mike-rekelhof",
+   "sail": "MR",
+   "name": "Mike Rekelhof",
+   "club": "STA",
+   "points": [
+    12.0,
+    13.0,
+    12.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {
+    "R2": "DNF",
+    "R4": "DNF",
+    "R5": "DNF"
+   },
+   "discarded": [
+    2
+   ],
+   "total": 63.0,
+   "net": 50.0,
+   "rank_published": "4th"
+  }
+ ],
+ "detail": {}
+}

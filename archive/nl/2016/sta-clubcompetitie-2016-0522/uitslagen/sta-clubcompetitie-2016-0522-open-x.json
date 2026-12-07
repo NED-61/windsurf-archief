@@ -1,0 +1,103 @@
+{
+ "schema_version": 1,
+ "id": "sta-clubcompetitie-2016-0522-open-x",
+ "event": {
+  "name": "Clubcompetitie Surfclub Ter Aar 2016, STA 2",
+  "scope": "nl",
+  "series": "Clubcompetitie Surfclub Ter Aar",
+  "year": 2016,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2016-05-22",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open X",
+  "class_label_published": "Open X Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 2, Scoring system: Appendix A'",
+  "code_points_published": true
+ },
+ "source": {
+  "name": "STA2-22-mei-2016-Resultaat-klassen.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/05/STA2-22-mei-2016-Resultaat-klassen.pdf",
+  "file": "archive/nl/2016/sta-clubcompetitie-2016-0522/bronnen/STA2-22-mei-2016-Resultaat-klassen.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: 2e STA wedstrijd; uitslag en verslag (nieuwsbericht, 23 mei 2016)",
+    "url": "https://surfclubteraar.nl/2e-sta-wedstrijd-uitslag-en-verslag/",
+    "used_for": "de tweede clubwedstrijd is gevaren op zondag 22 mei 2016. Uit Common Crawl (CC-MAIN-2022-49)."
+   },
+   {
+    "name": "Surfclub Ter Aar: STA Kalender 2016",
+    "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/STA-Kalender-2016v3.pdf",
+    "used_for": "wedstrijdkalender 2016: 3 april HWS1 Ter Aar + STA1, 22 mei STA 2, 6 november IJspegel/Techno Bokaal + STA 5; de Holland Windsurfing Series 2016 had tien wedstrijden (HWS1 t/m HWS10). Uit Common Crawl (CC-MAIN-2021-21)."
+   }
+  ],
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'STA 2 22 mei 2016 - Open X Klasse' (Sailwave, als pdf). De vereniging staat in club."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "pierre-wichers",
+   "sail": "78",
+   "name": "Pierre Wichers",
+   "club": "STA",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 7.0,
+   "net": 5.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "marc-van-den-boogaard",
+   "sail": "873",
+   "name": "Mac vd Boogaard",
+   "club": "STA",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 8.0,
+   "net": 6.0,
+   "rank_published": "2nd"
+  }
+ ],
+ "detail": {}
+}

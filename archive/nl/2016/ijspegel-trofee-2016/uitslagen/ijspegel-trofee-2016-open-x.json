@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "id": "ijspegel-trofee-2016-open-x",
+ "event": {
+  "name": "IJspegel Trofee en Techno Bokaal 2016",
+  "scope": "nl",
+  "series": "IJspegel Trofee",
+  "year": 2016,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2016-11-06",
+  "location": "Ter Aar",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open X",
+  "class_label_published": "Open X",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 15, Scoring system: Appendix A'",
+  "code_points_published": true,
+  "points_published": "punten per race = plaats in de gezamenlijke start van alle klassen (15 inschrijvingen, codes 16 punten); de plaats per klasse volgt uit de netto-punten, zoals gepubliceerd"
+ },
+ "source": {
+  "name": "Results-Techno-Bokaal-en-IJspegel-Trofee-2016.pdf",
+  "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/11/Results-Techno-Bokaal-en-IJspegel-Trofee-2016.pdf",
+  "file": "archive/nl/2016/ijspegel-trofee-2016/bronnen/Results-Techno-Bokaal-en-IJspegel-Trofee-2016.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-06",
+  "method": "pdfplumber: de tabel via de lijnen van de cellen (find_tables); de grens tussen Club en HelmName ligt midden in een woord en is hersteld (vereniging = eerste woord, gecontroleerd tegen de lijst STA, AC, WSVZ, WSCA, SailToDay). Kop en regel 'Sailed: ...' van de afbeelding van de pdf",
+  "metadata_sources": [
+   {
+    "name": "Surfclub Ter Aar: STA Kalender 2016",
+    "url": "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/STA-Kalender-2016v3.pdf",
+    "used_for": "wedstrijdkalender 2016: 3 april HWS1 Ter Aar + STA1, 22 mei STA 2, 6 november IJspegel/Techno Bokaal + STA 5; de Holland Windsurfing Series 2016 had tien wedstrijden (HWS1 t/m HWS10). Uit Common Crawl (CC-MAIN-2021-21)."
+   }
+  ],
+  "verified": "klasse uit de gezamenlijke uitslag van 15 riders (bron: Entries 15); 5 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen; totaal herrekend uit alle racepunten: gelijk; rangschikking oplopend op netto; codes tellen 16 punten (inschrijvingen + 1)"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Techno Bokaal en IJspegel Trofee 2016 - Totaal resultaat STA IJspegel Techno Bokaal 2016 - Overall' (Sailwave, als pdf): alle klassen in één tabel, met de plaats binnen de klasse ('Open X'). De kop van de pdf (titels, kolomnamen en de regel 'Sailed: 5, ...') staat in een vette letter die niet als tekst in de pdf zit; die is overgenomen van de afbeelding van de pdf. De rijen zelf zijn als tekst gelezen.",
+  "De punten per race zijn de plaatsen in de gezamenlijke start van alle 15 riders (codes 16 punten), zoals gepubliceerd; de plaats in de klasse volgt uit de netto-punten. De vereniging staat in club."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "rick-roering",
+   "sail": "23",
+   "name": "Rick Roering",
+   "club": "WSCA",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 6.0,
+   "net": 4.0,
+   "rank_published": "1st"
+  },
+  {
+   "rank": 2,
+   "person": "marc-van-den-boogaard",
+   "sail": "873",
+   "name": "Marc vd Boogaard",
+   "club": "STA",
+   "points": [
+    2.0,
+    4.0,
+    2.0,
+    3.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 13.0,
+   "net": 9.0,
+   "rank_published": "2nd"
+  },
+  {
+   "rank": 3,
+   "person": "paul-van-der-sluijs",
+   "sail": "ned-1314",
+   "name": "Paul van der Sluijs",
+   "club": "STA",
+   "points": [
+    4.0,
+    3.0,
+    5.0,
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 19.0,
+   "net": 14.0,
+   "rank_published": "3rd"
+  },
+  {
+   "rank": 4,
+   "person": "sandy-bakmeijer",
+   "sail": "NED-410",
+   "name": "Sandy Bakmeijer",
+   "club": "WSCA",
+   "points": [
+    16.0,
+    5.0,
+    4.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {
+    "R1": "DNS"
+   },
+   "discarded": [
+    1
+   ],
+   "total": 43.0,
+   "net": 27.0,
+   "rank_published": "4th"
+  },
+  {
+   "rank": 5,
+   "person": "ron-verburg",
+   "sail": "88",
+   "name": "Ron Verburg",
+   "club": "STA",
+   "points": [
+    13.0,
+    13.0,
+    10.0,
+    15.0,
+    16.0
+   ],
+   "race_remarks": {
+    "R5": "DNF"
+   },
+   "discarded": [
+    5
+   ],
+   "total": 67.0,
+   "net": 51.0,
+   "rank_published": "5th"
+  }
+ ],
+ "detail": {}
+}

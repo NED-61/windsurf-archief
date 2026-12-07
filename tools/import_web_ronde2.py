@@ -3,6 +3,8 @@
 
 - NK Course 2003, Almere (round 1 of the Open NK Courserace 2003, 21 April 2003): Sailwave text pdf of the NVW on formulawindsurfing.org,
   fleets Formula (43), Formula Youth (13) and Longboard (3).
+- Grote Prijs van Aalsmeer 2021 and 2026, IJspegel Trofee 2026, Sneekweek 2022-2025 (windsurf classes).
+- Surfclub Ter Aar (Common Crawl): IJspegel Trofee / Techno Bokaal 2015-2017, Holland Windsurfing Serie 3 April 2016, club race STA 2 2016.
 
 Repeatable: python3 tools/import_web_ronde2.py [--dry-run]
 """
@@ -17,7 +19,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 import archive as A
 import import_los as L
 import import_keet as K
-import import_sailwave_ronde2 as SR          # before SRC below: this import sets L.SRC/K.SRC to its own name
+import import_sailwave_ronde2 as SR          # SR and D before SRC below: these imports set L.SRC/K.SRC to their own name
+import import_dagen as D
 import sailwave_pdftext as P
 
 SRC = "import_web_ronde2"
@@ -353,7 +356,6 @@ P_METHOD_WRAPPED = ("pdfplumber: woordposities (tools/sailwave_pdftext.py, table
                     "meer regels): elk woord bij de kolom waarvan de kop erop of links ervan begint; een naam die over twee kolommen loopt in leesvolgorde samengevoegd")
 
 # ---------------------------------------------------------------- Sneekweek 2022-2025 (ZW-Scoring web pages)
-import import_dagen as D
 SNEEK_CLASSES = [(r"(?i)Windsurfer LT (tot|<) ?85 ?kg lb$", "windsurfer-lt-tot-85-kg-lb", "Windsurfer LT tot 85 kg, lb", "LT"),
                  (r"(?i)Windsurfer LT (boven|vanaf|>) ?85 ?kg lb$", "windsurfer-lt-vanaf-85-kg-lb", "Windsurfer LT vanaf 85 kg, lb", "LT"),
                  (r"(?i)Windsurfer LT (tot|<) ?85 ?kg$", "windsurfer-lt-tot-85-kg", "Windsurfer LT tot 85 kg", "LT"),
@@ -498,7 +500,332 @@ def build_gpa_2021():
                        "pdfplumber: tekstregels van de Webscorer-pdf (Place Bib Racer name Category Age Gender Finish time Laps)", chk, notes))
     return out
 
+# ---------------------------------------------------------------- Surfclub Ter Aar 2015-2017 (Common Crawl): IJspegel Trofee / Techno Bokaal, HWS1 + STA2 2016
+TA_CC = "commoncrawl/nl_surfclubteraar/surfclubteraar.nl_wp-content_uploads_sites_5_"
+TA_ORG = "Surfclub Ter Aar (STA)"
+
+
+def ta_file(path):
+    """'2016/03/x.pdf' -> (file in the research folder, original address on surfclubteraar.nl)."""
+    return (TA_CC + path.replace("/", "_"), "https://surfclubteraar.nl/wp-content/uploads/sites/5/" + path)
+
+
+def ta_meta(name, url, used_for, crawl):
+    return {"name": f"Surfclub Ter Aar: {name}", "url": url, "used_for": f"{used_for}. Uit Common Crawl ({crawl})."}
+
+
+TA_KAL16 = ta_meta("STA Kalender 2016", "https://surfclubteraar.nl/wp-content/uploads/sites/5/2016/03/STA-Kalender-2016v3.pdf",
+                   "wedstrijdkalender 2016: 3 april HWS1 Ter Aar + STA1, 22 mei STA 2, 6 november IJspegel/Techno Bokaal + STA 5; de Holland Windsurfing Series 2016 had tien wedstrijden (HWS1 t/m HWS10)", "CC-MAIN-2021-21")
+TA_KAL17 = ta_meta("STA Kalender 2017", "https://surfclubteraar.nl/wp-content/uploads/sites/5/2017/02/STA-Kalender-2017.pdf",
+                   "wedstrijdkalender 2017: 5 november IJspegel/Techno Bokaal + STA6", "CC-MAIN-2018-43")
+TA_NOTE = "Teruggehaald uit Common Crawl (CC-MAIN-2018-43): de pdf stond op surfclubteraar.nl en is daar niet meer te vinden."
+TA_TB = "De Techno Bokaal is de wisselbokaal van Surfclub Ter Aar voor de jeugd op de Bic Techno (één bokaal voor de jongens, één voor de meisjes); hij wordt op dezelfde dag en in dezelfde races gevaren als de IJspegel Trofee."
+
+EVENTS["ijspegel-trofee-2015"] = dict(year=2015, name="IJspegel Trofee en Techno Bokaal 2015", series="IJspegel Trofee", discipline="course_race",
+    date="2015-11-08", date_end=None, location="Ter Aar", organizer=TA_ORG,
+    files=[ta_file("2016/03/IJspegel-trofee-en-Techno-Bokaal-2015.pdf"), ta_file("2016/03/Techno-Bokaal-8-november-2015.pdf")],
+    meta=[ta_meta("Uitslagen Techno Bokaal en IJspegel trofee 8 november 2015 (nieuwsbericht)",
+                  "https://surfclubteraar.nl/2015/11/24/uitslagen-techno-bokaal-en-ijspegel-trofee-8-november-2015/",
+                  "datum (zondag 8 november 2015, na een week uitstel door mist en geen wind) en de winnaars van de Techno Bokaal: Joost Vink bij de jongens en Jara van Tol bij de meisjes, allebei van Surfclub Ter Aar", "CC-MAIN-2023-14")],
+    notes=[TA_TB, "Twee Sailwave-uitslagen (als pdf): 'IJspegel trofee en Techno Bokaal 2015' met per vloot een eigen telling (Techno Bokaal: BT U15, BT Rookie en BT U17; IJspegel trofee: BT Open, Open X en Open 7.8), en 'Techno Bokaal 2015' met alle Techno's samen in één klassement (12 riders). Het gezamenlijke klassement telt als start; de drie Techno-vloten staan erbij als deelklassement (subranking_of).", TA_NOTE])
+EVENTS["ijspegel-trofee-2016"] = dict(year=2016, name="IJspegel Trofee en Techno Bokaal 2016", series="IJspegel Trofee", discipline="course_race",
+    date="2016-11-06", date_end=None, location="Ter Aar", organizer=TA_ORG, files=[ta_file("2016/11/Results-Techno-Bokaal-en-IJspegel-Trofee-2016.pdf")], meta=[TA_KAL16],
+    notes=[TA_TB, "Eén Sailwave-uitslag (als pdf): 'Techno Bokaal en IJspegel Trofee 2016 - Totaal resultaat STA IJspegel Techno Bokaal 2016 - Overall', alle vloten in één tabel (15 riders) met de plaats per vloot.",
+           "Datum: volgens de clubkalender 2016 op zondag 6 november (samen met clubwedstrijd STA 5); de pdf is gemaakt op dinsdag 8 november 2016. De uitslag zelf noemt geen datum.", TA_NOTE])
+EVENTS["ijspegel-trofee-2017"] = dict(year=2017, name="IJspegel Trofee en Techno Bokaal 2017", series="IJspegel Trofee", discipline="course_race",
+    date="2017-11-05", date_end=None, location="Ter Aar", organizer=TA_ORG, files=[ta_file("2017/11/IJSPEGEL-2017-results.pdf")], meta=[TA_KAL17],
+    notes=[TA_TB, "Eén Sailwave-uitslag (als pdf): 'IJspegel2017 - Overall', alle klassen in één tabel (12 riders) met de plaats per klasse; de klassen BT U15, BT U17 en Rookie voeren in de vloot 'TechnoBokaal'.",
+           "Datum: volgens de clubkalender 2017 op zondag 5 november (samen met clubwedstrijd STA6); de pdf is gemaakt op dinsdag 7 november 2017. De uitslag zelf noemt geen datum.", TA_NOTE])
+EVENTS["holland-windsurfing-serie-2016-0403"] = dict(year=2016, name="Holland Windsurfing Serie 2016, Ter Aar", series="Holland Windsurfing Serie", discipline="course_race",
+    stop_number=1, date="2016-04-03", date_end=None, location="Ter Aar", organizer=TA_ORG, participants_reported=37,
+    files=[ta_file("2016/04/Overall-HWS1-STA-3-april-2016.pdf")],
+    meta=[ta_meta("Holland Windsurfing gestart onder ideale omstandigheden (nieuwsbericht, 5 april 2016)", "https://surfclubteraar.nl/2016/04/05/holland-windsurfing-gestart-ideale-omstandigheden/",
+                  "datum (3 april 2016), HWS1 en STA1 in één wedstrijd, 37 deelnemers, 6 races", "CC-MAIN-2023-23"), TA_KAL16],
+    notes=["Eerste wedstrijd van de Holland Windsurfing Series 2016 (HWS1), tegelijk de eerste clubwedstrijd van Surfclub Ter Aar (STA1). Gepubliceerd als 'Holland Windsurfing Series 2016 - 3 april SC Ter Aar - Final score HWS 2016 Ter Aar' (Sailwave, als pdf), per klasse een eigen telling.",
+           "Volgens het nieuwsbericht van de club deden 37 surfers mee; dat zijn er ook 37 in de uitslag. De andere wedstrijden en de eindstand van de HWS 2016 zijn niet gevonden.", TA_NOTE])
+EVENTS["sta-clubcompetitie-2016-0522"] = dict(year=2016, name="Clubcompetitie Surfclub Ter Aar 2016, STA 2", short_name="STA 2 2016", series="Clubcompetitie Surfclub Ter Aar",
+    discipline="course_race", stop_number=2, date="2016-05-22", date_end=None, location="Ter Aar", organizer=TA_ORG,
+    files=[ta_file("2016/05/STA2-22-mei-2016-Resultaat-klassen.pdf")],
+    meta=[ta_meta("2e STA wedstrijd; uitslag en verslag (nieuwsbericht, 23 mei 2016)", "https://surfclubteraar.nl/2e-sta-wedstrijd-uitslag-en-verslag/",
+                  "de tweede clubwedstrijd is gevaren op zondag 22 mei 2016", "CC-MAIN-2022-49"), TA_KAL16],
+    notes=["Tweede clubwedstrijd van Surfclub Ter Aar in 2016 (de eerste, STA1, viel samen met HWS1 op 3 april). Gepubliceerd als 'STA 2 22 mei 2016' (Sailwave, als pdf), per klasse een eigen telling.", TA_NOTE])
+
+TA_COLS = {"sail": ("SailNo", "Zeilnr"), "name": ("HelmName", "Naam"), "club": ("Club", "Vereniging"), "total": ("Total", "Totaal"), "net": ("Nett", "Na aftrek")}
+TA_NAMES = {"Stefan OOstendorp": "Stefan Oostendorp",                  # obvious typing error in the source; the published form stays in name_published
+            "Lucas ValÃ©": "Lucas Valé"}                        # é printed in the wrong encoding in the 2016 pdf; 'Lucas Valé' in 2017
+TA_METHOD = ("pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; "
+             "kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code")
+
+
+def ta_cell(c, sail=False):
+    c = (c or "").strip()
+    return re.sub(r"\s*\n\s*", "" if sail else " ", re.sub(r"-\n", "-", c))
+
+
+def bordered(path):
+    """Sailwave results printed to pdf with cell borders: per table the heading, caption ('Sailed: ...'), header and rows.
+    A table without a header row continues the previous one (page break). Text between two tables (not heading or caption) in 'between'."""
+    out = {"titles": [], "tables": []}
+    with pdfplumber.open(path) as pdf:
+        for pg in pdf.pages:
+            prev = 0
+            for tb in pg.find_tables():
+                raw = tb.extract()
+                seg = [ln for ln in (pg.crop((0, prev, pg.width, tb.bbox[1])).extract_text() or "").splitlines() if ln.strip()]
+                prev = tb.bbox[3]
+                header = [ta_cell(c) for c in raw[0]]
+                if header[0].lower() not in P.RANK_HEADS:
+                    assert out["tables"] and not seg, (path, seg, header)
+                    out["tables"][-1]["rows"].append(raw)                # continued on the next page
+                    continue
+                k = max(i for i, ln in enumerate(seg) if P.CAP.search(ln))
+                m = P.CAP.search(seg[k])
+                if not out["tables"]: out["titles"] = seg[:k - 1]
+                out["tables"].append({"heading": seg[k - 1] if k else "", "caption": m.group(0), "sailed": m[1], "discards": m[2], "to_count": m[3],
+                                      "entries": int(m[4]), "scoring": m[5].strip(), "header": header, "rows": [raw[1:]],
+                                      "between": seg[:k - 1] if len(out["tables"]) else []})
+    for t in out["tables"]:
+        si = t["header"].index(next(x for x in t["header"] if x in TA_COLS["sail"]))
+        t["rows"] = [[ta_cell(c, sail=(i == si)) for i, c in enumerate(r)] for part in t["rows"] for r in part]
+    return out
+
+
+def ta_entries(header, rows, division=None, subdivision=None):
+    col = {k: next((x for x in header if x in v), None) for k, v in TA_COLS.items()}
+    races = [x for x in header if P.RACE.match(x)]
+    num = lambda v: float(v) if re.fullmatch(r"\d+(\.\d+)?", v or "") else None
+    out = []
+    for row in rows:
+        assert len(row) == len(header), (header, row)
+        c = dict(zip(header, row))
+        name_pub = c[col["name"]]
+        e = {"rank": P.rank_of(c[header[0]]), "person": None, "sail": c[col["sail"]] or None, "name": clean(TA_NAMES.get(name_pub, name_pub))}
+        if e["name"] != name_pub: e["name_published"] = name_pub
+        if c.get(col["club"]): e["club"] = c[col["club"]]
+        if division and c.get(division): e["division"] = c[division]
+        if subdivision and c.get(subdivision):
+            e["subdivision"] = c[subdivision]
+            if "Dame" in c[subdivision]: e["gender"] = "female"
+        pts, rem, disc = [], {}, []
+        for i, rc in enumerate(races, 1):
+            p, code, d = P.parse_cell(c[rc])
+            assert p is not None, (name_pub, rc, c[rc])                # every cell has points in these sources
+            pts.append(p)
+            if code: rem[rc] = code
+            if d: disc.append(i)
+        e.update(points=pts, race_remarks=rem, discarded=disc, total=num(c[col["total"]]), net=num(c[col["net"]]), rank_published=c[header[0]])
+        out.append(e)
+    return races, out
+
+
+def ta_checks(entries, caption_entries, code_points):
+    """SR.checks plus: total = all race points, order by net, code points = code_points (entries + 1 of the scoring)."""
+    chk, ok = SR.checks(entries, {"entries": caption_entries})
+    tb = [e["name"] for e in entries if abs(sum(e["points"]) - e["total"]) > 0.05]
+    chk.append("totaal herrekend uit alle racepunten: " + ("gelijk" if not tb else "AFWIJKING: " + ", ".join(tb)))
+    nets = [e["net"] for e in entries]
+    chk.append("rangschikking oplopend op netto" if nets == sorted(nets) else "AFWIJKING: volgorde niet oplopend op netto")
+    cps = sorted({p for e in entries for i, p in enumerate(e["points"]) if f"R{i + 1}" in e["race_remarks"]})
+    if cps: chk.append(f"codes tellen {code_points:g} punten (inschrijvingen + 1)" if cps == [code_points] else f"AFWIJKING: codes tellen {cps}, verwacht {code_points:g}")
+    return chk, ok and not tb and nets == sorted(nets) and cps in ([], [code_points])
+
+
+def ta_fmt(t, races, joint=None):
+    fmt = {"type": "fleet_racing", "races": races, "discards": int(t["discards"]), "races_to_count": int(t["to_count"]),
+           "scoring_system": f"{t['scoring']} (Sailwave), zoals gepubliceerd: '{t['caption']}'", "code_points_published": True}
+    if joint: fmt["points_published"] = (f"punten per race = plaats in de gezamenlijke start van alle klassen ({joint} inschrijvingen, codes {joint + 1} punten); "
+                                         "de plaats per klasse volgt uit de netto-punten, zoals gepubliceerd")
+    return fmt
+
+
+TA_CLS = {"BT U13": ("bt-u13", "Bic Techno U13", "techno"), "BT U15": ("bt-u15", "Bic Techno U15", "techno"), "BT U17": ("bt-u17", "Bic Techno U17", "techno"),
+          "BT Rookie": ("bt-rookie", "Bic Techno Rookie", "techno"), "Rookie": ("rookie", "Rookie (Bic Techno)", "techno"), "BT Open": ("bt-open", "Bic Techno Open", "techno"),
+          "Techno Open": ("techno-open", "Techno Open", "techno"), "Open X": ("open-x", "Open X", None), "Open 7.8": ("open-7-8", "Open 7.8", None)}
+
+
+def ta_class(pub):
+    return TA_CLS[re.sub(r" (Fleet|Klasse)$", "", pub)]
+
+
+def build_ijspegel_2015():
+    slug = "ijspegel-trofee-2015"
+    fleets, overall = bordered(bron(slug, 0)), bordered(bron(slug, 1))
+    assert fleets["titles"] == ["IJspegel trofee en Techno Bokaal 2015", "Techno Bokaal 2015"] and overall["titles"] == ["Techno Bokaal 2015"], (fleets["titles"], overall["titles"])
+    (t,) = overall["tables"]
+    assert t["heading"] == "Techno Class"
+    races, entries = ta_entries(t["header"], t["rows"], division="Fleet")
+    chk, ok = ta_checks(entries, t["entries"], float(t["entries"] + 1))
+    oid = f"{slug}-techno-bokaal"
+    out = [doc(slug, oid, "Techno Bokaal (alle Techno's samen)", "Techno Bokaal 2015 - Techno Class", "techno", entries, ta_fmt(t, races), "pdf", TA_METHOD, chk,
+               ["Gepubliceerd als 'Techno Bokaal 2015 - Techno Class' (Sailwave 2.4.9, als pdf): alle Techno-riders in één klassement. De vloot (BT U15, BT U17, BT Rookie) staat in division, de vereniging in club.",
+                "Bij de jongens won Joost Vink de bokaal, bij de meisjes Jara van Tol (8e in dit klassement), volgens het nieuwsbericht van de club."], i=1)]
+    if not ok: out[-1]["_report"] = True
+    section = fleets["titles"][1]
+    for t in fleets["tables"]:
+        if t["between"]: section = t["between"][-1]
+        cslug, cls, equip = ta_class(t["heading"])
+        races, entries = ta_entries(t["header"], t["rows"])
+        chk, ok = ta_checks(entries, t["entries"], float(t["entries"] + 1))
+        tb = section.startswith("Techno Bokaal")
+        notes = [f"Gepubliceerd als '{fleets['titles'][0]} - {section} - {t['heading']}' (Sailwave 2.4.9, als pdf). De vereniging staat in club."]
+        if tb: notes.append("Deelklassement: dezelfde races als het gezamenlijke Techno Bokaal-klassement, met de plaatsen per race opnieuw geteld binnen deze vloot. Telt niet als extra start.")
+        if any(e.get("name_published") for e in entries): notes.append("In de bron staat 'Stefan OOstendorp'; in name als 'Stefan Oostendorp' (de gepubliceerde vorm in name_published).")
+        out.append(doc(slug, f"{slug}-{'techno-bokaal-' if tb else ''}{cslug}", f"Techno Bokaal, {cls}" if tb else cls, f"{section} - {t['heading']}", equip, entries,
+                       ta_fmt(t, races), "pdf", TA_METHOD, chk, notes, i=0, **({"subranking_of": oid} if tb else {})))
+        if not ok: out[-1]["_report"] = True
+    return out
+
+
+def ta_split(slug, header, rows, cls_col, caption, i, title, cls_note, method, extra_chk=()):
+    """One table with all classes (points = places in the joint start, rank per class) -> one result per class."""
+    m = P.CAP.search(caption)
+    t = {"caption": m.group(0), "discards": m[2], "to_count": m[3], "scoring": m[5].strip()}
+    n = int(m[4])
+    assert len(rows) == n, (slug, len(rows), n)
+    _, every = ta_entries(header, rows)
+    out, seen = [], []
+    for row in rows:
+        if row[header.index(cls_col)] not in seen: seen.append(row[header.index(cls_col)])
+    for pub in seen:
+        cslug, cls, equip = TA_CLS[pub]
+        races, entries = ta_entries(header, [r for r in rows if r[header.index(cls_col)] == pub])
+        chk, ok = ta_checks(entries, None, float(n + 1))
+        chk = [f"klasse uit de gezamenlijke uitslag van {n} riders (bron: Entries {n})"] + list(extra_chk) + chk
+        notes = [f"Gepubliceerd als '{title}' (Sailwave, als pdf): alle klassen in één tabel, met de plaats binnen de klasse ('{pub}'). {cls_note}",
+                 f"De punten per race zijn de plaatsen in de gezamenlijke start van alle {n} riders (codes {n + 1} punten), zoals gepubliceerd; de plaats in de klasse volgt uit de netto-punten. De vereniging staat in club."]
+        for e in entries:
+            if e.get("name_published"): notes.append(f"In de bron staat '{e['name_published']}' (verkeerd gecodeerde letter); in name als '{e['name']}'.")
+        out.append(doc(slug, f"{slug}-{cslug}", cls, pub, equip, entries, ta_fmt(t, races, joint=n), "pdf", method, chk, notes, i=i))
+        if not ok: out[-1]["_report"] = True
+    races = [x for x in header if P.RACE.match(x)]
+    for k, rc in enumerate(races):                                        # the race points of all classes together lie between 1 and n
+        col = sorted(e["points"][k] for e in every if rc not in e["race_remarks"])
+        assert all(1 <= p <= n for p in col), (slug, rc, col)
+    return out
+
+
+IJ16_HEADER = ["Rank", "Fleet", "SailNo", "Club", "HelmName", "R1", "R2", "R3", "R4", "R5", "Total", "Nett"]
+IJ16_CAPTION = "Sailed: 5, Discards: 1, To count: 4, Entries: 15, Scoring system: Appendix A"     # bold, not in the text layer: read from the page image
+IJ16_CLUBS = {"STA", "AC", "WSVZ", "WSCA", "SailToDay"}
+
+
+def build_ijspegel_2016():
+    slug = "ijspegel-trofee-2016"
+    with pdfplumber.open(bron(slug)) as pdf:
+        (tb,) = pdf.pages[0].find_tables()
+        raw = tb.extract()
+    assert not any(raw[0]), raw[0]                                        # header row: bold text that is not in the text layer
+    rows = []
+    for r in raw[1:]:
+        club, name = ((r[3] or "") + (r[4] or "")).strip().split(" ", 1)    # the line between Club and HelmName is not found: cells split mid-word ('STA Lu' | 'cas Valé')
+        assert club in IJ16_CLUBS, (club, name)
+        rows.append([ta_cell(x, sail=(i == 2)) for i, x in enumerate(r[:3])] + [club, ta_cell(name)] + [ta_cell(x) for x in r[5:]])
+    return ta_split(slug, IJ16_HEADER, rows, "Fleet", IJ16_CAPTION, 0, "Techno Bokaal en IJspegel Trofee 2016 - Totaal resultaat STA IJspegel Techno Bokaal 2016 - Overall",
+                    "De kop van de pdf (titels, kolomnamen en de regel 'Sailed: 5, ...') staat in een vette letter die niet als tekst in de pdf zit; die is overgenomen van de afbeelding van de pdf. De rijen zelf zijn als tekst gelezen.",
+                    "pdfplumber: de tabel via de lijnen van de cellen (find_tables); de grens tussen Club en HelmName ligt midden in een woord en is hersteld (vereniging = eerste woord, gecontroleerd tegen de lijst STA, AC, WSVZ, WSCA, SailToDay). Kop en regel 'Sailed: ...' van de afbeelding van de pdf")
+
+
+IJ17_HEADER = ["Rank", "Fleet", "Class", "SailNo", "Club", "HelmName", "Rating", "R1", "R2", "R3", "R4", "R5", "Total", "Nett"]
+IJ17_CAPTION = "Sailed: 5, Discards: 1, To count: 4, Entries: 12, Scoring system: Appendix A"
+IJ17_LINES = """1st|TechnoBokaal|BT U15|T4|STA|Gijs Jonker||(6.0)|5.0|4.0|5.0|3.0|23.0|17.0
+2nd|TechnoBokaal|BT U15|T18|STA|Lucas Valé||4.0|4.0|(6.0)|6.0|5.0|25.0|19.0
+3rd|TechnoBokaal|BT U15|HvdB|STA|Hazel van de||7.0|(10.0)|8.0|10.0|10.0|45.0|35.0
+|||||Berg||||||||
+4th|TechnoBokaal|BT U15|MR|STA|Mike Rekelhof||12.0|(13.0|12.0|13.0|13.0|63.0|50.0
+||||||||DNF)||DNF|DNF||
+1st|TechnoBokaal|BT U17|283|WSV|Mac Koeleman||(2.0)|2.0|2.0|2.0|2.0|10.0|8.0
+||||Zegerplas|||||||||
+2nd|TechnoBokaal|BT U17|JvT|STA|Jara van Tol||9.0|8.0|(10.0)|7.0|6.0|40.0|30.0
+1st||Open|279|STA|Maurice van||(1.0)|1.0|1.0|1.0|1.0|5.0|4.0
+||7.8|||Grasstek||||||||
+2nd||Open|GV|STA|Gerardo Valé||5.0|(6.0)|5.0|4.0|4.0|24.0|18.0
+||7.8|||||||||||
+1st||Open X||STA|Sebastiaan van||3.0|3.0|3.0|3.0|(13.0|25.0|12.0
+|||||Grasstek||||||DNS)||
+1st|TechnoBokaal|Rookie|NB|STA|Noortje Braam||10.0|7.0|9.0|(11.0)|7.0|44.0|33.0
+2nd|TechnoBokaal|Rookie|YS|STA|Yva Spekman||(11.0)|9.0|11.0|9.0|8.0|48.0|37.0
+1st||Techno||STA|Eline Reichgelt||8.0|(13.0|7.0|8.0|9.0|45.0|32.0
+||Open||||||DNF)|||||"""
+
+
+def ij17_glyph_check(path, lines):
+    """The pdf's text layer is unreadable (glyph codes without a character table), so the table is typed over from the page image (IJ17_LINES, one line per
+    printed line, | between the columns). Check: per printed line the same number of glyphs as typed characters, and every glyph code always the same character
+    (and every character always the same code). A typing error in a name or number shows up as a contradiction, unless that character occurs nowhere else."""
+    with pdfplumber.open(path) as pdf:
+        chars = sorted(pdf.pages[0].chars, key=lambda c: (c["top"], c["x0"]))
+    glines = []
+    for c in chars:
+        if glines and abs(glines[-1][0] - c["top"]) <= 2: glines[-1][1].append(c)
+        else: glines.append([c["top"], [c]])
+    glines = [sorted(cs, key=lambda c: c["x0"]) for _, cs in glines]
+    want_len = [len(ln.replace("|", "")) for ln in lines]
+    first = next((k for k in range(len(glines) - len(lines) + 1) if [len(cs) for cs in glines[k:k + len(lines)]] == want_len), None)
+    if first is None: return 0, 0, ["geen blok gedrukte regels met dezelfde lengtes als de overgetikte regels"]
+    body = glines[first:first + len(lines)]
+    g2c, c2g, n, bad = {}, {}, 0, []
+    for cs, ln in zip(body, lines):
+        want = ln.replace("|", "")
+        if len(cs) != len(want): bad.append(f"regel '{ln}': {len(cs)} tekens in de pdf"); continue
+        for c, ch in zip(cs, want):
+            n += 1
+            if g2c.setdefault(c["text"], ch) != ch or c2g.setdefault(ch, c["text"]) != c["text"]: bad.append(f"'{ch}' in '{ln}'")
+    return n, len(g2c), bad
+
+
+def build_ijspegel_2017():
+    slug = "ijspegel-trofee-2017"
+    lines = IJ17_LINES.splitlines()
+    assert all(len(ln.split("|")) == len(IJ17_HEADER) for ln in lines)
+    n, distinct, bad = ij17_glyph_check(bron(slug), lines)
+    assert not bad, bad
+    rows = []
+    for ln in lines:
+        cells = ln.split("|")
+        if cells[0]: rows.append(cells)
+        else: rows[-1] = [" ".join(x for x in (a, b) if x) for a, b in zip(rows[-1], cells)]
+    chk = [f"overgetikt van de afbeelding van de pdf en tegen de tekens in de pdf gelegd: {len(lines)} regels, {n} tekens met {distinct} verschillende tekencodes, geen tegenspraak (elke code steeds hetzelfde teken)"]
+    return ta_split(slug, IJ17_HEADER, rows, "Class", IJ17_CAPTION, 0, "IJspegel2017 - Overall",
+                    "De tekst in deze pdf is niet leesbaar (letters als losse tekencodes zonder tekentabel); de uitslag is overgetikt van de afbeelding van de pdf. De kolom Rating is leeg. De vloot (TechnoBokaal bij BT U15, BT U17 en Rookie) is niet apart overgenomen.",
+                    "overgetikt van de afbeelding van de pdf (de tekstlaag bestaat uit tekencodes zonder tekentabel); per gedrukte regel tegen de tekencodes van de pdf gecontroleerd (tools/import_web_ronde2.py, ij17_glyph_check)", chk)
+
+
+HWS16_CLS = {"Club Rooky": ("club-rooky", "Club Rooky", None), "Kona": ("kona", "Kona", "Kona"), "Open 9.5 m2": ("open-9-5-m2", "Open 9.5 m2", None),
+             "Rondbodem": ("rondbodem", "Rondbodem", None), "Open 7.8 m2": ("open-7-8-m2", "Open 7.8 m2", None), "Techno OPEN": ("techno-open", "Techno 293 Open", "techno"),
+             "Techno U15": ("techno-u15", "Techno 293 U15", "techno"), "Techno U17": ("techno-u17", "Techno 293 U17", "techno")}
+STA2_CLS = {"BT U13": "BT U13", "BT U15": "BT U15", "BT U17": "BT U17", "BT Open": "BT Open", "Open 7.8": "Open 7.8", "Open X": "Open X"}
+
+
+def build_ta_classes(slug, idprefix, clsmap, division=None, subdivision=None, extra_note=None):
+    d = bordered(bron(slug))
+    out = []
+    for t in d["tables"]:
+        pub = re.sub(r" Klasse$", "", t["heading"])
+        cslug, cls, equip = clsmap[pub] if isinstance(clsmap[pub], tuple) else TA_CLS[clsmap[pub]]
+        races, entries = ta_entries(t["header"], t["rows"], division=division, subdivision=subdivision)
+        chk, ok = ta_checks(entries, t["entries"], float(t["entries"] + 1))
+        notes = [f"Gepubliceerd als '{' - '.join(d['titles'])} - {t['heading']}' (Sailwave, als pdf). De vereniging staat in club."]
+        if extra_note: notes.append(extra_note)
+        if all(len(e["race_remarks"]) == len(races) for e in entries):
+            notes.append("In deze klasse is geen race gefinisht: de enige inschrijving heeft alleen DNF en DNS. Die telt in het archief niet als deelnemer (zie counted), dus de tabel op de site is leeg.")
+        out.append(doc(slug, f"{idprefix}-{cslug}", cls, t["heading"], equip, entries, ta_fmt(t, races), "pdf", TA_METHOD, chk, notes,
+                       gender="women" if all(e.get("gender") == "female" for e in entries) else None))
+        if not ok: out[-1]["_report"] = True
+    return out
+
+
+def build_hws_2016():
+    return build_ta_classes("holland-windsurfing-serie-2016-0403", "holland-windsurfing-serie-2016-0403-course", HWS16_CLS, division="Groep", subdivision="Dame/Master",
+                            extra_note="De kolom Groep (soort plank: Open, RS:X, Techno293, Kona, Rondbodem) staat in division, de kolom Dame/Master in subdivision; 'Dame' ook als gender.")
+
+
+def build_sta2_2016():
+    return build_ta_classes("sta-clubcompetitie-2016-0522", "sta-clubcompetitie-2016-0522", STA2_CLS)
+
+
 BUILDERS = [("nk-course-2003-0421", build_2003), ("gpa-2026", build_gpa_2026), ("ijspegel-trofee-2026", build_ijspegel_2026), ("gpa-2021", build_gpa_2021)] + [(f"sneekweek-{y}", (lambda y=y: build_sneek(f"sneekweek-{y}"))) for y in (2022, 2023, 2024, 2025)]
+BUILDERS += [("ijspegel-trofee-2015", build_ijspegel_2015), ("ijspegel-trofee-2016", build_ijspegel_2016), ("ijspegel-trofee-2017", build_ijspegel_2017),
+             ("holland-windsurfing-serie-2016-0403", build_hws_2016), ("sta-clubcompetitie-2016-0522", build_sta2_2016)]
 
 
 def register_sources(dry, results):
@@ -540,6 +867,7 @@ def event_doc(slug, rs):
 
 
 def main():
+    assert L.SRC == K.SRC == SRC, (L.SRC, K.SRC)                       # otherwise link_people manages the proposals of another importer
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     import counting
     per_event, report = {}, []
