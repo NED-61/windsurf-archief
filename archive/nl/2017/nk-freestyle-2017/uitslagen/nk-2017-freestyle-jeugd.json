@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "id": "nk-2017-freestyle-jeugd",
+ "event": {
+  "name": "NK Freestyle 2017",
+  "scope": "nl",
+  "series": "NK Freestyle",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "freestyle",
+  "gender": null,
+  "class": "Jeugd",
+  "class_label_published": "Jeugd klassenkampioenschap freestyle",
+  "equipment": null
+ },
+ "format": {
+  "type": "placings",
+  "ranking": "zoals gepubliceerd; de bron geeft alleen de plaatsen",
+  "rank_basis": "gepubliceerd"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_wp-content_uploads_2017_10_NK-uitslag-Freestyle-2017-.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/NK-uitslag-Freestyle-2017-.pdf",
+  "file": "archive/nl/2017/nk-freestyle-2017/bronnen/wedstrijdsurfen.nl_wp-content_uploads_2017_10_NK-uitslag-Freestyle-2017-.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf",
+  "metadata_sources": [],
+  "verified": "8 riders; plaatsen oplopend, gedeelde plaatsen kloppen met de telling; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/NK-uitslag-Freestyle-2017-.pdf, opgehaald uit Common Crawl (CC-MAIN-2019-04).",
+  "Sterre Meier staat in beide klassen."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "bodhi-kempen",
+   "sail": null,
+   "name": "Bodhi Kempen",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "sven-schoonderwoerd",
+   "sail": null,
+   "name": "Sven Schoonderwoerd",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "tijmen-meijer",
+   "sail": null,
+   "name": "Tijmen Meijer",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "jens-van-gorp",
+   "sail": null,
+   "name": "Jens van Gorp",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "tigo-kort",
+   "sail": null,
+   "name": "Tigo Kort",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 6,
+   "person": "sterre-meier",
+   "sail": null,
+   "name": "Sterre Meier",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "raphael-bauer",
+   "sail": null,
+   "name": "Raphael Bauer",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 8,
+   "person": "tom-jendrusch",
+   "sail": null,
+   "name": "Tom Jendrusch",
+   "division": null,
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

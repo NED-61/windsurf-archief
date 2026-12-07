@@ -220,6 +220,9 @@ PDF_2023 = ["Results Windsurf Foil Masters Men 40+ (no discards)pdf.pdf", "Resul
             "Results Windsurf Foil Pro fleet Men  (no discards)pdf.pdf", "Results Windsurf Foil Pro fleet Women (no discards)pdf.pdf",
             "Results Windsurf Foil Women 18 up to 40 (no discards)pdf.pdf", "Results Windsurf Foil Youth 15 up to 17 Boys (no discards)pdf.pdf",
             "Results Windsurf Foil Youth 15 up to 17 Girls (no discards)pdf.pdf"]
+WAYBACK_2023 = {   # december 2026, bronnenonderzoek: kinderklassen, bewaard in de Wayback Machine
+    "Results Windsurf Fin Kids up to 14 Boys (no discards)pdf.pdf": "https://web.archive.org/web/20240809130728/https://www.therealtrip.nl/fotomanager/uploads/files/Results%20Windsurf%20Fin%20Kids%20up%20to%2014%20Boys%20(no%20discards)pdf.pdf",
+    "Results Windsurf Fin Kids up to 14 Girls (no discards)pdf.pdf": "https://web.archive.org/web/20240808043445/https://www.therealtrip.nl/fotomanager/uploads/files/Results%20Windsurf%20Fin%20Kids%20up%20to%2014%20Girls%20(no%20discards)pdf.pdf"}
 IMG_PDF_2023 = "Results Windsurf Fin Kids 15 up 17 Boys (no discards).pdf"
 TRANSCRIPT_2023 = "the-real-trip-2023-fin-youth-15-17-boys.transcriptie.txt"
 CODES = r"(?:DNS|DNF|DNC|DSQ|OCS|BFD|RET|UFD|RDG|DPI)"
@@ -253,7 +256,7 @@ def parse_psr_pdf_text(text):
 def build_2023():
     import pdfplumber
     out = []
-    sources = [(f, None) for f in PDF_2023] + [(IMG_PDF_2023, TRANSCRIPT_2023)]
+    sources = [(f, None) for f in PDF_2023] + [(IMG_PDF_2023, TRANSCRIPT_2023)] + [(f, None) for f in WAYBACK_2023]
     for fname, tr in sources:
         p = bron(2023, fname)
         if tr:
@@ -274,11 +277,14 @@ def build_2023():
             notes.append("Klassenaam verschilt per plek: in de afbeelding 'Windsurf Fin Youth 15 up 17 Boys', in de bestandsnaam 'Fin Kids 15 up 17 Boys', in de pdf-metadata 'Fin Kids up to 14 Boys'. De tekst in de afbeelding is aangehouden.")
         if any(e["race_remarks"] for e in entries):
             notes.append("DNS-riders kregen de punten van de laatste plaats (gedeelde plaats), zoals gepubliceerd.")
+        if fname in WAYBACK_2023: notes.append("Gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md), bewaard in de Wayback Machine. De kinderen voeren hun eigen races.")
+        ranks = [e["rank"] for e in entries]
+        if any(b - a == 1 and ranks.count(a) > 1 for a, b in zip(ranks, ranks[1:])): notes.append("Na een gedeelde plaats telt de bron gewoon door (7, 7, 8). Zo overgenomen.")
         fleet = f"{equip.capitalize()}" if equip else None
-        out.append(make_result(2023, "long_distance", cat, cat, entries,
+        out.append(make_result(2023, "short_course" if " Kids " in cat else "long_distance", cat, cat, entries,
                                {"type": "fleet_racing", "races": races, "discards": 0, "scoring_system": "Low Point: punten = plaats in de race", "fleet": fleet},
                                fleet, equip,
-                               {"name": f"PSR-pdf: {title}", "publisher": "PSR-uitslagen (pdf) van The Real Trip 2023", "url": None, "file": rel(p), "type": "pdf" if not tr else "image", "retrieved": RETRIEVED,
+                               {"name": f"PSR-pdf: {title}", "publisher": "PSR-uitslagen (pdf) van The Real Trip 2023", "url": WAYBACK_2023.get(fname), "file": rel(p), "type": "pdf" if not tr else "image", "retrieved": "2026-12-07" if fname in WAYBACK_2023 else RETRIEVED,
                                 "method": "pdfplumber (tekstlaag)" if not tr else "handmatige transcriptie van de afbeelding in de pdf (geen tekstlaag)",
                                 **({"transcription": rel(bron(2023, tr))} if tr else {})}, notes,
                                flag="afbeelding handmatig overgenomen" if tr else None))

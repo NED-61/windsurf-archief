@@ -1,0 +1,293 @@
+{
+ "schema_version": 1,
+ "id": "nk-2016-wave-heren",
+ "event": {
+  "name": "NK Wave 2016",
+  "scope": "nl",
+  "series": "NK Wave",
+  "year": 2016,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2016-03-27",
+  "location": "Zandvoort",
+  "discipline": "wave",
+  "gender": "men",
+  "class": "Heren",
+  "class_label_published": "ONK WAVE 2016, MALE",
+  "equipment": null
+ },
+ "format": {
+  "type": "elimination",
+  "discards": [],
+  "heats_published": false,
+  "eliminations_without_points": [],
+  "eliminations": 1,
+  "scoring_observed": "winnaar = 0,7; verder punten = plaats; riders die in dezelfde ronde verloren delen het gemiddelde van hun plaatsen (5-8: 6,5; 9-16: 12,5; 17-20: 18,5)"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_wp-content_uploads_2015_04_WAVE-result-27-03-16.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2015/04/WAVE-result-27-03-16.pdf",
+  "file": "archive/nl/2016/nk-wave-2016/bronnen/wedstrijdsurfen.nl_wp-content_uploads_2015_04_WAVE-result-27-03-16.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf",
+  "metadata_sources": [
+   {
+    "name": "NVW: Verslag wedstrijden 2016",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+    "used_for": "plaats (Zandvoort), en dat alleen het eerste weekend gevaren kon worden; dezelfde eerste drie bij de heren en de dames"
+   }
+  ],
+  "verified": "20 riders; plaatsen 1 tot en met 20 zonder gaten; netto oplopend; punten passen bij één eliminatie (gemiddelde van de gedeelde plaatsen); geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.wedstrijdsurfen.nl/wp-content/uploads/2015/04/WAVE-result-27-03-16.pdf, opgehaald uit Common Crawl (CC-MAIN-2019-04).",
+  "De bron geeft per rider één score. Die past bij één gevaren eliminatie; riders met dezelfde score hebben in de bron toch een eigen plaats, en zo staat het ook hier.",
+  "Riders die in de lijsten van 2016 en 2017 (of eerder in het archief) anders gespeld zijn, staan onder één naam; de gepubliceerde naam staat in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "rick-jendrusch",
+   "sail": null,
+   "name": "Rick Jendrusch",
+   "division": null,
+   "points": [
+    0.7
+   ],
+   "total": 0.7,
+   "net": 0.7
+  },
+  {
+   "rank": 2,
+   "person": "pim-van-der-borgt",
+   "sail": null,
+   "name": "Pim van der Borgt",
+   "division": null,
+   "points": [
+    2.0
+   ],
+   "total": 2.0,
+   "net": 2.0
+  },
+  {
+   "rank": 3,
+   "person": "collin-ansink",
+   "sail": null,
+   "name": "Collin Ansink",
+   "division": null,
+   "points": [
+    3.0
+   ],
+   "total": 3.0,
+   "net": 3.0
+  },
+  {
+   "rank": 4,
+   "person": "martin-ten-hoeve",
+   "sail": null,
+   "name": "Martin ten Hoeve",
+   "division": null,
+   "points": [
+    4.0
+   ],
+   "total": 4.0,
+   "net": 4.0
+  },
+  {
+   "rank": 5,
+   "person": "torben-tijms",
+   "sail": null,
+   "name": "Torben Tijms",
+   "division": null,
+   "points": [
+    6.5
+   ],
+   "total": 6.5,
+   "net": 6.5
+  },
+  {
+   "rank": 6,
+   "person": "wijnand-peters",
+   "sail": null,
+   "name": "Wijnand Peters",
+   "division": null,
+   "points": [
+    6.5
+   ],
+   "total": 6.5,
+   "net": 6.5
+  },
+  {
+   "rank": 7,
+   "person": "martijn-van-sinderen",
+   "sail": null,
+   "name": "Martijn van Sinderen",
+   "division": null,
+   "points": [
+    6.5
+   ],
+   "total": 6.5,
+   "net": 6.5
+  },
+  {
+   "rank": 8,
+   "person": "philip-thoms",
+   "sail": null,
+   "name": "Philip Thoms",
+   "division": null,
+   "points": [
+    6.5
+   ],
+   "total": 6.5,
+   "net": 6.5
+  },
+  {
+   "rank": 9,
+   "person": "erik-de-landmeter",
+   "sail": null,
+   "name": "Erik de Landmeter",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 10,
+   "person": "huub-slot",
+   "sail": null,
+   "name": "Huub Slot",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 11,
+   "person": "jip-philippi",
+   "sail": null,
+   "name": "Jip Philippi",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 12,
+   "person": "maarten-van-ochten",
+   "sail": null,
+   "name": "Maarten van Ochten",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 13,
+   "person": "dirk-jan-tabak",
+   "sail": null,
+   "name": "Dirk-Jan Tabak",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 14,
+   "person": "matthijs-van-dijk",
+   "sail": null,
+   "name": "Matthijs van Dijk",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 15,
+   "person": "jordy-van-der-panne",
+   "sail": null,
+   "name": "Jordy van der Panne",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 16,
+   "person": "massimo-jonker",
+   "sail": null,
+   "name": "Massimo Jonker",
+   "division": null,
+   "points": [
+    12.5
+   ],
+   "total": 12.5,
+   "net": 12.5
+  },
+  {
+   "rank": 17,
+   "person": "ruben-van-der-sluijs",
+   "sail": null,
+   "name": "Ruben van der Sluijs",
+   "division": null,
+   "points": [
+    18.5
+   ],
+   "total": 18.5,
+   "net": 18.5
+  },
+  {
+   "rank": 18,
+   "person": "erik-van-geer",
+   "sail": null,
+   "name": "Erik van Geer",
+   "division": null,
+   "points": [
+    18.5
+   ],
+   "total": 18.5,
+   "net": 18.5
+  },
+  {
+   "rank": 19,
+   "person": "remy-kaller",
+   "sail": null,
+   "name": "Remy Käller",
+   "name_published": "Remi Kaller",
+   "division": null,
+   "points": [
+    18.5
+   ],
+   "total": 18.5,
+   "net": 18.5
+  },
+  {
+   "rank": 20,
+   "person": "joost-freke",
+   "sail": null,
+   "name": "Joost Freke",
+   "division": null,
+   "points": [
+    18.5
+   ],
+   "total": 18.5,
+   "net": 18.5
+  }
+ ],
+ "detail": {}
+}

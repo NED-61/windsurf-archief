@@ -34,7 +34,7 @@ INDEXNOW_SLEUTEL = "9216e24db75eeb189806573cb645d972"   # IndexNow (bereikplan B
 NOINDEX = {"zoeken.html", "fototest.html", "404.html"}   # niet in Google en niet in de sitemap: zonder javascript leeg, een meetpagina, of de foutpagina
 RIDER_VEEL = 8   # vanaf zoveel starts krijgt de riderpagina het overzicht per reeks en het filter op discipline
 DISCIPLINE_NL = {"slalom": "slalom", "course_race": "course race", "long_distance": "long distance", "short_course": "short course", "funboard": "funboard",
-                 "speed": "speed"}
+                 "speed": "speed", "wave": "wave", "freestyle": "freestyle"}
 MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"]
 PARTICLES = {"van", "de", "der", "den", "het", "t", "ter", "ten", "te", "vd", "v", "d", "in", "op", "la", "le", "du", "da", "di", "dal", "del", "von"}
 REMARKS = {"DNF": "niet gefinisht", "DNS": "niet gestart", "DNC": "niet aan de start", "DSQ": "gediskwalificeerd",
@@ -482,6 +482,7 @@ def event_meta_line(ev):
 def result_table_elim(P, r, pre):
     n_el = max((len(x.get("points") or []) for x in r["entries"]), default=0)
     has_disc = any("discarded" in x for x in r["entries"])
+    has_sail = any(x.get("sail") for x in r["entries"]); has_div = any(x.get("division") for x in r["entries"])
     head = "".join(f'<th scope="col" class="num" title="Eliminatie {i}">{i}</th>' for i in range(1, n_el + 1))
     rows = []
     for x in r["entries"]:
@@ -497,7 +498,7 @@ def result_table_elim(P, r, pre):
         win = ' class="win"' if x.get("rank") == 1 else (' class="nc"' if not counted(x) else "")
         rows.append(f'<tr{win}>{rank_cell(x.get("rank"))}'
                     f'<th scope="row" class="nm">{rider_link(P, x.get("person"), x.get("name"), pre)}</th>'
-                    f'<td>{sail_html(x.get("sail"))}</td><td class="div">{esc(x.get("division") or "")}</td>'
+                    + (f'<td>{sail_html(x.get("sail"))}</td>' if has_sail else "") + (f'<td class="div">{esc(x.get("division") or "")}</td>' if has_div else "")
                     + "".join(cells) + f'<td class="num">{fmt_pts(x.get("total"))}</td><td class="num tot">{fmt_pts(x.get("net"))}</td></tr>')
     cap = "Punten per eliminatie; weggelaten scores tussen haakjes. Laagste netto wint." if has_disc else \
           "Punten per eliminatie; laagste netto wint. Weglatingen zijn in deze bron niet gemarkeerd."
@@ -507,7 +508,7 @@ def result_table_elim(P, r, pre):
     if r["format"].get("heats_published") is False: cap += " De heats en finales staan niet in de bron."
     return f"""<div class="tbl-wrap"><table class="res">
 <caption>{cap}</caption>
-<thead><tr><th scope="col" class="rk">Pl.</th><th scope="col">Naam</th><th scope="col">Zeilnr.</th><th scope="col">Divisie</th>{head}<th scope="col" class="num">Totaal</th><th scope="col" class="num">Netto</th></tr></thead>
+<thead><tr><th scope="col" class="rk">Pl.</th><th scope="col">Naam</th>{'<th scope="col">Zeilnr.</th>' if has_sail else ''}{'<th scope="col">Divisie</th>' if has_div else ''}{head}<th scope="col" class="num">Totaal</th><th scope="col" class="num">Netto</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>"""
 
 
@@ -792,7 +793,7 @@ def result_page(P, r, ev):
         warn = f'<p class="note warn">{esc(r.get("provisional_note") or "Dit is een tussenstand, niet de einduitslag.")}</p>'
     ft = r["format"]["type"]
     table = result_table_elim(P, r, pre) if ft == "elimination" else (
-        result_table_ld(P, r, pre) if ft == "long_distance" else (
+        result_table_ld(P, r, pre) if ft in ("long_distance", "placings") else (
         result_table_fleet(P, r, pre) if ft == "fleet_racing" else (
         result_table_series(P, r, pre) if ft == "series_standings" else (
         result_table_speed(P, r, pre) if ft == "speed" else "<p>Dit formaat wordt nog niet getoond.</p>"))))
@@ -1387,7 +1388,8 @@ def search_page():
 
 
 def about_page(events, results, apps):
-    srcs = sorted({(r["source"].get("publisher") or r["source"].get("name"), r["source"].get("url") and re.sub(r"(https?://[^/]+).*", r"\1", r["source"]["url"])) for r in results.values()})
+    srcs = {(r["source"].get("publisher") or r["source"].get("name"), r["source"].get("url") and re.sub(r"(https?://[^/]+).*", r"\1", r["source"]["url"])) for r in results.values()}
+    srcs = sorted((x for x in srcs if x[1] or not any(n == x[0] and u for n, u in srcs)), key=lambda x: (x[0], x[1] or ""))      # zonder adres alleen als de bron nergens een adres heeft
     src_li = "".join("<li>" + (f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' if u else esc(n)) + "</li>" for n, u in srcs)
     body = f"""<header class="ph"><h1>Over dit archief</h1>
 <p class="lede">Een doorzoekbaar archief van Nederlandse windsurfwedstrijden: eindstanden, heats en finales, en per rider alle starts.</p></header>

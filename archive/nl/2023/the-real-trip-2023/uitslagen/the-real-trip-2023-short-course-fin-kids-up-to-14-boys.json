@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "id": "the-real-trip-2023-short-course-fin-kids-up-to-14-boys",
+ "event": {
+  "name": "The Real Trip 2023",
+  "scope": "nl",
+  "series": "The Real Trip",
+  "year": 2023,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2023-09-15",
+  "location": "Makkum",
+  "discipline": "short_course",
+  "gender": "men",
+  "class": "Fin Kids up to 14 Boys",
+  "class_label_published": "Fin Kids up to 14 Boys",
+  "fleet": "Fin",
+  "equipment": "fin"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07"
+  ],
+  "discards": 0,
+  "scoring_system": "Low Point: punten = plaats in de race",
+  "fleet": "Fin"
+ },
+ "source": {
+  "name": "PSR-pdf: Windsurf Fin Kids up to 14 Boys (no discards)",
+  "publisher": "PSR-uitslagen (pdf) van The Real Trip 2023",
+  "url": "https://web.archive.org/web/20240809130728/https://www.therealtrip.nl/fotomanager/uploads/files/Results%20Windsurf%20Fin%20Kids%20up%20to%2014%20Boys%20(no%20discards)pdf.pdf",
+  "file": "archive/nl/2023/the-real-trip-2023/bronnen/Results Windsurf Fin Kids up to 14 Boys (no discards)pdf.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber (tekstlaag)",
+  "metadata_sources": [
+   {
+    "name": "Funsport Makkum: The RealTrip keert terug naar Makkum",
+    "url": "https://www.funsportmakkum.nl/blog/the-realtrip-2023",
+    "used_for": "vrijdag 15 tot zondag 17 september 2023, Makkum; long distance-starts op zaterdag en zondag, kids-competitie"
+   }
+  ],
+  "verified": "13 entries; plaatsen oplopend (gedeelde plaatsen toegestaan); rangschikking oplopend op netto; totaal en netto herrekend uit de racepunten: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: PSR-pdf met de vermelding '(no discards)'.",
+  "DNS-riders kregen de punten van de laatste plaats (gedeelde plaats), zoals gepubliceerd.",
+  "Gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md), bewaard in de Wayback Machine. De kinderen voeren hun eigen races.",
+  "Na een gedeelde plaats telt de bron gewoon door (7, 7, 8). Zo overgenomen.",
+  "Telt niet mee: 2 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "mats-mak",
+   "sail": null,
+   "bib": "818",
+   "name": "Mats Mak",
+   "division": null,
+   "points": [
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    8.0,
+    1.0
+   ],
+   "race_remarks": {
+    "R06": "DNS"
+   },
+   "discard_points": null,
+   "total": 16.0,
+   "net": 16.0,
+   "remark": null
+  },
+  {
+   "rank": 2,
+   "person": "mikay-verschuuren",
+   "sail": null,
+   "bib": "837",
+   "name": "Mikay Verschuuren",
+   "division": null,
+   "points": [
+    6.0,
+    3.0,
+    3.0,
+    1.0,
+    7.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": null,
+   "discard_points": null,
+   "total": 23.0,
+   "net": 23.0,
+   "remark": null
+  },
+  {
+   "rank": 3,
+   "person": "stew-de-wit",
+   "sail": null,
+   "bib": "822",
+   "name": "Stew de Wit",
+   "division": null,
+   "points": [
+    3.0,
+    7.0,
+    4.0,
+    4.0,
+    8.0,
+    3.0,
+    6.0
+   ],
+   "race_remarks": null,
+   "discard_points": null,
+   "total": 35.0,
+   "net": 35.0,
+   "remark": null
+  },
+  {
+   "rank": 4,
+   "person": "ingmar-etmans",
+   "sail": null,
+   "bib": "836",
+   "name": "Ingmar Etmans",
+   "division": null,
+   "points": [
+    1.0,
+    2.0,
+    2.0,
+    3.0,
+    10.0,
+    8.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R05": "DNS",
+    "R06": "DNS",
+    "R07": "DNS"
+   },
+   "discard_points": null,
+   "total": 36.0,
+   "net": 36.0,
+   "remark": null
+  },
+  {
+   "rank": 5,
+   "person": "myles-de-wit",
+   "sail": null,
+   "bib": "823",
+   "name": "Myles de Wit",
+   "division": null,
+   "points": [
+    7.0,
+    9.0,
+    8.0,
+    7.0,
+    2.0,
+    2.0,
+    8.0
+   ],
+   "race_remarks": null,
+   "discard_points": null,
+   "total": 43.0,
+   "net": 43.0,
+   "remark": null
+  },
+  {
+   "rank": 6,
+   "person": "bjorn-bruining",
+   "sail": null,
+   "bib": "821",
+   "name": "Björn Bruining",
+   "division": null,
+   "points": [
+    5.0,
+    8.0,
+    10.0,
+    5.0,
+    6.0,
+    8.0,
+    3.0
+   ],
+   "race_remarks": {
+    "R06": "DNS"
+   },
+   "discard_points": null,
+   "total": 45.0,
+   "net": 45.0,
+   "remark": null
+  },
+  {
+   "rank": 7,
+   "person": "ge-de-kort",
+   "sail": null,
+   "bib": "084",
+   "name": "Ge de Kort",
+   "division": null,
+   "points": [
+    9.0,
+    6.0,
+    9.0,
+    8.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "race_remarks": null,
+   "discard_points": null,
+   "total": 46.0,
+   "net": 46.0,
+   "remark": null
+  },
+  {
+   "rank": 7,
+   "person": "mick-wernsen",
+   "sail": null,
+   "bib": "806",
+   "name": "Mick Wernsen",
+   "division": null,
+   "points": [
+    10.0,
+    4.0,
+    6.0,
+    10.0,
+    3.0,
+    6.0,
+    7.0
+   ],
+   "race_remarks": {
+    "R01": "DNS"
+   },
+   "discard_points": null,
+   "total": 46.0,
+   "net": 46.0,
+   "remark": null
+  },
+  {
+   "rank": 8,
+   "person": "mauro-de-jong",
+   "sail": null,
+   "bib": "827",
+   "name": "Mauro de Jong",
+   "division": null,
+   "points": [
+    10.0,
+    11.0,
+    7.0,
+    6.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {
+    "R01": "DNS",
+    "R02": "DNS"
+   },
+   "discard_points": null,
+   "total": 47.0,
+   "net": 47.0,
+   "remark": null
+  },
+  {
+   "rank": 9,
+   "person": "nout-ruitenberg",
+   "sail": null,
+   "bib": "832",
+   "name": "Nout Ruitenberg",
+   "division": null,
+   "points": [
+    4.0,
+    5.0,
+    5.0,
+    9.0,
+    10.0,
+    8.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R05": "DNS",
+    "R06": "DNS",
+    "R07": "DNS"
+   },
+   "discard_points": null,
+   "total": 51.0,
+   "net": 51.0,
+   "remark": null
+  },
+  {
+   "rank": 10,
+   "person": "hugo-landstra",
+   "sail": null,
+   "bib": "814",
+   "name": "Hugo Landstra",
+   "division": null,
+   "points": [
+    8.0,
+    10.0,
+    11.0,
+    11.0,
+    9.0,
+    7.0,
+    9.0
+   ],
+   "race_remarks": null,
+   "discard_points": null,
+   "total": 65.0,
+   "net": 65.0,
+   "remark": null
+  },
+  {
+   "rank": 11,
+   "person": null,
+   "sail": null,
+   "bib": "819",
+   "name": "B.L. van den Hil",
+   "division": null,
+   "points": [
+    10.0,
+    11.0,
+    12.0,
+    12.0,
+    10.0,
+    8.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R01": "DNS",
+    "R02": "DNS",
+    "R03": "DNS",
+    "R04": "DNS",
+    "R05": "DNS",
+    "R06": "DNS",
+    "R07": "DNS"
+   },
+   "discard_points": null,
+   "total": 73.0,
+   "net": 73.0,
+   "remark": null,
+   "counted": false
+  },
+  {
+   "rank": 11,
+   "person": null,
+   "sail": null,
+   "bib": "079",
+   "name": "Fos Cooper",
+   "division": null,
+   "points": [
+    10.0,
+    11.0,
+    12.0,
+    12.0,
+    10.0,
+    8.0,
+    10.0
+   ],
+   "race_remarks": {
+    "R01": "DNS",
+    "R02": "DNS",
+    "R03": "DNS",
+    "R04": "DNS",
+    "R05": "DNS",
+    "R06": "DNS",
+    "R07": "DNS"
+   },
+   "discard_points": null,
+   "total": 73.0,
+   "net": 73.0,
+   "remark": null,
+   "counted": false
+  }
+ ],
+ "detail": {}
+}

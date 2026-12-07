@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0410-course-techno-open",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Almere",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2016-04-10",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno Open",
+  "class_label_published": "Techno Open Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 2, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170302002642_2016-hws-almere-centraal.htm",
+  "url": "https://web.archive.org/web/20170302002642/http://www.watersportverbond.nl/media/4254/2016-hws-almere-centraal.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0410/bronnen/20170302002642_2016-hws-almere-centraal.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSC Almere Centraal,  10 april 2016 - Techno Open Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-02), oorspronkelijk http://www.watersportverbond.nl/media/4254/2016-hws-almere-centraal.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 2), georganiseerd door WSV Almere Centraal. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "alec-hoogerwerf",
+   "sail": "L4",
+   "name": "Alec Hoogerwerf",
+   "division": "Techno293",
+   "club": "Leidschendam",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 4.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "andy-zwanenburg",
+   "sail": "305",
+   "name": "Ardy Zwanenburg",
+   "division": "Techno293",
+   "club": "WSV Zegerplas",
+   "points": [
+    2.0,
+    2.0,
+    2.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 9.0,
+   "net": 6.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,608 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2014-course-kona",
+ "event": {
+  "name": "Holland Windsurfing Serie 2014",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2014,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Kona",
+  "class_label_published": "Kona Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "STA",
+   "Almere",
+   "2UvA",
+   "Plane",
+   "Adam W",
+   "Ldam",
+   "Aalsm"
+  ],
+  "discards": 2,
+  "races_to_count": 5,
+  "season_standings": true,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 7, Discards: 2, To count: 5, Entries: 23, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301145001_2014-discom-finale.htm",
+  "url": "https://web.archive.org/web/20170301145001/http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm",
+  "file": "archive/nl/2014/holland-windsurfing-serie-2014/bronnen/20170301145001_2014-discom-finale.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "23 riders (bron: Entries 23); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2014 - Alphen an den Rijn, 2 november 2014 - Kona Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd). De uitslagen van de tien wedstrijddagen stonden ook op watersportverbond.nl, maar zijn niet bewaard.",
+  "Tekst op de pagina: Einduitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lucien-vdelst",
+   "sail": "67",
+   "name": "Lucien van Delst",
+   "division": "Kona Grand Master",
+   "club": "WSC Aalsmeer",
+   "points": [
+    3.0,
+    1.0,
+    3.0,
+    5.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    4
+   ],
+   "total": 16.0,
+   "net": 8.0
+  },
+  {
+   "rank": 2,
+   "person": "dion-van-laarhoven",
+   "sail": "137",
+   "name": "Dion van Laarhoven",
+   "division": "Kona",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    6.0,
+    3.0,
+    2.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    7
+   ],
+   "total": 20.0,
+   "net": 10.0
+  },
+  {
+   "rank": 3,
+   "person": "tim-vermaesen",
+   "sail": "2140",
+   "name": "Tim Vermaesen",
+   "division": "Kona",
+   "club": "WV Leidschendam",
+   "points": [
+    5.0,
+    24.0,
+    24.0,
+    8.0,
+    24.0,
+    3.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 112.0,
+   "net": 64.0
+  },
+  {
+   "rank": 4,
+   "person": "jaap-maaskant",
+   "sail": "2382",
+   "name": "Jaap Maaskant",
+   "division": "Kona",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    1.0,
+    24.0,
+    24.0,
+    1.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 122.0,
+   "net": 74.0
+  },
+  {
+   "rank": 5,
+   "person": "dennis-mathu",
+   "sail": "K2075",
+   "name": "Dennis Mathu",
+   "division": "Kona",
+   "points": [
+    4.0,
+    3.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 127.0,
+   "net": 79.0
+  },
+  {
+   "rank": 6,
+   "person": "robert-windmeyer",
+   "sail": "2087",
+   "name": "Robert Windmeyer",
+   "division": "Kona",
+   "club": "WSV Leidschendam",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    13.0,
+    8.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 141.0,
+   "net": 93.0
+  },
+  {
+   "rank": 7,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Marc van Santen",
+   "division": "Kona",
+   "club": "WV Leidschendam",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    1.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 145.0,
+   "net": 97.0
+  },
+  {
+   "rank": 8,
+   "person": "sjors-hardholt",
+   "sail": "401",
+   "name": "Sjors Hardholt",
+   "division": "Kona",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 146.0,
+   "net": 98.0
+  },
+  {
+   "rank": 9,
+   "person": "marc-lamey",
+   "sail": "2424",
+   "name": "Marc Lamey",
+   "division": "Kona Master",
+   "club": "WSD Plane",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    2.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 146.0,
+   "net": 98.0
+  },
+  {
+   "rank": 10,
+   "person": "marcos-de-la-rocha",
+   "sail": "K2075",
+   "name": "Marcos de la Rocha",
+   "division": "Kona",
+   "points": [
+    24.0,
+    24.0,
+    2.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 146.0,
+   "net": 98.0
+  },
+  {
+   "rank": 11,
+   "person": "bart-van-leeuwen",
+   "sail": "2004",
+   "name": "Bart van Leeuwen",
+   "division": "Kona",
+   "club": "WSV Zegerplas",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 147.0,
+   "net": 99.0
+  },
+  {
+   "rank": 12,
+   "person": "frank-wendel",
+   "sail": "2399",
+   "name": "Frank Wendel",
+   "division": "Kona",
+   "club": "WSD Plane",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    3.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 147.0,
+   "net": 99.0
+  },
+  {
+   "rank": 13,
+   "person": "mark-onselaere",
+   "sail": "2150",
+   "name": "Mark Onselaere",
+   "division": "Kona",
+   "club": "WSV Leidschendam",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    4.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 148.0,
+   "net": 100.0
+  },
+  {
+   "rank": 14,
+   "person": "han-hoonakker",
+   "sail": "2002",
+   "name": "Han Hoonakker",
+   "division": "Kona",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    4.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 148.0,
+   "net": 100.0
+  },
+  {
+   "rank": 15,
+   "person": "max-van-hoek",
+   "sail": "2396",
+   "name": "Max van Hoek",
+   "division": "Kona",
+   "club": "WSD Plane",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    4.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 148.0,
+   "net": 100.0
+  },
+  {
+   "rank": 16,
+   "person": "martijn-noordlander",
+   "sail": "912",
+   "name": "Martijn Noordlander",
+   "division": "Kona",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    5.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 149.0,
+   "net": 101.0
+  },
+  {
+   "rank": 17,
+   "person": "astrid-sanders",
+   "sail": "1681",
+   "name": "Astrid Sanders",
+   "division": "Kona Dame",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    6.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 150.0,
+   "net": 102.0
+  },
+  {
+   "rank": 18,
+   "person": "erik-noordhuis",
+   "sail": "2075",
+   "name": "Erik Noordhuis",
+   "division": "Kona",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    24.0,
+    7.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 151.0,
+   "net": 103.0
+  },
+  {
+   "rank": 19,
+   "person": "jaap-nispeling",
+   "sail": "4416",
+   "name": "Jaap Nispeling",
+   "division": "Kona Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    7.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 151.0,
+   "net": 103.0
+  },
+  {
+   "rank": 20,
+   "person": "wim-van-tiggele",
+   "sail": "447",
+   "name": "Wim van Tiggele",
+   "division": "Kona Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    9.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 153.0,
+   "net": 105.0
+  },
+  {
+   "rank": 21,
+   "person": "wouter-wessels",
+   "sail": "2403",
+   "name": "Wouter Wessels",
+   "division": "Kona",
+   "club": "WSD Plane",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    10.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 154.0,
+   "net": 106.0
+  },
+  {
+   "rank": 22,
+   "person": "colin-idzes",
+   "sail": "2454",
+   "name": "Colin Idzes",
+   "name_published": "Colin Idres",
+   "division": "Kona",
+   "club": "WSD Plane",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    11.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 155.0,
+   "net": 107.0
+  },
+  {
+   "rank": 23,
+   "person": "erwin-idzes",
+   "sail": "2415",
+   "name": "Erwin Idzes",
+   "name_published": "Erwin Idres",
+   "division": "Kona",
+   "club": "WSD Plane",
+   "points": [
+    24.0,
+    24.0,
+    24.0,
+    12.0,
+    24.0,
+    24.0,
+    24.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 156.0,
+   "net": 108.0
+  }
+ ],
+ "detail": {}
+}

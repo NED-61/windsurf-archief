@@ -1,0 +1,102 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-1009-course-club-b",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Alphen aan den Rijn",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 10,
+  "stops_known": null,
+  "date": "2016-10-09",
+  "location": "Alphen aan den Rijn",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Club  B",
+  "class_label_published": "Club  B Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 3, Discards: 0, To count: 3, Entries: 3, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170302011443_2016-zpl-final-score.htm",
+  "url": "https://web.archive.org/web/20170302011443/http://www.watersportverbond.nl/media/5159/2016-zpl-final-score.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-1009/bronnen/20170302011443_2016-zpl-final-score.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSV Zegerplas,  9 oktober 2016 - Club  B Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-02), oorspronkelijk http://www.watersportverbond.nl/media/5159/2016-zpl-final-score.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 10), georganiseerd door WSV Zegerplas. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "yamuna-van-zonneveld",
+   "sail": "Z12",
+   "name": "Yamuna van Zonneveld",
+   "division": "Club Dame",
+   "club": "WSV Zegerplas",
+   "points": [
+    1.0,
+    4.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 6.0,
+   "net": 6.0
+  },
+  {
+   "rank": 2,
+   "person": "diede-croonenberg",
+   "sail": "Z4",
+   "name": "Diede Croonenberg",
+   "division": "Club",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 12.0,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "maxim-kleijn",
+   "sail": "Z9",
+   "name": "Maxim Kleijn",
+   "division": "Club",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 12.0,
+   "net": 12.0
+  }
+ ],
+ "detail": {}
+}

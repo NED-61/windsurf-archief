@@ -1,0 +1,95 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0925-course-techno-u13",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Aalsmeer",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 9,
+  "stops_known": null,
+  "date": "2016-09-25",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno U13",
+  "class_label_published": "Techno U13 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 2, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301205713_2016-aalsmeer-fin.htm",
+  "url": "https://web.archive.org/web/20170301205713/http://www.watersportverbond.nl/media/5095/2016-aalsmeer-fin.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0925/bronnen/20170301205713_2016-aalsmeer-fin.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSC Aalsmeer 25 september 2016 - Techno U13 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/5095/2016-aalsmeer-fin.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 9), georganiseerd door WSC Aalsmeer. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "justin-vos",
+   "sail": "1676",
+   "name": "Justin Vos",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "bibi-heusinkveld",
+   "sail": "804",
+   "name": "Bibi Heusinkveld",
+   "division": "Techno293 Techno Dame",
+   "club": "WSV Almere Centraal",
+   "points": [
+    3.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 14.0,
+   "net": 11.0
+  }
+ ],
+ "detail": {}
+}

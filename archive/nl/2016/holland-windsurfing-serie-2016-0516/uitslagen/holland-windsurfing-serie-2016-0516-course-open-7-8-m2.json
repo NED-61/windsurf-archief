@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0516-course-open-7-8-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Amsterdam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 4,
+  "stops_known": null,
+  "date": "2016-05-16",
+  "location": "Amsterdam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 7.8 m2",
+  "class_label_published": "Open 7.8 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 9, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301235722_2016-amsterdam-fin.htm",
+  "url": "https://web.archive.org/web/20170301235722/http://www.watersportverbond.nl/media/4529/2016-amsterdam-fin.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0516/bronnen/20170301235722_2016-amsterdam-fin.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - PZV Amsterdam Windsurfing - Open 7.8 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/4529/2016-amsterdam-fin.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 4), georganiseerd door PZV Amsterdam Windsurfing. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen 16-5-2016"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 7.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "jeroen-giesen",
+   "sail": "111",
+   "name": "Jeroen Giesen",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 9.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "tom-bolscher",
+   "sail": "AW7",
+   "name": "Tom Bolscher",
+   "division": null,
+   "club": "Amsterdam Windsurfing",
+   "points": [
+    3.0,
+    2.0,
+    3.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 16.0,
+   "net": 11.0
+  },
+  {
+   "rank": 4,
+   "person": "sandy-bakmeijer",
+   "sail": "410",
+   "name": "Sandy Bakmeijer",
+   "division": "Open Master",
+   "club": "WSC Aalsmeer",
+   "points": [
+    10.0,
+    4.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 25.0,
+   "net": 15.0
+  },
+  {
+   "rank": 5,
+   "person": "rene-koeleman",
+   "sail": "Z288",
+   "name": "Rene Koeleman",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    10.0,
+    6.0,
+    6.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 31.0,
+   "net": 21.0
+  },
+  {
+   "rank": 6,
+   "person": "tjeerd-tigchelaar",
+   "sail": "Z21",
+   "name": "Tjeerd Tigchelaar",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    7.0,
+    7.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 30.0,
+   "net": 23.0
+  },
+  {
+   "rank": 7,
+   "person": "tim-smits",
+   "sail": "XT",
+   "name": "Tim Smits",
+   "division": "Grand Master",
+   "points": [
+    10.0,
+    5.0,
+    5.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 40.0,
+   "net": 30.0
+  },
+  {
+   "rank": 8,
+   "person": "alysha-distelbrink",
+   "sail": "AW11",
+   "name": "Alysha Distelbrink",
+   "division": "Dame",
+   "club": "Amsterdam Windsurfing",
+   "points": [
+    5.0,
+    9.0,
+    10.0,
+    7.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 41.0,
+   "net": 31.0
+  },
+  {
+   "rank": 9,
+   "person": "joris-kluivers",
+   "sail": "AW1",
+   "name": "Joris Kluivers",
+   "division": null,
+   "club": "Amsterdam Windsurfing",
+   "points": [
+    6.0,
+    8.0,
+    8.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 42.0,
+   "net": 32.0
+  }
+ ],
+ "detail": {}
+}

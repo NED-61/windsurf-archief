@@ -1,0 +1,292 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2014-course-techno-open",
+ "event": {
+  "name": "Holland Windsurfing Serie 2014",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2014,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno Open",
+  "class_label_published": "Techno Open Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "STA",
+   "Almere",
+   "2UvA",
+   "Plane",
+   "Adam W",
+   "Drecht",
+   "Ldam",
+   "Aalsm",
+   "Reeuw"
+  ],
+  "discards": 2,
+  "races_to_count": 7,
+  "season_standings": true,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 9, Discards: 2, To count: 7, Entries: 9, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301145001_2014-discom-finale.htm",
+  "url": "https://web.archive.org/web/20170301145001/http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm",
+  "file": "archive/nl/2014/holland-windsurfing-serie-2014/bronnen/20170301145001_2014-discom-finale.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2014 - Alphen an den Rijn, 2 november 2014 - Techno Open Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd). De uitslagen van de tien wedstrijddagen stonden ook op watersportverbond.nl, maar zijn niet bewaard.",
+  "Tekst op de pagina: Einduitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "oane-gros",
+   "sail": "1440",
+   "name": "Oane Gros",
+   "division": "Techno293",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    3.0,
+    1.0,
+    2.0,
+    10.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5,
+    8
+   ],
+   "total": 23.0,
+   "net": 10.0
+  },
+  {
+   "rank": 2,
+   "person": "anouk-wichers",
+   "sail": "178",
+   "name": "Anouk Wichers",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    10.0,
+    10.0,
+    2.0,
+    2.0,
+    10.0,
+    4.0,
+    2.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 53.0,
+   "net": 33.0
+  },
+  {
+   "rank": 3,
+   "person": "demi-vonk",
+   "sail": "585",
+   "name": "Demi Vonk",
+   "division": "Techno293 Dame T",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0,
+    10.0,
+    10.0,
+    1.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 63.0,
+   "net": 43.0
+  },
+  {
+   "rank": 4,
+   "person": "marc-v-santen",
+   "sail": "211",
+   "name": "Marc van Santen",
+   "division": "Techno293",
+   "club": "WSV Leidschendam",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    1.0,
+    1.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 72.0,
+   "net": 52.0
+  },
+  {
+   "rank": 5,
+   "person": "olaf-vermeulen",
+   "sail": "911",
+   "name": "Olaf Vermeulen",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    4.0,
+    3.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3,
+    4
+   ],
+   "total": 77.0,
+   "net": 57.0
+  },
+  {
+   "rank": 6,
+   "person": "johan-brans",
+   "sail": "293",
+   "name": "Johan Brons",
+   "division": "Techno293",
+   "club": "WSV Leidschendam",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    3.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 83.0,
+   "net": 63.0
+  },
+  {
+   "rank": 7,
+   "person": "wouter-spek",
+   "sail": "L5",
+   "name": "Wouter Spek",
+   "division": "Techno293",
+   "club": "WSV Leidschendam",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    5.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 85.0,
+   "net": 65.0
+  },
+  {
+   "rank": 8,
+   "person": "robert-windmeyer",
+   "sail": "L6",
+   "name": "Robert Windmeijer",
+   "division": "Techno293",
+   "club": "WSV Leidschendam",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    6.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 86.0,
+   "net": 66.0
+  },
+  {
+   "rank": 9,
+   "person": "ilse-dusseldorp",
+   "sail": "L8",
+   "name": "Ilse Dusseldorp",
+   "division": "Techno293 Dame T",
+   "club": "WSV Leidschendam",
+   "points": [
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    7.0,
+    10.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 87.0,
+   "net": 67.0
+  }
+ ],
+ "detail": {}
+}

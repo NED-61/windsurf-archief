@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0925-course-open-9-5-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Aalsmeer",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 9,
+  "stops_known": null,
+  "date": "2016-09-25",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 9.5 m2",
+  "class_label_published": "Open 9.5 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 7, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301205713_2016-aalsmeer-fin.htm",
+  "url": "https://web.archive.org/web/20170301205713/http://www.watersportverbond.nl/media/5095/2016-aalsmeer-fin.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0925/bronnen/20170301205713_2016-aalsmeer-fin.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "7 riders (bron: Entries 7); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSC Aalsmeer 25 september 2016 - Open 9.5 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/5095/2016-aalsmeer-fin.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 9), georganiseerd door WSC Aalsmeer. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "fred-hastman",
+   "sail": "202",
+   "name": "Fred Hastman",
+   "division": "Open Grand Master",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    1.0,
+    2.0,
+    3.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 2,
+   "person": "rick-roering",
+   "sail": "23",
+   "name": "Rick Roering",
+   "division": "Open Master",
+   "club": "WSC Aalsmeer",
+   "points": [
+    3.0,
+    1.0,
+    2.0,
+    1.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 3,
+   "person": "peter-dannenburg",
+   "sail": "48",
+   "name": "Peter Dannenburg",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    2.0,
+    3.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 10.0,
+   "net": 7.0
+  },
+  {
+   "rank": 4,
+   "person": "louis-wildenberg",
+   "sail": "834",
+   "name": "Louis Wildenberg",
+   "division": "Open",
+   "club": "WSV Leidschendam",
+   "points": [
+    6.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 23.0,
+   "net": 17.0
+  },
+  {
+   "rank": 5,
+   "person": "stefan-oosterdorp",
+   "sail": "162",
+   "name": "Stefan Oostendorp",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    5.0,
+    5.0,
+    6.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 24.0,
+   "net": 18.0
+  },
+  {
+   "rank": 6,
+   "person": "thijmen-wissenburgh",
+   "sail": "1999",
+   "name": "Thijmen Wissenburgh",
+   "division": "Open",
+   "club": "WSV Leidschendam",
+   "points": [
+    5.0,
+    7.0,
+    7.0,
+    5.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 30.0,
+   "net": 23.0
+  },
+  {
+   "rank": 7,
+   "person": "sandy-bakmeijer",
+   "sail": "410",
+   "name": "Sandy Bakmeijer",
+   "division": "Open Master",
+   "club": "WSC Aalsmeer",
+   "points": [
+    7.0,
+    6.0,
+    6.0,
+    7.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 33.0,
+   "net": 26.0
+  }
+ ],
+ "detail": {}
+}

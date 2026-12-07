@@ -542,7 +542,7 @@ EVENTS["holland-windsurfing-serie-2016-0403"] = dict(year=2016, name="Holland Wi
     meta=[ta_meta("Holland Windsurfing gestart onder ideale omstandigheden (nieuwsbericht, 5 april 2016)", "https://surfclubteraar.nl/2016/04/05/holland-windsurfing-gestart-ideale-omstandigheden/",
                   "datum (3 april 2016), HWS1 en STA1 in één wedstrijd, 37 deelnemers, 6 races", "CC-MAIN-2023-23"), TA_KAL16],
     notes=["Eerste wedstrijd van de Holland Windsurfing Series 2016 (HWS1), tegelijk de eerste clubwedstrijd van Surfclub Ter Aar (STA1). Gepubliceerd als 'Holland Windsurfing Series 2016 - 3 april SC Ter Aar - Final score HWS 2016 Ter Aar' (Sailwave, als pdf), per klasse een eigen telling.",
-           "Volgens het nieuwsbericht van de club deden 37 surfers mee; dat zijn er ook 37 in de uitslag. De andere wedstrijden en de eindstand van de HWS 2016 zijn niet gevonden.", TA_NOTE])
+           "Volgens het nieuwsbericht van de club deden 37 surfers mee; dat zijn er ook 37 in de uitslag. Dezelfde uitslag stond ook op watersportverbond.nl (bewaard in de Wayback Machine): gelijke plaatsen en scores.", TA_NOTE])
 EVENTS["sta-clubcompetitie-2016-0522"] = dict(year=2016, name="Clubcompetitie Surfclub Ter Aar 2016, STA 2", short_name="STA 2 2016", series="Clubcompetitie Surfclub Ter Aar",
     discipline="course_race", stop_number=2, date="2016-05-22", date_end=None, location="Ter Aar", organizer=TA_ORG,
     files=[ta_file("2016/05/STA2-22-mei-2016-Resultaat-klassen.pdf")],
@@ -552,6 +552,7 @@ EVENTS["sta-clubcompetitie-2016-0522"] = dict(year=2016, name="Clubcompetitie Su
 
 TA_COLS = {"sail": ("SailNo", "Zeilnr"), "name": ("HelmName", "Naam"), "club": ("Club", "Vereniging"), "total": ("Total", "Totaal"), "net": ("Nett", "Na aftrek")}
 TA_NAMES = {"Stefan OOstendorp": "Stefan Oostendorp",                  # obvious typing error in the source; the published form stays in name_published
+            "Mat Castelein": "Max Castelein",                       # HWS 1 2016: 'Max Castelein' in the result on watersportverbond.nl
             "Lucas ValÃ©": "Lucas Valé"}                        # é printed in the wrong encoding in the 2016 pdf; 'Lucas Valé' in 2017
 TA_METHOD = ("pdfplumber: de tabellen van de Sailwave-pdf via de lijnen van de cellen (find_tables); een cel die over meer regels loopt samengevoegd; "
              "kop en regel 'Sailed: ...' uit de tekst direct boven de tabel; '(x)' = weggelaten, letters = code")

@@ -1,0 +1,86 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2014-course-rondbodem",
+ "event": {
+  "name": "Holland Windsurfing Serie 2014",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2014,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Rondbodem",
+  "class_label_published": "Rondbodem Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "STA",
+   "Reeuw",
+   "Zplas"
+  ],
+  "discards": 0,
+  "races_to_count": 3,
+  "season_standings": true,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 3, Discards: 0, To count: 3, Entries: 2, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301145001_2014-discom-finale.htm",
+  "url": "https://web.archive.org/web/20170301145001/http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm",
+  "file": "archive/nl/2014/holland-windsurfing-serie-2014/bronnen/20170301145001_2014-discom-finale.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "2 riders (bron: Entries 2); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2014 - Alphen an den Rijn, 2 november 2014 - Rondbodem Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd). De uitslagen van de tien wedstrijddagen stonden ook op watersportverbond.nl, maar zijn niet bewaard.",
+  "Tekst op de pagina: Einduitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-van-den-boogaard",
+   "sail": "A8",
+   "name": "Marc van den Boogaard",
+   "division": "Rondbodem",
+   "club": "WSC Aalsmeer",
+   "points": [
+    1.0,
+    1.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 4.0,
+   "net": 4.0
+  },
+  {
+   "rank": 2,
+   "person": "ben-boon",
+   "sail": "Z1",
+   "name": "Ben Boon",
+   "division": "Rondbodem Grand Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    3.0,
+    3.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 7.0,
+   "net": 7.0
+  }
+ ],
+ "detail": {}
+}

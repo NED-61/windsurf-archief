@@ -200,7 +200,7 @@ Alle 9 wedstrijddagen van 2016 en 2018 zijn aan hun seizoensstand gekoppeld (`da
 **Lading 3: Ronde om Texel, windsurfers** (`tools/import_texel_ronde2.py`). 2014 (Open NK Long Distance, 34 riders met tijden), 2015 (30 riders met tijden; de pagina van roundtexel.com en de pdf van de IWA zijn gelijk) en 2023 (35 riders, alleen plaatsen). De data komen uit de Notice of Race en een IWA-bericht (2014), de officiële verklaring van de Round Texel (2015) en NH Nieuws (2023). De 2023-pdf kapt namen af op 20 tekens; die zijn alleen aangevuld als precies één bekende rider zo begint. De Texel-pagina's van 2014 en 2016 op roundtexel.com bevatten alleen catamarans.
 
 **Lading 4: Windsurfer LT-kampioenschappen** (`tools/import_lt_ronde2.py`). 4 wedstrijden, 25 uitslagen:
-- NK Long Distance 2021 (45 riders, één race; datum en plaats staan niet in de bron).
+- NK Long Distance 2021 (45 riders, één race). Datum en plaats (11-12 september, Medemblik) zijn later gevonden.
 - NK Long Distance 2024, Almere (31 riders, met de klassen A-D, Dames en Jeugd).
 - Open NK 2024, Workum, 6-8 september (45 riders, 7 races, met Dames, Jeugd, Light, Medium en Heavy).
 - NK 2026, Medemblik, 21-23 augustus (50 riders, 7 races, met A-D, Dames, Light, Medium, Heavy, Woman light en Woman medium).
@@ -230,7 +230,7 @@ In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenom
   - ONK Wave 2015: bij mannen en vrouwen staan twee riders twee keer in de lijst (plaats 3 en 5, 4 en 6).
 - *Niet leesbaar:* NK Speed 2015 (de tabel is een plaatje).
 - *Geen uitslag:* Kampioenen 2013 en 2014 (overzichten).
-- *Nog te doen:* NK Wave 2016 (stand na 27 maart) en 2017 en NK Freestyle 2017. Dat zijn lijsten met alleen plaatsen; daar moet de site eerst een vorm voor krijgen.
+- NK Wave 2016 en 2017 en NK Freestyle 2017 zijn later ingevoerd, in het derde deel van lading 5b.
 
 **Lading 5a: oudere uitslagen van bewaarde webpagina's** (`tools/import_wayback_ronde2.py`, 7 december 2026), 27 uitslagen:
 
@@ -243,7 +243,7 @@ In de 2026-pdf staat achter elke naam het lichaamsgewicht. Dat is niet overgenom
 Niet ingevoerd:
 
 - 2 Uren van Alphen 2011 en 2012 en de Grote Prijs van Aalsmeer 2017: de clubs verwijzen naar een bestand met de volledige uitslag, maar dat staat niet meer online en niet in de Wayback Machine.
-- 2 Uren van Alphen 2001 (alleen de eerste drie) en 2013, 2014, 2016 en 2018 (alleen clubleden).
+- 2 Uren van Alphen 2001 (alleen de eerste drie) en 2013, 2014 en 2018 (alleen clubleden). Van 2016 is later de volledige uitslag gevonden (lading 5b, derde deel).
 - Bic Techno bij de slalom van 28 mei 2006: alleen voornamen, en de laatste regel is niet compleet.
 - Nissan Funsporttour Almere 2003: dezelfde uitslag als NK Course 2003, Almere, die al in het archief staat.
 - De tussenstanden van het NK Formula 2004 en van Zuid-Holland Windsurfing (24 april 2005).
@@ -285,6 +285,26 @@ Niet ingevoerd:
 - Lijsten van de Holland Windsurfing Serie waarin alle klassen door elkaar staan: dezelfde riders staan al in hun eigen klasse.
 - Dutch Youth Regatta 2011, 2012 en 2013 en RS:X Youth 2014: de pagina's van de windsurfklassen zijn niet bewaard in de Wayback Machine.
 - Clubkampioenschappen van WSV Zegerplas 2010-2023: interne clubwedstrijden, ook met kinderen. Max beslist of die in het archief horen.
+
+**Lading 5b, derde deel: wat bij de eindcontrole nog ontbrak** (7 december 2026), 97 uitslagen van 18 wedstrijden. Max vroeg of alles er nu in stond. Daarop zijn alle bewaarde bestanden nog een keer vergeleken met het archief, ook de lijsten met riders die nog niet bekend waren (kinderen, wave en freestyle). Ook zijn de links naar uitslagen op de bewaarde pagina's nagelopen.
+
+- Holland Windsurfing Serie 2014, 2015 en 2016: de eindstanden, en van 2016 acht wedstrijddagen (`tools/import_sailwave_ronde2.py`). Met Ter Aar, dat er al in stond, en de 2 Uren van Alphen is 2016 nu compleet. De pagina's stonden op watersportverbond.nl en zijn bewaard in de Wayback Machine.
+- 2 Uren van Alphen 2016, 43 riders (`tools/import_wayback_ronde2.py`).
+- NK Windsurfer LT 2021 in Medemblik, zeven course races, 45 riders (`tools/import_lt_ronde2.py`).
+- Windsurfer LT Jaarprijs 2023, eerste wedstrijddag in Giesbeek (`tools/import_web_ronde4.py`). De pdf bevat lichaamsgewichten; die zijn niet overgenomen en de pdf staat in `local-only/`.
+- The Real Trip 2023: de jongens en meisjes tot 14 jaar (`tools/import_realtrip.py`).
+- NK Wave 2016 en 2017 en NK Freestyle 2017 (`tools/import_web_ronde4.py`). Van 2017 zijn alleen de plaatsen gepubliceerd. De datums van 2017 zijn niet gevonden.
+
+Wel bekend, maar niet bewaard (de oorspronkelijke site en de Wayback Machine zijn nagekeken):
+
+- Holland Windsurfing Serie: de wedstrijddagen van 2014 en 2015, en alles van 2017, 2018 en 2019.
+- NK Course 2003, de einduitslag.
+- Uitslagen van de NVW van september 2019 tot en met 2023, en de einduitslagen van 2013.
+- NK Freestyle 2008, North Sea Cup 2010 in Nederland, Ter Aar 2011 en 2015.
+
+Niet ingevoerd, omdat de lijst niet volledig of niet definitief is: NK Course 2011 na 5 wedstrijden (28 riders; van de einduitslag zijn alleen de podiums bekend), de tussenstand van het NK Course 2007, NK Freestyle 2009 en de Freestyle Try Out 2008 (bij veel riders alleen een voornaam).
+
+Max beslist nog of internationale kampioenschappen die in Nederland zijn gevaren in het archief horen: EK Slalom Texel 2010, WK Slalom Texel 2011, WK Freestyle jeugd Brouwersdam 2011 en de WK's jeugd, masters en Techno 293 in Medemblik 2012.
 
 **Manage2sail als bron.** De site vraagt programma's om niet te zoeken en geen documenten of rapporten te downloaden (robots.txt). Gebruik dus alleen de pagina van een wedstrijd en de uitslag die deze pagina zelf laadt, met 5 seconden tussen de verzoeken. In die gegevens staan woonplaatsen: de originelen gaan daarom naar `local-only/`.
 

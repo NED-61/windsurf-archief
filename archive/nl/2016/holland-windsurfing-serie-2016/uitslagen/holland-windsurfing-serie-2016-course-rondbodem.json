@@ -1,0 +1,98 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-course-rondbodem",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Rondbodem",
+  "class_label_published": "Rondbodem Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "STA",
+   "2UvA"
+  ],
+  "discards": 0,
+  "races_to_count": 2,
+  "season_standings": true,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 2, Discards: 0, To count: 2, Entries: 3, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301204325_2016-discom-10-fin.htm",
+  "url": "https://web.archive.org/web/20170301204325/http://www.watersportverbond.nl/media/5158/2016-discom-10-fin.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016/bronnen/20170301204325_2016-discom-10-fin.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - Eindstand na 10 wedstrijden - Rondbodem Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/5158/2016-discom-10-fin.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd). De dagen zelf staan als eigen wedstrijden in het archief. De derde dag was de 2 Uren van Alphen (2-uren-van-alphen-2016)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "marc-van-den-boogaard",
+   "sail": "h14",
+   "name": "Marc van den Boogaard",
+   "division": "Rondbodem",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 2.0,
+   "net": 2.0
+  },
+  {
+   "rank": 2,
+   "person": "ben-boon",
+   "sail": "Z24",
+   "name": "Ben Boon",
+   "division": "Rondbodem Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 6.0,
+   "net": 6.0
+  },
+  {
+   "rank": 3,
+   "person": "frank-vermeer",
+   "sail": "Z438",
+   "name": "Frank Vermeer",
+   "division": "Rondbodem Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    4.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 7.0,
+   "net": 7.0
+  }
+ ],
+ "detail": {}
+}

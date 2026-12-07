@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0605-course-techno-u17",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Delft",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 5,
+  "stops_known": null,
+  "date": "2016-06-05",
+  "location": "Delft",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno U17",
+  "class_label_published": "Techno U17 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 5, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170302002637_2016-5-hws-delft-plane.htm",
+  "url": "https://web.archive.org/web/20170302002637/http://www.watersportverbond.nl/media/4647/2016-5-hws-delft-plane.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0605/bronnen/20170302002637_2016-5-hws-delft-plane.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "5 riders (bron: Entries 5); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WS Delft Plane, 5 juni 2016 - Techno U17 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-02), oorspronkelijk http://www.watersportverbond.nl/media/4647/2016-5-hws-delft-plane.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 5), georganiseerd door WS Delft Plané. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "joost-vink",
+   "sail": "148",
+   "name": "Joost Vink",
+   "division": "Techno293",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 9.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "floris-franken",
+   "sail": "9999",
+   "name": "Floris Franken",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    2.0,
+    4.0,
+    1.0,
+    4.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 13.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "luc-schmitz",
+   "sail": "115",
+   "name": "Luc Schmitz",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    2.0,
+    5.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 15.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "max-castelein",
+   "sail": "1306",
+   "name": "Max Castelein",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    3.0,
+    3.0,
+    4.0,
+    2.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 17.0,
+   "net": 12.0
+  },
+  {
+   "rank": 5,
+   "person": "mac-koeleman",
+   "sail": "283",
+   "name": "Mac Koeleman",
+   "division": "Techno293",
+   "club": "WSV Zegerplas",
+   "points": [
+    5.0,
+    5.0,
+    3.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 21.0,
+   "net": 16.0
+  }
+ ],
+ "detail": {}
+}

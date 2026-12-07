@@ -25,7 +25,9 @@
    "R4",
    "R5"
   ],
-  "scoring_system": "Sailwave"
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 3, Scoring system: Appendix A en B'"
  },
  "source": {
   "name": "20260722043617_hollandwindsurfing.nl_wedstrijddag_uitslagen_2026-hws-1-ter-aar-windsurf-klasses_",
@@ -35,7 +37,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "3 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [

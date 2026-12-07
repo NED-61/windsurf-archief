@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Windsurfer LT championships found in the source research of December 2026 (docs/bronnenonderzoek.md):
 
-- NK Windsurfer LT Long Distance 2021 (Sailwave pdf, windsurferclass.nl)
+- NK Windsurfer LT 2021, Medemblik, 11-12 September: course races and long distance (two Sailwave pdfs, windsurferclass.nl)
 - NK Windsurfer LT Long Distance 2024, Almere (ZW pdf, windsurferclass.nl)
 - Open NK Windsurfer LT 2024, Workum, 6-8 September (ZW pdf, windsurferclass.nl)
 - NK Windsurfer LT 2026, Medemblik, 21-23 August (ZW pdf, hollandwindsurfing.nl). The pdf holds two printouts: pages 1-3 after
@@ -34,13 +34,22 @@ K.SRC = SRC
 RECEIVED = RETRIEVED = "2026-12-06"
 WEB = ROOT / "inbox/los/bronnenonderzoek-2026-12-05/web"
 rel, sha, clean, norm, cx = L.rel, L.sha, L.clean, L.norm, L.cx
+NEWS_2021 = {"name": "Windsurfer LT Nederland: Einduitslag Windsurfer Dutch Open 2021 (bericht van 13 september 2021, Wayback Machine)",
+             "url": "https://web.archive.org/web/20210927170359/https://www.windsurferclass.nl/2021/09/13/einduitslag-windsurfer-dutch-open-2021/",
+             "used_for": "11-12 september 2021 in Medemblik; 45 deelnemers, zeven course races en een long distance"}
 WLT_PAGE = {"name": "Windsurfer LT Nederland: Uitslagen", "url": "https://windsurferclass.nl/uitslagen/"}
 
 EVENTS = {
     "nk-windsurfer-lt-long-distance-2021": dict(year=2021, name="NK Windsurfer LT Long Distance 2021", series="NK Windsurfer LT Long Distance", discipline="long_distance",
-        date=None, date_end=None, location=None, organizer="Windsurfer LT Nederland", file="2021-NK-LT-longdistance.pdf",
-        url="https://windsurferclass.nl/wp-content/uploads/2021/09/Einduitslag-NK-Windsurfer-2021-Long-Distance.pdf", private=False, meta=[],
-        notes=["Datum en plaats staan niet in de bron; de pdf staat op windsurferclass.nl in de map van september 2021 en heet 'Einduitslag NK Windsurfer 2021 Long Distance'. In de pdf zelf staat 'Tussenstand ONK Windsurfer LT' boven de uitslag van de ene race."]),
+        date="2021-09-11", date_end="2021-09-12", location="Medemblik", organizer="Windsurfer LT Nederland", file="2021-NK-LT-longdistance.pdf",
+        url="https://windsurferclass.nl/wp-content/uploads/2021/09/Einduitslag-NK-Windsurfer-2021-Long-Distance.pdf", private=False, meta=[NEWS_2021],
+        notes=["Gevaren in het weekend van het NK Windsurfer LT 2021 (nk-windsurfer-lt-2021); op welke van de twee dagen staat niet in de bronnen.",
+               "De pdf heet 'Einduitslag NK Windsurfer 2021 Long Distance'. In de pdf zelf staat 'Tussenstand ONK Windsurfer LT' boven de uitslag van de ene race."]),
+    "nk-windsurfer-lt-2021": dict(year=2021, name="NK Windsurfer LT 2021", series="NK Windsurfer LT", discipline="course_race",
+        date="2021-09-11", date_end="2021-09-12", location="Medemblik", organizer="Windsurfer LT Nederland", retrieved="2026-12-07",
+        file="../wayback/20240701082612_dsurferclass.nl_wp-content_uploads_2021_09_Einduitslag-NK-Windsurfer-2021-Course-Races.pdf",
+        url="https://windsurferclass.nl/wp-content/uploads/2021/09/Einduitslag-NK-Windsurfer-2021-Course-Races.pdf", private=False, meta=[NEWS_2021],
+        notes=["Ook aangekondigd als 'Windsurfer Dutch Open 2021'. In hetzelfde weekend was het NK Long Distance van deze klasse (nk-windsurfer-lt-long-distance-2021)."]),
     "nk-windsurfer-lt-long-distance-2024": dict(year=2024, name="NK Windsurfer LT Long Distance 2024", series="NK Windsurfer LT Long Distance", discipline="long_distance",
         date="2024-05-26", date_end=None, location="Almere", organizer="Windsurfer LT Nederland", file="2024-NK-LT-longdistance-Almere.pdf",
         url="https://windsurferclass.nl/wp-content/uploads/2024/05/Resultaten-Windsurfer-LT-NK-Longdistance-2024-Almere-26-mei-2024-1.pdf", private=False,
@@ -78,9 +87,13 @@ def dest_of(slug):
     return base / str(ev["year"]) / slug / "bronnen" / Path(ev["url"]).name
 
 
+def saved(slug):
+    return Path(os.path.normpath(WEB / EVENTS[slug]["file"]))
+
+
 def bron(slug):
     d = dest_of(slug)
-    return d if d.exists() else WEB / EVENTS[slug]["file"]
+    return d if d.exists() else saved(slug)
 
 
 # ---------------------------------------------------------------- ZW reader (as import_dagen.parse_zw_dag, plus '*' = discarded and a page range)
@@ -162,7 +175,7 @@ def doc(slug, rid, cls, cls_pub, gender, entries, fmt, src, stype, method, check
                       "date": ev["date"], "location": ev["location"], "discipline": ev["discipline"], "gender": gender,
                       "class": cls, "class_label_published": cls_pub, "equipment": "LT"},
             "format": fmt,
-            "source": {"name": Path(ev["url"]).name, "url": ev["url"], "file": rel(dest_of(slug)), "type": stype, "retrieved": RETRIEVED, "method": method,
+            "source": {"name": Path(ev["url"]).name, "url": ev["url"], "file": rel(dest_of(slug)), "type": stype, "retrieved": ev.get("retrieved", RETRIEVED), "method": method,
                        "metadata_sources": ev["meta"], "verified": "; ".join(checks)},
             "coverage": "complete", **extra, "notes": notes, "entries": entries, "detail": {}}
 
@@ -222,8 +235,8 @@ def build_zw(slug):
     return out
 
 
-def build_2021():
-    slug = "nk-windsurfer-lt-long-distance-2021"
+def build_2021(slug):
+    ld = EVENTS[slug]["discipline"] == "long_distance"
     src = bron(slug)
     d = P.tables(src)
     t = d["tables"][0]
@@ -240,9 +253,10 @@ def build_2021():
     chk, ok = SR.checks(entries, t)
     fmt = {"type": "fleet_racing", "races": t["races"], "discards": int(t["discards"]), "races_to_count": int(t["to_count"]),
            "scoring_system": f"{t['scoring']} (Sailwave), zoals gepubliceerd: '{t['caption']}'; DNC = 46 punten (aantal inschrijvingen + 1)"}
-    notes = ["Gepubliceerd als '" + " - ".join(d["titles"]) + "' (Sailwave, afgedrukt als pdf). Eén race over de lange afstand.",
+    notes = ["Gepubliceerd als '" + " - ".join(d["titles"]) + "' (Sailwave, afgedrukt als pdf)." + (" Eén race over de lange afstand." if ld else ""),
              "De kolom 'Gewicht' bevat de gewichtsklasse (A-D, F bij de vrouwen), geen lichaamsgewicht: A-D staat in division. De kolom Division (men, women, youth) staat in gender en, voor youth, in subdivision.",
-             "Riders met DNC staan in de bron met plaats 37 en 46 punten; ze tellen in het archief niet als deelnemer (zie counted)."]
+             "Riders met DNC staan in de bron met plaats 37 en 46 punten; ze tellen in het archief niet als deelnemer (zie counted)." if ld else
+             "Bij een code staan de punten zoals gepubliceerd in points en de code in race_remarks."]
     return [doc(slug, f"{slug}-overall", "Overall", "Overall", None, entries, fmt, src, "pdf", P_METHOD, chk, notes)], ok
 
 
@@ -252,7 +266,7 @@ P_METHOD = "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitsl
 def register_sources(dry, results):
     reg = A.load(); today = str(date.today()); moved = 0
     for slug, ev in EVENTS.items():
-        f, dest = WEB / ev["file"], dest_of(slug)
+        f, dest = saved(slug), dest_of(slug)
         if f.is_file():
             h = sha(f)
             if dry: print(f"(dry-run) {rel(f)} -> {rel(dest)}" + (" (niet in git)" if ev["private"] else "")); continue
@@ -288,8 +302,9 @@ def event_doc(slug, rs):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
     per_event, report = {}, []
-    rs, ok = build_2021(); per_event["nk-windsurfer-lt-long-distance-2021"] = rs
-    if not ok: report.append("LET OP 2021: " + rs[0]["source"]["verified"])
+    for slug in ("nk-windsurfer-lt-long-distance-2021", "nk-windsurfer-lt-2021"):
+        rs, ok = build_2021(slug); per_event[slug] = rs
+        if not ok: report.append(f"LET OP {slug}: " + rs[0]["source"]["verified"])
     for slug in ("nk-windsurfer-lt-long-distance-2024", "onk-windsurfer-lt-2024", "nk-windsurfer-lt-2026"):
         per_event[slug] = build_zw(slug)
     results = [r for rs in per_event.values() for r in rs]

@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "id": "nk-2017-wave-heren",
+ "event": {
+  "name": "NK Wave 2017",
+  "scope": "nl",
+  "series": "NK Wave",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Hoek van Holland",
+  "discipline": "wave",
+  "gender": "men",
+  "class": "Heren",
+  "class_label_published": "NEDERLANDS KAMPIOENSCHAP WAVE 2017, FINAL RESULTS, MEN",
+  "equipment": null
+ },
+ "format": {
+  "type": "placings",
+  "ranking": "zoals gepubliceerd; de bron geeft alleen de plaatsen",
+  "rank_basis": "gepubliceerd"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_wp-content_uploads_2017_11_Final-results-NK-Wave-2017.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/11/Final-results-NK-Wave-2017.pdf",
+  "file": "archive/nl/2017/nk-wave-2017/bronnen/wedstrijdsurfen.nl_wp-content_uploads_2017_11_Final-results-NK-Wave-2017.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf",
+  "metadata_sources": [
+   {
+    "name": "Continentseven: OnkWave 2017, Holland",
+    "url": "https://www.continentseven.com/onkwave-2017-holland/",
+    "used_for": "plaats: Hoek van Holland"
+   }
+  ],
+  "verified": "26 riders; plaatsen oplopend; gedeelde plaatsen kloppen met de telling, behalve dat de bron plaats 25 geeft waar plaats 24 zou volgen; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/11/Final-results-NK-Wave-2017.pdf, opgehaald uit Common Crawl (CC-MAIN-2019-04).",
+  "Riders die in dezelfde ronde verloren delen een plaats, zoals gepubliceerd.",
+  "Na de elf riders op plaats 13 volgt in de bron plaats 25, niet 24. Zo overgenomen.",
+  "Riders die in de lijsten van 2016 en 2017 (of eerder in het archief) anders gespeld zijn, staan onder één naam; de gepubliceerde naam staat in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "kevin-mevissen",
+   "sail": null,
+   "name": "Kevin Mevissen",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "martin-ten-hoeve",
+   "sail": null,
+   "name": "Martin ten Hoeve",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "collin-ansink",
+   "sail": null,
+   "name": "Collin Ansink",
+   "name_published": "Colin Ansink",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "peter-van-der-lugt",
+   "sail": null,
+   "name": "Peter van der Lugt",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "erik-de-landmeter",
+   "sail": null,
+   "name": "Erik de Landmeter",
+   "name_published": "Eric de Landmeter",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "pieter-bijl",
+   "sail": null,
+   "name": "Pieter Bijl",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "sander-van-baaren",
+   "sail": null,
+   "name": "Sander van Baaren",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "remy-kaller",
+   "sail": null,
+   "name": "Remy Käller",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "jordy-van-der-panne",
+   "sail": null,
+   "name": "Jordy van der Panne",
+   "name_published": "Jordy v/d Panne",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "erik-rutjes",
+   "sail": null,
+   "name": "Erik Rutjes",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "sander-darrilarrere",
+   "sail": null,
+   "name": "Sander Darrilarrere",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "pim-van-der-borgt",
+   "sail": null,
+   "name": "Pim van der Borgt",
+   "name_published": "Pim v/d Borgt",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "philip-thoms",
+   "sail": null,
+   "name": "Philip Thoms",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "robby-de-wit",
+   "sail": null,
+   "name": "Robby de Wit",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "david-osietzki",
+   "sail": null,
+   "name": "David Osietzki",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "pieter-van-duijn",
+   "sail": null,
+   "name": "Pieter van Duijn",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "adriaan-van-rijsselberge",
+   "sail": null,
+   "name": "Adriaan van Rijsselberghe",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "eric-borrmann",
+   "sail": null,
+   "name": "Eric Borrmann",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "jasper-van-dooijeweert",
+   "sail": null,
+   "name": "Jasper van Dooijeweert",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "eric-van-oosten",
+   "sail": null,
+   "name": "Eric van Oosten",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "mike-bossaert",
+   "sail": null,
+   "name": "Mike Bossaert",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "joost-freke",
+   "sail": null,
+   "name": "Joost Freke",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 13,
+   "person": "wijnand-peters",
+   "sail": null,
+   "name": "Wijnand Peters",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 25,
+   "person": "massimo-jonker",
+   "sail": null,
+   "name": "Massimo Jonker",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 25,
+   "person": "niklas-veldmann",
+   "sail": null,
+   "name": "Niklas Veldmann",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 25,
+   "person": "bart-de-vries",
+   "sail": null,
+   "name": "Bart de Vries",
+   "division": null,
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

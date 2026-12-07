@@ -66,6 +66,9 @@ def tables(path):
         if not any(r in low for r in ("plaats", "rank", "pos", "place", "pl.")) and not any(RACE.match(h) for h in header):
             continue
         cap = t.find("caption")
+        if cap is None:                                  # newer Sailwave: <div class="caption summarycaption"> between the heading and the table
+            prev = t.find_previous(["table", "div"], class_=lambda c: c and "summarycaption" in c)
+            cap = prev if prev is not None and prev.find_next("table") is t else None
         cap = re.sub(r"\s+", " ", cap.get_text(" ", strip=True)) if cap else ""
         h3 = t.find_previous("h3")
         heading = h3.get_text(" ", strip=True) if h3 else ""

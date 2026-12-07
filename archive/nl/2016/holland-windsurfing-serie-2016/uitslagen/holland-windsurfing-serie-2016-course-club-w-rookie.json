@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-course-club-w-rookie",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Club W Rookie",
+  "class_label_published": "Club W Rookie Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "Drecht"
+  ],
+  "discards": 0,
+  "races_to_count": 1,
+  "season_standings": true,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 1, Discards: 0, To count: 1, Entries: 1, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301204325_2016-discom-10-fin.htm",
+  "url": "https://web.archive.org/web/20170301204325/http://www.watersportverbond.nl/media/5158/2016-discom-10-fin.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016/bronnen/20170301204325_2016-discom-10-fin.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "1 riders (bron: Entries 1); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - Eindstand na 10 wedstrijden - Club W Rookie Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/5158/2016-discom-10-fin.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd). De dagen zelf staan als eigen wedstrijden in het archief. De derde dag was de 2 Uren van Alphen (2-uren-van-alphen-2016)."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "lukas-van-hulst",
+   "sail": "D1",
+   "name": "Lukas van Hulst",
+   "division": "Rookie",
+   "club": "SV Wilskracht",
+   "points": [
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [],
+   "total": 1.0,
+   "net": 1.0
+  }
+ ],
+ "detail": {}
+}

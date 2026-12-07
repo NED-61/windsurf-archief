@@ -6,17 +6,24 @@
  "year": 2021,
  "stop_number": null,
  "stops_known": null,
- "date": null,
- "date_end": null,
- "location": null,
+ "date": "2021-09-11",
+ "date_end": "2021-09-12",
+ "location": "Medemblik",
  "discipline": "long_distance",
  "classes": [
   "nk-windsurfer-lt-long-distance-2021-overall"
  ],
- "metadata_sources": [],
+ "metadata_sources": [
+  {
+   "name": "Windsurfer LT Nederland: Einduitslag Windsurfer Dutch Open 2021 (bericht van 13 september 2021, Wayback Machine)",
+   "url": "https://web.archive.org/web/20210927170359/https://www.windsurferclass.nl/2021/09/13/einduitslag-windsurfer-dutch-open-2021/",
+   "used_for": "11-12 september 2021 in Medemblik; 45 deelnemers, zeven course races en een long distance"
+  }
+ ],
  "notes": [
   "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
-  "Datum en plaats staan niet in de bron; de pdf staat op windsurferclass.nl in de map van september 2021 en heet 'Einduitslag NK Windsurfer 2021 Long Distance'. In de pdf zelf staat 'Tussenstand ONK Windsurfer LT' boven de uitslag van de ene race."
+  "Gevaren in het weekend van het NK Windsurfer LT 2021 (nk-windsurfer-lt-2021); op welke van de twee dagen staat niet in de bronnen.",
+  "De pdf heet 'Einduitslag NK Windsurfer 2021 Long Distance'. In de pdf zelf staat 'Tussenstand ONK Windsurfer LT' boven de uitslag van de ene race."
  ],
  "organizer": "Windsurfer LT Nederland"
 }

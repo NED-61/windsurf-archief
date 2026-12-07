@@ -2,6 +2,7 @@
 """Sailwave results found in the source research, round 2 (5-6 December 2026; docs/bronnenonderzoek.md), mostly from the
 Wayback Machine: the Holland Windsurfing Serie 2006-2011 (race days and season standings), North Sea Cup 2009, Open NK
 Techno 293 2008-2010, Open NK Jeugd 2006/2007, Grote Prijs van Aalsmeer 2007/2008, Regiocup Midden 2008 and HWS 1 2026.
+Added on 7 December 2026: the Holland Windsurfing Serie 2014-2016 (final standings and eight days of 2016) from watersportverbond.nl.
 
 Which file per event, and the event data, are in tools/import_sailwave_ronde2.json (chosen from all copies by
 tools/bronnenonderzoek/: per event the file with the per-class tables, the most rows and the newest snapshot).
@@ -75,10 +76,13 @@ def wayback_of(path):
 
 PEOPLE = sorted({n for p in json.loads((ROOT / "data/people.json").read_text(encoding="utf-8"))["people"] for n in [p["name"], *p.get("aliases", [])]})
 REPAIRED = []
+NAMES = {"Colin Idres": "Colin Idzes", "Erwin Idres": "Erwin Idzes",               # HWS 2014; in 2015 'Colin Idzes' with the same Kona (2415)
+         "Diede Croonenburg": "Diede Croonenberg", "M.Heusinkveld": "M. Heusinkveld"}   # final standing 2016 against the day itself (9 October)
 
 
 def repair(name):
     """A name in which the source itself has a broken character (U+FFFD, '?'): the one registered name that fits, else unchanged."""
+    if name in NAMES: return NAMES[name]
     if "�" not in name: return name
     pat = re.compile("^" + re.escape(name).replace("�", ".{1,2}") + "$", re.I)
     hits = sorted({n for n in PEOPLE if pat.match(n)})
@@ -151,7 +155,7 @@ def doc(c, rid, cls, cls_pub, entries, tab, src, chk, notes, wb):
                       "date": c["date"], "location": c["location"], "discipline": c["discipline"], "gender": gender, "class": cls,
                       "class_label_published": cls_pub, "equipment": eq},
             "format": fmt,
-            "source": {"name": src.name, "url": wb[0], "file": rel(src), "type": "html", "retrieved": RETRIEVED,
+            "source": {"name": src.name, "url": wb[0], "file": rel(src), "type": "html", "retrieved": c.get("retrieved", RETRIEVED),
                        "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
                        "metadata_sources": [], "verified": "; ".join(chk)},
             "coverage": "complete", "notes": notes, "entries": entries, "detail": {}}
@@ -164,15 +168,18 @@ def archive_index(skip_slugs):
         d = json.loads(Path(f).read_text(encoding="utf-8"))
         if d.get("subranking_of"): continue
         ids = {" ".join(norm(e["name"]).split()[:3]) for e in d["entries"] if e.get("name") and len(norm(e["name"]).split()) >= 2}
-        res.append((d["event"].get("year"), d["id"], ids))
+        res.append((d["event"].get("year"), d["id"], ids, d["event"].get("date"), {norm(e["name"]): e.get("net") for e in d["entries"] if e.get("name")}))
     return res
 
 
-def in_archive(entries, year, arch):
+def in_archive(entries, year, arch, day=None):
+    """The result in the archive with the same riders, or None. Two known, different dates: then the scores must be the same as well (the same youth riders sail every day of a series)."""
     mine = {" ".join(norm(e["name"]).split()[:3]) for e in entries if e.get("name") and len(norm(e["name"]).split()) >= 2}
     if len(mine) < 4: return None
-    for y, rid, ids in arch:
+    for y, rid, ids, d, nets in arch:
         if y == year and ids and len(mine & ids) / min(len(mine), len(ids)) >= 0.8 and abs(len(mine) - len(ids)) <= max(3, 0.3 * len(mine)):
+            both = [e for e in entries if norm(e["name"]) in nets]
+            if day and d and day != d and sum(nets[norm(e["name"])] == e["net"] for e in both) < 0.6 * len(both): continue
             return rid
     return None
 
@@ -190,7 +197,7 @@ def build(c, arch, report):
         cls = class_label(t["heading"]) or "Overall"
         rid = f"{c['slug']}-course-{slugify(cls)}"
         if any(x["id"] == rid for x in out): rid += f"-{len(out) + 1}"
-        dup = in_archive(entries, c["year"], arch)
+        dup = in_archive(entries, c["year"], arch, c["date"])
         if dup:
             report.append(f"OVERGESLAGEN (al in archief als {dup}): {rid}"); continue
         chk, ok = checks(entries, t)
@@ -247,6 +254,7 @@ def event_doc(c, rs):
     old = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     notes = [f"Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md); gepubliceerd als '{c['published']}'."]
     if c.get("copies"): notes.append(f"Van dezelfde pagina zijn {len(c['copies'])} andere kopieën gevonden (andere datum in de Wayback Machine of andere route); de gebruikte is de volledigste en nieuwste.")
+    notes += c.get("event_notes", [])
     if c.get("private"): notes.append("De woonplaatsen in de bron zijn niet overgenomen; het origineel staat daarom in local-only/ en niet in git.")
     return {**old, "event_slug": c["slug"], "scope": c["scope"], "name": c["name"], "series": c["series"], "year": c["year"], "stop_number": c.get("stop"),
             "stops_known": None, "date": c["date"], "date_end": c.get("date_end"), "location": c["location"], "discipline": c["discipline"],

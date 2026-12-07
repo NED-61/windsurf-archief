@@ -1,0 +1,99 @@
+{
+ "schema_version": 1,
+ "id": "nk-2016-wave-dames",
+ "event": {
+  "name": "NK Wave 2016",
+  "scope": "nl",
+  "series": "NK Wave",
+  "year": 2016,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2016-03-27",
+  "location": "Zandvoort",
+  "discipline": "wave",
+  "gender": "women",
+  "class": "Dames",
+  "class_label_published": "ONK WAVE 2016, FEMALE",
+  "equipment": null
+ },
+ "format": {
+  "type": "elimination",
+  "discards": [],
+  "heats_published": false,
+  "eliminations_without_points": [],
+  "eliminations": 3,
+  "scoring_observed": "winnaar = 0,7; verder punten = plaats; DSQ telt 3 (afgeleid uit het totaal)"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_wp-content_uploads_2015_04_WAVE-result-27-03-16.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2015/04/WAVE-result-27-03-16.pdf",
+  "file": "archive/nl/2016/nk-wave-2016/bronnen/wedstrijdsurfen.nl_wp-content_uploads_2015_04_WAVE-result-27-03-16.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf",
+  "metadata_sources": [
+   {
+    "name": "NVW: Verslag wedstrijden 2016",
+    "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf",
+    "used_for": "plaats (Zandvoort), en dat alleen het eerste weekend gevaren kon worden; dezelfde eerste drie bij de heren en de dames"
+   }
+  ],
+  "verified": "3 riders; plaatsen 1 tot en met 3 zonder gaten; netto oplopend; totaal = som van de drie eliminaties bij alle riders; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.wedstrijdsurfen.nl/wp-content/uploads/2015/04/WAVE-result-27-03-16.pdf, opgehaald uit Common Crawl (CC-MAIN-2019-04).",
+  "Maaike Huvermann heeft in de eerste eliminatie DSQ zonder punten; uit haar totaal (4,4) volgt dat die eliminatie voor 3 punten telt.",
+  "Riders die in de lijsten van 2016 en 2017 (of eerder in het archief) anders gespeld zijn, staan onder één naam; de gepubliceerde naam staat in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maaike-huvermann",
+   "sail": null,
+   "name": "Maaike Huvermann",
+   "name_published": "Maike Huverman",
+   "division": null,
+   "point_notes": {
+    "1": "DSQ"
+   },
+   "points": [
+    3.0,
+    0.7,
+    0.7
+   ],
+   "total": 4.4,
+   "net": 4.4
+  },
+  {
+   "rank": 2,
+   "person": "diane-geldof",
+   "sail": null,
+   "name": "Diane Geldof",
+   "name_published": "Dianne Geldoff",
+   "division": null,
+   "points": [
+    0.7,
+    3.0,
+    2.0
+   ],
+   "total": 5.7,
+   "net": 5.7
+  },
+  {
+   "rank": 3,
+   "person": "josine-schmitz",
+   "sail": null,
+   "name": "Josine Schmitz",
+   "division": null,
+   "points": [
+    2.0,
+    2.0,
+    3.0
+   ],
+   "total": 7.0,
+   "net": 7.0
+  }
+ ],
+ "detail": {}
+}

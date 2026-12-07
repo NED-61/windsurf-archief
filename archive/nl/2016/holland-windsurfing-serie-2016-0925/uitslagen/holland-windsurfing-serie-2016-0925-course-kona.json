@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0925-course-kona",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Aalsmeer",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 9,
+  "stops_known": null,
+  "date": "2016-09-25",
+  "location": "Aalsmeer",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Kona",
+  "class_label_published": "Kona Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 5, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301205713_2016-aalsmeer-fin.htm",
+  "url": "https://web.archive.org/web/20170301205713/http://www.watersportverbond.nl/media/5095/2016-aalsmeer-fin.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0925/bronnen/20170301205713_2016-aalsmeer-fin.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "5 riders (bron: Entries 5); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSC Aalsmeer 25 september 2016 - Kona Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/5095/2016-aalsmeer-fin.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 9), georganiseerd door WSC Aalsmeer. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "dion-van-laarhoven",
+   "sail": "2868",
+   "name": "Dion van Laarhoven",
+   "division": "Kona",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 11.0,
+   "net": 5.0
+  },
+  {
+   "rank": 2,
+   "person": "jurgen-van-laarhoven",
+   "sail": "1494",
+   "name": "Jurgen van Laarhoven",
+   "division": "Kona",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    2.0,
+    3.0,
+    2.0,
+    2.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 15.0,
+   "net": 9.0
+  },
+  {
+   "rank": 3,
+   "person": "lucien-vdelst",
+   "sail": "2379",
+   "name": "Lucien van Delst",
+   "division": "Kona Master",
+   "club": "WSC Aalsmeer",
+   "points": [
+    3.0,
+    1.0,
+    3.0,
+    3.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 16.0,
+   "net": 10.0
+  },
+  {
+   "rank": 4,
+   "person": "john-butot",
+   "sail": "2144",
+   "name": "John Butot",
+   "division": "Kona",
+   "club": "WSC Aalsmeer",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    5
+   ],
+   "total": 22.0,
+   "net": 16.0
+  },
+  {
+   "rank": 5,
+   "person": "kevin-butot",
+   "sail": "10",
+   "name": "Kevin Butot",
+   "division": "Kona",
+   "club": "WSC Aalsmeer",
+   "points": [
+    6.0,
+    5.0,
+    5.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 28.0,
+   "net": 22.0
+  }
+ ],
+ "detail": {}
+}

@@ -1,0 +1,29 @@
+{
+ "event_slug": "windsurfer-lt-jaarprijs-2023-0402",
+ "scope": "nl",
+ "name": "Windsurfer LT Jaarprijs 2023, Giesbeek",
+ "series": "Windsurfer LT Jaarprijs",
+ "year": 2023,
+ "stop_number": 1,
+ "stops_known": null,
+ "date": "2023-04-02",
+ "date_end": null,
+ "location": "Giesbeek",
+ "discipline": "course_race",
+ "classes": [
+  "windsurfer-lt-jaarprijs-2023-0402-course-overall"
+ ],
+ "metadata_sources": [
+  {
+   "name": "Windsurfer LT Nederland: Uitslagen 2023 (bewaard op 2 juni 2023)",
+   "url": "https://web.archive.org/web/20230602113436/https://windsurferclass.nl/uitslagen/2023-2/",
+   "used_for": "'Race 1 - 2 April 2023 - Giesbeek' met de link naar deze pdf"
+  }
+ ],
+ "notes": [
+  "Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md).",
+  "Eerste wedstrijddag van de Windsurfer LT Jaarprijs 2023. De andere dagen en de eindstand van 2023 zijn niet gevonden.",
+  "Het lichaamsgewicht dat in de pdf staat is niet overgenomen; het origineel staat daarom in local-only/ en niet in git."
+ ],
+ "organizer": "Windsurfer LT Nederland"
+}

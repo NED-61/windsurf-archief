@@ -3,7 +3,7 @@
 (Wayback Machine and Common Crawl):
 
 - Grote Prijs van Aalsmeer 2000, 2001 and 2002 (wsca.nl), one result per class.
-- 2 Uren van Alphen 2004, 2010, 2021, 2022 and 2024 (wedstrijdsurfen.nl, hollandwindsurfing.nl, wsvzegerplas.nl), one joint list per year.
+- 2 Uren van Alphen 2004, 2010, 2016, 2021, 2022 and 2024 (wedstrijdsurfen.nl, hollandwindsurfing.nl, watersportverbond.nl, wsvzegerplas.nl), one joint list per year.
 - NK Course 2010, Grevelingendam, 1-2 May 2010 (wedstrijdsurfen.nl): fills the existing event nk-course-2010-0501.
 - Lowland Funsporttour, 5-8 May 2005 (formulawindsurfing.org): races R3-R11 of nk-2005-course-formula-gold (data/seizoen_dagen.json).
 - Slalom of 28 May 2006 at Grevelingen (wedstrijdsurfen.nl): added to the existing event lowlandcup-2006.
@@ -53,6 +53,8 @@ EVENTS = {
     "2-uren-van-alphen-2010": dict(UVA, year=2010, name="2 Uren van Alphen 2010", date="2010-05-23",
         files=[WB + "20100818144628_ollandwindsurfing.nl_80_uploads_results_html_7B1149D5BA-D430-4F4B-959B-EDF46DB87AEA_7D.htm"],
         notes=[UVA_NOTE, "31ste editie volgens de uitslag.", "Datum: in de uitslag staat alleen 'Laatste wijziging 14:58 23-5-10' (eerste pinksterdag). AANNAME: de wedstrijd was die dag."]),
+    "2-uren-van-alphen-2016": dict(UVA, year=2016, name="2 Uren van Alphen 2016", date="2016-04-17", retrieved="2026-12-07", files=["hws-watersportverbond/20170302041545_zplas2uva2016fin2.htm"],
+        notes=[UVA_NOTE, "37ste editie, 17 april 2016 (staat in de uitslag). Telde ook als derde wedstrijd van de Holland Windsurfing Serie 2016."]),
     "2-uren-van-alphen-2021": dict(UVA, year=2021, name="2 Uren van Alphen 2021", date="2021-06-27", files=[ZP + "uitslag-en-fotos-2-uur-van-alphen-2021_.html"],
         notes=[UVA_NOTE, "Datum in het verslag op wsvzegerplas.nl: zondag 27 juni 2021."]),
     "2-uren-van-alphen-2022": dict(UVA, year=2022, name="2 Uren van Alphen 2022", date="2022-05-15", files=[ZP + "clubwedstrijd-2-2022-2-uur-van-alphen-uitslag-en-fotos_.html"],
@@ -129,7 +131,7 @@ def doc(slug, rid, cls, cls_pub, equipment, entries, fmt, method, checks, notes,
             "event": {"name": ev["name"], "scope": "nl", "series": ev["series"], "year": ev["year"], "stop_number": ev.get("stop_number"), "stops_known": None, "date": ev["date"],
                       "location": ev["location"], "discipline": ev["discipline"], "gender": gender, "class": cls, "class_label_published": cls_pub, "equipment": equipment, **event},
             "format": fmt,
-            "source": {"name": Path(dest_of(slug, ev["files"][i])).name, "url": url_of(slug, i), "file": rel(dest_of(slug, ev["files"][i])), "type": "html", "retrieved": RETRIEVED,
+            "source": {"name": Path(dest_of(slug, ev["files"][i])).name, "url": url_of(slug, i), "file": rel(dest_of(slug, ev["files"][i])), "type": "html", "retrieved": ev.get("retrieved", RETRIEVED),
                        "method": method, "metadata_sources": [], "verified": "; ".join(checks)},
             "coverage": "complete", "notes": [origin(slug, i)] + notes, "entries": entries, "detail": {}}
 
@@ -321,6 +323,18 @@ def build_uva_2010():
                 "De klasse staat in division; in subdivision de kolommen D/M (Master, Dame O, Dame T) en Club A/B/C (indeling van de clubcompetitie van WSV Zegerplas)."], 20)
 
 
+def build_uva_2016():
+    slug, lines = "2-uren-van-alphen-2016", []
+    for r in rows_of(soup(slug)):
+        if len(r) != 8 or not r[0].isdigit(): continue
+        place, sail, pub, cls, _, dm, club, laps = r
+        lines.append(dict(place=int(place), sail=sail, pub=re.sub(r"^([A-Z])\.(?=[A-Z])", r"\1. ", pub), division=cls, subdivision=dm or None, club=club, laps=int(laps), gender="female" if dm.startswith("Dame") else None))
+    return uva(slug, lines, "De 2 Uren van Alphen, 17 april 2016 - uitslag 37ste editie met afgelegde ronden", True,
+               "BeautifulSoup: de Sailwave-tabel (Plaats, Zeilnr, Naam, Klasse, Groep, Dame/Master, Vereniging, Ronden)",
+               ["Gepubliceerd als 'De 2 Uren van Alphen, 17 april 2016 - Uitslag 37ste editie met afgelegde ronden' op watersportverbond.nl, bij de uitslagen van de Holland Windsurfing Serie 2016.",
+                "De klasse staat in division, de kolom Dame/Master in subdivision. Zeilnummers met een letter (Z, A, L, T) zijn nummers van de vereniging."], 43)
+
+
 def build_uva_2021():
     slug = "2-uren-van-alphen-2021"
     lines = [dict(place=int(r[0]), pub=r[2], division=r[1], club=r[3] if len(r) > 3 else None) for r in rows_of(soup(slug)) if len(r) in (3, 4) and r[0].isdigit()]
@@ -462,7 +476,7 @@ def build_slalom_2006():
 
 
 BUILDERS = [("gpa-2000", build_gpa_2000), ("gpa-2001", build_gpa_2001), ("gpa-2002", build_gpa_2002), ("2-uren-van-alphen-2004", build_uva_2004), ("2-uren-van-alphen-2010", build_uva_2010),
-            ("2-uren-van-alphen-2021", build_uva_2021), ("2-uren-van-alphen-2022", build_uva_2022), ("2-uren-van-alphen-2024", build_uva_2024), ("nk-course-2010-0501", build_nk_2010),
+            ("2-uren-van-alphen-2016", build_uva_2016), ("2-uren-van-alphen-2021", build_uva_2021), ("2-uren-van-alphen-2022", build_uva_2022), ("2-uren-van-alphen-2024", build_uva_2024), ("nk-course-2010-0501", build_nk_2010),
             ("lowland-funsporttour-2005", build_lowland_2005), ("lowlandcup-2006", build_slalom_2006)]
 SEASON = {"lowland-funsporttour-2005-course-formula": ("nk-2005-course-formula-gold",
     "De uitslag van de Lowland Funsporttour (mei 2005) is later in de stand van het NK nog aangepast. Race 5: Marc de Jong heeft in de daguitslag RDG (13 punten), in de stand de 13e plaats, "

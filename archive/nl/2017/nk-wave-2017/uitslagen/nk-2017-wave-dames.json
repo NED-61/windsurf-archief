@@ -1,0 +1,139 @@
+{
+ "schema_version": 1,
+ "id": "nk-2017-wave-dames",
+ "event": {
+  "name": "NK Wave 2017",
+  "scope": "nl",
+  "series": "NK Wave",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": "Hoek van Holland",
+  "discipline": "wave",
+  "gender": "women",
+  "class": "Dames",
+  "class_label_published": "NEDERLANDS KAMPIOENSCHAP WAVE 2017, FINAL RESULTS, WOMEN",
+  "equipment": null
+ },
+ "format": {
+  "type": "placings",
+  "ranking": "zoals gepubliceerd; de bron geeft alleen de plaatsen",
+  "rank_basis": "gepubliceerd"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_wp-content_uploads_2017_11_Final-results-NK-Wave-2017.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/11/Final-results-NK-Wave-2017.pdf",
+  "file": "archive/nl/2017/nk-wave-2017/bronnen/wedstrijdsurfen.nl_wp-content_uploads_2017_11_Final-results-NK-Wave-2017.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf",
+  "metadata_sources": [
+   {
+    "name": "Continentseven: OnkWave 2017, Holland",
+    "url": "https://www.continentseven.com/onkwave-2017-holland/",
+    "used_for": "plaats: Hoek van Holland"
+   }
+  ],
+  "verified": "10 riders; plaatsen oplopend, gedeelde plaatsen kloppen met de telling; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/11/Final-results-NK-Wave-2017.pdf, opgehaald uit Common Crawl (CC-MAIN-2019-04).",
+  "Riders die in dezelfde ronde verloren delen een plaats, zoals gepubliceerd.",
+  "Riders die in de lijsten van 2016 en 2017 (of eerder in het archief) anders gespeld zijn, staan onder één naam; de gepubliceerde naam staat in name_published."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maaike-huvermann",
+   "sail": null,
+   "name": "Maaike Huvermann",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "josine-schmitz",
+   "sail": null,
+   "name": "Josine Schmitz",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "eva-oude-ophuis",
+   "sail": null,
+   "name": "Eva Oude Ophuis",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "mary-pellikaan",
+   "sail": null,
+   "name": "Mary Pellikaan",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "diane-geldof",
+   "sail": null,
+   "name": "Diane Geldof",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "josanne-mossink",
+   "sail": null,
+   "name": "Josanne Mossink",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "anita-van-der-pol",
+   "sail": null,
+   "name": "Anita van der Pol",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "anne-de-jong",
+   "sail": null,
+   "name": "Anne de Jong",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "sanne-reijn",
+   "sail": null,
+   "name": "Sanne Reijn",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 7,
+   "person": "suzanne-anema",
+   "sail": null,
+   "name": "Suzanne Anema",
+   "division": null,
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

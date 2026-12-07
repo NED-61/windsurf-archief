@@ -1,0 +1,292 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0410-course-open-9-5-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Almere",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 2,
+  "stops_known": null,
+  "date": "2016-04-10",
+  "location": "Almere",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 9.5 m2",
+  "class_label_published": "Open 9.5 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 12, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170302002642_2016-hws-almere-centraal.htm",
+  "url": "https://web.archive.org/web/20170302002642/http://www.watersportverbond.nl/media/4254/2016-hws-almere-centraal.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0410/bronnen/20170302002642_2016-hws-almere-centraal.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "12 riders (bron: Entries 12); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSC Almere Centraal,  10 april 2016 - Open 9.5 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-02), oorspronkelijk http://www.watersportverbond.nl/media/4254/2016-hws-almere-centraal.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 2), georganiseerd door WSV Almere Centraal. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "fred-hastman",
+   "sail": "2021",
+   "name": "Fred Hastman",
+   "division": "Open Grand Master",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    3.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 6.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "stefan-oosterdorp",
+   "sail": "162",
+   "name": "Stefan Oostendorp",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    7.0,
+    3.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 15.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "pierre-wichers",
+   "sail": "78",
+   "name": "Pierre Wichers",
+   "division": "Open Grand Master",
+   "club": "SC Ter Aar",
+   "points": [
+    13.0,
+    5.0,
+    2.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 22.0,
+   "net": 9.0
+  },
+  {
+   "rank": 4,
+   "person": "huig-jan-tak",
+   "sail": "466",
+   "name": "Huig-Jan Tak",
+   "division": "Open",
+   "club": "Hargen",
+   "points": [
+    2.0,
+    3.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 17.0,
+   "net": 11.0
+  },
+  {
+   "rank": 5,
+   "person": "vincent-jansen",
+   "sail": "199",
+   "name": "Vincent Jansen",
+   "division": "Open Master",
+   "club": "WSC Beekse Bergen",
+   "points": [
+    7.0,
+    4.0,
+    5.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 19.0,
+   "net": 12.0
+  },
+  {
+   "rank": 6,
+   "person": "dirk-schenk",
+   "sail": "GER-238",
+   "name": "Dirk Schenk",
+   "division": "Open Master",
+   "club": "RTWE Wesel",
+   "points": [
+    4.0,
+    9.0,
+    8.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 26.0,
+   "net": 17.0
+  },
+  {
+   "rank": 7,
+   "person": "joris-van-essen",
+   "sail": "1111",
+   "name": "Joris van Essen",
+   "division": "RSX",
+   "club": "SC Ter Aar",
+   "points": [
+    13.0,
+    6.0,
+    4.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 30.0,
+   "net": 17.0
+  },
+  {
+   "rank": 8,
+   "person": "ivo-bosscher",
+   "sail": "383",
+   "name": "Ivo Bosscher",
+   "division": "Open",
+   "club": "WSV Almere Centraal",
+   "points": [
+    8.0,
+    8.0,
+    7.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 31.0,
+   "net": 23.0
+  },
+  {
+   "rank": 9,
+   "person": "randy-zandbergen",
+   "sail": "347",
+   "name": "Randy Zandbergen",
+   "division": "Open Master",
+   "club": "WV Leidschendam",
+   "points": [
+    6.0,
+    10.0,
+    9.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 34.0,
+   "net": 24.0
+  },
+  {
+   "rank": 10,
+   "person": "luuc-van-opzeeland",
+   "sail": "1999",
+   "name": "Luuc van Opzeeland",
+   "division": "Open",
+   "club": "WSC Aalsmeer",
+   "points": [
+    13.0,
+    2.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 41.0,
+   "net": 28.0
+  },
+  {
+   "rank": 11,
+   "person": "paul-van-der-sluijs",
+   "sail": "1314",
+   "name": "Paul van der Sluijs",
+   "division": "Open Grand Master",
+   "club": "Aalsmeer",
+   "points": [
+    5.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2
+   ],
+   "total": 44.0,
+   "net": 31.0
+  },
+  {
+   "rank": 12,
+   "person": "peter-dannenburg",
+   "sail": "48",
+   "name": "Peter Dannenburg",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    13.0,
+    13.0,
+    13.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 52.0,
+   "net": 39.0
+  }
+ ],
+ "detail": {}
+}

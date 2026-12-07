@@ -469,6 +469,15 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
 | Dutch Youth Regatta 2014 | Techno 293 | fleet_racing | 21 | Lars van Someren | complete | gecontroleerd | archive/nl/2014/dutch-youth-regatta-2014/uitslagen/dutch-youth-regatta-2014-course-techno-293.json |
+| Holland Windsurfing Serie 2014 | Kona | fleet_racing | 23 | Lucien van Delst | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-kona.json |
+| Holland Windsurfing Serie 2014 | Open 7.8 m2 | fleet_racing | 35 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2014 | Open 9.5 m2 | fleet_racing | 28 | Rick Roering | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2014 | Rondbodem | fleet_racing | 2 | Marc van den Boogaard | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-rondbodem.json |
+| Holland Windsurfing Serie 2014 | Rookie | fleet_racing | 2 | Boris Edeling | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-rookie.json |
+| Holland Windsurfing Serie 2014 | Techno Open | fleet_racing | 9 | Oane Gros | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-techno-open.json |
+| Holland Windsurfing Serie 2014 | Techno U13 | fleet_racing | 3 | Luc Schmitz | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-techno-u13.json |
+| Holland Windsurfing Serie 2014 | Techno U15 | fleet_racing | 9 | Joost Vink | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-techno-u15.json |
+| Holland Windsurfing Serie 2014 | Techno U17 | fleet_racing | 14 | Jari de Keijzer | complete | gecontroleerd | archive/nl/2014/holland-windsurfing-serie-2014/uitslagen/holland-windsurfing-serie-2014-course-techno-u17.json |
 | NK Slalom 2014 | Overall | fleet_racing | 29 | Adriaan van Rijsselberghe | complete | gecontroleerd | archive/nl/2014/nk-slalom-2014/uitslagen/nk-2014-slalom-overall.json |
 | North Sea Cup 2014 | Bic Techno | fleet_racing | 21 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-bic-techno.json |
 | North Sea Cup 2014 | Formula | fleet_racing | 14 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2014/north-sea-cup-2014/uitslagen/north-sea-cup-2014-course-formula.json |
@@ -481,6 +490,16 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 |---|---|---|---|---|---|---|---|
 | Dutch Youth Regatta 2015 | RS:X Youth | fleet_racing | 10 | Sil Hoekstra | complete | gecontroleerd | archive/nl/2015/dutch-youth-regatta-2015/uitslagen/dutch-youth-regatta-2015-course-rsx-youth.json |
 | Grevelingencup 2015 | Overall | fleet_racing | 40 | Jordy Vonk | complete | gecontroleerd | archive/nl/2015/grevelingencup-2015/uitslagen/grevelingencup-2015-slalom-overall.json |
+| Holland Windsurfing Serie 2015 | Club | fleet_racing | 2 | Yamuna van Zonneveld | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-club.json |
+| Holland Windsurfing Serie 2015 | Kona | fleet_racing | 23 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-kona.json |
+| Holland Windsurfing Serie 2015 | Open 7.8 m2 | fleet_racing | 41 | Jeroen Giesen | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2015 | Open 9.5 m2 | fleet_racing | 25 | Rick Roering | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2015 | Rondbodem | fleet_racing | 2 | Frank Vermeer | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-rondbodem.json |
+| Holland Windsurfing Serie 2015 | Rookie | fleet_racing | 2 | Daan van der Valk | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-rookie.json |
+| Holland Windsurfing Serie 2015 | Techno Open | fleet_racing | 2 | Rianne Noorlander | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-techno-open.json |
+| Holland Windsurfing Serie 2015 | Techno U13 | fleet_racing | 2 | Emiel Vermeulen | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-techno-u13.json |
+| Holland Windsurfing Serie 2015 | Techno U15 | fleet_racing | 7 | Joost Vink | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-techno-u15.json |
+| Holland Windsurfing Serie 2015 | Techno U17 | fleet_racing | 12 | Rick Oostendorp | complete | gecontroleerd | archive/nl/2015/holland-windsurfing-serie-2015/uitslagen/holland-windsurfing-serie-2015-course-techno-u17.json |
 | IJspegel Trofee en Techno Bokaal 2015 | Bic Techno Open | fleet_racing | 1 | Jari de Keijzer | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-bt-open.json |
 | IJspegel Trofee en Techno Bokaal 2015 | Open 7.8 | fleet_racing | 4 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-open-7-8.json |
 | IJspegel Trofee en Techno Bokaal 2015 | Open X | fleet_racing | 4 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2015/ijspegel-trofee-2015/uitslagen/ijspegel-trofee-2015-open-x.json |
@@ -502,12 +521,80 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2016 | Overall | long_distance | 43 | Rick Roering | complete | gecontroleerd | archive/nl/2016/2-uren-van-alphen-2016/uitslagen/2-uren-van-alphen-2016-overall.json |
 | Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno Open | fleet_racing | 1 | Rick Oostendorp | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-open.json |
 | Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno U13 | fleet_racing | 1 | Jimmy Cats | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-u13.json |
 | Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno U15 | fleet_racing | 1 | Ivo Lankhorst | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-u15.json |
 | Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Bic Techno U17 | fleet_racing | 2 | Jeroen Snelderwaard | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-bt-u17.json |
 | Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Open 7.8 | fleet_racing | 4 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-open-7-8.json |
 | Clubcompetitie Surfclub Ter Aar 2016, STA 2 | Open X | fleet_racing | 2 | Pierre Wichers | complete | gecontroleerd | archive/nl/2016/sta-clubcompetitie-2016-0522/uitslagen/sta-clubcompetitie-2016-0522-open-x.json |
+| Holland Windsurfing Serie 2016 | Club B | fleet_racing | 3 | Yamuna van Zonneveld | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-club-b.json |
+| Holland Windsurfing Serie 2016 | Club TA Rookie | fleet_racing | 1 | Sebastiaan van der Born | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-club-ta-rookie.json |
+| Holland Windsurfing Serie 2016 | Club W Rookie | fleet_racing | 1 | Lukas van Hulst | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-club-w-rookie.json |
+| Holland Windsurfing Serie 2016 | Club Z Rookie | fleet_racing | 2 | Mees Mulder | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-club-z-rookie.json |
+| Holland Windsurfing Serie 2016 | Kona | fleet_racing | 16 | Lucien van Delst | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-kona.json |
+| Holland Windsurfing Serie 2016 | Open 7.8 m2 | fleet_racing | 33 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016 | Open 9.5 m2 | fleet_racing | 25 | Fred Hastman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016 | Rondbodem | fleet_racing | 3 | Marc van den Boogaard | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-rondbodem.json |
+| Holland Windsurfing Serie 2016 | Techno Open | fleet_racing | 8 | Ardy Zwanenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-techno-open.json |
+| Holland Windsurfing Serie 2016 | Techno U13 | fleet_racing | 3 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-techno-u13.json |
+| Holland Windsurfing Serie 2016 | Techno U15 | fleet_racing | 2 | Emiel Vermeulen | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-techno-u15.json |
+| Holland Windsurfing Serie 2016 | Techno U17 | fleet_racing | 12 | Joost Vink | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016/uitslagen/holland-windsurfing-serie-2016-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Aalsmeer | Kona | fleet_racing | 5 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0925/uitslagen/holland-windsurfing-serie-2016-0925-course-kona.json |
+| Holland Windsurfing Serie 2016, Aalsmeer | Open 7.8 m2 | fleet_racing | 6 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0925/uitslagen/holland-windsurfing-serie-2016-0925-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Aalsmeer | Open 9.5 m2 | fleet_racing | 7 | Fred Hastman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0925/uitslagen/holland-windsurfing-serie-2016-0925-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Aalsmeer | Techno U13 | fleet_racing | 2 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0925/uitslagen/holland-windsurfing-serie-2016-0925-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Aalsmeer | Techno U15 | fleet_racing | 2 | Matthijs van Wijngaarden | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0925/uitslagen/holland-windsurfing-serie-2016-0925-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Aalsmeer | Techno U17 | fleet_racing | 5 | Luc Schmitz | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0925/uitslagen/holland-windsurfing-serie-2016-0925-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Almere | KONA | fleet_racing | 3 | Lucien van Delst | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-kona.json |
+| Holland Windsurfing Serie 2016, Almere | Open 7.8 m2 | fleet_racing | 1 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Almere | Open 9.5 m2 | fleet_racing | 12 | Fred Hastman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Almere | Techno Open | fleet_racing | 2 | Alec Hoogerwerf | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Almere | Techno U13 | fleet_racing | 2 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Almere | Techno U15 | fleet_racing | 2 | Emiel Vermeulen | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Almere | Techno U17 | fleet_racing | 7 | Joost Vink | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0410/uitslagen/holland-windsurfing-serie-2016-0410-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Club  B | fleet_racing | 3 | Yamuna van Zonneveld | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-club-b.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Kona | fleet_racing | 1 | Rene Koeleman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-kona.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Open 7.8 m2 | fleet_racing | 9 | Jeroen Giesen | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Open 9.5 m2 | fleet_racing | 5 | Rick Roering | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Rookie | fleet_racing | 2 | Mees Mulder | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-rookie.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Techno Open | fleet_racing | 1 | Ardy Zwanenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Techno U13 | fleet_racing | 2 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Techno U15 | fleet_racing | 2 | Emiel Vermeulen | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Alphen aan den Rijn | Techno U17 | fleet_racing | 7 | Luc Schmitz | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-1009/uitslagen/holland-windsurfing-serie-2016-1009-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Amsterdam | Kona | fleet_racing | 3 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0516/uitslagen/holland-windsurfing-serie-2016-0516-course-kona.json |
+| Holland Windsurfing Serie 2016, Amsterdam | Open 7.8 m2 | fleet_racing | 9 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0516/uitslagen/holland-windsurfing-serie-2016-0516-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Amsterdam | Open 9.5 m2 | fleet_racing | 7 | Rick Roering | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0516/uitslagen/holland-windsurfing-serie-2016-0516-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Amsterdam | Techno Open | fleet_racing | 3 | Rianne Noorlander | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0516/uitslagen/holland-windsurfing-serie-2016-0516-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Amsterdam | Techno U13 | fleet_racing | 1 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0516/uitslagen/holland-windsurfing-serie-2016-0516-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Amsterdam | Techno U17 | fleet_racing | 4 | Joost Vink | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0516/uitslagen/holland-windsurfing-serie-2016-0516-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Delft | Kona | fleet_racing | 8 | Jurgen van Laarhoven | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-kona.json |
+| Holland Windsurfing Serie 2016, Delft | Open 7.8 m2 | fleet_racing | 2 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Delft | Open 9.5 m2 | fleet_racing | 5 | Fred Hastman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Delft | Techno Open | fleet_racing | 1 | Ardy Zwanenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Delft | Techno U13 | fleet_racing | 2 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Delft | Techno U15 | fleet_racing | 2 | Emiel Vermeulen | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Delft | Techno U17 | fleet_racing | 5 | Joost Vink | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0605/uitslagen/holland-windsurfing-serie-2016-0605-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Club (Rookie) | fleet_racing | 1 | Lukas van Hulst | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-club-rookie.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Kona | fleet_racing | 4 | Tim Wiebenga | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-kona.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Open 7.8 m2 | fleet_racing | 2 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Open 9.5 m2 | fleet_racing | 4 | Paul van der Sluijs | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Techno U13 | fleet_racing | 1 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Techno U15 | fleet_racing | 2 | Emiel Vermeulen | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Dordrecht | Techno U17 | fleet_racing | 5 | Floris Franken | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0828/uitslagen/holland-windsurfing-serie-2016-0828-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Kona | fleet_racing | 3 | Huig-Jan Tak | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-kona.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Open 7.8 m2 | fleet_racing | 6 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Open 9.5 m2 | fleet_racing | 2 | Stefan Oostendorp | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Techno Open | fleet_racing | 5 | Rick Oostendorp | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Techno U13 | fleet_racing | 2 | Justin Vos | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Techno U15 | fleet_racing | 1 | Matthijs van Wijngaarden | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-techno-u15.json |
+| Holland Windsurfing Serie 2016, Leidschendam | Techno U17 | fleet_racing | 5 | Joost Vink | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0904/uitslagen/holland-windsurfing-serie-2016-0904-course-techno-u17.json |
+| Holland Windsurfing Serie 2016, Reeuwijk | Kona | fleet_racing | 2 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0612/uitslagen/holland-windsurfing-serie-2016-0612-course-kona.json |
+| Holland Windsurfing Serie 2016, Reeuwijk | Open 7.8 m2 | fleet_racing | 5 | Saskia van Smoorenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0612/uitslagen/holland-windsurfing-serie-2016-0612-course-open-7-8-m2.json |
+| Holland Windsurfing Serie 2016, Reeuwijk | Open 9.5 m2 | fleet_racing | 5 | Fred Hastman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0612/uitslagen/holland-windsurfing-serie-2016-0612-course-open-9-5-m2.json |
+| Holland Windsurfing Serie 2016, Reeuwijk | Techno Open | fleet_racing | 1 | Ardy Zwanenburg | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0612/uitslagen/holland-windsurfing-serie-2016-0612-course-techno-open.json |
+| Holland Windsurfing Serie 2016, Reeuwijk | Techno U13 | fleet_racing | 1 | Bibi Heusinkveld | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0612/uitslagen/holland-windsurfing-serie-2016-0612-course-techno-u13.json |
+| Holland Windsurfing Serie 2016, Reeuwijk | Techno U17 | fleet_racing | 1 | Mac Koeleman | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0612/uitslagen/holland-windsurfing-serie-2016-0612-course-techno-u17.json |
 | Holland Windsurfing Serie 2016, Ter Aar | Club Rooky | fleet_racing | 1 | Sebastian van der Born | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-club-rooky.json |
 | Holland Windsurfing Serie 2016, Ter Aar | Kona | fleet_racing | 3 | Dion van Laarhoven | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-kona.json |
 | Holland Windsurfing Serie 2016, Ter Aar | Open 7.8 m2 | fleet_racing | 7 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2016/holland-windsurfing-serie-2016-0403/uitslagen/holland-windsurfing-serie-2016-0403-course-open-7-8-m2.json |
@@ -530,6 +617,8 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2016 Aalsmeer | Overall | fleet_racing | 39 | Jordy Vonk | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop1/uitslagen/nk-2016-stop1-slalom-overall.json |
 | NK Slalom 2016 Aalsmeer | Silver fleet | fleet_racing | 8 | Hugo Hekkenberg | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop1/uitslagen/nk-2016-stop1-slalom-silver-fleet.json |
 | NK Slalom 2016 Stavoren | Overall | fleet_racing | 36 | Jordy Vonk | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop2/uitslagen/nk-2016-stop2-slalom-overall.json |
+| NK Wave 2016 | Dames | elimination | 3 | Maaike Huvermann | complete | gecontroleerd | archive/nl/2016/nk-wave-2016/uitslagen/nk-2016-wave-dames.json |
+| NK Wave 2016 | Heren | elimination | 20 | Rick Jendrusch | complete | gecontroleerd | archive/nl/2016/nk-wave-2016/uitslagen/nk-2016-wave-heren.json |
 | North Sea Cup 2016 | Bic Techno | fleet_racing | 21 | Thomas Broucke | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-bic-techno.json |
 | North Sea Cup 2016 | Formula | fleet_racing | 13 | Giedrius Liutkus | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-formula.json |
 | North Sea Cup 2016 | Raceboard | fleet_racing | 11 | Huig-Jan Tak | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-raceboard.json |
@@ -544,9 +633,13 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | IJspegel Trofee en Techno Bokaal 2017 | Open X | fleet_racing | 1 | Sebastiaan van Grasstek | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-open-x.json |
 | IJspegel Trofee en Techno Bokaal 2017 | Rookie (Bic Techno) | fleet_racing | 2 | Noortje Braam | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-rookie.json |
 | IJspegel Trofee en Techno Bokaal 2017 | Techno Open | fleet_racing | 1 | Eline Reichgelt | complete | gecontroleerd | archive/nl/2017/ijspegel-trofee-2017/uitslagen/ijspegel-trofee-2017-techno-open.json |
+| NK Freestyle 2017 | Jeugd | placings | 8 | Bodhi Kempen | complete | gecontroleerd | archive/nl/2017/nk-freestyle-2017/uitslagen/nk-2017-freestyle-jeugd.json |
+| NK Freestyle 2017 | Open klasse | placings | 8 | Steven van Broeckhoven | complete | gecontroleerd | archive/nl/2017/nk-freestyle-2017/uitslagen/nk-2017-freestyle-open.json |
 | NK Slalom 2017 | Heren (divisies Heren, Jeugd, Master) | elimination | 45 | Jordy Vonk | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-heren.json |
 | NK Slalom 2017 | NK Slalom 2017 - Vrouwen | elimination | 7 | Esther de Geus | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017/uitslagen/nk-2017-slalom-dames.json |
 | NK Slalom 2017, Lelystad | Overall | elimination | 42 | Jordy Vonk | complete | gecontroleerd | archive/nl/2017/nk-slalom-2017-0604/uitslagen/nk-2017-0604-slalom-overall.json |
+| NK Wave 2017 | Dames | placings | 10 | Maaike Huvermann | complete | gecontroleerd | archive/nl/2017/nk-wave-2017/uitslagen/nk-2017-wave-dames.json |
+| NK Wave 2017 | Heren | placings | 26 | Kevin Mevissen | complete | gecontroleerd | archive/nl/2017/nk-wave-2017/uitslagen/nk-2017-wave-heren.json |
 | OKK Course Race 2017 | Foil | fleet_racing | 2 | Marco Boone | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-foil.json |
 | OKK Course Race 2017 | Formula Windsurfing | fleet_racing | 22 | Pieter Eliens | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-formula.json |
 | OKK Course Race 2017 | Raceboard | fleet_racing | 13 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2017/nk-course-2017/uitslagen/nk-2017-course-raceboard.json |
@@ -626,6 +719,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2021 | Dames | elimination | 10 | Femke van der Veen | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-dames.json |
 | NK Slalom 2021 | Heren | elimination | 15 | Jordy Vonk | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-heren.json |
 | NK Slalom 2021 | Jeugd | elimination | 27 | Kas de Wolf | complete | gecontroleerd | archive/nl/2021/nk-slalom-2021/uitslagen/nk-2021-slalom-jeugd.json |
+| NK Windsurfer LT 2021 | Overall | fleet_racing | 45 | Stephan Van den Berg | complete | gecontroleerd | archive/nl/2021/nk-windsurfer-lt-2021/uitslagen/nk-windsurfer-lt-2021-overall.json |
 | NK Windsurfer LT Long Distance 2021 | Overall | fleet_racing | 45 | Fred Hastman | complete | gecontroleerd | archive/nl/2021/nk-windsurfer-lt-long-distance-2021/uitslagen/nk-windsurfer-lt-long-distance-2021-overall.json |
 | Regiocup, 31 oktober 2021 | Overall | fleet_racing | 34 | Ingmar Daldorf | complete | gecontroleerd | archive/nl/2021/regiocup-2021-1031/uitslagen/regiocup-2021-1031-slalom-overall.json |
 
@@ -682,6 +776,8 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | Stonedam Foil Cup 2023 | Junior | fleet_racing | 15 | Peyton Dits | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-junior.json |
 | Stonedam Foil Cup 2023 | Marathon | fleet_racing | 31 | Kas de Wolf | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-marathon.json |
 | Stonedam Foil Cup 2023 | Senior | fleet_racing | 16 | Max Baaijen | complete | gecontroleerd | archive/nl/2023/stonedam-foil-cup-2023/uitslagen/stonedam-foil-cup-2023-foil-senior.json |
+| The Real Trip 2023 | Fin Kids up to 14 Boys | fleet_racing | 13 | Mats Mak | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-short-course-fin-kids-up-to-14-boys.json |
+| The Real Trip 2023 | Fin Kids up to 14 Girls | fleet_racing | 4 | Robin Wernsen | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-short-course-fin-kids-up-to-14-girls.json |
 | The Real Trip 2023 | Fin Youth 15 up 17 Boys | fleet_racing | 1 | Ruben Landstra | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-long-distance-fin-youth-15-up-17-boys.json |
 | The Real Trip 2023 | Foil Masters Men 40+ | fleet_racing | 9 | Henning Terstiege | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-long-distance-foil-masters-men-40.json |
 | The Real Trip 2023 | Foil Men 18 up to 40 | fleet_racing | 9 | Sem Stroosma | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-long-distance-foil-men-18-up-to-40.json |
@@ -690,6 +786,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | The Real Trip 2023 | Foil Women 18 up to 40 | fleet_racing | 1 | Jill de Leeuw | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-long-distance-foil-women-18-up-to-40.json |
 | The Real Trip 2023 | Foil Youth 15 up to 17 Boys | fleet_racing | 3 | Diederik Leemans | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-long-distance-foil-youth-15-up-to-17-boys.json |
 | The Real Trip 2023 | Foil Youth 15 up to 17 Girls | fleet_racing | 2 | Yfke van der Meer | complete | gecontroleerd | archive/nl/2023/the-real-trip-2023/uitslagen/the-real-trip-2023-long-distance-foil-youth-15-up-to-17-girls.json |
+| Windsurfer LT Jaarprijs 2023, Giesbeek | Overall | fleet_racing | 40 | Sam van Diepen | complete | gecontroleerd | archive/nl/2023/windsurfer-lt-jaarprijs-2023-0402/uitslagen/windsurfer-lt-jaarprijs-2023-0402-course-overall.json |
 
 ## nl / 2024
 
@@ -1462,4 +1559,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1163 bron(nen), 535 verwerkt._
+_Registry: 1182 bron(nen), 554 verwerkt._

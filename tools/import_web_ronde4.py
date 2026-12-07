@@ -7,6 +7,8 @@
 - Surf Safari 2026, IJspegel Trofee 2025 (manage2sail), Sneekweek 2025 (one class) and 2026, Kleine Sneekweek 2023 and 2024.
 - Dutch Youth Regatta 2009, 2010 and 2014 (Techno 293) and 2015 (RS:X Youth), from the Wayback Machine.
 - North Sea Cup 2012 (RS:X, Raceboard, Techno 293) and 2014 (Bic Techno), NK Slalom 2017 Lelystad, all from Common Crawl.
+- Windsurfer LT Jaarprijs 2023, Giesbeek (Wayback Machine). The pdf holds the body weight: the original goes to local-only/ and the weight is not copied.
+- NK Wave 2016 and 2017 and NK Freestyle 2017 (Common Crawl). 2017: places only (format type 'placings').
 - NK Course 2004 Grevelingen: the list of the NVW (Formula and Formula Experience apart) replaces the mixed list of Adri Keet's homepage.
 
 manage2sail: only the public data that the event page itself loads. Its robots.txt forbids the search and the downloads of documents: do not use those.
@@ -138,6 +140,22 @@ EVENTS = {
         files=[(CC + "nl_wedstrijdsurfen/wedstrijdsurfen.nl_sacha_wp-content_uploads_2017_06_Result-Lelystad-2017.pdf", False)],
         notes=["Gepubliceerd als 'NK SLALOM - PROVESIONAL RESULTS JUNE 4TH 2017' [sic] op wedstrijdsurfen.nl; het bestand heet 'Result-Lelystad-2017'.",
                "De vier eliminaties zijn de eerste vier van het NK Slalom 2017 (nk-slalom-2017): dezelfde punten, op drie na. Mack van der Eerenbeemt, Bart Snippert en Erwin van Logchem hebben hier in eliminatie 4 plaats 28, 29 en 30 en in de eindstand geen resultaat. Een latere verbeterde uitslag van deze dag is niet gevonden."]),
+    "windsurfer-lt-jaarprijs-2023-0402": dict(year=2023, series="Windsurfer LT Jaarprijs", discipline="course_race", name="Windsurfer LT Jaarprijs 2023, Giesbeek", stop_number=1, date="2023-04-02", date_end=None,
+        location="Giesbeek", organizer=LTN, files=[("wayback/20240706113311_erclass.nl_wp-content_uploads_2023_04_LT01-Giesbeek-uitslagen-totaal-jaarklassement-V2.pdf", True)],
+        meta=[{"name": "Windsurfer LT Nederland: Uitslagen 2023 (bewaard op 2 juni 2023)", "url": "https://web.archive.org/web/20230602113436/https://windsurferclass.nl/uitslagen/2023-2/", "used_for": "'Race 1 - 2 April 2023 - Giesbeek' met de link naar deze pdf"}],
+        notes=["Eerste wedstrijddag van de Windsurfer LT Jaarprijs 2023. De andere dagen en de eindstand van 2023 zijn niet gevonden.",
+               "Het lichaamsgewicht dat in de pdf staat is niet overgenomen; het origineel staat daarom in local-only/ en niet in git."]),
+    "nk-wave-2016": dict(year=2016, series="NK Wave", discipline="wave", name="NK Wave 2016", date="2016-03-27", date_end=None, location="Zandvoort", organizer=NVW, name_published="ONK WAVE 2016",
+        files=[(CC + "nl_wedstrijdsurfen/wedstrijdsurfen.nl_wp-content_uploads_2015_04_WAVE-result-27-03-16.pdf", False)],
+        meta=[{"name": "NVW: Verslag wedstrijden 2016", "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2016/11/2016-Verslag-wedstrijden-2016.pdf", "used_for": "plaats (Zandvoort), en dat alleen het eerste weekend gevaren kon worden; dezelfde eerste drie bij de heren en de dames"}],
+        notes=["Gepubliceerd als 'ONK WAVE 2016 - RESULTS after 27-03-2016'. Volgens het jaarverslag van de NVW kon in 2016 alleen het eerste weekend gevaren worden, en zijn de eerste drie van het NK dezelfde als hier. Dit is dus ook de einduitslag."]),
+    "nk-wave-2017": dict(year=2017, series="NK Wave", discipline="wave", name="NK Wave 2017", date=None, date_end=None, location="Hoek van Holland", organizer=NVW, name_published="NEDERLANDS KAMPIOENSCHAP WAVE 2017",
+        files=[(CC + "nl_wedstrijdsurfen/wedstrijdsurfen.nl_wp-content_uploads_2017_11_Final-results-NK-Wave-2017.pdf", False)],
+        meta=[{"name": "Continentseven: OnkWave 2017, Holland", "url": "https://www.continentseven.com/onkwave-2017-holland/", "used_for": "plaats: Hoek van Holland"}],
+        notes=["De datum staat niet in de uitslag en is niet gevonden."]),
+    "nk-freestyle-2017": dict(year=2017, series="NK Freestyle", discipline="freestyle", name="NK Freestyle 2017", date=None, date_end=None, location=None, organizer=NVW, name_published="UITSLAGEN NEDERLANDS KAMPIOENSCHAP FREESTYLE 2017",
+        files=[(CC + "nl_wedstrijdsurfen/wedstrijdsurfen.nl_wp-content_uploads_2017_10_NK-uitslag-Freestyle-2017-.pdf", False)],
+        notes=["Datum en plaats staan niet in de uitslag en zijn niet gevonden. De pdf staat op wedstrijdsurfen.nl in de map van oktober 2017."]),
     "nk-course-2004-0522": dict(year=2004, series="NK Course", discipline="course_race", name="NK Course 2004, Grevelingen", date="2004-05-22", location="Grevelingen", existing=True,
         retire=("Uitslag op de homepage van Adri Keet", "De pagina bevat ook het wedstrijdverslag van Adri Keet"),
         files=[("wayback/20050126221746_rfen.nl_80_wedstrijdsurfen_wedstrijdsurfen_FE_index.php_dx_100_ax_900_ix_42_tx_1_px_1_xx_1", False)], name_published="Uitslag Grevelingendam 22/23 mei",
@@ -695,6 +713,118 @@ def build_lelystad():
                  "De bron geeft geen statuscodes: 42 punten (het aantal riders) is geen resultaat in die eliminatie. De weglating is niet gemarkeerd; discarded wijst de laatste eliminatie met de slechtste score aan."])]
 
 
+# ---------------------------------------------------------------- Windsurfer LT Jaarprijs 2023, Giesbeek
+def build_giesbeek():
+    """Word positions: the place within the weight group stands in the column of that group."""
+    slug, races, entries = "windsurfer-lt-jaarprijs-2023-0402", [f"R{k}" for k in range(1, 6)], []
+    groups = [(220, 250, "<79,9 kg"), (250, 281, "80-87,9 kg"), (281, 312, "88-94,9 kg"), (312, 342, ">94,9 kg"), (342, 373, "Dames")]
+    with pdfplumber.open(bron(slug)) as pdf: words = [w for p in pdf.pages for w in p.extract_words()]
+    for top in sorted({round(w["top"]) for w in words if w["x1"] < 67 and w["text"].isdigit()}):
+        ws = sorted((w for w in words if abs(w["top"] - top) < 3), key=lambda w: w["x0"])
+        col = lambda lo, hi: [w["text"] for w in ws if lo <= w["x0"] and w["x1"] <= hi]
+        pub = " ".join(col(67, 157))
+        if not pub: continue                                           # empty numbered lines below the list
+        nums = [int(x) for x in col(380, 660)]
+        assert len(nums) == 8 and len(col(157, 178)) == 1, (pub, nums)
+        g = [(label, col(lo, hi)[0]) for lo, hi, label in groups if col(lo, hi)]
+        assert len(g) <= 1, (pub, g)
+        e = {"rank": int(ws[0]["text"]), "person": None, "sail": col(157, 178)[0], **named(pub, re.sub(r"(?<= )(laarhoven|overbeek|teeuwen)$", lambda m: m[1].capitalize(), pub)), "division": g[0][0] if g else None}
+        if g: e["division_rank"] = int(g[0][1])
+        if g and g[0][0] == "Dames": e["gender"] = "female"
+        p = [float(x) for x in nums[:5]]
+        e.update(points=p, race_remarks={}, discarded=[5 - p[::-1].index(max(p))], total=float(nums[5]), net=float(nums[7]))
+        assert nums[6] == max(p), (pub, nums)
+        entries.append(e)
+    n = len(entries); assert n == 40
+    none = [e for e in entries if all(p == 40 for p in e["points"])]
+    grp = [label for _, _, label in groups if sorted(e["division_rank"] for e in entries if e["division"] == label) != list(range(1, 1 + sum(1 for e in entries if e["division"] == label)))]
+    chk = [f"{n} riders, van wie {len(none)} zonder resultaat", rank_check(entries), net_check(entries), sum_check(entries, [e["points"] for e in entries], 1, "1 weglating, de slechtste score"),
+           "plaatsen binnen elke gewichtsgroep zonder gaten" if not grp else f"AFWIJKING plaatsen in groep {grp}", dup_check(entries)]
+    fmt = {"type": "fleet_racing", "races": races, "discards": 1, "races_to_count": 4, "no_result_points": 40.0,
+           "scoring_system": "lage punten, punten = plaats; 40 (aantal inschrijvingen) = geen resultaat; 32 (aantal gestarte riders + 1) = niet gefinisht, afgeleid"}
+    return [doc(slug, f"{slug}-course-overall", "Overall", "LT01 Giesbeek, uitslagen totaal jaarklassement", entries, fmt, "pdfplumber: woordposities; elke kolom op vaste plaats", chk,
+                ["De pdf heet 'LT01 Giesbeek uitslagen totaal jaarklassement V2': het jaarklassement na de eerste wedstrijddag, dus de uitslag van die dag.",
+                 "De gewichtsgroep staat in division en de plaats binnen die groep in division_rank, zoals gepubliceerd. Dames hebben een eigen groep.",
+                 "De bron geeft geen statuscodes. 40 punten in elke race betekent niet gevaren; 32 punten komt alleen voor bij riders die verder wel een plaats hebben.",
+                 "De weglating is in de bron alleen als getal gegeven; discarded wijst de laatste race met de slechtste score aan."], equipment="LT")]
+
+
+# ---------------------------------------------------------------- NK Wave 2016 and 2017, NK Freestyle 2017
+WAVE_NAMES = {"Maike Huverman": "Maaike Huvermann", "Colin Ansink": "Collin Ansink", "Dianne Geldoff": "Diane Geldof", "Remi Kaller": "Remy Käller", "Eric de Landmeter": "Erik de Landmeter", "Jordy v/d Panne": "Jordy van der Panne",
+              "Pim v/d Borgt": "Pim van der Borgt"}                    # one rider, two spellings in the lists of 2016 and 2017 (or a known rider)
+SPELLING = "Riders die in de lijsten van 2016 en 2017 (of eerder in het archief) anders gespeld zijn, staan onder één naam; de gepubliceerde naam staat in name_published."
+
+
+def wave_lines(slug):
+    with pdfplumber.open(bron(slug)) as pdf: return [clean(x) for p in pdf.pages for x in (p.extract_text() or "").replace("K\ufffdller", "Käller").splitlines()]
+
+
+def tie_check(entries, known=None):
+    """Shared places: the next place follows after all riders on the shared one. known: (place in the source, place by counting) of a gap in the source itself."""
+    r = [e["rank"] for e in entries]
+    off = sorted({(x, r.index(x) + 1) for x in r if x != r.index(x) + 1})
+    if known and off == [known]: return f"plaatsen oplopend; gedeelde plaatsen kloppen met de telling, behalve dat de bron plaats {known[0]} geeft waar plaats {known[1]} zou volgen"
+    return "plaatsen oplopend, gedeelde plaatsen kloppen met de telling" if not off else f"AFWIJKING plaatsen: {off}"
+
+
+def build_wave_2016():
+    slug, out, cur = "nk-wave-2016", {"MALE": [], "FEMALE": []}, None
+    for x in wave_lines(slug):
+        if x in out: cur = x; continue
+        m = re.match(r"^(\d+) (\D+?) ((?:DSQ|[\d,]+)(?: [\d,]+)*)$", x)
+        if not m or not cur: continue
+        v = [None if c == "DSQ" else float(c.replace(",", ".")) for c in m[3].split()]
+        e = {"rank": int(m[1]), "person": None, "sail": None, **named(m[2], WAVE_NAMES.get(m[2])), "division": None}
+        if cur == "MALE": assert len(v) == 1; e.update(points=v, total=v[0], net=v[0])
+        else:
+            assert len(v) == 4
+            if v[0] is None: v[0] = 3.0; e["point_notes"] = {"1": "DSQ"}
+            assert abs(sum(v[:3]) - v[3]) < 0.01, x
+            e.update(points=v[:3], total=v[3], net=v[3])
+        out[cur].append(e)
+    men, women = out["MALE"], out["FEMALE"]
+    assert (len(men), len(women)) == (20, 3)
+    want = [0.7, 2, 3, 4] + [6.5] * 4 + [12.5] * 8 + [18.5] * 4
+    fmt = {"type": "elimination", "discards": [], "heats_published": False, "eliminations_without_points": []}
+    return [doc(slug, "nk-2016-wave-heren", "Heren", "ONK WAVE 2016, MALE", men, {**fmt, "eliminations": 1, "scoring_observed": "winnaar = 0,7; verder punten = plaats; riders die in dezelfde ronde verloren delen het gemiddelde van hun plaatsen (5-8: 6,5; 9-16: 12,5; 17-20: 18,5)"},
+                "pdfplumber: de tekstregels van de pdf", ["20 riders", rank_check(men), net_check(men), "punten passen bij één eliminatie (gemiddelde van de gedeelde plaatsen)" if [e["net"] for e in men] == want else "AFWIJKING punten", dup_check(men)],
+                ["De bron geeft per rider één score. Die past bij één gevaren eliminatie; riders met dezelfde score hebben in de bron toch een eigen plaats, en zo staat het ook hier.", SPELLING], gender="men"),
+            doc(slug, "nk-2016-wave-dames", "Dames", "ONK WAVE 2016, FEMALE", women, {**fmt, "eliminations": 3, "scoring_observed": "winnaar = 0,7; verder punten = plaats; DSQ telt 3 (afgeleid uit het totaal)"},
+                "pdfplumber: de tekstregels van de pdf", ["3 riders", rank_check(women), net_check(women), "totaal = som van de drie eliminaties bij alle riders", dup_check(women)],
+                ["Maaike Huvermann heeft in de eerste eliminatie DSQ zonder punten; uit haar totaal (4,4) volgt dat die eliminatie voor 3 punten telt.", SPELLING], gender="women")]
+
+
+PLACINGS = {"type": "placings", "ranking": "zoals gepubliceerd; de bron geeft alleen de plaatsen", "rank_basis": "gepubliceerd"}
+
+
+def placed(slug, heads, pattern):
+    """Lists with only a place and a name, below a heading per class."""
+    out, cur = {h: [] for h in heads}, None
+    for x in wave_lines(slug):
+        if x in out: cur = x; continue
+        m = re.match(pattern, x)
+        if m and cur: out[cur].append({"rank": int(m[1]), "person": None, "sail": None, **named(m[2], WAVE_NAMES.get(m[2])), "division": None, "total": None, "net": None})
+    return [out[h] for h in heads]
+
+
+def build_wave_2017():
+    slug = "nk-wave-2017"
+    men, women = placed(slug, ["MEN", "WOMEN"], r"^(\d+) (\D+)$")
+    assert (len(men), len(women)) == (26, 10)
+    return [doc(slug, f"nk-2017-wave-{c}", c.capitalize(), f"NEDERLANDS KAMPIOENSCHAP WAVE 2017, FINAL RESULTS, {pub}", es, dict(PLACINGS), "pdfplumber: de tekstregels van de pdf", [f"{len(es)} riders", tie_check(es, (25, 24) if c == "heren" else None), dup_check(es)],
+                ["Riders die in dezelfde ronde verloren delen een plaats, zoals gepubliceerd.", *(["Na de elf riders op plaats 13 volgt in de bron plaats 25, niet 24. Zo overgenomen."] if c == "heren" else []), SPELLING], gender=g) for c, pub, es, g in (("heren", "MEN", men, "men"), ("dames", "WOMEN", women, "women"))]
+
+
+def build_freestyle_2017():
+    slug = "nk-freestyle-2017"
+    op, youth = placed(slug, ["Open klasse kampioenschap freestyle", "Jeugd klassenkampioenschap freestyle"], r"^(\d+)\. (\D+)$")
+    assert (len(op), len(youth)) == (8, 8)
+    return [doc(slug, "nk-2017-freestyle-open", "Open klasse", "Open klasse kampioenschap freestyle", op, dict(PLACINGS), "pdfplumber: de tekstregels van de pdf", ["8 riders", tie_check(op), dup_check(op)],
+                ["Mannen en vrouwen in één klasse. Vier riders delen plaats 5, zoals gepubliceerd."]),
+            doc(slug, "nk-2017-freestyle-jeugd", "Jeugd", "Jeugd klassenkampioenschap freestyle", youth, dict(PLACINGS), "pdfplumber: de tekstregels van de pdf", ["8 riders", tie_check(youth), dup_check(youth)],
+                ["Sterre Meier staat in beide klassen."])]
+
+
 # ---------------------------------------------------------------- NK Course 2004, Grevelingen
 NAMES_04 = {"Marco Kaayenzank": "Marco Kaaijenzank", "Jan Willem Eckhart": "Jan Willem Eckhardt", "Jean Marc De Bruyn": "Jean Marc De Bruyne", "Wim Claesens": "Wim Claessens", "Piere Shutijser": "Pierre Shutijser",
             "Cristophe Waerzeggers": "Christoph Waerzeggers", "Rene Dannenburg": "René Dannenburg", "Patrick de Cawer": "Patrick de Cauwer"}      # spelling on Adri Keet's page (same race, same sail number)
@@ -744,7 +874,8 @@ BUILDERS = [("holland-windsurfing-serie-2026", build_hws_2026), ("holland-windsu
        ("nk-windsurfer-lt-long-distance-2026", build_long_distance), ("surf-safari-2026", build_safari)] \
     + [(s, lambda s=s: build_sneek(s)) for s in EVENTS if "sneekweek" in s] \
     + [(s, lambda s=s: build_dyr(s)) for s in EVENTS if s.startswith("dutch-youth-regatta")] \
-    + [("north-sea-cup-2012", build_nsc_2012), ("north-sea-cup-2014", build_nsc_2014), ("nk-slalom-2017-0604", build_lelystad), ("nk-course-2004-0522", build_2004)]
+    + [("north-sea-cup-2012", build_nsc_2012), ("north-sea-cup-2014", build_nsc_2014), ("nk-slalom-2017-0604", build_lelystad), ("nk-course-2004-0522", build_2004),
+       ("windsurfer-lt-jaarprijs-2023-0402", build_giesbeek), ("nk-wave-2016", build_wave_2016), ("nk-wave-2017", build_wave_2017), ("nk-freestyle-2017", build_freestyle_2017)]
 
 
 # ---------------------------------------------------------------- day <-> season, sources, event.json

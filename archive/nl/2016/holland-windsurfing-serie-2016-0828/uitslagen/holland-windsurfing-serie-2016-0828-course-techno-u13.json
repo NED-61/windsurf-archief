@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0828-course-techno-u13",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Dordrecht",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 7,
+  "stops_known": null,
+  "date": "2016-08-28",
+  "location": "Dordrecht",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Techno U13",
+  "class_label_published": "Techno U13 Klasse",
+  "equipment": "techno"
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "discards": 1,
+  "races_to_count": 4,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 5, Discards: 1, To count: 4, Entries: 1, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170302020959_2016-hws-7-sv-windkracht.htm",
+  "url": "https://web.archive.org/web/20170302020959/http://www.watersportverbond.nl/media/4976/2016-hws-7-sv-windkracht.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0828/bronnen/20170302020959_2016-hws-7-sv-windkracht.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "1 riders (bron: Entries 1); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - Surfvereniging Windkracht/ Drechtstreek, 28-8-2016 - Techno U13 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-02), oorspronkelijk http://www.watersportverbond.nl/media/4976/2016-hws-7-sv-windkracht.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 7), georganiseerd door Surf Vereniging Windkracht (SVW). Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen.",
+  "Tekst op de pagina: Uitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "justin-vos",
+   "sail": "1676",
+   "name": "Justin Vos",
+   "division": "Techno293",
+   "club": "WSV Almere Centraal",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 5.0,
+   "net": 4.0
+  }
+ ],
+ "detail": {}
+}

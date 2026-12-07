@@ -1,0 +1,111 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2016-0904-course-kona",
+ "event": {
+  "name": "Holland Windsurfing Serie 2016, Leidschendam",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2016,
+  "stop_number": 8,
+  "stops_known": null,
+  "date": "2016-09-04",
+  "location": "Leidschendam",
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Kona",
+  "class_label_published": "Kona Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  "discards": 1,
+  "races_to_count": 3,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 4, Discards: 1, To count: 3, Entries: 3, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301232837_2016-hws-8-ldam.htm",
+  "url": "https://web.archive.org/web/20170301232837/http://www.watersportverbond.nl/media/5003/2016-hws-8-ldam.htm",
+  "file": "archive/nl/2016/holland-windsurfing-serie-2016-0904/bronnen/20170301232837_2016-hws-8-ldam.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "3 riders (bron: Entries 3); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2016 - WSV Leidschendam  4 september 2016 - Kona Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/5003/2016-hws-8-ldam.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Wedstrijddag van de Holland Windsurfing Serie 2016 (stop 8), georganiseerd door WV Leidschendam. Sailwave publiceerde per dag ook een 'Overall'-finishlijst over alle klassen ('finishlijst zonder uitslag berekening in de klasse'); die is niet overgenomen."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "huig-jan-tak",
+   "sail": "1991",
+   "name": "Huig-Jan Tak",
+   "division": "Kona",
+   "club": "Hargen",
+   "points": [
+    1.0,
+    1.0,
+    1.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4
+   ],
+   "total": 7.0,
+   "net": 3.0
+  },
+  {
+   "rank": 2,
+   "person": "robert-windmeyer",
+   "sail": "2681",
+   "name": "Robert Windmeijer",
+   "division": "Kona",
+   "club": "WSV Leidschendam",
+   "points": [
+    2.0,
+    2.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    3
+   ],
+   "total": 12.0,
+   "net": 8.0
+  },
+  {
+   "rank": 3,
+   "person": "lucien-vdelst",
+   "sail": "2379",
+   "name": "Lucien van Delst",
+   "division": "Kona Master",
+   "club": "WSC Aalsmeer",
+   "points": [
+    4.0,
+    4.0,
+    4.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1
+   ],
+   "total": 16.0,
+   "net": 12.0
+  }
+ ],
+ "detail": {}
+}

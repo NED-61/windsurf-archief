@@ -8,8 +8,8 @@
   "year": 2021,
   "stop_number": null,
   "stops_known": null,
-  "date": null,
-  "location": null,
+  "date": "2021-09-11",
+  "location": "Medemblik",
   "discipline": "long_distance",
   "gender": null,
   "class": "Overall",
@@ -32,7 +32,13 @@
   "type": "pdf",
   "retrieved": "2026-12-06",
   "method": "pdfplumber: woordposities (tools/sailwave_pdftext.py; Sailwave-uitslag als pdf afgedrukt); elk woord bij de kolom met het dichtstbijzijnde kopmidden",
-  "metadata_sources": [],
+  "metadata_sources": [
+   {
+    "name": "Windsurfer LT Nederland: Einduitslag Windsurfer Dutch Open 2021 (bericht van 13 september 2021, Wayback Machine)",
+    "url": "https://web.archive.org/web/20210927170359/https://www.windsurferclass.nl/2021/09/13/einduitslag-windsurfer-dutch-open-2021/",
+    "used_for": "11-12 september 2021 in Medemblik; 45 deelnemers, zeven course races en een long distance"
+   }
+  ],
   "verified": "45 riders (bron: Entries 45); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",

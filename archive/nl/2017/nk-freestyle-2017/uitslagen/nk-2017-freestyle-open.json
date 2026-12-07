@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "id": "nk-2017-freestyle-open",
+ "event": {
+  "name": "NK Freestyle 2017",
+  "scope": "nl",
+  "series": "NK Freestyle",
+  "year": 2017,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "freestyle",
+  "gender": null,
+  "class": "Open klasse",
+  "class_label_published": "Open klasse kampioenschap freestyle",
+  "equipment": null
+ },
+ "format": {
+  "type": "placings",
+  "ranking": "zoals gepubliceerd; de bron geeft alleen de plaatsen",
+  "rank_basis": "gepubliceerd"
+ },
+ "source": {
+  "name": "wedstrijdsurfen.nl_wp-content_uploads_2017_10_NK-uitslag-Freestyle-2017-.pdf",
+  "url": "https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/NK-uitslag-Freestyle-2017-.pdf",
+  "file": "archive/nl/2017/nk-freestyle-2017/bronnen/wedstrijdsurfen.nl_wp-content_uploads_2017_10_NK-uitslag-Freestyle-2017-.pdf",
+  "type": "pdf",
+  "retrieved": "2026-12-07",
+  "method": "pdfplumber: de tekstregels van de pdf",
+  "metadata_sources": [],
+  "verified": "8 riders; plaatsen oplopend, gedeelde plaatsen kloppen met de telling; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Bron: https://www.wedstrijdsurfen.nl/wp-content/uploads/2017/10/NK-uitslag-Freestyle-2017-.pdf, opgehaald uit Common Crawl (CC-MAIN-2019-04).",
+  "Mannen en vrouwen in één klasse. Vier riders delen plaats 5, zoals gepubliceerd."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "steven-van-broeckhoven",
+   "sail": null,
+   "name": "Steven van Broeckhoven",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 2,
+   "person": "tim-ruyssenaars",
+   "sail": null,
+   "name": "Tim Ruyssenaars",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 3,
+   "person": "maaike-huvermann",
+   "sail": null,
+   "name": "Maaike Huvermann",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 4,
+   "person": "matthijs-van-dijk",
+   "sail": null,
+   "name": "Matthijs van Dijk",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "sterre-meier",
+   "sail": null,
+   "name": "Sterre Meier",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "rik-coumans",
+   "sail": null,
+   "name": "Rik Coumans",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "margo-kurvink",
+   "sail": null,
+   "name": "Margo Kurvink",
+   "division": null,
+   "total": null,
+   "net": null
+  },
+  {
+   "rank": 5,
+   "person": "marc-pesman",
+   "sail": null,
+   "name": "Marc Pesman",
+   "division": null,
+   "total": null,
+   "net": null
+  }
+ ],
+ "detail": {}
+}

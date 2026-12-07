@@ -1,0 +1,1003 @@
+{
+ "schema_version": 1,
+ "id": "holland-windsurfing-serie-2014-course-open-7-8-m2",
+ "event": {
+  "name": "Holland Windsurfing Serie 2014",
+  "scope": "nl",
+  "series": "Holland Windsurfing Serie",
+  "year": 2014,
+  "stop_number": null,
+  "stops_known": null,
+  "date": null,
+  "location": null,
+  "discipline": "course_race",
+  "gender": null,
+  "class": "Open 7.8 m2",
+  "class_label_published": "Open 7.8 m2 Klasse",
+  "equipment": null
+ },
+ "format": {
+  "type": "fleet_racing",
+  "races": [
+   "STA",
+   "Almere",
+   "2UvA",
+   "Plane",
+   "Adam W",
+   "Drecht",
+   "Ldam",
+   "Aalsm",
+   "Reeuw",
+   "Zplas"
+  ],
+  "discards": 2,
+  "races_to_count": 8,
+  "season_standings": true,
+  "scoring_system": "Appendix A en B (Sailwave), zoals gepubliceerd: 'Sailed: 10, Discards: 2, To count: 8, Entries: 35, Scoring system: Appendix A en B'"
+ },
+ "source": {
+  "name": "20170301145001_2014-discom-finale.htm",
+  "url": "https://web.archive.org/web/20170301145001/http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm",
+  "file": "archive/nl/2014/holland-windsurfing-serie-2014/bronnen/20170301145001_2014-discom-finale.htm",
+  "type": "html",
+  "retrieved": "2026-12-07",
+  "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
+  "metadata_sources": [],
+  "verified": "35 riders (bron: Entries 35); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'Holland Windsurfing Series 2014 - Alphen an den Rijn, 2 november 2014 - Open 7.8 m2 Klasse' (Sailwave).",
+  "Bron: bewaarde pagina in de Wayback Machine (2017-03-01), oorspronkelijk http://www.watersportverbond.nl/media/1762/2014-discom-finale.htm.",
+  "Weggelaten scores staan in de bron tussen haakjes; een code zonder punten staat als null in points en de code in race_remarks.",
+  "Seizoensstand: per wedstrijddag één score (de kolommen zijn de wedstrijddagen, zoals gepubliceerd). De uitslagen van de tien wedstrijddagen stonden ook op watersportverbond.nl, maar zijn niet bewaard.",
+  "Tekst op de pagina: Einduitslag in klassen"
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "maurice-van-grasstek",
+   "sail": "279",
+   "name": "Maurice van Grasstek",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    3.0,
+    1.0,
+    3.0,
+    1.0,
+    36.0,
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    1.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    5
+   ],
+   "total": 51.0,
+   "net": 12.0
+  },
+  {
+   "rank": 2,
+   "person": "jeroen-giesen",
+   "sail": "111",
+   "name": "Jeroen Giesen",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    7.0,
+    36.0,
+    2.0,
+    3.0,
+    1.0,
+    2.0,
+    1.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 61.0,
+   "net": 18.0
+  },
+  {
+   "rank": 3,
+   "person": "edwin-verheijden",
+   "sail": "1968",
+   "name": "Edwin Verheijden",
+   "division": "Open Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    8.0,
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    3.0,
+    5.0,
+    5.0,
+    5.0,
+    2.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    7
+   ],
+   "total": 35.0,
+   "net": 22.0
+  },
+  {
+   "rank": 4,
+   "person": "sandy-bakmeijer",
+   "sail": "410",
+   "name": "Sandy Bakmeijer",
+   "division": "Open",
+   "club": "WSC Aalsmeer",
+   "points": [
+    9.0,
+    3.0,
+    4.0,
+    36.0,
+    4.0,
+    36.0,
+    6.0,
+    4.0,
+    7.0,
+    4.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    4,
+    6
+   ],
+   "total": 113.0,
+   "net": 41.0
+  },
+  {
+   "rank": 5,
+   "person": "jaap-nispeling",
+   "sail": "4416",
+   "name": "Jaap Nispeling",
+   "division": "Open Grand Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    6.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    4.0,
+    4.0,
+    2.0,
+    4.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 200.0,
+   "net": 128.0
+  },
+  {
+   "rank": 6,
+   "person": "wim-van-tiggele",
+   "sail": "447",
+   "name": "Wim van Tiggele",
+   "division": "Open Master",
+   "club": "WS Drechtstreek",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    3.0,
+    5.0,
+    36.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 206.0,
+   "net": 134.0
+  },
+  {
+   "rank": 7,
+   "person": "aad-fransen",
+   "sail": "3774",
+   "name": "Aad Fransen",
+   "division": "Open Veteraan",
+   "club": "WSD Plane",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    4.0,
+    36.0,
+    36.0,
+    7.0,
+    36.0,
+    10.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 273.0,
+   "net": 201.0
+  },
+  {
+   "rank": 8,
+   "person": "ronald-giesen",
+   "sail": "119",
+   "name": "Ronald Giesen",
+   "division": "Open Grand Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    7.0,
+    36.0,
+    36.0,
+    7.0,
+    36.0,
+    36.0,
+    36.0,
+    14.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 280.0,
+   "net": 208.0
+  },
+  {
+   "rank": 9,
+   "person": "ben-boon",
+   "sail": "Z1",
+   "name": "Ben Boon",
+   "division": "Open Grand Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    6.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    15.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 309.0,
+   "net": 237.0
+  },
+  {
+   "rank": 10,
+   "person": "anouk-wichers",
+   "sail": "178",
+   "name": "Anouk Wichers",
+   "division": "Open Dame",
+   "club": "SC Ter Aar",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    8.0,
+    13.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 309.0,
+   "net": 237.0
+  },
+  {
+   "rank": 11,
+   "person": "marion-steinbuch-de-groot",
+   "sail": "Z8",
+   "name": "Marion Steinbuch-de Groot",
+   "division": "Open Dame",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    11.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    12.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 311.0,
+   "net": 239.0
+  },
+  {
+   "rank": 12,
+   "person": "pierre-wichers",
+   "sail": "78",
+   "name": "Pierre Wichers",
+   "division": "Open Master",
+   "club": "SC Ter Aar",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    1.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 325.0,
+   "net": 253.0
+  },
+  {
+   "rank": 13,
+   "person": "fabian-otto",
+   "sail": "T50",
+   "name": "Fabian Otto",
+   "division": "Open Master",
+   "club": "SC Ter Aar",
+   "points": [
+    1.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 325.0,
+   "net": 253.0
+  },
+  {
+   "rank": 14,
+   "person": "nick-van-der-hoorn",
+   "sail": "147",
+   "name": "Nick van der Hoorn",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    2.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 326.0,
+   "net": 254.0
+  },
+  {
+   "rank": 15,
+   "person": "michiel-bart",
+   "sail": "L104",
+   "name": "Michiel Bart",
+   "division": "Open",
+   "club": "WSV Leidschendam",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    3.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 327.0,
+   "net": 255.0
+  },
+  {
+   "rank": 16,
+   "person": "saskia-van-smoorenburg",
+   "sail": "733",
+   "name": "Saskia van Smoorenburg",
+   "division": "Open Dame Master",
+   "club": "SC Ter Aar",
+   "points": [
+    4.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 328.0,
+   "net": 256.0
+  },
+  {
+   "rank": 17,
+   "person": "oane-gros",
+   "sail": "1440",
+   "name": "Oane Gros",
+   "division": "Open",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    5.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 329.0,
+   "net": 257.0
+  },
+  {
+   "rank": 18,
+   "person": "tim-smits",
+   "sail": "XT",
+   "name": "Tim Smits",
+   "division": "Open",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    5.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 329.0,
+   "net": 257.0
+  },
+  {
+   "rank": 19,
+   "person": "martijn-rutte",
+   "sail": "P1",
+   "name": "Martijn Rutte",
+   "division": "Open",
+   "club": "WSD Plane",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    5.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 329.0,
+   "net": 257.0
+  },
+  {
+   "rank": 20,
+   "person": "marco-van-der-laan",
+   "sail": "Z15",
+   "name": "Marco van der Laan",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    5.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 329.0,
+   "net": 257.0
+  },
+  {
+   "rank": 21,
+   "person": "jeroen-koeleman",
+   "sail": "280",
+   "name": "Jeroen Koeleman",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    5.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    2,
+    3
+   ],
+   "total": 329.0,
+   "net": 257.0
+  },
+  {
+   "rank": 22,
+   "person": "john-derksen",
+   "sail": "T77",
+   "name": "Jon Derksen",
+   "division": "Open",
+   "club": "SC Ter Aar",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    6.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 330.0,
+   "net": 258.0
+  },
+  {
+   "rank": 23,
+   "person": "quinten-eimers",
+   "sail": "A4",
+   "name": "Q.C.Eimers",
+   "division": "Open Master",
+   "club": "PZV A'dam Windsurfing",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    6.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 330.0,
+   "net": 258.0
+  },
+  {
+   "rank": 24,
+   "person": "bram-loozen",
+   "sail": "P2",
+   "name": "Bram Loozen",
+   "division": "Open",
+   "club": "WSD Plane",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    6.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 330.0,
+   "net": 258.0
+  },
+  {
+   "rank": 25,
+   "person": "ida-milatz",
+   "sail": "Z10",
+   "name": "Ida Milatz",
+   "division": "Club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    7.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 331.0,
+   "net": 259.0
+  },
+  {
+   "rank": 26,
+   "person": "martijn-van-noord",
+   "sail": "A29",
+   "name": "Martijn van Noord",
+   "division": "Open",
+   "club": "WSC Aalsmeer",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    7.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 331.0,
+   "net": 259.0
+  },
+  {
+   "rank": 27,
+   "person": "bart-van-leeuwen",
+   "sail": "Z5",
+   "name": "Bart van Leeuwen",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    8.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 332.0,
+   "net": 260.0
+  },
+  {
+   "rank": 28,
+   "person": "edwin-van-leeuwen",
+   "sail": "L4",
+   "name": "Edwin van Leeuwen",
+   "division": "Open",
+   "club": "WSV Leidschendam",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    8.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 332.0,
+   "net": 260.0
+  },
+  {
+   "rank": 29,
+   "person": "mirelle-pastoor",
+   "sail": "Z7",
+   "name": "Mirelle Pastoor",
+   "division": "Open Dame",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    8.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 332.0,
+   "net": 260.0
+  },
+  {
+   "rank": 30,
+   "person": "andy-zwanenburg",
+   "sail": "Z3",
+   "name": "Ardy Zwanenburg",
+   "division": "Club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    9.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 333.0,
+   "net": 261.0
+  },
+  {
+   "rank": 31,
+   "person": "theo-versteeg",
+   "sail": "R117339",
+   "name": "Theo Versteeg",
+   "division": "Open",
+   "club": "WSC Reeuwijk",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    9.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 333.0,
+   "net": 261.0
+  },
+  {
+   "rank": 32,
+   "person": "joost-pastoor",
+   "sail": "Z6",
+   "name": "Joost Pastoor",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    9.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 333.0,
+   "net": 261.0
+  },
+  {
+   "rank": 33,
+   "person": "arjan-zwanenburg",
+   "sail": "Z4",
+   "name": "Arjan Zwanenburg",
+   "division": "Club B",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    10.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 334.0,
+   "net": 262.0
+  },
+  {
+   "rank": 34,
+   "person": "andries-warreman",
+   "sail": "132",
+   "name": "Andries Warreman",
+   "division": "Open Grand Master",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    10.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 334.0,
+   "net": 262.0
+  },
+  {
+   "rank": 35,
+   "person": "sjoerd-de-vries",
+   "sail": "Z11",
+   "name": "Sjoerd de Vries",
+   "division": "Open",
+   "club": "WSV Zegerplas",
+   "points": [
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    36.0,
+    11.0
+   ],
+   "race_remarks": {},
+   "discarded": [
+    1,
+    2
+   ],
+   "total": 335.0,
+   "net": 263.0
+  }
+ ],
+ "detail": {}
+}
