@@ -19,8 +19,6 @@
  "format": {
   "type": "fleet_racing",
   "races": [
-   "Dame/Master",
-   "Vereniging",
    "STA",
    "Plané",
    "Ldam",
@@ -42,7 +40,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "11 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (11 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+  "verified": "11 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -61,8 +59,6 @@
    "division": "Techno293",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     1.0,
     12.0,
     1.0,
@@ -73,12 +69,10 @@
     2.0,
     12.0
    ],
-   "race_remarks": {
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    11
+    2,
+    9
    ],
    "total": 35.0,
    "net": 11.0
@@ -91,8 +85,6 @@
    "division": "Techno293",
    "club": "WSV Almere Centraal",
    "points": [
-    null,
-    null,
     3.0,
     1.0,
     2.0,
@@ -103,12 +95,10 @@
     3.0,
     1.0
    ],
-   "race_remarks": {
-    "Vereniging": "WSV Almere Centraal"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    6
+    1,
+    4
    ],
    "total": 19.0,
    "net": 13.0
@@ -121,8 +111,6 @@
    "division": "Techno293",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     2.0,
     12.0,
     12.0,
@@ -133,12 +121,10 @@
     1.0,
     2.0
    ],
-   "race_remarks": {
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    5
+    2,
+    3
    ],
    "total": 37.0,
    "net": 13.0
@@ -151,8 +137,6 @@
    "division": "Techno293 Dame T",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     4.0,
     12.0,
     3.0,
@@ -163,13 +147,10 @@
     4.0,
     4.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame T",
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    9
+    2,
+    7
    ],
    "total": 44.0,
    "net": 27.0
@@ -182,8 +163,6 @@
    "division": "Techno293 Dame T",
    "club": "WSV Almere Centraal",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -194,13 +173,10 @@
     5.0,
     3.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame T",
-    "Vereniging": "WSV Almere Centraal"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 84.0,
    "net": 60.0
@@ -213,8 +189,6 @@
    "division": "Techno293",
    "club": "WSV Almere Centraal",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -225,12 +199,10 @@
     12.0,
     6.0
    ],
-   "race_remarks": {
-    "Vereniging": "WSV Almere Centraal"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 96.0,
    "net": 72.0
@@ -243,8 +215,6 @@
    "division": "Techno293 Dame T",
    "club": "WV Leidschendam",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -255,13 +225,10 @@
     12.0,
     5.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame T",
-    "Vereniging": "WV Leidschendam"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 98.0,
    "net": 74.0
@@ -274,8 +241,6 @@
    "division": "Techno293",
    "club": "VIJF",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -286,12 +251,10 @@
     12.0,
     12.0
    ],
-   "race_remarks": {
-    "Vereniging": "VIJF"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 103.0,
    "net": 79.0
@@ -304,8 +267,6 @@
    "division": "Techno293 Dame T",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -316,13 +277,10 @@
     12.0,
     12.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame T",
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 104.0,
    "net": 80.0
@@ -335,8 +293,6 @@
    "division": "Techno293",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -347,12 +303,10 @@
     12.0,
     12.0
    ],
-   "race_remarks": {
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 106.0,
    "net": 82.0
@@ -365,8 +319,6 @@
    "division": "Techno293",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     12.0,
     12.0,
     12.0,
@@ -377,12 +329,10 @@
     12.0,
     12.0
    ],
-   "race_remarks": {
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 107.0,
    "net": 83.0

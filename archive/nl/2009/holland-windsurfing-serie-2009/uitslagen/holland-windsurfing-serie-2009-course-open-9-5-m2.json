@@ -19,8 +19,6 @@
  "format": {
   "type": "fleet_racing",
   "races": [
-   "Dame/Master",
-   "Vereniging",
    "STA",
    "Plané",
    "Ldam",
@@ -42,7 +40,7 @@
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "13 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (13 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+  "verified": "13 riders; plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -61,8 +59,6 @@
    "division": "Open Master",
    "club": "WS Drechtstreek",
    "points": [
-    null,
-    null,
     1.0,
     1.0,
     2.0,
@@ -73,13 +69,10 @@
     1.0,
     3.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Master",
-    "Vereniging": "WS Drechtstreek"
-   },
+   "race_remarks": {},
    "discarded": [
-    6,
-    7
+    4,
+    5
    ],
    "total": 32.0,
    "net": 13.0
@@ -92,8 +85,6 @@
    "division": "Open Dame O",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     2.0,
     2.0,
     3.0,
@@ -104,13 +95,10 @@
     4.0,
     2.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame O",
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    7,
-    10
+    5,
+    8
    ],
    "total": 24.0,
    "net": 14.0
@@ -123,8 +111,6 @@
    "division": "Open Master",
    "club": "WSC Hargen",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     1.0,
@@ -135,13 +121,10 @@
     2.0,
     1.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Master",
-    "Vereniging": "WSC Hargen"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 49.0,
    "net": 21.0
@@ -154,8 +137,6 @@
    "division": "Open Dame O",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     4.0,
@@ -166,13 +147,10 @@
     7.0,
     4.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame O",
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 62.0,
    "net": 34.0
@@ -185,8 +163,6 @@
    "division": "Open Master",
    "club": "WV Leidschendam",
    "points": [
-    null,
-    null,
     3.0,
     14.0,
     14.0,
@@ -197,13 +173,10 @@
     14.0,
     14.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Master",
-    "Vereniging": "WV Leidschendam"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    5
+    2,
+    3
    ],
    "total": 79.0,
    "net": 51.0
@@ -216,8 +189,6 @@
    "division": "Open",
    "club": "WV Leidschendam",
    "points": [
-    null,
-    null,
     4.0,
     14.0,
     14.0,
@@ -228,12 +199,10 @@
     6.0,
     14.0
    ],
-   "race_remarks": {
-    "Vereniging": "WV Leidschendam"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    5
+    2,
+    3
    ],
    "total": 88.0,
    "net": 60.0
@@ -246,8 +215,6 @@
    "division": "Open",
    "club": "WSV Almere Centraal",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     14.0,
@@ -258,12 +225,10 @@
     5.0,
     14.0
    ],
-   "race_remarks": {
-    "Vereniging": "WSV Almere Centraal"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 105.0,
    "net": 77.0
@@ -276,8 +241,6 @@
    "division": "Open Dame O",
    "club": "WSV Almere Centraal",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     14.0,
@@ -288,13 +251,10 @@
     14.0,
     14.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Dame O",
-    "Vereniging": "WSV Almere Centraal"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 109.0,
    "net": 81.0
@@ -307,8 +267,6 @@
    "division": "Open",
    "club": "WV Leidschendam",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     14.0,
@@ -319,12 +277,10 @@
     3.0,
     14.0
    ],
-   "race_remarks": {
-    "Vereniging": "WV Leidschendam"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 115.0,
    "net": 87.0
@@ -337,8 +293,6 @@
    "division": "Open Master",
    "club": "WSC Reeuwijk",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     14.0,
@@ -349,13 +303,10 @@
     14.0,
     14.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Master",
-    "Vereniging": "WSC Reeuwijk"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 116.0,
    "net": 88.0
@@ -368,8 +319,6 @@
    "division": "Open Master",
    "club": "WV Leidschendam",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     14.0,
@@ -380,13 +329,10 @@
     14.0,
     14.0
    ],
-   "race_remarks": {
-    "Dame/Master": "Master",
-    "Vereniging": "WV Leidschendam"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 116.0,
    "net": 88.0
@@ -399,8 +345,6 @@
    "division": "Open",
    "club": "SC Ter Aar",
    "points": [
-    null,
-    null,
     5.0,
     14.0,
     14.0,
@@ -411,12 +355,10 @@
     14.0,
     14.0
    ],
-   "race_remarks": {
-    "Vereniging": "SC Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    5
+    2,
+    3
    ],
    "total": 117.0,
    "net": 89.0
@@ -429,8 +371,6 @@
    "division": "Open",
    "club": "SV Windkracht",
    "points": [
-    null,
-    null,
     14.0,
     14.0,
     14.0,
@@ -441,12 +381,10 @@
     8.0,
     14.0
    ],
-   "race_remarks": {
-    "Vereniging": "SV Windkracht"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    1,
+    2
    ],
    "total": 120.0,
    "net": 92.0
