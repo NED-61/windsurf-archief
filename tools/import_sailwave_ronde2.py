@@ -43,7 +43,9 @@ def ev_dir(c):
 
 
 def dest_of(c):
-    return ev_dir(c) / "bronnen" / Path(c["file"]).name
+    d = ev_dir(c)
+    if c.get("private"): d = ROOT / "local-only" / d.relative_to(ROOT / "archive")          # original with places of residence: not in git
+    return d / "bronnen" / Path(c["file"]).name
 
 
 def bron(c):
@@ -245,6 +247,7 @@ def event_doc(c, rs):
     old = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     notes = [f"Uitslag gevonden in het bronnenonderzoek van december 2026 (docs/bronnenonderzoek.md); gepubliceerd als '{c['published']}'."]
     if c.get("copies"): notes.append(f"Van dezelfde pagina zijn {len(c['copies'])} andere kopieën gevonden (andere datum in de Wayback Machine of andere route); de gebruikte is de volledigste en nieuwste.")
+    if c.get("private"): notes.append("De woonplaatsen in de bron zijn niet overgenomen; het origineel staat daarom in local-only/ en niet in git.")
     return {**old, "event_slug": c["slug"], "scope": c["scope"], "name": c["name"], "series": c["series"], "year": c["year"], "stop_number": c.get("stop"),
             "stops_known": None, "date": c["date"], "date_end": c.get("date_end"), "location": c["location"], "discipline": c["discipline"],
             "classes": [r["id"] for r in rs], "metadata_sources": [], "notes": notes, **({"organizer": c["organizer"]} if c.get("organizer") else {})}

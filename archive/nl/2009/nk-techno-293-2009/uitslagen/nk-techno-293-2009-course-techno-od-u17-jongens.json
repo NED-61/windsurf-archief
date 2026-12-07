@@ -19,7 +19,6 @@
  "format": {
   "type": "fleet_racing",
   "races": [
-   "Woonplaats",
    "6/6 (1)",
    "6/6 (2)",
    "6/6 (3)",
@@ -39,12 +38,12 @@
  "source": {
   "name": "20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
   "url": "https://web.archive.org/web/20090922184505/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BB8F84856-5048-44F9-A067-1DE479CE1709%7D.htm",
-  "file": "archive/nl/2009/nk-techno-293-2009/bronnen/20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
+  "file": "local-only/nl/2009/nk-techno-293-2009/bronnen/20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
   "type": "html",
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "17 riders (bron: Entries 17); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (17 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+  "verified": "17 riders (bron: Entries 17); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -61,7 +60,6 @@
    "name": "Kiran Badloe",
    "division": "Bic Techno U17",
    "points": [
-    null,
     1.0,
     1.0,
     1.0,
@@ -74,12 +72,10 @@
     2.0,
     1.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Lelystad"
-   },
+   "race_remarks": {},
    "discarded": [
-    8,
-    9
+    7,
+    8
    ],
    "total": 15.0,
    "net": 11.0
@@ -91,7 +87,6 @@
    "name": "Jort Min",
    "division": "Bic Techno U17",
    "points": [
-    null,
     2.0,
     2.0,
     18.0,
@@ -104,12 +99,10 @@
     1.0,
     2.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Limmen"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    7
+    3,
+    6
    ],
    "total": 37.0,
    "net": 16.0
@@ -121,7 +114,6 @@
    "name": "Joris van Essen",
    "division": "Bic Techno U15",
    "points": [
-    null,
     3.0,
     3.0,
     5.0,
@@ -134,12 +126,10 @@
     4.0,
     4.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Overveen"
-   },
+   "race_remarks": {},
    "discarded": [
-    6,
-    8
+    5,
+    7
    ],
    "total": 54.0,
    "net": 37.0
@@ -151,7 +141,6 @@
    "name": "Matthijs van 't Hoff",
    "division": "Bic Techno U15",
    "points": [
-    null,
     5.0,
     5.0,
     3.0,
@@ -164,12 +153,10 @@
     9.0,
     5.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Blaricum"
-   },
+   "race_remarks": {},
    "discarded": [
-    7,
-    9
+    6,
+    8
    ],
    "total": 64.0,
    "net": 44.0
@@ -181,7 +168,6 @@
    "name": "Daan Meily",
    "division": "Bic Techno U17",
    "points": [
-    null,
     7.0,
     8.0,
     7.0,
@@ -194,12 +180,10 @@
     3.0,
     3.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Leiderdorp"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    6
+    2,
+    5
    ],
    "total": 64.0,
    "net": 47.0
@@ -211,7 +195,6 @@
    "name": "Bjorn Coucke",
    "division": "Bic Techno U17",
    "points": [
-    null,
     4.0,
     6.0,
     6.0,
@@ -224,12 +207,10 @@
     7.0,
     8.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Bredene"
-   },
+   "race_remarks": {},
    "discarded": [
-    8,
-    10
+    7,
+    9
    ],
    "total": 81.0,
    "net": 62.0
@@ -241,7 +222,6 @@
    "name": "Bert Peters",
    "division": "Bic Techno U17",
    "points": [
-    null,
     18.0,
     18.0,
     4.0,
@@ -254,12 +234,10 @@
     6.0,
     11.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Leiden"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 104.0,
    "net": 68.0
@@ -271,7 +249,6 @@
    "name": "Sjors Hardholt",
    "division": "Bic Techno U17",
    "points": [
-    null,
     8.0,
     9.0,
     18.0,
@@ -284,12 +261,10 @@
     5.0,
     10.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Assendelft"
-   },
+   "race_remarks": {},
    "discarded": [
-    4,
-    5
+    3,
+    4
    ],
    "total": 113.0,
    "net": 77.0
@@ -301,7 +276,6 @@
    "name": "Leon Row",
    "division": "Bic Techno U17",
    "points": [
-    null,
     6.0,
     4.0,
     2.0,
@@ -314,12 +288,10 @@
     18.0,
     18.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Almere"
-   },
+   "race_remarks": {},
    "discarded": [
-    8,
-    9
+    7,
+    8
    ],
    "total": 119.0,
    "net": 83.0
@@ -331,7 +303,6 @@
    "name": "Max Wessel",
    "division": "Bic Techno U17",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -344,12 +315,10 @@
     10.0,
     14.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Nijmegen"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 143.0,
    "net": 107.0
@@ -361,7 +330,6 @@
    "name": "Kevin Cats",
    "division": "Bic Techno U17",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -374,12 +342,10 @@
     11.0,
     7.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 145.0,
    "net": 109.0
@@ -391,7 +357,6 @@
    "name": "Huub van der Hoorn",
    "division": "Bic Techno U15",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -404,12 +369,10 @@
     8.0,
     6.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 151.0,
    "net": 115.0
@@ -421,7 +384,6 @@
    "name": "Filip Biernacki",
    "division": "Bic Techno U17",
    "points": [
-    null,
     18.0,
     7.0,
     18.0,
@@ -434,12 +396,10 @@
     18.0,
     18.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Poland"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    4
+    1,
+    3
    ],
    "total": 156.0,
    "net": 120.0
@@ -451,7 +411,6 @@
    "name": "Jeroen van Dongen",
    "division": "Bic Techno U17",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -464,12 +423,10 @@
     12.0,
     9.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Ter Aar"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 157.0,
    "net": 121.0
@@ -481,7 +438,6 @@
    "name": "Sam Wennekes",
    "division": "Bic Techno U15",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -494,12 +450,10 @@
     13.0,
     12.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Almere"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 177.0,
    "net": 141.0
@@ -511,7 +465,6 @@
    "name": "Birger Coucke",
    "division": "Bic Techno U15",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -524,12 +477,10 @@
     14.0,
     13.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Bredene"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 177.0,
    "net": 141.0
@@ -541,7 +492,6 @@
    "name": "Jeroen Giesen",
    "division": "Bic Techno U17",
    "points": [
-    null,
     18.0,
     18.0,
     18.0,
@@ -554,12 +504,10 @@
     18.0,
     18.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Alphen a/d Rijn"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 187.0,
    "net": 151.0

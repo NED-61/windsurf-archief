@@ -19,7 +19,6 @@
  "format": {
   "type": "fleet_racing",
   "races": [
-   "Woonplaats",
    "6/6 (1)",
    "6/6 (2)",
    "6/6 (3)",
@@ -39,12 +38,12 @@
  "source": {
   "name": "20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
   "url": "https://web.archive.org/web/20090922184505/http://www.hollandwindsurfing.nl:80/uploads/results/html/%7BB8F84856-5048-44F9-A067-1DE479CE1709%7D.htm",
-  "file": "archive/nl/2009/nk-techno-293-2009/bronnen/20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
+  "file": "local-only/nl/2009/nk-techno-293-2009/bronnen/20090922184505_ollandwindsurfing.nl_80_uploads_results_html_7BB8F84856-5048-44F9-A067-1DE479CE1709_7D.htm",
   "type": "html",
   "retrieved": "2026-12-06",
   "method": "BeautifulSoup (tools/sailwave_html.py): de Sailwave-tabel per klasse, cel voor cel; '(x)' = weggelaten, letters = code",
   "metadata_sources": [],
-  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk (9 rider(s) met een code zonder punten niet herrekend); geen dubbele namen"
+  "verified": "9 riders (bron: Entries 9); plaatsen oplopend vanaf 1 (gedeelde plaatsen toegestaan); netto herrekend uit de racepunten zonder de weglatingen: gelijk; geen dubbele namen"
  },
  "coverage": "complete",
  "notes": [
@@ -61,7 +60,6 @@
    "name": "Lisette Schoots",
    "division": "Bic Techno mU17",
    "points": [
-    null,
     3.0,
     2.0,
     2.0,
@@ -74,12 +72,10 @@
     1.0,
     1.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Rijnsaterwoude"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 16.0,
    "net": 11.0
@@ -91,7 +87,6 @@
    "name": "Monika Kraszewska",
    "division": "Bic Techno mU17",
    "points": [
-    null,
     1.0,
     1.0,
     1.0,
@@ -104,12 +99,10 @@
     10.0,
     10.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Poland"
-   },
+   "race_remarks": {},
    "discarded": [
-    8,
-    9
+    7,
+    8
    ],
    "total": 58.0,
    "net": 38.0
@@ -121,7 +114,6 @@
    "name": "Eelke Meily",
    "division": "Bic Techno mU15",
    "points": [
-    null,
     10.0,
     10.0,
     4.0,
@@ -134,12 +126,10 @@
     5.0,
     5.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Leiderdorp"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 63.0,
    "net": 43.0
@@ -151,7 +141,6 @@
    "name": "Lilian Schoots",
    "division": "Bic Techno mU15",
    "points": [
-    null,
     10.0,
     10.0,
     10.0,
@@ -164,12 +153,10 @@
     4.0,
     2.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Rijnsaterwoude"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 65.0,
    "net": 45.0
@@ -181,7 +168,6 @@
    "name": "Patrycia Lis",
    "division": "Bic Techno mU15",
    "points": [
-    null,
     4.0,
     3.0,
     3.0,
@@ -194,12 +180,10 @@
     10.0,
     10.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Poland"
-   },
+   "race_remarks": {},
    "discarded": [
-    8,
-    9
+    7,
+    8
    ],
    "total": 69.0,
    "net": 49.0
@@ -211,7 +195,6 @@
    "name": "Sara Wenekes",
    "division": "Bic Techno mU15",
    "points": [
-    null,
     10.0,
     10.0,
     10.0,
@@ -224,12 +207,10 @@
     2.0,
     3.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Almere"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 72.0,
    "net": 52.0
@@ -241,7 +222,6 @@
    "name": "Rose Brennan",
    "division": "Bic Techno mU17",
    "points": [
-    null,
     10.0,
     10.0,
     10.0,
@@ -254,12 +234,10 @@
     3.0,
     4.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Leidschendam"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 80.0,
    "net": 60.0
@@ -271,7 +249,6 @@
    "name": "Klaudia Scablinska",
    "division": "Bic Techno mU15",
    "points": [
-    null,
     10.0,
     10.0,
     10.0,
@@ -284,12 +261,10 @@
     10.0,
     10.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Poland"
-   },
+   "race_remarks": {},
    "discarded": [
-    2,
-    3
+    1,
+    2
    ],
    "total": 98.0,
    "net": 78.0
@@ -301,7 +276,6 @@
    "name": "Basia Dmuchowska",
    "division": "Bic Techno mU17",
    "points": [
-    null,
     2.0,
     10.0,
     10.0,
@@ -314,12 +288,10 @@
     10.0,
     10.0
    ],
-   "race_remarks": {
-    "Woonplaats": "Poland"
-   },
+   "race_remarks": {},
    "discarded": [
-    3,
-    4
+    2,
+    3
    ],
    "total": 102.0,
    "net": 82.0
