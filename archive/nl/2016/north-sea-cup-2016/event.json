@@ -7,18 +7,25 @@
  "stop_number": null,
  "stops_known": null,
  "date": "2016-04-23",
- "date_end": null,
- "location": null,
+ "date_end": "2016-04-24",
+ "location": "Grevelingendam",
  "discipline": "course_race",
  "classes": [
   "north-sea-cup-2016-course-formula",
   "north-sea-cup-2016-course-raceboard",
   "north-sea-cup-2016-course-bic-techno"
  ],
- "metadata_sources": [],
+ "metadata_sources": [
+  {
+   "name": "Dutch Formula Windsurfing Series: Kou en wind tijdens de North Sea Cup (25 april 2016)",
+   "url": "https://web.archive.org/web/20161021212127/http://dfws.nl/koud-en-veel-wind-tijdens-de-north-sea-cup/",
+   "used_for": "plaats, tweede dag en dat de stand van zaterdag de einduitslag is"
+  }
+ ],
  "notes": [
   "Aangeleverd door de repo-eigenaar op 4 oktober 2026 als foto van het uitslagenblad (van Facebook). Met de hand overgetikt en nagerekend.",
-  "Gepubliceerd als 'North Sea Cup 2016 - Results are provisional as of 16:57 on April 23, 2016' (Sailwave): Formula, Raceboard en Bic Techno. TUSSENSTAND: het blad zegt zelf 'provisional' en is van zaterdag 23 april; of er op zondag 24 april nog gevaren is en wat de eindstand is, staat niet in de bron. De locatie staat niet in de bron.",
-  "Scope nl op aanwijzing van de gebruiker (4 oktober 2026)."
+  "Gepubliceerd als 'North Sea Cup 2016 - Results are provisional as of 16:57 on April 23, 2016' (Sailwave): Formula, Raceboard en Bic Techno. Het blad zegt zelf 'provisional' en is van zaterdag 23 april; de locatie staat er niet op. Zie de noot van december 2026.",
+  "Scope nl op aanwijzing van de gebruiker (4 oktober 2026).",
+  "December 2026: de stand van zaterdag is de einduitslag. Volgens het verslag van de Dutch Formula Windsurfing Series is er op zondag 24 april niet gevaren en telden de vijf races van zaterdag."
  ]
 }

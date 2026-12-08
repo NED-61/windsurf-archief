@@ -9,7 +9,7 @@
   "stop_number": null,
   "stops_known": null,
   "date": "2016-04-23",
-  "location": null,
+  "location": "Grevelingendam",
   "discipline": "course_race",
   "gender": null,
   "class": "Bic Techno",
@@ -43,11 +43,10 @@
   "metadata_sources": [],
   "verified": "21 riders (bron: Entries 21); plaatsen oplopend (gedeelde plaatsen toegestaan); rangschikking oplopend op netto; totaal en netto herrekend uit de racepunten: gelijk; geen dubbele namen; weglatingen zijn steeds de slechtste scores; per race komt elke plaats één keer voor (of gedeeld met gemiddelde punten)"
  },
- "coverage": "partial",
- "provisional": true,
- "provisional_note": "'Results are provisional as of 16:57 on April 23, 2016': stand van zaterdag. De eindstand is niet aangeleverd.",
+ "coverage": "complete",
  "notes": [
   "Overgetikt van een foto; 21 riders, 5 races. Namen en zeilnummers zoals gepubliceerd. Een zeilnummercel zonder cijfer (een letter of streepjes) staat in sail_published; sail is dan leeg.",
+  "Het blad zelf zegt 'Results are provisional as of 16:57 on April 23, 2016'. Volgens het verslag van de Dutch Formula Windsurfing Series (25 april 2016) is er op zondag niet gevaren, dus dit is de einduitslag.",
   "Telt niet mee: 4 ingeschreven rider(s) met alleen DNC, DNF of DNS in alle races hebben niet meegevaren en tellen niet mee als deelnemer. Ze staan nog in dit bestand zoals gepubliceerd (counted: false), zonder koppeling aan een rider; de site toont ze niet."
  ],
  "entries": [

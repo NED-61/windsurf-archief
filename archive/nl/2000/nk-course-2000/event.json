@@ -6,21 +6,28 @@
  "year": 2000,
  "stop_number": null,
  "stops_known": null,
- "date": null,
- "date_end": null,
- "location": null,
+ "date": "2000-10-26",
+ "date_end": "2000-10-29",
+ "location": "Grevelingenmeer (Brouwersdam)",
  "discipline": "course_race",
  "classes": [
   "nk-2000-course-race-heren",
   "nk-2000-course-race-dames",
   "nk-2000-course-race-jeugd"
  ],
- "metadata_sources": [],
+ "metadata_sources": [
+  {
+   "name": "Watersportverbond (KNWV): ONK Windsurfen 2000",
+   "url": "https://web.archive.org/web/20010211112116/http://knwv.nl/asp/windsurfen/wedstrijdsurfen/nkwindsurfen/2000/default.asp",
+   "used_for": "datum en plaats"
+  }
+ ],
  "notes": [
   "Uit het archief van Adri Keet (NED-34); aangeleverd door de repo-eigenaar op 3 oktober 2026.",
   "Gepubliceerd als 'ONK Race 2000 - Stichting Zuid-Holland Windsurfing - Sponsor: SWA (Alphen a/d Rijn)', eindstand heren, dames en jeugd (Word-document van 1 november 2000). ONK = Open Nederlands Kampioenschap. In het archief onder de reeks 'NK Course' gezet, net als de Eindstand ONK 2002.",
   "Eindstand over het seizoen met de punten per race; de losse wedstrijddagen, data en locaties staan niet in de bron.",
-  "Extra bron (8 oktober 2026): 'ONK2000_eindstand.htm', de html-versie van het Word-document; cel voor cel vergeleken met de uitslagen in het archief (plaats, zeilnummer, naam, punten per race, totaal, netto): heren 37 riders: gelijk, dames 5 riders: gelijk, jeugd 15 riders: gelijk. Bevat dezelfde woonplaatsen en staat daarom ook in local-only/."
+  "Extra bron (8 oktober 2026): 'ONK2000_eindstand.htm', de html-versie van het Word-document; cel voor cel vergeleken met de uitslagen in het archief (plaats, zeilnummer, naam, punten per race, totaal, netto): heren 37 riders: gelijk, dames 5 riders: gelijk, jeugd 15 riders: gelijk. Bevat dezelfde woonplaatsen en staat daarom ook in local-only/.",
+  "December 2026: gevaren van 26 tot en met 29 oktober 2000 op het Grevelingenmeer bij de Brouwersdam, volgens het verslag van de KNWV."
  ],
  "organizer": "Stichting Zuid-Holland Windsurfing",
  "name_published": "ONK Race 2000"

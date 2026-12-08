@@ -1,6 +1,30 @@
 {
  "toelichting": "Korte verhalen bij wedstrijden, getoond op de wedstrijdpagina (tools/build_site.py, verhaal_html). Alles moet uit een uitslag in het archief of een genoemde bron komen; niets verzinnen. Algemeen over de hele wedstrijd (niet rond één rider of de schrijver van een verslag), luchtig maar duidelijk. Verslagen van anderen alleen samenvatten in eigen woorden. Links: [tekst](rider:id), [tekst](wedstrijd:slug) of [tekst](https://...).",
  "verhalen": {
+  "nk-funboard-1998": {
+   "kop": "Vijftien races gewonnen en toch zevende",
+   "cijfers": [
+    [
+     "26",
+     "races"
+    ],
+    [
+     "15",
+     "gewonnen door Ramses Landman"
+    ]
+   ],
+   "tekst": [
+    "Het NK van 1998 heette naar de sponsor het O'Neill NK Windsurfen. Er stonden acht evenementen op het programma, met begin mei de start op het Grevelingenmeer bij Bruinisse en daarna een weekend op de Noordzee bij Katwijk.",
+    "Als [Ramses Landman](rider:ramses-landman) meedeed, won hij meestal. In de eerste zeven races was hij zes keer eerste, en over het hele seizoen won hij er vijftien. Maar hij had ook zeven races zonder resultaat, en er mochten er maar vijf af. Zo werd hij zevende.",
+    "[Adri Keet](rider:adri-keet) won maar drie races en werd toch kampioen. Na een wisselend begin zat hij in de laatste dertien races altijd bij de eerste vier. [Jacques van der Hout](rider:jaques-vd-hout) werd tweede en [Ben van der Steen](rider:ben-vd-steen) derde."
+   ],
+   "bronnen": [
+    [
+     "Watersportverbond (KNWV): persberichten windsurfen, voorjaar 1998",
+     "https://web.archive.org/web/19980516182645/http://knwv.nl/knwv/persberichten_zoeken.asp?eventid=49&amp;eventname=WedstijdSport:+Windsurfen"
+    ]
+   ]
+  },
   "nk-course-1999-1010": {
    "kop": "Het eerste NK op formula-materiaal",
    "tekst": [
@@ -11,6 +35,66 @@
     [
      "KNWV: wedstrijduitslagen 1999",
      "https://web.archive.org/web/20000116021709/http://knwv.nl/asp/windsurfen/wedstrijdsurfen/wedstrijduitslagen.asp"
+    ]
+   ]
+  },
+  "nk-course-2000": {
+   "kop": "Vier dagen wind op de Grevelingen",
+   "tekst": [
+    "Vier surfclubs, uit Alphen aan den Rijn, Delft, Reeuwijk en Ter Aar, organiseerden in 2000 samen het NK. Het was voor het eerst dat vrijwilligers van clubs dat deden. Ze kregen er vier dagen goede wind bij, van 26 tot en met 29 oktober op het Grevelingenmeer bij de Brouwersdam.",
+    "Op de laatste dag waaide het zo hard dat veel surfers na één race aan de kant bleven. Er werd slalom gevaren, en de snelsten waren al na een paar minuten binnen. [Ben van der Steen](rider:ben-vd-steen) won de laatste twee finales en werd kampioen. [Ramses Landman](rider:ramses-landman) had tot die dag goed partij gegeven, maar kwam twee keer niet door de halve finale. [Ron Ruiter](rider:ron-ruiter) werd derde en oud-olympisch kampioen [Stephan van den Berg](rider:stephan-van-den-berg) zevende.",
+    "[Monique Dijs](rider:monique-dijs) won bij de vrouwen tien van de zestien races. Jeugdkampioen werd [Roy van Koolwijk](rider:roy-van-koolwijk), voor [Joeri van Dijk](rider:joeri-van-dijk). Op plek vier stond [Dennis Littel](rider:dennis-littel), die later tien jaar achter elkaar kampioen werd."
+   ],
+   "bronnen": [
+    [
+     "Watersportverbond (KNWV): ONK Windsurfen 2000",
+     "https://web.archive.org/web/20010211112116/http://knwv.nl/asp/windsurfen/wedstrijdsurfen/nkwindsurfen/2000/default.asp"
+    ]
+   ]
+  },
+  "nk-course-2002": {
+   "kop": "Wachten op wind, en dan Ron Ruiter",
+   "tekst": [
+    "Het NK van 2002 hoorde bij de Funsporttour, een reeks weekenden met ook kitesurfen, wakeboarden en skaten. Het begon slecht. In april stonden er zeventig surfers in Almere, maar er was geen zuchtje wind. In juni in Stavoren was er alleen voor de longboards en de jeugdklassen één race.",
+    "Op de [Grevelingendam](wedstrijd:nk-course-2002-0629) waaide het eindelijk wel. [Ben van der Steen](rider:ben-vd-steen) was daar oppermachtig. Een week later in Hargen was hij er niet bij: hij koos voor een Eurocup op Sylt en gaf daarmee zijn kans op de titel zo goed als weg.",
+    "In Hargen voeren ze met hun brede planken door de golven van de Noordzee. [Ron Ruiter](rider:ron-ruiter) won op zondag alle vijf de races en nam de leiding over. Die gaf hij in de [finale in Almere](wedstrijd:nk-course-2002-1012) niet meer weg. [Adri Keet](rider:adri-keet) werd tweede en [Ramses Landman](rider:ramses-landman) derde. [Cindy Koopman](rider:cindy-koopman) was de beste vrouw en [Dorian van Rijsselberghe](rider:dorian-van-rijsselberge), later twee keer olympisch kampioen, won op de Bic Techno."
+   ],
+   "bronnen": [
+    [
+     "Funsporttour: verslagen van 2002",
+     "https://web.archive.org/web/20030412010510/http://funsporttour.nl/Report.htm"
+    ]
+   ]
+  },
+  "nk-course-2002-0629": {
+   "kop": "Eindelijk wind",
+   "tekst": [
+    "Na twee weekenden bijna zonder wind kon het NK van 2002 op de Grevelingendam echt beginnen. Op zaterdag kwam de wind pas in de loop van de middag, maar daarna bleef hij. Er werden dat weekend acht Formularaces gevaren.",
+    "[Ben van der Steen](rider:ben-vd-steen) won er zes. [Ron Ruiter](rider:ron-ruiter) en de Deen [Jesper Vesterstrøm](rider:jesper-vestertrom) wonnen er allebei één en werden tweede en derde. [Ramses Landman](rider:ramses-landman) werd vierde, ondanks twee kapotte planken en twee gebroken masten. Bij de vrouwen won [Cindy Koopman](rider:cindy-koopman).",
+    "Bij de jeugd op de Bic Techno was [Dorian van Rijsselberghe](rider:dorian-van-rijsselberge) in alle zeven races eerste."
+   ],
+   "bronnen": [
+    [
+     "Funsporttour: verslagen van 2002",
+     "https://web.archive.org/web/20030412010510/http://funsporttour.nl/Report.htm"
+    ]
+   ]
+  },
+  "nk-course-2002-1012": {
+   "kop": "Drie surfers binnen één punt",
+   "tekst": [
+    "De finale van het NK 2002 was in Almere, waar het in april begonnen was met een weekend zonder wind. Nu kon er wel worden gevaren, al bleef het bij drie Formularaces, met elke keer een andere winnaar.",
+    "[Dennis Littel](rider:dennis-littel) en [Roy van Koolwijk](rider:roy-van-koolwijk) eindigden allebei op acht punten, met Littel als eerste. [Ron Ruiter](rider:ron-ruiter) had er negen en werd derde. Dat was voor hem genoeg: hij stond al bovenaan in het klassement en werd [kampioen](wedstrijd:nk-course-2002).",
+    "[Joeri van Dijk](rider:joeri-van-dijk) won op het longboard de eerste drie races. In de vierde had hij geen resultaat, maar hij bleef [Marga Stalman](rider:marga-stalman) voor."
+   ],
+   "bronnen": [
+    [
+     "Funsporttour: kalender 2002",
+     "https://web.archive.org/web/20020415181653/http://www.funsporttour.nl/Intro.htm"
+    ],
+    [
+     "Funsporttour: verslagen van 2002",
+     "https://web.archive.org/web/20030412010510/http://funsporttour.nl/Report.htm"
     ]
    ]
   },
@@ -42,6 +126,33 @@
     [
      "Formula Windsurfing: The Dutch National Championship series (19 juni 2003)",
      "https://www.formulawindsurfing.org/2003/06/19/the-dutch-national-championship-series/"
+    ]
+   ]
+  },
+  "almere-marathon-2003": {
+   "kop": "Een lange baan op het Gooimeer",
+   "tekst": [
+    "Op tweede pinksterdag stond er in Almere een windsurfmarathon op het programma, met een lange baan op het Gooimeer. Het was twee dagen na de [NK-wedstrijd](wedstrijd:nk-course-2003-0607) op dezelfde plek, en beide hoorden bij de Funsporttour van 2003.",
+    "Er telden twee races. [Ramses Landman](rider:ramses-landman) won de eerste, voor [Dennis Littel](rider:dennis-littel). In de tweede was Littel de snelste en werd Landman derde. Daardoor won Littel met één punt verschil. [Ron Ruiter](rider:ron-ruiter) werd derde, met evenveel punten als [Marc de Jong](rider:marc-de-jong)."
+   ],
+   "bronnen": [
+    [
+     "Funsporttour: nieuws, voorjaar 2003",
+     "https://web.archive.org/web/20030603224456/http://www.funsporttour.nl/news.asp"
+    ]
+   ]
+  },
+  "nk-course-2003-0705": {
+   "kop": "Littel verslaat de favorieten in de branding",
+   "tekst": [
+    "In Hargen aan Zee moesten de Formulasurfers eerst door een stevige branding. Een aantal van hen hield daar kapot materiaal aan over. Daarna konden er vier races worden gevaren.",
+    "[Dennis Littel](rider:dennis-littel) voer verrassend sterk. Hij won er twee, werd twee keer tweede en won het weekend. [Ramses Landman](rider:ramses-landman) werd tweede en [Adri Keet](rider:adri-keet) derde.",
+    "De andere twee races waren voor [Ben van der Steen](rider:ben-vd-steen), maar die was in de eerste uitgevallen met materiaalpech. Omdat er geen race mocht worden afgetrokken, werd hij zesde. In de stand om het NK bleef hij eerste."
+   ],
+   "bronnen": [
+    [
+     "Funsporttour: Dennis Littel wint Formula Windsurfing in Hargen (juli 2003)",
+     "https://web.archive.org/web/20030821081236/http://www.funsporttour.nl/news_detail.asp?id=47"
     ]
    ]
   },
@@ -1476,12 +1587,16 @@
    "tekst": [
     "Na een aantal jaren zonder windsurfers hoorde het surfrondje in 2014 weer bij de Ronde om Texel. Het was de 37e editie, met veel zon, genoeg wind en bijna driehonderd boten.",
     "Van de 33 windsurfers haalden er negentien de finish. [Dennis Littel](rider:dennis-littel) deed er 2 uur en 50 minuten over en was twintig minuten eerder binnen dan nummer twee, [Dirk Doppenberg](rider:dirk-doppenberg). Daarachter was het krapper: [Teade de Jong](rider:teade-de-jong) bleef [Marc de Jong](rider:marc-de-jong) vijftig seconden voor.",
-    "[Casper Bouman](rider:casper-bouman) had lang ver voorop gelegen. Bij Oudeschild, op driekwart van de ronde, brak zijn vin. Opgeven wilde hij niet: met minder wind en stroom tegen voer hij door en werd hij zevende. Littel deed voor de vijfde keer mee en won voor het eerst. Bij de vuurtoren kreeg hij al kramp in zijn kuit."
+    "[Casper Bouman](rider:casper-bouman) had lang ver voorop gelegen. Bij Oudeschild, op driekwart van de ronde, brak zijn vin. Opgeven wilde hij niet: met minder wind en stroom tegen voer hij door en werd hij zevende. Littel deed voor de vijfde keer mee en won voor het eerst, al kreeg hij bij de vuurtoren kramp in zijn kuit. Hij was daarmee ook Nederlands kampioen marathon."
    ],
    "bronnen": [
     [
      "IWA: Round Texel Windsurfing Exciting Battle (9 juli 2014)",
      "https://internationalwindsurfing.com/2014/07/09/round-texel-windsurfing-exciting-battle/"
+    ],
+    [
+     "Ronde om Texel: Dennis Littel wint ONK Marathon Windsurfen (28 juni 2014)",
+     "https://web.archive.org/web/20140715234518/http://www.roundtexel.com/news.asp?newsid=547"
     ],
     [
      "Ronde om Texel: resultaten 2014",
@@ -1541,6 +1656,33 @@
     [
      "Windsurfing.nl: Nederlands Kampioenen Windsurfen 2015! (26 oktober 2015)",
      "https://www.windsurfing.nl/index.php/windsurf-nieuws/1819-nederlands-kampioenen-windsurfen-2015"
+    ]
+   ]
+  },
+  "dutch-youth-regatta-2015": {
+   "kop": "Vier dagen goede wind in Workum",
+   "tekst": [
+    "De Dutch Youth Regatta is een grote internationale jeugdwedstrijd op het IJsselmeer, met zeilboten en windsurfers. De organisatie was heel tevreden over het weer van 2015: elke dag goede wind.",
+    "De windsurfers op de RS:X voeren dan ook alle twaalf hun races. [Sil Hoekstra](rider:sil-hoekstra) won er zeven en was duidelijk de beste. Achter hem was het krap. [Mack van der Eerenbeemt](rider:mack-van-der-eerenbeemt), [Sam Wennekes](rider:sam-wennekes) en [Luuc van Opzeeland](rider:luuc-van-opzeeland) eindigden met 23, 24 en 26 punten. Van Opzeeland won later brons op de Olympische Spelen van 2024.",
+    "Voor de Techno 293 was dit ook het [NK](wedstrijd:nk-techno-293-2015)."
+   ],
+   "bronnen": [
+    [
+     "Dutch Youth Regatta: terugblik op 2015",
+     "https://web.archive.org/web/20160421223403/http://www.dutchyouthregatta.org/News/PostId/4/dutch-youth-regatta-2015"
+    ]
+   ]
+  },
+  "nk-techno-293-2015": {
+   "kop": "Versluis tegen Van Someren",
+   "tekst": [
+    "Het NK Techno 293 was in 2015 in Workum, tijdens de [Dutch Youth Regatta](wedstrijd:dutch-youth-regatta-2015). Het waaide elke dag goed en er werden twaalf races gevaren.",
+    "Het ging vooral tussen twee surfers. [Ian Versluis](rider:ian-versluis) won acht races en [Jim van Someren](rider:jim-van-someren) drie. Versluis werd kampioen, met 12 punten tegen 17. De Duitser [Jonas Kuhlmann](rider:jona-kuhlmann) werd derde. Hij begon matig, maar was in de laatste zes races steeds derde."
+   ],
+   "bronnen": [
+    [
+     "Dutch Youth Regatta: terugblik op 2015",
+     "https://web.archive.org/web/20160421223403/http://www.dutchyouthregatta.org/News/PostId/4/dutch-youth-regatta-2015"
     ]
    ]
   },
@@ -1626,6 +1768,30 @@
     [
      "WSV Zegerplas: uitslag 2 uur van Alphen 2016",
      "https://wsvzegerplas.nl/uitslag-eerste-clubwedstrijd-2016-2-uur-van-alphen/"
+    ]
+   ]
+  },
+  "north-sea-cup-2016": {
+   "kop": "Hagel in april",
+   "cijfers": [
+    [
+     "8 graden",
+     "op zaterdag"
+    ],
+    [
+     "bijna 30 knopen",
+     "in de vlagen"
+    ]
+   ],
+   "tekst": [
+    "Regen, hagel en een koude noordenwind: het was geen lekker weekend voor de North Sea Cup op de Grevelingendam. Een aantal surfers bleef thuis. Op zaterdag werden er toch vijf races gevaren. De wedstrijdleiding legde de start en finish vlak bij de kant, zodat iedereen tussendoor even uit de wind kon staan.",
+    "In de Formula won de Litouwer [Giedrius Liutkus](rider:giedrius-liutkus) drie races. De Pool [Pavel Dittrich](rider:pavel-dittrich) werd tweede en won de laatste race met een zeil van maar 9 m². [Pieter Eliens](rider:pieter-eliens) werd derde op een geleende plank. Hij had geluk, want de Brit [Dave Coles](rider:dave-coles) viel vlak voor de laatste finish en verloor precies de plekken die hij nodig had.",
+    "Op zondag was het nog maar een paar graden boven nul en draaide de wind alle kanten op. Om twaalf uur werd besloten om niet meer te varen. De stand van zaterdag was dus ook de einduitslag."
+   ],
+   "bronnen": [
+    [
+     "Dutch Formula Windsurfing Series: Kou en wind tijdens de North Sea Cup (25 april 2016)",
+     "https://web.archive.org/web/20161021212127/http://dfws.nl/koud-en-veel-wind-tijdens-de-north-sea-cup/"
     ]
    ]
   },
@@ -1725,14 +1891,18 @@
   "nk-course-2017": {
    "kop": "Geen NK, wel een kampioenschap",
    "tekst": [
-    "In [2016](wedstrijd:nk-course-2016) deden er nog maar twaalf surfers mee aan het NK Formula. Dat was te weinig om het te kunnen betalen. Daarom kwam er in 2017 geen officieel NK, maar een Open Klasse Kampioenschap van twee dagen, in mei in Aalsmeer en in oktober in Almere. Het was bewust eenvoudig gehouden, zodat ook minder ervaren surfers mee konden doen. Het doel was duidelijk: pas met minstens vijftien deelnemers per klasse kon het in 2018 weer een officieel NK worden.",
-    "In de Formula lukte dat, met 18 surfers. [Pieter Eliens](rider:pieter-eliens) won vijf van de acht races. [Ennio Dal Pont](rider:ennio-dal-pont) en [Arne Debeuf](rider:arne-debeuf), twee jeugdsurfers, werden tweede en derde.",
-    "Op het raceboard deden elf surfers mee. [Peter Dannenburg](rider:peter-dannenburg) won daar zes van de zeven races. Er was ook een klasse voor het foilen, toen nog met maar twee deelnemers. [Marco Boone](rider:marco-boone) won alle vier de races."
+    "In [2016](wedstrijd:nk-course-2016) deden er nog maar twaalf surfers mee aan het NK Formula. Dat was te weinig om het te kunnen betalen. Daarom kwam er in 2017 geen officieel NK, maar een Open Klasse Kampioenschap van twee dagen, in mei in Aalsmeer en in oktober in Almere. Het was bewust eenvoudig gehouden, zodat ook minder ervaren surfers mee konden doen.",
+    "De dag in Aalsmeer had alle soorten weer. Eerst was er wind met grote gaten, toen viel hij helemaal weg en kwam de regen met bakken uit de hemel. Daarna waaide het zo hard dat nog maar de helft van de Formulasurfers het water op ging. [Pieter Eliens](rider:pieter-eliens) kon daar het best mee overweg.",
+    "Eliens werd ook kampioen, met vijf gewonnen races van de acht. [Ennio Dal Pont](rider:ennio-dal-pont) en [Arne Debeuf](rider:arne-debeuf), twee jeugdsurfers, werden tweede en derde. Op het raceboard won [Peter Dannenburg](rider:peter-dannenburg) zes van de zeven races. Er was ook een klasse voor het foilen, toen nog met maar twee deelnemers. [Marco Boone](rider:marco-boone) won daar alle vier de races."
    ],
    "bronnen": [
     [
      "NVW: Open Klasse Kampioenschap 2017",
      "https://web.archive.org/web/20170621081525/http://www.wedstrijdsurfen.nl/okk/"
+    ],
+    [
+     "Dutch Formula Windsurfing Series: Geslaagde dag OKK Formula & Raceboard (15 mei 2017)",
+     "https://web.archive.org/web/20180901112858/http://dfws.nl/geslaagde-dag-okk-formula-raceboard/"
     ],
     [
      "NVW: Wedstrijden 2016",
@@ -2144,6 +2314,24 @@
     [
      "NH Nieuws: heerlijke temperaturen zorgen voor ontspannen zeilronde om Texel (10 juni 2023)",
      "https://www.nhnieuws.nl/nieuws/320238/heerlijke-temperaturen-zorgen-voor-ontspannen-zeilronde-om-texel"
+    ]
+   ]
+  },
+  "the-real-trip-2023": {
+   "kop": "Terug in Makkum, nu ook op de foil",
+   "tekst": [
+    "In 2020 en 2021 werd The Real Trip afgelast. In 2023 was het evenement terug op het strand van Makkum, volgens de organisatie voor de 25e keer.",
+    "Er was een aparte klasse voor windfoilers. Daar werd één race gevaren. [Michele Becker](rider:michele-becker) was de snelste van de profgroep, voor [Kas de Wolf](rider:kas-de-wolf) en [Ingmar Daldorf](rider:ingmar-daldorf).",
+    "De kinderen op een gewone plank kwamen meer aan varen toe, met zeven races op een korte baan. [Mats Mak](rider:mats-mak) won bij de jongens en [Robin Wernsen](rider:robin-wernsen) bij de meisjes."
+   ],
+   "bronnen": [
+    [
+     "The Real Trip: The RealTrip komt terug in 2023",
+     "https://web.archive.org/web/20231209184226/https://www.therealtrip.nl/nieuws/3373/The+RealTrip+komt+terug+in+2023"
+    ],
+    [
+     "The Real Trip: The RealTrip 2021",
+     "https://web.archive.org/web/20211019044349/https://www.therealtrip.nl/nieuws/3347/The+RealTrip+2021+"
     ]
    ]
   },
