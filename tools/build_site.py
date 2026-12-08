@@ -1087,6 +1087,11 @@ def top_list(P, apps, key, n, pre="", cap=None):
                                          for pid, v in rows) + "</ol>")
 
 
+def tellende(apps):
+    """Per rider the starts that count for wins and podiums: enough participants, and not a stop of a year with a final standing."""
+    return {pid: [x for x in a if x["n"] >= STAT_MIN and not telt_niet(x["r"], x["ev"])] for pid, a in apps.items()}
+
+
 def n_wins(a): return sum(1 for x in a if x["rank"] == 1 and not x["prov"])
 def n_pods(a): return sum(1 for x in a if x["rank"] and x["rank"] <= 3 and not x["prov"])
 
@@ -1441,7 +1446,7 @@ def stats_page(P, events, results, apps):
                             f'<td><a href="uitslag/{esc(r["id"])}.html">{esc(class_label(r))}</a></td><td class="nm">{names}</td></tr>')
 
     starts = top_list(P, apps, len, 10)
-    big = {pid: [x for x in a if x["n"] >= STAT_MIN and not telt_niet(x["r"], x["ev"])] for pid, a in apps.items()}
+    big = tellende(apps)
     wins = top_list(P, big, n_wins, 8)
     pods = top_list(P, big, n_pods, 8)
     body = f"""<header class="ph"><h1>Statistieken</h1>
@@ -1519,6 +1524,13 @@ def about_page(events, results, apps):
 
 
 NIEUW_THUIS = 6   # zoveel nieuwste toevoegingen op de startpagina; de feed heeft er NIEUW_FEED
+LAATSTE_THUIS = 6   # zoveel laatst gevaren wedstrijden op de startpagina
+# Startpagina: deze verhalen staan om de beurt bovenaan (site.js: elke dag een ander), met de kop van de drie volgende eronder.
+VERHALEN_THUIS = ["ronde-om-texel-2015", "gpa-2007", "onk-windsurfer-lt-2024", "the-mission-2004", "ronde-om-texel-2019", "nk-course-2010-0501", "dam-x-2024", "nk-funboard-1998",
+                  "ronde-om-texel-2018", "slalom-xl-2010-1023", "dutch-youth-regatta-2010", "gpa-2010", "nk-course-2015", "north-sea-cup-2016", "ronde-om-texel-2016"]
+# Startpagina: de reeksen in drie groepen; wat niet met NK begint en hier niet staat, komt bij 'Series en cups' (daar de grootste REEKSEN_THUIS).
+LANGE_AFSTAND = {"Grote Prijs van Aalsmeer", "Ronde om Texel", "2 Uren van Alphen", "The Real Trip", "Cool Shoe Crossing", "Island Race Almere"}
+REEKSEN_THUIS = 8
 
 
 def nieuwste(events, added, n):
@@ -1527,44 +1539,94 @@ def nieuwste(events, added, n):
     return sorted(events.values(), key=lambda e: (added[e["slug"]][0], e["sortdate"], e["slug"]), reverse=True)[:n]
 
 
-def home_page(P, events, results, apps, added):
-    evs = sorted(events.values(), key=lambda e: e["sortdate"], reverse=True)
-    latest = []
-    for e in evs[:4]:
-        cls = "".join(f'<li><a href="uitslag/{esc(r["id"])}.html">{esc(class_label(r))}</a>'
-                      f'<span>{rider_link(P, r["entries"][0].get("person"), r["entries"][0].get("name"), "")}{" (tussenstand)" if r.get("provisional") else ""}</span></li>' for r in e["results"][:4])
-        more = f'<li class="more"><a href="wedstrijd/{esc(e["slug"])}.html">alle {len(e["results"])} klassen</a></li>' if len(e["results"]) > 4 else ""
-        latest.append(f"""<article class="ev-card">
-  <h3><a href="wedstrijd/{esc(e['slug'])}.html">{esc(e['name'])}</a></h3>
-  <p class="ev-meta">{event_meta_line(e)}</p>
-  <ul class="winners">{cls}{more}</ul>
-</article>""")
+def home_latest(P, events):
+    """The events sailed last (not the standings of a year), with the winner of the two largest classes."""
+    rows = []
+    for e in sorted((e for e in events.values() if e["date"]), key=lambda e: e["sortdate"], reverse=True)[:LAATSTE_THUIS]:
+        main = sorted([r for r in e["results"] if not extra_ranking(r)] or e["results"], key=n_counted, reverse=True)
+        win = "".join("<div>" + (f'<span class="muted">{esc(class_label(r))}:</span> ' if len(main) > 1 else "") + names_at(P, r, 1, "") + "</div>" for r in main[:2])
+        rest = len(main) - 2
+        if rest > 0: win += f'<div class="muted">en nog {rest} {"klasse" if rest == 1 else "klassen"}</div>'
+        waar = (e["location"] or "").split(" (")[0]
+        if any(len(w) > 4 and w in e["name"] for w in re.findall(r"[\w-]+", waar)): waar = ""            # 'Grote Prijs van Aalsmeer': the place is already in the name
+        wanneer = fmt_date(e["date"], e.get("date_end"))
+        if str(e["year"]) in e["name"]: wanneer = wanneer.rsplit(" ", 1)[0]
+        rows.append(f'<tr><th scope="row"><a href="wedstrijd/{esc(e["slug"])}.html">{esc(e["name"])}</a><small>{esc(", ".join(x for x in (wanneer, waar) if x))}</small></th>'
+                    f'<td class="wn">{win}</td></tr>')
+    return f"""<div class="tbl-wrap"><table class="res stoptab laatst"><thead><tr><th scope="col">Wedstrijd</th><th scope="col">Winnaar</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>"""
+
+
+def home_stories(events):
+    """The stories of VERHALEN_THUIS: the first one open, three as a headline, the rest hidden until it is their day (site.js)."""
+    out = []
+    for slug in [s for s in VERHALEN_THUIS if s in VERHALEN and s in events]:
+        v, i = VERHALEN[slug], len(out)
+        cijfers = "".join(f"<li><strong>{esc(a)}</strong> <span>{esc(b)}</span></li>" for a, b in v.get("cijfers", []))
+        tekst = re.sub(r"\[([^\]]+)\]\([^)\s]+\)", r"\1", v["tekst"][0])
+        url = f"wedstrijd/{esc(slug)}.html#verhaal"
+        out.append(f"""<article{' class="kort"' if i else ''}{' hidden' if i > 3 else ''}><h3><a href="{url}">{esc(v['kop'])}</a></h3><p class="ev-meta">{esc(events[slug]['name'])}</p>
+<div class="vol">{f'<ul class="cijfers">{cijfers}</ul>' if cijfers else ''}<p>{esc(tekst)}</p><p class="more"><a href="{url}">Lees verder</a></p></div></article>""")
+    return "".join(out)
+
+
+def home_series(R):
+    """The series with a page of their own in three groups, the ones with the most editions first."""
+    groups = {"Nederlandse kampioenschappen": [], "Lange afstand": [], "Series en cups": []}
+    for x in sorted(R.values(), key=lambda x: (-len(bundel(x["events"])), x["name"])):
+        groups["Nederlandse kampioenschappen" if x["name"].startswith("NK ") else "Lange afstand" if x["name"] in LANGE_AFSTAND else "Series en cups"].append(x)
+
+    def item(x):
+        ys = [e["year"] for e in x["events"]]
+        return f'<li><a href="reeks/{esc(x["slug"])}.html">{esc(x["name"])}</a><span class="muted">{min(ys)}{f"–{max(ys)}" if max(ys) > min(ys) else ""}</span></li>'
+    return "".join(f'<div><h3>{g}</h3><ul class="winners">{"".join(item(x) for x in (xs[:REEKSEN_THUIS] if g == "Series en cups" else xs))}</ul></div>' for g, xs in groups.items())
+
+
+def home_page(P, events, results, apps, added, R):
     years = sorted({e["year"] for e in events.values()})
-    series = {e["series"]: e.get("reeks") for e in events.values() if e["series"]}
-    series_html = ", ".join(f'<a href="reeks/{esc(series[s])}.html">{esc(s)}</a>' if series[s] else esc(s) for s in sorted(series))
-    nieuw = "".join(f'<li><a href="wedstrijd/{esc(e["slug"])}.html">{esc(e["name"])}</a><span><time datetime="{added[e["slug"]][0][:10]}">'
+    jaren = "".join(f'<a href="jaar/{y}.html">{y}</a>' for y in years)
+    getallen = [(len(events), "wedstrijden", "wedstrijden.html"), (len(results), "uitslagen", "wedstrijden.html"), (len(apps), "riders", "riders.html"), (len(VERHALEN), "verhalen", "#verhalen")]
+    cijfers = "".join(f'<li><a href="{u}"><strong>{n}</strong> <span>{t}</span></a></li>' for n, t, u in getallen)
+    nieuw = "".join(f'<li><a href="wedstrijd/{esc(e["slug"])}.html">{esc(e["name"])}</a><span class="muted"><time datetime="{added[e["slug"]][0][:10]}">'
                     f'{fmt_date(added[e["slug"]][0][:10])}</time></span></li>' for e in nieuwste(events, added, NIEUW_THUIS))
     body = f"""<section class="hero">
   <h1>Elke heat, elke rider.</h1>
-  <p class="lede">Uitslagen van Nederlandse windsurfwedstrijden van {years[0]} tot en met {years[-1]}: {series_html}. {len(results)} uitslagen, {len(apps)} riders.</p>
+  <p class="lede">Het archief van Nederlandse windsurfwedstrijden sinds {years[0]}, met uitslagen, verhalen en foto's. Zoek jezelf op, of een wedstrijd van vroeger.</p>
   <form class="big-search" role="search" action="zoeken.html" method="get">
     <label class="vh" for="q-home">Zoek rider, zeilnummer of wedstrijd</label>
-    <input id="q-home" name="q" type="search" autocomplete="off" placeholder="Zoek op naam of zeilnummer, bijvoorbeeld NED 69" spellcheck="false">
+    <input id="q-home" name="q" type="search" autocomplete="off" placeholder="Naam, zeilnummer of wedstrijd" spellcheck="false">
     <div class="qs-pop" hidden></div>
   </form>
-</section>
-<section class="block">
-  <div class="block-h"><h2>Laatste wedstrijden</h2><a href="wedstrijden.html">Alle wedstrijden</a></div>
-  <div class="ev-cards">{''.join(latest)}</div>
-</section>
-<section class="block nieuw">
-  <div class="block-h"><h2>Nieuw in het archief</h2><a href="nieuw.xml" title="Atom-feed: nieuwe uitslagen in je feedlezer">Volg via de feed</a></div>
-  <ul class="winners">{nieuw}</ul>
+  <nav class="jaar-rij" aria-label="Wedstrijden per jaar">{jaren}</nav>
+  <ul class="cijfers thuis">{cijfers}</ul>
 </section>
 <section class="block fotos-nieuw" hidden>
   <div class="block-h"><h2>Nieuwste foto's</h2><a href="fotos.html">Alle foto's</a></div>
-  <div class="fotos-grid"></div>
-</section>"""
+  <div class="fotos-grid fotos-strook"></div>
+</section>
+<div class="twee">
+<section class="block">
+  <div class="block-h"><h2>Laatste wedstrijden</h2><a href="jaar/{years[-1]}.html">Alles van {years[-1]}</a></div>
+  {home_latest(P, events)}
+</section>
+<section class="block" id="verhalen">
+  <h2>Uit het archief</h2>
+  <div class="uitgelicht">{home_stories(events)}</div>
+</section>
+</div>
+<section class="block">
+  <div class="block-h"><h2>Wedstrijdreeksen</h2><a href="wedstrijden.html#reeksen">Alle reeksen</a></div>
+  <div class="groepen">{home_series(R)}</div>
+</section>
+<div class="twee">
+<section class="block">
+  <div class="block-h"><h2>Nieuw in het archief</h2><a href="nieuw.xml" title="Atom-feed: nieuwe uitslagen in je feedlezer">Volg via de feed</a></div>
+  <ul class="winners">{nieuw}</ul>
+</section>
+<section class="block">
+  <div class="block-h"><h2>Meeste overwinningen</h2><a href="statistieken.html">Alle statistieken</a></div>
+  {top_list(P, tellende(apps), n_wins, 6)}
+</section>
+</div>"""
     site_ld = json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": SITE_SHORT, "alternateName": [SITE_NAME, "windsurfarchief.nl"], "url": SITE_URL,
                        "inLanguage": "nl"})
     return page(SITE_NAME, body + "\n" + site_ld, 0, None, f"Uitslagen van Nederlandse windsurfwedstrijden van {years[0]} tot en met {years[-1]}, met elke heat en elke rider: "
@@ -1910,7 +1972,7 @@ def main():
     def w(rel, s):
         rels.append(rel)
         (out / rel).write_text(s.replace("</head>", seo_head(rel) + "\n</head>", 1), encoding="utf-8")
-    w("index.html", home_page(P, events, results, apps, added))
+    w("index.html", home_page(P, events, results, apps, added, R))
     w("wedstrijden.html", events_page(events, R))
     for s, x in R.items(): w(f"reeks/{s}.html", reeks_page(P, x, apps))
     for y in years: w(f"jaar/{y}.html", jaar_page(P, y, [e for e in events.values() if e["year"] == y], apps, years))

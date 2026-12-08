@@ -267,12 +267,31 @@
       fotoWed.hidden = false;
     }).catch(function () { if (fotoUit) fotoUit.hidden = false; });
   }
+  /* ---------- startpagina: elke dag een ander verhaal bovenaan, met de kop van de drie volgende eronder (zonder script blijft de eerste staan) ---------- */
+  var dagnr = Math.floor(Date.now() / 864e5), uitgelicht = document.querySelector(".uitgelicht");
+  if (uitgelicht) {
+    var vs = Array.prototype.slice.call(uitgelicht.children);
+    vs.forEach(function (_, i) { var v = vs[(dagnr + i) % vs.length]; v.className = i ? "kort" : ""; v.hidden = i > 3; uitgelicht.appendChild(v); });
+  }
   var fotoNieuw = document.querySelector(".fotos-nieuw");
   if (fotoNieuw && fotoBase) {
-    fotoFetch("/api/nieuw?n=12").then(function (j) {
-      if (!j.n) return;
-      fotoGrid(j.fotos, fotoNieuw.querySelector(".fotos-grid")); fotoNieuw.hidden = false;
-    }).catch(function () { /* idem */ });
+    /* vijf foto's, om de beurt uit de wedstrijden met nieuwe foto's, elke dag andere; de lege vakken staan er meteen, dan verspringt de pagina niet */
+    var strook = fotoNieuw.querySelector(".fotos-grid"), vak = '<figure><span class="ft"></span><figcaption>&nbsp;</figcaption></figure>';
+    strook.innerHTML = vak + vak + vak + vak + vak; fotoNieuw.hidden = false;
+    fotoFetch("/api/nieuw?n=60").then(function (j) {
+      var per = {}, slugs = [], kies = [], namen = {}, i;
+      (j.fotos || []).forEach(function (f) { if (!per[f.wedstrijd]) { per[f.wedstrijd] = []; slugs.push(f.wedstrijd); } per[f.wedstrijd].push(f); });
+      slugs.forEach(function (s) { var d = dagnr % per[s].length; per[s] = per[s].slice(d).concat(per[s].slice(0, d)); });
+      for (i = 0; kies.length < 5 && i < 5; i++) slugs.forEach(function (s) { if (per[s][i] && kies.length < 5) kies.push(per[s][i]); });
+      if (!kies.length) { fotoNieuw.hidden = true; return; }
+      (window.ARCHIEF ? window.ARCHIEF.e : []).forEach(function (x) { namen[x[0]] = x[1]; });
+      fotoGrid(kies, strook);
+      Array.prototype.slice.call(strook.children).forEach(function (a, k) {
+        var fig = document.createElement("figure"), cap = document.createElement("figcaption"), s = kies[k].wedstrijd;
+        strook.replaceChild(fig, a); fig.appendChild(a); fig.appendChild(cap);
+        if (namen[s]) { var l = document.createElement("a"); l.href = "wedstrijd/" + encodeURIComponent(s) + ".html"; l.textContent = namen[s]; cap.appendChild(l); }
+      });
+    }).catch(function () { fotoNieuw.hidden = true; });
   }
 
   /* ---------- bezoekersteller (windsurf-foto, app/teller.py; plan in docs/bezoekersplan.md) ----------
