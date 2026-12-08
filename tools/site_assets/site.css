@@ -353,3 +353,8 @@ body:has(.hero) .qs { display: none; }                                  /* het g
   .cijfers.thuis span { font-size: .82rem; }
   .fotos-strook figure { scroll-snap-align: start; }
 }
+/* over-pagina (8 december 2026) */
+.mail-groot { font-size: min(1.35rem, 5vw); font-weight: 600; }
+.help { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 2.5rem; }
+.help > div { display: grid; gap: .4rem; align-content: start; border-top: 2px solid var(--line); padding-top: .6rem; }
+@media (max-width: 52rem) { .help { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; } }
