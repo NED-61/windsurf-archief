@@ -385,6 +385,16 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 |---|---|---|---|---|---|---|---|
 | 2 Uren van Alphen 2010 | Overall | long_distance | 20 | Nick van der Hoorn | complete | gecontroleerd | archive/nl/2010/2-uren-van-alphen-2010/uitslagen/2-uren-van-alphen-2010-overall.json |
 | Dutch Youth Regatta 2010 | Techno 293 | fleet_racing | 19 | Maurice van Grasstek | complete | gecontroleerd | archive/nl/2010/dutch-youth-regatta-2010/uitslagen/dutch-youth-regatta-2010-course-techno-293.json |
+| Grote Prijs van Aalsmeer 2010 | Bic Techno jongens | long_distance | 7 | Mathijs van 't Hoff | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-bic-techno-jongens.json |
+| Grote Prijs van Aalsmeer 2010 | Bic Techno meisjes | long_distance | 3 | Sara Wennekes | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-bic-techno-meisjes.json |
+| Grote Prijs van Aalsmeer 2010 | Formula dames | long_distance | 2 | Femke van der Valk | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-dames.json |
+| Grote Prijs van Aalsmeer 2010 | Formula heren | long_distance | 20 | Dirk Doppenberg | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-heren.json |
+| Grote Prijs van Aalsmeer 2010 | Formula jeugd | long_distance | 6 | Jordy Volk | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-jeugd.json |
+| Grote Prijs van Aalsmeer 2010 | Formula masters | long_distance | 10 | Patrick van Hoof | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-masters.json |
+| Grote Prijs van Aalsmeer 2010 | RS:X jongens | long_distance | 10 | Jort Min | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rsx-jongens.json |
+| Grote Prijs van Aalsmeer 2010 | RS:X meisjes | long_distance | 6 | Cindy Koopman | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rsx-meisjes.json |
+| Grote Prijs van Aalsmeer 2010 | Rookies jongens | long_distance | 6 | Lars van Someren | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rookies-jongens.json |
+| Grote Prijs van Aalsmeer 2010 | Rookies meisjes | long_distance | 3 | Avelan Hunneman | complete | gecontroleerd | archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rookies-meisjes.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno Open | fleet_racing | 3 | Lisette Schoots | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-open.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno U15 | fleet_racing | 8 | Sara Wennekes | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-u15.json |
 | Holland Windsurfing Serie 2010, Almere | BIC Techno U17 | fleet_racing | 10 | Jort Min | complete | gecontroleerd | archive/nl/2010/holland-windsurfing-serie-2010-almere/uitslagen/holland-windsurfing-serie-2010-almere-course-bic-techno-u17.json |
@@ -622,6 +632,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | North Sea Cup 2016 | Bic Techno | fleet_racing | 21 | Thomas Broucke | complete | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-bic-techno.json |
 | North Sea Cup 2016 | Formula | fleet_racing | 13 | Giedrius Liutkus | complete | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-formula.json |
 | North Sea Cup 2016 | Raceboard | fleet_racing | 11 | Huig-Jan Tak | complete | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-raceboard.json |
+| Ronde om Texel 2016 | Windsurf | long_distance | 17 | Amado Vrieswijk | partial | gecontroleerd | archive/nl/2016/ronde-om-texel-2016/uitslagen/ronde-om-texel-2016-long-distance-windsurf.json |
 
 ## nl / 2017
 
@@ -1563,4 +1574,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1184 bron(nen), 556 verwerkt._
+_Registry: 1186 bron(nen), 558 verwerkt._

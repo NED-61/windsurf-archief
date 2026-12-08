@@ -1,0 +1,140 @@
+{
+ "schema_version": 1,
+ "id": "gpa-2010-long-distance-rsx-meisjes",
+ "event": {
+  "name": "Grote Prijs van Aalsmeer 2010",
+  "scope": "nl",
+  "series": "Grote Prijs van Aalsmeer",
+  "organizer": "Wind Surf Club Aalsmeer (WSCA)",
+  "year": 2010,
+  "stop_number": null,
+  "stops_known": null,
+  "date": "2010-10-03",
+  "location": "Westeinderplassen, Aalsmeer",
+  "discipline": "long_distance",
+  "gender": "women",
+  "class": "RS:X meisjes",
+  "class_label_published": "RS:X Meisjes",
+  "equipment": "RSX"
+ },
+ "format": {
+  "type": "long_distance",
+  "laps_published": false,
+  "ranking": "volgorde van finishen per klasse",
+  "rank_basis": "volgorde in de lijst per klasse",
+  "time_basis": "kloktijd bij de finish (uu:mm), niet de gevaren tijd"
+ },
+ "source": {
+  "name": "20101006132942_www.wsca.nl_80_website_archives_290.html",
+  "url": "https://web.archive.org/web/20101006132942/http://www.wsca.nl:80/website/archives/290",
+  "file": "archive/nl/2010/gpa-2010/bronnen/20101006132942_www.wsca.nl_80_website_archives_290.html",
+  "type": "html",
+  "retrieved": "2026-12-08",
+  "method": "BeautifulSoup: de tekstregels per klasse (naam, zeilnummer, code, finishtijd)",
+  "metadata_sources": [
+   {
+    "name": "windsurfing.nl: Dirk Doppenberg wint Grote Prijs van Aalsmeer (7 oktober 2010)",
+    "url": "https://www.windsurfing.nl/index.php/windsurf-nieuws/1363-dirk-doppenberg-wint-grote-prijs-van-aalsmeer",
+    "used_for": "17e editie, start om 12:30 uur op de Westeinderplassen, 'meer dan 80 windsurfers', Dirk Doppenberg overall-winnaar"
+   }
+  ],
+  "verified": "6 riders (4 gefinisht); volgorde zonder gaten; geen dubbele namen; volgorde klopt met de finishtijd"
+ },
+ "coverage": "complete",
+ "notes": [
+  "Gepubliceerd als 'RS:X Meisjes – GPA2010' in het bericht 'Uitslag Grote Prijs van Aalsmeer 2010' op wsca.nl (3 oktober 2010), bewaard in de Wayback Machine (2010-10-06).",
+  "De bron geeft geen plaatsnummers; de plaats is de volgorde in de lijst, en die is op finishtijd.",
+  "'Finish tijd' is de kloktijd bij de finish, niet de gevaren tijd. Volgens windsurfing.nl was de start 'exact om 12:30 uur'; de club noemt een nieuw record van 1:01 uur. Met de 13:36 van winnaar Dirk Doppenberg past dat niet precies bij elkaar, daarom is er geen gevaren tijd uitgerekend.",
+  "De bron zet de achternaam voorop ('Hoff van ‘t Mathijs'); in name staat de gewone volgorde, in name_published de tekst uit de bron. Tikfouten zijn niet verbeterd.",
+  "Een deel van de klassen staat in de bron met seconden, altijd ':00'; in time zonder, de gepubliceerde notatie staat in time_published.",
+  "Zeilnummers zoals gepubliceerd; nummers met een X zijn kennelijk nummers van de organisatie voor riders zonder eigen nummer.",
+  "Wie DNF heeft is gestart en telt mee als deelnemer; die regels hebben geen plaats, maar in de bron wel een tijd."
+ ],
+ "entries": [
+  {
+   "rank": 1,
+   "person": "cindy-koopman",
+   "sail": "166",
+   "name": "Cindy Koopman",
+   "name_published": "Koopman Cindy",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "13:57",
+   "remark": null,
+   "gender": "female"
+  },
+  {
+   "rank": 2,
+   "person": "lilian-de-geus",
+   "sail": "171",
+   "name": "Lilian de Geus",
+   "name_published": "Geus de Lilian",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "14:05",
+   "remark": null,
+   "gender": "female"
+  },
+  {
+   "rank": 3,
+   "person": "esther-de-geus",
+   "sail": "172",
+   "name": "Esther de Geus",
+   "name_published": "Geus de Esther",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "14:11",
+   "remark": null,
+   "gender": "female"
+  },
+  {
+   "rank": 4,
+   "person": "lisette-schoots",
+   "sail": "93",
+   "name": "Lisette Schoots",
+   "name_published": "Schoots Lisette",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "14:20",
+   "remark": null,
+   "gender": "female"
+  },
+  {
+   "rank": null,
+   "person": "esmee-hartveld",
+   "sail": "225",
+   "name": "Esmee Hartveld",
+   "name_published": "Hartveld Esmee",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "13:59",
+   "remark": "DNF",
+   "gender": "female"
+  },
+  {
+   "rank": null,
+   "person": "saskia-van-smoorenburg",
+   "sail": "733",
+   "name": "Saskia van Smoorenburg",
+   "name_published": "Smoorenburg van Saskia",
+   "division": null,
+   "total": null,
+   "net": null,
+   "laps": null,
+   "time": "13:59",
+   "remark": "DNF",
+   "gender": "female"
+  }
+ ],
+ "detail": {}
+}

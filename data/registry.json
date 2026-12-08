@@ -17885,6 +17885,49 @@
    "outputs": [
     "archive/nl/2026/2-uren-van-alphen-2026/uitslagen/2-uren-van-alphen-2026-overall.json"
    ]
+  },
+  {
+   "ref": "local-only/verhalenonderzoek-2026-12-08/live/web/windsurfing.nl_index.php_windsurf-nieuws_1833-amado-vrieswijk-snelste-windsurfer-rond-texel.html",
+   "received": "2026-12-08",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-08",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "ffcdd39d05fde7884dad3bd87f7a50f18129c96f23ecaac9ea4e361e32bc1655",
+   "archived": "local-only/nl/2016/ronde-om-texel-2016/bronnen/windsurfing.nl_index.php_windsurf-nieuws_1833-amado-vrieswijk-snelste-windsurfer-rond-texel.html",
+   "url": "https://www.windsurfing.nl/index.php/windsurf-nieuws/1833-amado-vrieswijk-snelste-windsurfer-rond-texel",
+   "notes": "verhalenonderzoek 8 december 2026; verwerkt met tools/import_verslagen.py; originele pagina in local-only/ (niet in git): er staan leeftijden van jonge riders op",
+   "outputs": [
+    "archive/nl/2016/ronde-om-texel-2016/uitslagen/ronde-om-texel-2016-long-distance-windsurf.json"
+   ]
+  },
+  {
+   "ref": "local-only/verhalenonderzoek-2026-12-08/wayback/20101006132942_www.wsca.nl_80_website_archives_290",
+   "received": "2026-12-08",
+   "type": "html",
+   "status": "verwerkt",
+   "updated": "2026-12-08",
+   "scope": "nl",
+   "channel": "los",
+   "kind": "uitslag",
+   "sha256": "62590caf9ba5c13bde1f6c2e98842e5a8654b8a83c1d3ddf4a7e0bb654a19f88",
+   "archived": "archive/nl/2010/gpa-2010/bronnen/20101006132942_www.wsca.nl_80_website_archives_290.html",
+   "url": "https://web.archive.org/web/20101006132942/http://www.wsca.nl:80/website/archives/290",
+   "notes": "verhalenonderzoek 8 december 2026; verwerkt met tools/import_verslagen.py",
+   "outputs": [
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-bic-techno-jongens.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-bic-techno-meisjes.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-dames.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-heren.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-jeugd.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-formula-masters.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rookies-jongens.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rookies-meisjes.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rsx-jongens.json",
+    "archive/nl/2010/gpa-2010/uitslagen/gpa-2010-long-distance-rsx-meisjes.json"
+   ]
   }
  ]
 }

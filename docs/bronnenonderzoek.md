@@ -280,7 +280,7 @@ Al in het archief, dus niet nog een keer ingevoerd:
 
 Niet ingevoerd:
 
-- Round Texel 2016 (de pdf gaat over catamarans), SPA Regatta 2004 (alleen een top 10 van een tussenstand), King of the Dam 2004 (alleen een aankondiging) en ONK Course Foil 2025 (alleen de podiums).
+- Round Texel 2016 (de pdf gaat over catamarans; de uitslag van de windsurfers is later gevonden, zie de aanvulling van 8 december hieronder), SPA Regatta 2004 (alleen een top 10 van een tussenstand), King of the Dam 2004 (alleen een aankondiging) en ONK Course Foil 2025 (alleen de podiums).
 - Holland Windsurfing Serie 2026 in Reeuwijk en Aalsmeer, Oliebollenrace en NK Tandem 2026: op manage2sail staat geen uitslag.
 - Lijsten van de Holland Windsurfing Serie waarin alle klassen door elkaar staan: dezelfde riders staan al in hun eigen klasse.
 - Dutch Youth Regatta 2011, 2012 en 2013 en RS:X Youth 2014: de pagina's van de windsurfklassen zijn niet bewaard in de Wayback Machine.
@@ -306,8 +306,8 @@ Niet ingevoerd, omdat de lijst niet volledig of niet definitief is: NK Course 20
 
 **Aanvulling van 8 december 2026.** Bij het zoeken naar verslagen (`docs/verhalen.md`) zijn meer uitslagen gevonden:
 
-- Ingevoerd: 2 Uren van Alphen 2023 (per klasse) en 2026 (29 riders), met `tools/import_wayback_ronde2.py`.
-- Gevonden en nog niet ingevoerd: Ronde om Texel 2016 (alle 17 finishers), Grote Prijs van Aalsmeer 2010 (73 namen in tien klassen) en Zuid-Holland Windsurfing 2000 (eindstand en zes dagen).
+- Ingevoerd: 2 Uren van Alphen 2023 (per klasse) en 2026 (29 riders), met `tools/import_wayback_ronde2.py`. Ronde om Texel 2016 (de 17 finishers van de 23 starters) en Grote Prijs van Aalsmeer 2010 (73 riders in tien klassen), met `tools/import_verslagen.py`.
+- Gevonden en nog niet ingevoerd: Zuid-Holland Windsurfing 2000 (eindstand en zes dagen).
 - De stand van het NK Course 2011 na vijf races blijkt de uitslag van Hoorn (14 mei 2011) te zijn, omdat er in Almere te weinig wind was. Die kan dus als stop worden ingevoerd.
 - North Sea Cup 2016 stond als tussenstand in het archief, maar is de einduitslag: op zondag is er niet gevaren.
 

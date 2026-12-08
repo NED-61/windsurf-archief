@@ -867,6 +867,7 @@ def top_table(P, r, stops, n=10):
         rows.append(f'<tr>{rank_cell(x.get("rank"), x.get("remark"))}<th scope="row" class="nm">{rider_link(P, x.get("person"), x.get("name"), "../")}</th>'
                     + (f'<td>{sail_html(x.get("sail"))}</td>' if sail else "") + cells + f'<td class="num tot">{esc(value_text(r, x))}</td></tr>')
     kop = {"speed": "Snelheid", "long_distance": "Tijd", "placings": ""}.get(r["format"]["type"], "Punten")
+    if not any(value_text(r, x) for x in r["entries"]): kop = ""          # only places published
     return f"""<div class="tbl-wrap"><table class="res top"><thead><tr><th scope="col" class="rk">Pl.</th><th scope="col">Naam</th>{'<th scope="col">Zeilnr.</th>' if sail else ''}{head}<th scope="col" class="num">{kop}</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>"""
 
