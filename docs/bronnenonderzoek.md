@@ -302,7 +302,16 @@ Wel bekend, maar niet bewaard (de oorspronkelijke site en de Wayback Machine zij
 - Uitslagen van de NVW van september 2019 tot en met 2023, en de einduitslagen van 2013.
 - NK Freestyle 2008, North Sea Cup 2010 in Nederland, Ter Aar 2011 en 2015.
 
-Niet ingevoerd, omdat de lijst niet volledig of niet definitief is: NK Course 2011 na 5 wedstrijden (28 riders; van de einduitslag zijn alleen de podiums bekend), de tussenstand van het NK Course 2007, NK Freestyle 2009 en de Freestyle Try Out 2008 (bij veel riders alleen een voornaam).
+Niet ingevoerd, omdat de lijst niet volledig of niet definitief is: NK Course 2011 na 5 wedstrijden (28 riders; van de einduitslag zijn alleen de podiums bekend; zie ook de aanvulling van 8 december hieronder), de tussenstand van het NK Course 2007, NK Freestyle 2009 en de Freestyle Try Out 2008 (bij veel riders alleen een voornaam).
+
+**Aanvulling van 8 december 2026.** Bij het zoeken naar verslagen (`docs/verhalen.md`) zijn meer uitslagen gevonden:
+
+- Ingevoerd: 2 Uren van Alphen 2023 (per klasse) en 2026 (29 riders), met `tools/import_wayback_ronde2.py`.
+- Gevonden en nog niet ingevoerd: Ronde om Texel 2016 (alle 17 finishers), Grote Prijs van Aalsmeer 2010 (73 namen in tien klassen) en Zuid-Holland Windsurfing 2000 (eindstand en zes dagen).
+- De stand van het NK Course 2011 na vijf races blijkt de uitslag van Hoorn (14 mei 2011) te zijn, omdat er in Almere te weinig wind was. Die kan dus als stop worden ingevoerd.
+- North Sea Cup 2016 stond als tussenstand in het archief, maar is de einduitslag: op zondag is er niet gevaren.
+
+De adressen en de adviezen staan in `docs/verhalen.md`, onder "Uitslagen gevonden, nog niet ingevoerd".
 
 Max beslist nog of internationale kampioenschappen die in Nederland zijn gevaren in het archief horen: EK Slalom Texel 2010, WK Slalom Texel 2011, WK Freestyle jeugd Brouwersdam 2011 en de WK's jeugd, masters en Techno 293 in Medemblik 2012.
 

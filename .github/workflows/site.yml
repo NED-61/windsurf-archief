@@ -8,6 +8,8 @@ on:
     paths:
       - "archive/**"
       - "data/people.json"
+      - "data/verhalen.json"
+      - "data/seizoen_dagen.json"
       - "tools/build_site.py"
       - "tools/publish_site.py"
       - "tools/indexnow.py"

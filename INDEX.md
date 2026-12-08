@@ -619,9 +619,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 | NK Slalom 2016 Stavoren | Overall | fleet_racing | 36 | Jordy Vonk | complete | gecontroleerd | archive/nl/2016/nk-slalom-2016-stop2/uitslagen/nk-2016-stop2-slalom-overall.json |
 | NK Wave 2016 | Dames | elimination | 3 | Maaike Huvermann | complete | gecontroleerd | archive/nl/2016/nk-wave-2016/uitslagen/nk-2016-wave-dames.json |
 | NK Wave 2016 | Heren | elimination | 20 | Rick Jendrusch | complete | gecontroleerd | archive/nl/2016/nk-wave-2016/uitslagen/nk-2016-wave-heren.json |
-| North Sea Cup 2016 | Bic Techno | fleet_racing | 21 | Thomas Broucke | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-bic-techno.json |
-| North Sea Cup 2016 | Formula | fleet_racing | 13 | Giedrius Liutkus | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-formula.json |
-| North Sea Cup 2016 | Raceboard | fleet_racing | 11 | Huig-Jan Tak | partial | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-raceboard.json |
+| North Sea Cup 2016 | Bic Techno | fleet_racing | 21 | Thomas Broucke | complete | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-bic-techno.json |
+| North Sea Cup 2016 | Formula | fleet_racing | 13 | Giedrius Liutkus | complete | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-formula.json |
+| North Sea Cup 2016 | Raceboard | fleet_racing | 11 | Huig-Jan Tak | complete | gecontroleerd | archive/nl/2016/north-sea-cup-2016/uitslagen/north-sea-cup-2016-course-raceboard.json |
 
 ## nl / 2017
 
@@ -750,6 +750,9 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2023 | Open 7.8 m2 | long_distance | 8 | Maurice van Grastek | complete | gecontroleerd | archive/nl/2023/2-uren-van-alphen-2023/uitslagen/2-uren-van-alphen-2023-open-7-8-m2.json |
+| 2 Uren van Alphen 2023 | Open 9.5 m2 | long_distance | 6 | Jan de Muijer | complete | gecontroleerd | archive/nl/2023/2-uren-van-alphen-2023/uitslagen/2-uren-van-alphen-2023-open-9-5-m2.json |
+| 2 Uren van Alphen 2023 | Windsurfer LT | long_distance | 4 | Marcel van den Ploeg | complete | gecontroleerd | archive/nl/2023/2-uren-van-alphen-2023/uitslagen/2-uren-van-alphen-2023-windsurfer-lt.json |
 | DAM-X 2023 | E - Profleet (Foil only) | fleet_racing | 13 | Amado Vrieswijk | complete | gecontroleerd | archive/nl/2023/dam-x-2023/uitslagen/dam-x-2023-slalom-e-profleet-foil-only.json |
 | DAM-X 2023 | F - Profleet (Fin only) | fleet_racing | 19 | Taty Frans | complete | gecontroleerd | archive/nl/2023/dam-x-2023/uitslagen/dam-x-2023-slalom-f-profleet-fin-only.json |
 | DAM-X 2023 | G - Retired Profleet ( Fin only) | fleet_racing | 9 | Tomas van Zelst | complete | gecontroleerd | archive/nl/2023/dam-x-2023/uitslagen/dam-x-2023-slalom-g-retired-profleet-fin-only.json |
@@ -961,6 +964,7 @@ _Automatisch gegenereerd door `tools/archive.py index`; niet handmatig bewerken.
 
 | Evenement | Klasse | Format | Riders | Winnaar | Dekking | Controle | Bestand |
 |---|---|---|---|---|---|---|---|
+| 2 Uren van Alphen 2026 | Overall | long_distance | 29 | Peter Dannenburg | complete | gecontroleerd | archive/nl/2026/2-uren-van-alphen-2026/uitslagen/2-uren-van-alphen-2026-overall.json |
 | DAM-X 2026 | In - Boys | fleet_racing | 25 | Mika Lievens | complete | gecontroleerd | archive/nl/2026/dam-x-2026/uitslagen/dam-x-2026-slalom-in-boys.json |
 | DAM-X 2026 | In - Girls en Chicks | fleet_racing | 15 | Isabelle Westerveld | complete | gecontroleerd | archive/nl/2026/dam-x-2026/uitslagen/dam-x-2026-slalom-in-girls-en-chicks.json |
 | DAM-X 2026 | In - Guys | fleet_racing | 28 | Chepé Vansteenbrugge | complete | gecontroleerd | archive/nl/2026/dam-x-2026/uitslagen/dam-x-2026-slalom-in-guys.json |
@@ -1559,4 +1563,4 @@ _Uit wedstrijdkalenders (`data/backlog/kalenders/`). Een kalender is een plannin
 - 10-17 t/m 10-24: NK Slalom reservedata (reserveweekeinden 17 en 24 oktober)
 
 
-_Registry: 1182 bron(nen), 554 verwerkt._
+_Registry: 1184 bron(nen), 556 verwerkt._
