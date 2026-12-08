@@ -193,7 +193,7 @@ Daarna kijken we in Search Console, per deelsitemap (B0.4), hoeveel riderpagina'
 - "Zoek je eigen naam: 1274 riders, uitslagen vanaf 1996. [link]"
 - "Heb jij nog oude uitslagen of foto's op zolder? Stuur ze op."
 
-**B2.5 Oproep: oude uitslagen en foto's.** Elke levering geeft nieuwe pagina's, een nieuwe reden om te posten, en een inzender die het zelf weer deelt. Een vaste regel op `over.html` en op de startpagina: "Heb je uitslagen, programmaboekjes of foto's? Zo lever je ze aan." *Gedaan op 8 december 2026: het blok "Help mee" op `over.html`, en in de voet van elke pagina een link ernaartoe.*
+**B2.5 Oproep: oude uitslagen en foto's.** Elke levering geeft nieuwe pagina's, een nieuwe reden om te posten, en een inzender die het zelf weer deelt. Een vaste regel op `over.html` en op de startpagina: "Heb je uitslagen, programmaboekjes of foto's? Zo lever je ze aan." *Gedaan op 8 december 2026: het stuk "Meehelpen" op `over.html`, en in de voet van elke pagina een link ernaartoe.*
 
 ## 7. B3 — Links van andere sites (Max; Claude schrijft de berichten)
 

@@ -1525,15 +1525,16 @@ BRONNEN_OVER = 10
 
 
 def jaren_kort(ys):
-    """[2012, 2014, 2015, 2016] -> '2012, 2014–2016'."""
+    """[2012, 2014, 2015, 2016] -> '2012, 2014 t/m 2016'."""
     runs = []
     for y in sorted(ys):
         if runs and y == runs[-1][-1] + 1: runs[-1].append(y)
         else: runs.append([y])
-    return ", ".join(f"{r[0]}–{r[-1]}" if len(r) > 2 else ", ".join(map(str, r)) for r in runs)
+    return ", ".join(f"{r[0]} t/m {r[-1]}" if len(r) > 2 else ", ".join(map(str, r)) for r in runs)
 
 
 def about_page(events, results, apps):
+    """A plain page of text in one column (Max, 8 December 2026: no lines, tiles and blocks next to each other)."""
     per, los, oud = Counter(), 0, 0
     for r in results.values():
         u = r["source"].get("url") or ""
@@ -1542,53 +1543,49 @@ def about_page(events, results, apps):
         if host: per[BRONSITES.get(host, (host, None))] += 1
         else: los += 1
     top = per.most_common(BRONNEN_OVER)
-    bronnen = "".join(f'<li>{f"""<a href="{esc(u)}" rel="noopener">{esc(n)}</a>""" if u else f"<span>{esc(n)}</span>"}<span class="muted">{k}</span></li>' for (n, u), k in top)
+    bronnen = [(f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' if u else esc(n)) + f" ({k})" for (n, u), k in top]
+    bronnen = ", ".join(bronnen[:-1]) + " en " + bronnen[-1]
     er_is = {(e["series"], e["year"]) for e in events.values()}
     reeks = {e["series"]: e["reeks"] for e in events.values() if e.get("reeks")}
-    gezocht = "".join(f'<li>{f"""<a href="reeks/{esc(reeks[s])}.html">{esc(s)}</a>""" if s in reeks else f"<span>{esc(s)}</span>"}<span class="muted">{jaren_kort(ys)}</span></li>'
+    gezocht = "".join(f'<li>{f"""<a href="reeks/{esc(reeks[s])}.html">{esc(s)}</a>""" if s in reeks else esc(s)}: {jaren_kort(ys)}</li>'
                       for s, ys in ((s, [y for y in ys if (s, y) not in er_is]) for s, ys in GEZOCHT) if ys)
     y0 = min(e["year"] for e in events.values())
-    body = f"""<header class="ph"><h1>Over dit archief</h1>
-<p class="lede">Een archief van Nederlandse windsurfwedstrijden sinds {y0}. Je vindt er uitslagen, heats en finales, foto's en verhalen, en van elke rider alle starts bij elkaar.</p>
-{cijfers_html(events, results, apps)}</header>
+    body = f"""<div class="over">
+<h1>Over dit archief</h1>
+<p>Hier staan de uitslagen van Nederlandse windsurfwedstrijden sinds {y0}. Op dit moment zijn dat {len(events)} wedstrijden met {len(results)} uitslagen en {len(apps)} riders. Bij {len(VERHALEN)} wedstrijden staat ook een verhaal, en van een deel zijn er foto's.</p>
 
-<section class="block" id="contact"><h2>Contact</h2>
-<p class="mail-groot">{mailto("Windsurfarchief")}</p>
-<p>Voor vragen, verbeteringen, oude uitslagen en al het andere.</p></section>
+<h2 id="contact">Contact</h2>
+<p>Mail naar <strong>{mailto("Windsurfarchief")}</strong>. Dat kan voor alles: een vraag, een fout in een uitslag of een uitslag die nog ontbreekt.</p>
 
-<section class="block" id="help-mee"><h2>Help mee</h2>
-<div class="help">
-<div><h3>Heb je oude uitslagen?</h3><p>Een map op zolder, een programmaboekje, een pdf of een Excel-bestand: alles is welkom. Een duidelijke foto van het papier is genoeg. Zet erbij welke wedstrijd het is en uit welk jaar, als je dat weet.</p><p>{mailto("Uitslag voor het archief", "Mail je uitslag")}</p></div>
-<div><h3>Heb je foto's?</h3><p>Die kun je zelf toevoegen. Maak een account, kies de wedstrijd en zet je foto's erbij. Daarna kun je aangeven wie erop staat.</p><p><a href="{FOTO_URL}/upload" rel="noopener">Foto's toevoegen</a></p></div>
-<div><h3>Klopt er iets niet?</h3><p>Een verkeerde naam, een rider die er dubbel in staat of een fout in een verhaal: geef het door. Stuur de link van de pagina mee, dan is het snel gevonden.</p><p>{mailto("Fout in het archief", "Geef een fout door")}</p></div>
-</div></section>
+<h2 id="help-mee">Meehelpen</h2>
+<p>Heb je nog oude uitslagen, op papier of op de computer? {mailto("Uitslag voor het archief", "Mail ze")}, ook als ze niet compleet zijn. Van papier is een duidelijke foto genoeg. Schrijf erbij welke wedstrijd het is en uit welk jaar, als je dat weet.</p>
+<p>Foto's kun je <a href="{FOTO_URL}/upload" rel="noopener">zelf toevoegen</a>. Je maakt een account, kiest de wedstrijd en zet je foto's erbij. Daarna kun je aangeven wie erop staat.</p>
+<p>Zie je een verkeerde naam, of sta je er dubbel in? {mailto("Fout in het archief", "Geef het door")} en stuur de link van de pagina mee.</p>
 
-<div class="twee">
-<section class="block" id="gezocht"><h2>Wat we nog zoeken</h2>
-<p>Deze wedstrijden zijn gevaren, maar een complete en betrouwbare uitslag ontbreekt nog. Ook alles van vóór 2000 is welkom: uit die tijd staan er pas {sum(e["year"] < 2000 for e in events.values())} wedstrijden in.</p>
-<ul class="winners">{gezocht}</ul></section>
-<section class="block" id="bronnen"><h2>Waar de uitslagen vandaan komen</h2>
-<p>Van sites van clubs, klassen en organisaties, en uit oude bestanden en papieren uitslagen. {oud} uitslagen zijn teruggehaald uit de Wayback Machine, een archief van oude webpagina's. De bron staat bij elke uitslag.</p>
-<ul class="winners">{bronnen}</ul>
-<p class="small">Het getal is het aantal uitslagen. Verder nog {len(per) - len(top)} andere sites, en {los} uitslagen uit losse bestanden.</p></section>
-</div>
+<h2 id="gezocht">Wat we nog zoeken</h2>
+<p>Deze wedstrijden zijn gevaren, maar een complete en betrouwbare uitslag ontbreekt nog:</p>
+<ul>{gezocht}</ul>
+<p>Ook alles van vóór 2000 is welkom. Uit die tijd staan er pas {sum(e["year"] < 2000 for e in events.values())} wedstrijden in.</p>
 
-<section class="block" id="hoe"><h2>Hoe het werkt</h2>
-<div class="help">
-<div><h3>Uitslagen</h3><p>Namen, zeilnummers, punten en tijden staan er zoals ze gepubliceerd zijn, ook als er een tikfout in zit. Is er iets aangepast of afgeleid, dan staat dat bij de uitslag.</p></div>
-<div><h3>Riders</h3><p>Dezelfde volledige naam geldt als dezelfde persoon. Een andere schrijfwijze met hetzelfde zeilnummer ook. Bij twijfel blijven het twee riders, tot het is nagegaan.</p></div>
-<div><h3>Verhalen</h3><p>Bij {len(VERHALEN)} wedstrijden staat een kort verhaal, geschreven op basis van de uitslag en oude verslagen. De bronnen staan eronder.</p></div>
-<div><h3>Statistieken</h3><p>Voor overwinningen en podiumplaatsen tellen alleen uitslagen met minstens {STAT_MIN} deelnemers. Kleinere uitslagen tellen wel mee als start.</p></div>
-<div><h3>Foto's</h3><p>Die komen van riders en fotografen en staan op <a href="{FOTO_URL}/" rel="noopener">de fotodienst van het archief</a>. Staat er een foto van jou die je liever niet online ziet? Meld het bij de foto.</p></div>
-<div><h3>Open gegevens</h3><p>Alle uitslagen zijn vrij te bekijken en te downloaden <a href="{REPO_URL}" rel="noopener">op GitHub</a>. Nieuwe uitslagen kun je volgen <a href="nieuw.xml">via de feed</a>.</p></div>
-</div></section>
+<h2 id="bronnen">Waar de uitslagen vandaan komen</h2>
+<p>De meeste uitslagen komen van sites van clubs, klassen en organisaties: {bronnen}. Daarnaast zijn er {len(per) - len(top)} sites met een kleiner aantal, en {los} uitslagen komen uit losse bestanden.</p>
+<p>Een deel van de oude pagina's staat niet meer online. {oud} uitslagen zijn teruggehaald uit de Wayback Machine, een archief van oude webpagina's. Bij elke uitslag staat de bron.</p>
 
-<section class="block prose" id="privacy"><h2>Privacy</h2>
+<h2 id="hoe">Hoe het werkt</h2>
+<p>Namen, zeilnummers, punten en tijden staan er zoals ze gepubliceerd zijn, ook als er een tikfout in zit. Is er iets aangepast of afgeleid, dan staat dat bij de uitslag.</p>
+<p>Dezelfde volledige naam geldt als dezelfde rider. Een andere schrijfwijze met hetzelfde zeilnummer ook. Bij twijfel blijven het twee riders, tot het is nagegaan.</p>
+<p>De verhalen zijn geschreven op basis van de uitslag en oude verslagen. De bronnen staan eronder.</p>
+<p>In de statistieken tellen voor overwinningen en podiumplaatsen alleen uitslagen met minstens {STAT_MIN} deelnemers. Kleinere uitslagen tellen wel mee als start.</p>
+<p>De foto's komen van riders en fotografen en staan op <a href="{FOTO_URL}/" rel="noopener">de fotodienst van het archief</a>. Staat er een foto van jou die je liever niet online ziet? Meld het bij de foto.</p>
+<p>Alle uitslagen zijn vrij te bekijken en te downloaden <a href="{REPO_URL}" rel="noopener">op GitHub</a>. Nieuwe uitslagen kun je volgen <a href="nieuw.xml">via de feed</a>.</p>
+
+<h2 id="privacy">Privacy</h2>
 <p>Van riders nemen we over wat in de uitslagen staat, zoals je naam, je zeilnummer en je resultaat. Geboortedata, adressen, telefoonnummers en mailadressen niet. Heb je een vraag over je gegevens, of wil je iets laten aanpassen? {mailto("Mijn gegevens in het archief", "Stuur een mail")}.</p>
-<p>We tellen hoeveel mensen het archief bekijken en welke pagina's, zonder cookies en zonder je te volgen. Er wordt niets op je apparaat bewaard en geen IP-adres opgeslagen. Per bezoek gaan alleen de pagina, de site waar je vandaan kwam en de breedte van je scherm naar de eigen server van het archief. Die gegevens worden met niemand gedeeld.</p></section>
+<p>We tellen hoeveel mensen het archief bekijken en welke pagina's, zonder cookies en zonder je te volgen. Er wordt niets op je apparaat bewaard en geen IP-adres opgeslagen. Per bezoek gaan alleen de pagina, de site waar je vandaan kwam en de breedte van je scherm naar de eigen server van het archief. Die gegevens worden met niemand gedeeld.</p>
 
-<section class="block prose" id="english" lang="en"><h2>In English</h2>
-<p>This is an archive of windsurfing competitions in the Netherlands since {y0}, with results, photos and stories. Did you race here, or do you have old results? You are welcome to write in English: {mailto("Windsurfarchief")}.</p></section>"""
+<div lang="en"><h2 id="english">In English</h2>
+<p>This is an archive of windsurfing competitions in the Netherlands since {y0}, with results, photos and stories. Did you race here, or do you have old results? You are welcome to write in English: {mailto("Windsurfarchief")}.</p></div>
+</div>"""
     return page("Over dit archief en contact", body, 0, "over", "Contact met het Windsurfarchief, oude uitslagen en foto's aanleveren, een fout doorgeven, en hoe het archief werkt: bronnen, riders, statistieken en privacy.")
 
 
@@ -1606,12 +1603,6 @@ def nieuwste(events, added, n):
     """De wedstrijden die het laatst in het archief kwamen (eerste commit van hun uitslagen), niet de laatst gevarene: een oude uitslag
     die vorige week boven water kwam, is ook nieuw (bereikplan B1.6)."""
     return sorted(events.values(), key=lambda e: (added[e["slug"]][0], e["sortdate"], e["slug"]), reverse=True)[:n]
-
-
-def cijfers_html(events, results, apps):
-    """The size of the archive in four large figures (home page and about page)."""
-    f = [(len(events), "wedstrijden", "wedstrijden.html"), (len(results), "uitslagen", "wedstrijden.html"), (len(apps), "riders", "riders.html"), (len(VERHALEN), "verhalen", "index.html#verhalen")]
-    return '<ul class="cijfers thuis">' + "".join(f'<li><a href="{u}"><strong>{n}</strong> <span>{t}</span></a></li>' for n, t, u in f) + "</ul>"
 
 
 def home_latest(P, events):
@@ -1663,14 +1654,13 @@ def home_page(P, events, results, apps, added, R):
                     f'{fmt_date(added[e["slug"]][0][:10])}</time></span></li>' for e in nieuwste(events, added, NIEUW_THUIS))
     body = f"""<section class="hero">
   <h1>Elke heat, elke rider.</h1>
-  <p class="lede">Het archief van Nederlandse windsurfwedstrijden sinds {years[0]}, met uitslagen, verhalen en foto's. Zoek jezelf op, of een wedstrijd van vroeger.</p>
+  <p class="lede">Het archief van Nederlandse windsurfwedstrijden sinds {years[0]}, met {len(events)} wedstrijden, {len(apps)} riders en {len(VERHALEN)} verhalen. Zoek jezelf op, of een wedstrijd van vroeger.</p>
   <form class="big-search" role="search" action="zoeken.html" method="get">
     <label class="vh" for="q-home">Zoek rider, zeilnummer of wedstrijd</label>
     <input id="q-home" name="q" type="search" autocomplete="off" placeholder="Naam, zeilnummer of wedstrijd" spellcheck="false">
     <div class="qs-pop" hidden></div>
   </form>
   <nav class="jaar-rij" aria-label="Wedstrijden per jaar">{jaren}</nav>
-  {cijfers_html(events, results, apps)}
 </section>
 <section class="block fotos-nieuw" hidden>
   <div class="block-h"><h2>Nieuwste foto's</h2><a href="fotos.html">Alle foto's</a></div>
