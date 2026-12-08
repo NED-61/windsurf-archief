@@ -77,13 +77,15 @@ main.wrap > * { min-width: 0; }
 .block > *, .duel-out > *, .q-out > *, .cls > *, .ev > * { min-width: 0; }
 .block-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; }
 .ev-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.5rem 2.5rem; }
-.ev-card { display: grid; gap: .3rem; align-content: start; }
+.ev-card { display: grid; gap: .3rem; align-content: start; min-width: 0; }
 .ev-card h3 a { color: var(--fg); }
 .ev-meta { color: var(--mut); font-size: .9rem; }
 .winners { list-style: none; margin: .25rem 0 0; padding: 0; display: grid; font-size: .95rem; }
 .winners li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding-block: .3rem; }
 .winners li span { text-align: right; white-space: nowrap; }
 .winners li span a { color: var(--fg); }
+.ev-card .winners { grid-template-columns: minmax(0, 1fr); }
+.ev-card .winners li span { white-space: normal; }          /* 'Marcel van der Ploeg (tussenstand)' liep over de kolom ernaast */
 .winners li.more { border: 0; }
 
 /* zeilnummer: gewone tekst */
@@ -318,4 +320,36 @@ abbr[title] { text-decoration: none; color: var(--mut); cursor: help; }
 .res tr.zelf .nm a { font-weight: 600; }
 .buren-t tr.gap td { color: var(--mut); text-align: center; padding-block: 0; }
 .buren-t td.num { width: 9rem; }
-.nieuw .winners { max-width: 40rem; }
+
+/* startpagina (8 december 2026): zelfde bouwstenen als de wedstrijdpagina: jaren, cijfers, tabel naast verhaal */
+main:has(> .hero) { gap: 2.75rem; }
+body:has(.hero) .qs { display: none; }                                  /* het grote zoekvak staat er al */
+.hero .jaar-rij { margin-top: .5rem; }
+.cijfers.thuis { grid-template-columns: repeat(4, 1fr); max-width: none; margin: .75rem 0 0; }
+.cijfers.thuis a { color: inherit; display: grid; }
+.cijfers.thuis a:hover { text-decoration: none; }
+.cijfers.thuis a:hover strong { color: var(--link); }
+.fotos-strook figure { margin: 0; display: grid; gap: .3rem; align-content: start; min-width: 0; }
+.fotos-strook figcaption { font-size: .85rem; }
+.fotos-strook figcaption a { color: var(--mut); }
+.laatst th:first-child { padding-left: 0; }
+.uitgelicht { display: grid; gap: .9rem; }
+.uitgelicht article { display: grid; gap: .2rem; }
+.uitgelicht h3 { font-size: 1.35rem; }
+.uitgelicht h3 a { color: var(--fg); }
+.uitgelicht .vol { display: grid; gap: .75rem; margin-top: .6rem; }
+.uitgelicht .kort { border-top: 1px solid var(--line); padding-top: .75rem; }
+.uitgelicht .kort h3 { font-size: 1rem; }
+.uitgelicht .kort h3 a { color: var(--link); }
+.uitgelicht .kort .vol { display: none; }
+.groepen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; }
+.groepen h3 { font-size: .95rem; font-weight: 500; color: var(--mut); }
+@media (max-width: 52rem) { .groepen { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 40rem) {
+  main:has(> .hero) { gap: 2.25rem; }
+  .cijfers.thuis { grid-template-columns: repeat(4, auto); justify-content: space-between; gap: .5rem; border: 0; }
+  .cijfers.thuis li { display: block; border: 0; border-top: 2px solid var(--line); padding-top: .4rem; }
+  .cijfers.thuis strong { font-size: 1.25rem; }
+  .cijfers.thuis span { font-size: .82rem; }
+  .fotos-strook figure { scroll-snap-align: start; }
+}
